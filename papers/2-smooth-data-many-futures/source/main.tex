@@ -1,0 +1,89 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{booktabs,array}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\hypersetup{pdftitle={Smooth data, many futures: non-uniqueness after shock formation for the Einstein-Euler equations},pdfauthor={Sebastian Drazsky}}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\intr}{\operatorname{int}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\ang}{\operatorname{ang}}
+\newcommand{\ginv}{g^{-1}}
+\newcommand{\sg}{\sqrt{|g|}}
+\newcommand{\Dc}{\mathcal{D}}
+\newcommand{\Oc}{\mathcal{O}}
+\newcommand{\Uc}{\mathcal{U}}
+\newcommand{\Cc}{\mathcal{C}}
+\newcommand{\Jc}{\mathcal{J}}
+\newcommand{\Pc}{\mathcal{P}}
+\newcommand{\sv}{\mathsf{s}}
+\newcommand{\sst}{s_*}
+\newcommand{\Te}{\Theta}
+\newcommand{\responsibility}[1]{#1}
+\newcommand{\step}[1]{\par\addvspace{4pt plus 1.5pt}\noindent\emph{#1}\ }
+
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em,itemsep=2pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[1]
+\raggedbottom
+\emergencystretch=1.2em
+
+\begin{document}
+\setbox0\hbox{\normalfont\tiny$a_{a_a}$\scriptsize$a_{a_a}$\footnotesize$a_{a_a}$\small$a_{a_a}$}
+
+\title[Smooth data, many futures]{Smooth data, many futures:\\ non-uniqueness after shock formation\\ for the Einstein--Euler equations}
+\author{Sebastian Drazsky}
+\address{Independent researcher}
+\urladdr{https://sebastiandrazsky.com}
+\date{1 January 2027}
+\subjclass[2020]{Primary 35Q76; Secondary 83C05, 35L67, 35A02, 76L05}
+\keywords{Einstein--Euler equations, shock waves, entropy solutions, non-uniqueness, convex integration, radiation fluid, shock development}
+
+\begin{abstract}
+We prove that Einstein's equations with a perfect fluid do not determine the future of smooth initial data after a shock has formed, even if entropy is required not to decrease. For a radiation fluid, $p=\eps/3$, we construct $C^\infty$, complete, asymptotically flat, spherically symmetric initial data with the following property. The solution is smooth until a shock forms on one sphere. Afterwards, for a short time, the data have a continuum of globally hyperbolic developments, no two of them isometric relative to the initial surface. Each of them has a $C^{1,1}$ metric and locally bounded fluid variables, satisfies Einstein's equations with the same equation of state, and with them the conservation of energy and momentum, and satisfies the second law of thermodynamics. They agree, metric included, outside arbitrarily small sets behind the shock. One of them is the ordinary shock solution. The others have lost the spherical symmetry of the data; whether the future is unique within this symmetry is open. The data form an open set among the spherically symmetric data that are fixed outside a shell. The mechanism is local and needs no symmetry. For radiation, and for ideal gases of adiabatic index $\frac43<\Gamma<\frac53$ with $c_s^2<\frac53-\Gamma$ behind the shock, uniqueness fails at every timelike shock surface with smooth states on both sides and strictly increasing entropy. The proof combines a theorem on the formation and development of shocks with gravity, proved here, with a convex integration for Einstein's equations from a separate paper. To our knowledge this is the first proof that entropy solutions of Einstein's equations for a fluid with pressure are not determined by smooth initial data.
+\end{abstract}
+
+\maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\input{sections/intro}
+\input{sections/setting}
+\input{sections/bursts}
+\input{sections/cusp}
+\input{sections/opendata}
+\input{sections/further}
+\input{sections/ai}
+
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

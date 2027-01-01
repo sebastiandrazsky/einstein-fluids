@@ -1,0 +1,139 @@
+\section{The two streams meet}\label{sec:sweep}
+
+\subsection{Parameters}
+Let $r_0\ge\frac{50}9$ and let $\epsilon,y_0,v$ be as in \eqref{eq:y0}, $\gamma=1/y_0$. Then $0<\epsilon\le\frac1{10}$. We also use $\kappa=1/r_0$ and $\sst=1-\epsilon$. The following identities are immediate:
+\begin{equation}\label{eq:par}
+\kappa=2\epsilon(1-\epsilon),\quad\sqrt{1-2\kappa}=1-2\epsilon,\quad v^2=\epsilon(1-\epsilon^2)(2+\epsilon),\quad\frac{v^2}\kappa=\frac{(1+\epsilon)(2+\epsilon)}2\ge1 .
+\end{equation}
+
+\subsection{The region between the walls}
+Between the walls the averaged matter is the body of Lemma~\ref{lem:body} at rest: $R=r_0$, $U=0$, $y=y_0$, $h=\ell$, with a stress $\chi=\chi(t)$ that depends on the time $\tau=t$. The part of it that the walls have reached at the time $t$ is $x_-(t)\le m\le x_+(t)$. With $F$ as before \eqref{eq:mul} let
+\[
+q(x)=v\int_0^xF(x')^{-1/2}dx',\qquad\lambda_1=\tfrac12q(1),\qquad q(x_*)=\lambda_1 .
+\]
+We choose $b\in C^\infty(\RR)$ with $b=0$ for $t\le0$, $b=1$ for $t\ge t_1$ and $b'>0$ between, and define
+\begin{equation}\label{eq:walls}
+\lambda(t)=\lambda_1b(t),\qquad q(x_\pm(t))=\lambda_1\pm\lambda(t),\qquad\text{so that}\quad x_\pm'=\pm\frac{\lambda'}v\sqrt{F(x_\pm)} .
+\end{equation}
+So $x_\pm=x_*$ for $t\le0$, and the walls reach the surfaces $m=0,1$ at $t=t_1$. Since $\lambda/v$ is a rest mass divided by $y_0$, each wall sweeps the same rest mass in the same time. For $\ell=0$ we have $\lambda_1=v/2\sst$. We take $t_1=2.1\,v\,r_0$; then the mean of $r_0\lambda'$ over $[0,t_1]$ is $1/(4.2\,\sst)\le0.265$ for $\ell=0$, and $b$ can be chosen such that
+\begin{equation}\label{eq:a}
+0\le a(t):=r_0\lambda'(t)\le0.3\qquad\text{for all small }\ell .
+\end{equation}
+
+\begin{lemma}\label{lem:sweep}
+For small $\ell>0$ there are smooth functions $\chi(t)$ and $Y(t,m)$, $t\in\RR$, $m$ in a neighbourhood of $[0,1]$, that satisfy \eqref{eq:Y} with $R=r_0$, $U=\alpha=0$, $y=y_0$, $h=\ell$, and
+\begin{equation}\label{eq:wallBC}
+Y(t,x_\pm(t))=\lambda'(t),\qquad\text{and}\quad\partial_mY(t,x_*)=0\ \text{ for }t\le0 .
+\end{equation}
+For $t>0$ and $x_-<m<x_+$ we have $Y>\lambda'\ge0$. For $t\le0$ and for $t\ge t_1$ they do not depend on $t$. For $\ell\to0$ they converge uniformly, with all derivatives, to the functions
+\begin{equation}\label{eq:sweepthin}
+\begin{gathered}
+Y-\kappa a=(\chi+\tfrac12)(s_--s)(s-s_+),\qquad\chi+\tfrac12=\frac{\frac12+\kappa a}{\sst^2-\epsilon^2b^2},\\
+\text{where}\quad s=\sqrt{1-2\kappa m},\qquad s_\mp=\sst\pm\epsilon b .
+\end{gathered}
+\end{equation}
+\end{lemma}
+\begin{proof}
+At a fixed time the unknowns are the number $\chi$ and a solution $Y$ of a linear equation of first order, that is two numbers, and we replace the two conditions at $x_\pm$ by $Y(x_-)=\lambda'$ and $\int_0^1\partial_mY(x_-+\theta(x_+-x_-))\,d\theta=0$. For $x_-=x_+$ this includes the second condition in \eqref{eq:wallBC}. This is a linear system for two unknowns whose coefficients are smooth functions of $(\lambda,\lambda',\ell)$, also at $\lambda=0$ and $\ell=0$. For $\ell=0$ equation \eqref{eq:Y} is $s\frac{dY}{ds}-Y=-(\chi+\frac12)s^2+\frac12$ in the variable $s$, with the solutions $Y=Cs-(\chi+\frac12)s^2-\frac12$. The homogeneous solutions $s(C-\chi_hs)$ do not vanish at two points, or doubly at one point, unless $C=\chi_h=0$. So the system is regular for $\ell=0$, and therefore for small $\ell$. The conditions $Y(s_\pm)=\kappa a$ give \eqref{eq:sweepthin}, because $s_-+s_+=2\sst$, $s_-s_+=\sst^2-\epsilon^2b^2$, and because \eqref{eq:walls} is $s_\mp=\sst\pm\kappa\lambda/v$ with $\kappa\lambda_1/v=\epsilon$. The function $(Y-\lambda')/\big((m-x_-)(x_+-m)\big)$ is continuous in all variables, also where $x_-=x_+$, since it is a second divided difference of $Y$ with the opposite sign. For $\ell=0$ it is positive by \eqref{eq:sweepthin}. By compactness it is positive for small $\ell$.
+\end{proof}
+
+For $t\ge t_1$ this is a static body. We write $\chi_A(\ell)$ for its value of $\chi$, and by \eqref{eq:sweepthin}
+\begin{equation}\label{eq:XA}
+\chi_A(0)=\frac1{2(1-2\epsilon)}-\frac12=\frac\epsilon{1-2\epsilon}=:X_A .
+\end{equation}
+
+\begin{lemma}\label{lem:sweepstrict}
+For small $\ell$ the inequalities \eqref{eq:strict} hold for all $t>0$, $x_-<m<x_+$, and $X-(1-y_0)$ and $1-y_0^2-X$ are bounded below by a positive constant there and at the walls. In particular
+\begin{equation}\label{eq:XAwindow}
+1-y_0<X_A<1-y_0^2 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+$P>0$ and $Q>0$ follow from \eqref{eq:EPQ} and Lemma~\ref{lem:sweep}. By Lemma~\ref{lem:body}\ref{body:X} the function $X$ converges uniformly to the $\chi$ of \eqref{eq:sweepthin}, so it is enough to prove the two bounds for the latter. As $a,b\ge0$,
+\[
+\chi-(1-y_0)\ge\frac12\Big(\frac1{\sst^2}-1\Big)-\epsilon-\epsilon^2=\frac{\epsilon^2}{\sst^2}\Big(\frac12+\epsilon-\epsilon^2\Big)>0 .
+\]
+As $a\le0.3$ and $b\le1$, and $\sst^2-\epsilon^2=1-2\epsilon$,
+\[
+\chi\le\frac{\frac12+0.6\,\epsilon(1-\epsilon)}{1-2\epsilon}-\frac12=\epsilon\,\frac{1.6-0.6\,\epsilon}{1-2\epsilon}.
+\]
+By \eqref{eq:par} we have $1-y_0^2=\epsilon(2+\epsilon-2\epsilon^2-\epsilon^3)$, and
+\[
+(1-2\epsilon)(2+\epsilon-2\epsilon^2-\epsilon^3)-(1.6-0.6\,\epsilon)=0.4-2.4\,\epsilon-4\epsilon^2+3\epsilon^3+2\epsilon^4\ge0.12 .
+\]
+The case $a=0$, $b=1$ is \eqref{eq:XAwindow}.
+\end{proof}
+
+\subsection{The streams}
+We now attach the streams to the walls. The outer stream consists of layers that are labelled by the time $t$ at which they arrive. The layer $t$ contains the mass $x_+(t)$ in its interior and moves freely until it arrives. Relative to the matter at rest, the wall moves with the velocity
+\begin{equation}\label{eq:V}
+V=\frac\ell W\,x_+'\,e^{-\Phi}=\frac{\ell\lambda'e^{-\Phi}}v\ge0,\qquad\text{and}\quad P=vVE
+\end{equation}
+on the wall, by \eqref{eq:EPQ} and \eqref{eq:wallBC}. Let $R_+(t)=r_0+\ell x_+(t)$ be its radius. Let $r(t,\tau)$ and $\tau_w(t)$ be the solutions of
+\begin{equation}\label{eq:LTB}
+\begin{gathered}
+r_{\tau\tau}=-\frac{x_+(t)}{r^2},\qquad r=R_+\ \text{ and }\ r_\tau=-\gamma v\sqrt{F(x_+)}\ \text{ at }\tau=\tau_w(t),\\
+\tau_w'=\gamma(1+vV)e^\Phi,\qquad\tau_w(0)=0 .
+\end{gathered}
+\end{equation}
+The outer stream is the solution of Lema\^itre, Tolman and Bondi \cite{Tolman1934,Bondi1947}
+\begin{equation}\label{eq:stream}
+g_+=-d\tau^2+\frac{r_t^2}{\gamma^2F(x_+)}\,dt^2+r^2d\Omega^2,\qquad u=\partial_\tau,\qquad\rho=\frac{x_+'}{4\pi r^2r_t}\qquad(\tau\le\tau_w(t)).
+\end{equation}
+Indeed $1+r_\tau^2-2x_+/r=\gamma^2F(x_+)$ at $\tau=\tau_w$, and hence for all $\tau$. The inner stream is defined in the same way with $x_-$, $R_-=r_0+\ell x_-$ and $r_\tau=+\gamma v\sqrt{F(x_-)}$; there $r_t<0$ and $x_-'<0$. For labels outside $[0,t_1]$ the mass does not depend on $t$ and $\rho=0$. There \eqref{eq:stream} is a part of the vacuum, in coordinates that are carried by freely falling observers.
+
+\begin{lemma}\label{lem:walls}
+On the outer wall the metrics $g_0$ and $g_+$ satisfy the conditions of Lemma~\textup{\ref{lem:match}} for all $t$, and the currents have the same flux through the wall, $g_0(J_0,\nu)=g_+(\rho u,\nu)$. There
+\[
+r_t=\gamma^2(V+v)\sqrt{F(x_+)}\,e^\Phi>0,\qquad\rho=\frac{EV}{\gamma^2(V+v)}\ge0 .
+\]
+The same holds on the inner wall with $|r_t|$.
+\end{lemma}
+\begin{proof}
+On the wall $\frac{dR_+}{dt}=\ell x_+'=V\sqrt{F}e^\Phi$. So $r_t=\frac{dR_+}{dt}-r_\tau\tau_w'=\sqrt Fe^\Phi\big(V+\gamma^2v(1+vV)\big)$, which is the formula above, as $\gamma^2(1-v^2)=1$. The formula for $\rho$ follows from $x_+'=VEe^\Phi\sqrt F\,4\pi r^2$. In the body the wall has the unit tangent $\Gamma(e_0+Ve_1)$ and the normal $\nu=\Gamma(Ve_0+e_1)$, $\Gamma=(1-V^2)^{-1/2}$. Relative to the dust it has the velocity $V'=(V+v)/(1+vV)$ with the Lorentz factor $\Gamma'=\gamma\Gamma(1+vV)$: this is the composition of the velocities $V$ and $-v$, and the definition of $\tau_w'$ and the formula for $r_t$ say the same in the coordinates of the stream. So proper time on the wall is $\Gamma^{-1}e^\Phi dt$ on both sides. The radius and the mass $x_+$ agree by construction. The rest is
+\[
+T(\nu,\nu)=\Gamma^2(V^2E+P)=\Gamma^2EV(V+v)=\rho\,(\Gamma'V')^2,\qquad g(J_0,\nu)=-\Gamma Vy_0E=-\rho\,\Gamma'V' .
+\]
+Finally $\nu(r)=\Gamma\sqrt F>0$ in the body and $\nu(r)=\Gamma'(1-vV')\gamma\sqrt F>0$ in the stream. The inner wall is the mirror image.
+\end{proof}
+
+For $t\le0$ the lemma says that the sphere $m=x_*$ at rest separates two parts of the Schwarzschild metric of mass $x_*$, which fit together smoothly. The streams touch in the sphere $\Kc=\{t=0,\,m=x_*\}$, with the radius $r_*=r_0+\ell x_*$.
+
+It remains to show that the layers of a stream do not cross on their way.
+
+\begin{lemma}\label{lem:nocross}
+There are $\tau_0>0$ and $c>0$ such that for small $\ell$ in both streams, for all labels in $[-\tau_0,t_1+\tau_0]$ and $-\tau_0\le\tau\le\tau_w(t)$: $|r_t|\ge c$ and $r\ge0.38\,r_0$. In the outer stream $r\ge r_0$, in the inner one $2x_-/r\le\frac12$.
+\end{lemma}
+\begin{proof}
+All functions depend smoothly on $\ell$ on this compact set. So it is enough to prove the bounds with a margin for $\ell=0$, labels in $[0,t_1]$ and $\tau\ge-\tau_0$; for the outer stream we show that $r$ grows backwards in time at a positive rate, which gives $r\ge R_+\ge r_0$ also for small $\ell$. Then $e^\Phi=1$, $V=0$, $\tau_w=\gamma t$. We follow a layer backwards and use
+\[
+\theta=\frac{\tau_w-\tau}{r_0}\ge0,\qquad\varrho=\frac r{r_0},\qquad\zeta=|r_t|,\qquad s=\sqrt{F(x_\pm)}=s_\pm .
+\]
+For small $\tau_0$ we have $\theta\le\gamma t_1/r_0+\tau_0/r_0=2.1\,\gamma v+\tau_0/r_0$. Differentiating \eqref{eq:LTB} with respect to $t$ and using $s_\mp'=\pm\kappa^2a/v$ we find in both streams, as long as $\zeta\ge0$,
+\begin{equation}\label{eq:zeta}
+\zeta(0)=\gamma^2vs,\qquad\zeta_{\theta\theta}=-\frac{\kappa as}{v\varrho^2}+\frac{2\kappa x_\pm\zeta}{\varrho^3}\ge-\frac{\kappa as}{v\varrho^2},\qquad\zeta_\theta(0)=\mp\gamma\kappa(a+x_\pm).
+\end{equation}
+
+\emph{Outer stream.} Let $\theta=\gamma v\tilde\theta$, so $\tilde\theta\le2.15$. Backwards in time the layers move outwards, because $\varrho_\theta\ge\gamma v(s-\kappa x_+\tilde\theta)>0$ as long as $\varrho\ge1$. So $\varrho\ge1$, and with $\kappa x_+=\frac12(1-s^2)$
+\[
+\zeta\ge\gamma^2v\Big[s-\big(\kappa a+\tfrac12(1-s^2)\big)\tilde\theta-\tfrac12\kappa as\,\tilde\theta^2\Big].
+\]
+The bracket increases with $s$, and $s\ge1-2\epsilon\ge0.8$, $\kappa a\le0.054$. So it is at least $0.8-0.234\cdot2.15-0.0216\cdot2.15^2>0.19$.
+
+\emph{Inner stream.} Here $\zeta_\theta(0)>0$ and $\sst\le s\le1$. Backwards the layers move inwards with $w=|\varrho_\theta|$, and
+\[
+w^2=\gamma^2s^2-1+\frac{1-s^2}\varrho\le\max\Big(\gamma^2-1,\ \frac1{\mu^2}-1+\frac{1-\sst^2}\varrho\Big)\le\max\Big(0.2625,\ 0.0227+\frac{0.19}\varrho\Big),
+\]
+because $w^2$ is linear in $s^2$, and because $\gamma^2-1$, $\mu^{-2}-1$ and $1-\sst^2$ increase with $\epsilon$; the numbers are the values at $\epsilon=\frac1{10}$, rounded up. A layer with this speed needs from $\varrho=1$ to $\varrho=0.39$ a time $\theta>1.084$, whereas $\theta\le2.1\,\gamma v+\tau_0/r_0<1.08$. So $\varrho>0.39$, $2x_-/r=(1-s^2)/\varrho<\frac12$, $w<w_0:=0.7141$ and $\varrho\ge1-w_0\theta$. With $\theta_1=1.08$ and $A=1-w_0\theta_1$
+\[
+\int_0^{\theta_1}\frac{\theta_1-\theta}{\varrho(\theta)^2}\,d\theta\le\frac{A-1-\ln A}{w_0^2}<1.39 .
+\]
+As $\kappa\le v^2$ by \eqref{eq:par}, and $a\le0.3$, \eqref{eq:zeta} gives $\zeta\ge\gamma^2vs\,(1-0.3\cdot1.39)>0.58\,\gamma^2vs$.
+
+In both cases $\zeta$ stays above a positive bound as long as it is positive, so it never vanishes.
+\end{proof}
+
+\subsection{The initial data}\label{sec:data}
+Let $0<\tau'<\tau_0$ be small. We choose $\Sigma$ as follows. In both streams it is the surface $\tau=-\tau'$. Between the streams spacetime is, before the contact, a part of the Schwarzschild metric of mass $x_*$, bounded by the innermost layer of the outer stream and the outermost layer of the inner stream, which meet in $\Kc$. For $\tau'\to0$, on the scale $\tau'$, this region tends to a wedge in the plane of Minkowski space between the lines $(\mathsf t,\mathsf x)=\gamma\theta'(-1,\pm v)$, $\theta'>0$, and the surfaces $\tau=-\tau'$ tend to straight lines of slope $\mp v$ through the points $\gamma\tau'(-1,\pm v)$. These lines meet at $\mathsf x=0$, $\mathsf t=-\tau'/\gamma<0$, before the contact. We round off the corner below this point. So for small $\tau'$ there is a smooth spacelike connection that lies before $\Kc$ and has nearly the slopes between $-v$ and $v$. Outside the outer stream and inside the inner one we continue $\Sigma$ in the Schwarzschild metric of mass $1$ and in flat space, and there we lower its slope smoothly to $0$. So $\Sigma$ is the static slice outside a ball, and a flat ball near the centre.
+
+On $\Sigma$ the data are $C^\infty$, $\Sigma\cong\RR^3$ is complete, $\rho$ has compact support, and $2m<r$ everywhere, by Lemma~\ref{lem:nocross} and since $r_0>2$. Let $N$ be the unit vector tangent to $\Sigma$ that is normal to the spheres and points outwards. In the streams $N(r)=\gamma\sqrt F$, and elsewhere $N$ is a boosted static vector. So $N(r)>0$, and $r$ grows from $0$ to $\infty$ along $\Sigma$.

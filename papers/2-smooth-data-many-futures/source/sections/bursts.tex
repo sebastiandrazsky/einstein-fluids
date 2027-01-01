@@ -1,0 +1,312 @@
+\section{Bursts behind a shock}\label{sec:bursts}
+
+In this section we show that behind every shock point of a radiation fluid, and of many gases, the solution can be changed in small sets, and nowhere else. Section~\ref{sec:facts} collects what we need from \cite{Paper1}. The algebra is in Section~\ref{sec:algebra}, the theorem in Section~\ref{sec:burstthm}, its proof in Sections~\ref{sec:cells} to~\ref{sec:different}, and consequences for the initial value problem in Section~\ref{sec:consequences}.
+
+\subsection{Facts from \texorpdfstring{\cite{Paper1}}{the first paper}}\label{sec:facts}
+
+A tensor $A^{ab}$ is \emph{positive definite}, $A>0$, if $A^{ab}\xi_a\xi_b>0$ for all covectors $\xi\ne0$. For a timelike vector $J$ let $|J|=(-g(J,J))^{1/2}$. The \emph{angle} $\ang(J,J')$ of two future timelike vectors is their hyperbolic distance, $\cosh\ang(J,J')=-g(J,J')/|J||J'|$. For a timelike $J$ with $\hat u=J/|J|$ let $|\cdot|_J$ be the norm on tensors that belongs to the positive definite inner product $g+2\,g(\hat u,\cdot)\,g(\hat u,\cdot)$. As long as $J/|J|$ stays in a compact set of timelike directions, $|\cdot|_J$ and $|\cdot|$ are equivalent.
+
+\begin{definition}[{\cite[Definitions 2.1 and 2.2]{Paper1}}]\label{def:sub}
+A \emph{law} is an open interval $I$ with smooth functions $\eps,p,n:I\to\RR$ such that $w:=\eps+p>0$ and $n>0$; $\kappa:=w/n^2$. A \emph{strict subsolution} for a law on an open set $\Omega\subset\RR^4$ is a triple $(g_0,J_0,s_0)$ of a smooth Lorentzian metric, a smooth timelike vector field and a smooth function $s_0:\Omega\to I$ with
+\begin{gather}
+\tr T[g_0]=3p(s_0)-\eps(s_0),\qquad\nabla_aJ_0^a=0,\label{eq:sub1}\\
+A_0:=T[g_0]-p(s_0)\,g_0^{-1}-\kappa(s_0)\,J_0J_0\ \text{ positive definite},\qquad|J_0|>n(s_0).\label{eq:sub2}
+\end{gather}
+\end{definition}
+
+The tensor $A_0$ is the energy tensor of the unresolved motion: $g_0$ and $J_0$ are the averages of the metric and of the current $nu$ of a fluid that moves irregularly on small scales. The parameter of the law is called $s$ in \cite{Paper1}. It has nothing to do with the entropy per particle of a gas.
+
+\begin{theorem}[{\cite[Theorem B]{Paper1}}]\label{thm:P1}
+For every law, every strict subsolution $(g_0,J_0,s_0)$ on $\Omega$ and every continuous $\eta_0:\Omega\to(0,1)$ there are a Lorentzian metric $g\in C^2(\Omega)$ and a continuous unit timelike vector field $u$ with
+\begin{enumerate}
+\item $G^{ab}[g]=8\pi\big[(\eps(s_0)+p(s_0))u^au^b+p(s_0)g^{ab}\big]$ at every point of $\Omega$;
+\item $\nabla_a(n(s_0)u^a)=0$ in the sense of distributions;
+\item $|g-g_0|+|\partial g-\partial g_0|\le\eta_0$, and $\sg\,n(s_0)u^a=\sqrt{|g_0|}\,J_0^a+\partial_b\beta^{ab}$ with a continuous antisymmetric $\beta$, $|\beta|\le\eta_0$; moreover $J_0$ is timelike for $g$ and $g(u,J_0)<0$.
+\end{enumerate}
+\end{theorem}
+
+The density, the pressure and the particle density of the exact solution are thus \emph{equal} to the smooth functions $\eps(s_0),p(s_0),n(s_0)$. Only the velocity is not smooth.
+
+\begin{lemma}[{\cite[Lemma 5.4]{Paper1}}]\label{lem:P1boundary}
+Let $w_0=w(s_0)$ and $n_0=n(s_0)$, and let $|\cdot|_{J_0}$ be the norm that belongs to $g_0$ and $J_0$. Suppose that near a point of $\partial\Omega$
+\begin{equation}\label{eq:bdcond}
+\tr A_0\ge\frac{|A_0|}{K_0},\qquad|A_0|\le K_0w_0,\qquad|J_0|\le K_0n_0 .
+\end{equation}
+Then the metric in Theorem~\textup{\ref{thm:P1}} can be chosen such that near this point $|\partial^2(g-g_0)|_{J_0}\le K(K_0)\,w_0$, $|u|_{J_0}\le K(K_0)$ and $\ang(J_0,u)\le K(K_0)$, where the angle is measured with $g$. If \eqref{eq:bdcond} holds on all of $\Omega$ with one constant $K_0$, then the metric can be chosen such that these bounds hold on all of $\Omega$ with one constant $K(K_0)$.
+\end{lemma}
+
+We have omitted statements on stationary solutions. In the lemma we have also omitted that one metric serves for all points and all constants $K_0$ at the same time, and a statement on extensions of class $C^2$. We use the last sentence of the lemma, because we need the bounds at all boundary points for one and the same solution.
+
+The third fact is a version of \cite[Lemma 5.5]{Paper1} for currents that are only bounded. The proof is the same.
+
+\begin{lemma}[no layer on the boundary]\label{lem:glue}
+Let $\Omega_0\subset\RR^4$ be open and let $\beta^{ab}$ be continuous and antisymmetric on $\Omega_0$ with $|\beta(x)|\le K\dist(x,\RR^4\setminus\Omega_0)^2$. Suppose that the distribution $f^a:=\partial_b\beta^{ab}$ on $\Omega_0$ is a function that is bounded on bounded sets. Then $1_{\Omega_0}\beta$ is continuous on $\RR^4$, and in the sense of distributions
+\[
+\partial_b\big(1_{\Omega_0}\beta^{ab}\big)=1_{\Omega_0}f^a,\qquad\partial_a\big(1_{\Omega_0}f^a\big)=0\qquad\text{on }\RR^4 .
+\]
+\end{lemma}
+
+\begin{proof}
+For $r>0$ let $\chi_r$ be smooth, $0\le\chi_r\le1$, $\chi_r=0$ where $\dist(x,\RR^4\setminus\Omega_0)\le r$, $\chi_r=1$ where this distance is at least $2r$, and $|\partial\chi_r|\le K'/r$. For a test function $\varphi$ on $\RR^4$
+\[
+\int_{\Omega_0}f^a\varphi\,dx=\lim_{r\to0}\int\chi_r\varphi\,\partial_b\beta^{ab}\,dx=-\lim_{r\to0}\int\big(\varphi\,\partial_b\chi_r+\chi_r\,\partial_b\varphi\big)\beta^{ab}\,dx=-\int_{\Omega_0}\beta^{ab}\,\partial_b\varphi\,dx,
+\]
+since $|\beta^{ab}\partial_b\chi_r|\le K'r^{-1}K(2r)^2$. This is the first equation. The second one follows, because $\beta$ is antisymmetric.
+\end{proof}
+
+\subsection{The algebra of a burst}\label{sec:algebra}
+Let a smooth fluid be given, with the energy tensor $T=w\,uu+p\,\ginv$ and the current $nu$. We keep the metric, and with it $T$. We ask whether the same $T$ can be the average of a fluid with a lower pressure $p'$ that moves irregularly around the mean velocity $u$. According to \eqref{eq:sub2} the average current $J_0=\mu\,nu$ has to be longer than the density $n'$ of this fluid, and
+\begin{equation}\label{eq:A0}
+A_0=T-p'\ginv-\frac{\eps'+p'}{n'^2}J_0J_0=(p-p')(\ginv+uu)+\Big(\eps+p'-(\eps'+p')\frac{\mu^2n^2}{n'^2}\Big)uu
+\end{equation}
+has to be positive definite. This is so if and only if both brackets are positive:
+\begin{equation}\label{eq:algebra}
+p'<p,\qquad(\eps+p')\,n'^2>(\eps'+p')\,\mu^2n^2,\qquad\text{and in addition}\qquad n'<\mu n .
+\end{equation}
+The trace condition in \eqref{eq:sub1} is $\eps'-3p'=\eps-3p$, since the trace of $T$ does not change.
+
+\subsubsection*{Radiation} The trace condition is $0=0$. It puts no restriction on $p'$, and this is why radiation is the simplest case. Let
+\[
+p'=y^4p,\qquad\eps'=3p',\qquad n'=y^3n,\qquad\mu=1-\theta,\qquad0<y<1,\ 0<\theta<1 .
+\]
+Then
+\begin{equation}\label{eq:A0rad}
+A_0=p\,(1-y^4)(\ginv+uu)+p\Big(3+y^4-\frac{4(1-\theta)^2}{y^2}\Big)uu,
+\end{equation}
+and \eqref{eq:algebra} becomes
+\begin{equation}\label{eq:window}
+y^3<1-\theta<\Phi(y),\qquad\Phi(y):=\tfrac12\,y\,(3+y^4)^{1/2}.
+\end{equation}
+For every $y\in(0,1)$ there are such $\theta$, because $y^6<\frac14y^2(3+y^4)$ means $y^4<1$. The function $\Phi$ increases from $\Phi(0)=0$ to $\Phi(1)=1$. So $1-\theta<1$: the entropy current becomes shorter by the factor $1-\theta$ when pressure turns into motion. Only a shock can pay for this. It has increased the entropy flux by the factor $\Lambda$, and if $(1-\theta)\Lambda>1$, entropy still increases across it. There are $\theta$ with this property and with \eqref{eq:window} if and only if
+\begin{equation}\label{eq:ymin}
+y_{\min}<y<1,\qquad\text{where}\qquad\Phi(y_{\min})=\frac1\Lambda .
+\end{equation}
+
+\subsubsection*{Gases} Particles are conserved, so $\mu=1$. What decreases is the entropy per particle, from $s$ to a value $\sst$. Inside the burst the fluid is isentropic. The conditions at a shock point $q$, with the state $b$ behind the shock, are the following.
+
+\begin{definition}[condition (W)]\label{def:W}
+A shock point of a gas satisfies \textup{(W)} if there are a number $\sst\in(s_a,s_b)$ and a state $(\eps',p',n')$ of the gas with the entropy $\sst$ per particle and with $c_s'^2\ne\frac13$ such that
+\begin{equation}\label{eq:W}
+\eps'-3p'=\eps_b-3p_b,\qquad p'<p_b,\qquad n'<n_b,\qquad(\eps_b+p')\,n'^2>(\eps'+p')\,n_b^2 .
+\end{equation}
+\end{definition}
+
+\begin{lemma}[when (W) holds]\label{lem:W}
+Put $p_\eps=\frac{\partial p}{\partial\eps}\big|_n$. If at the state behind the shock $p_\eps$ lies strictly between $\frac13$ and $\frac23-c_s^2$, then \textup{(W)} holds, no matter how weak the shock is. For the ideal gas $p=(\Gamma-1)(\eps-n)$ this condition is
+\begin{equation}\label{eq:idealW}
+\frac43<\Gamma<\frac53\qquad\text{and}\qquad c_s^2<\frac53-\Gamma\quad\text{behind the shock.}
+\end{equation}
+\end{lemma}
+
+For $\Gamma=\frac75$, the index of air at moderate temperatures, \eqref{eq:idealW} says $p_b<\frac47n_b$: the pressure behind the shock is less than $\frac47$ of the rest energy density. Lemma~\ref{lem:W} does not cover the monatomic gas, $\Gamma=\frac53$; for this gas see Theorem~\ref{thm:gas}.
+
+\begin{proof}
+From \eqref{eq:gibbs} and $c_s^2=p_\eps+\frac nwp_n$, $p_n=\frac{\partial p}{\partial n}\big|_\eps$, the Jacobian determinant of $(\eps,n)\mapsto(s,\eps-3p)$ is
+\begin{equation}\label{eq:jacobian}
+\frac{\partial(s,\eps-3p)}{\partial(\eps,n)}=\frac1{n\Te}\Big(-3p_n+\frac wn(1-3p_\eps)\Big)=\frac w{n^2\Te}\,(1-3c_s^2).
+\end{equation}
+If $p_\eps$ lies strictly between $\frac13$ and $\frac23-c_s^2$, then $c_s^2\ne\frac13$. So for every small $\varsigma>0$ there is exactly one state $(\eps',n')$ near $(\eps_b,n_b)$ with entropy $\sst=s_b-\varsigma$ and with $\eps'-3p'=\eps_b-3p_b$, and it depends smoothly on $\varsigma$. Let $\delta=\eps_b-\eps'$ and $\bar\nu=n_b-n'$. All state functions in the following three equations are taken at $b$. The condition $\eps'-3p'=\eps_b-3p_b$ says $(1-3p_\eps)\delta=3p_n\bar\nu$ to first order in $\varsigma$, and $p_n=\frac wn(c_s^2-p_\eps)$. So to first order
+\begin{align*}
+\bar\nu&=\delta\,\frac{n\,(1-3p_\eps)}{3w\,(c_s^2-p_\eps)},\\
+n\Te\varsigma&=\delta-\frac wn\bar\nu=\delta\,\frac{3c_s^2-1}{3(c_s^2-p_\eps)},\\
+(\eps_b+p')-(\eps'+p')\frac{n_b^2}{n'^2}&=\delta-\frac{2w}n\bar\nu=\delta\,\frac{3c_s^2+3p_\eps-2}{3(c_s^2-p_\eps)} .
+\end{align*}
+Either $\frac13<p_\eps<\frac23-c_s^2$, and then $c_s^2<\frac13<p_\eps$; or $\frac23-c_s^2<p_\eps<\frac13$, and then $p_\eps<\frac13<c_s^2$. In both cases the three quotients are positive. So for small $\varsigma>0$ we have $\delta>0$, $\bar\nu>0$, $p_b-p'=\frac13\delta>0$, and the last inequality in \eqref{eq:W} holds. Moreover $c_s'^2\ne\frac13$ and $\sst>s_a$ for small $\varsigma$.
+
+For the ideal gas $p_\eps=\Gamma-1$. The first case is \eqref{eq:idealW}; there $\Gamma<\frac53$ follows from $c_s^2>0$. The second case does not occur: it requires $c_s^2>\frac13$ and $\Gamma-1<\frac13$, but $c_s^2=\Gamma p/w<\Gamma-1$ since $w=n+\frac\Gamma{\Gamma-1}p$. For $\Gamma=\frac75$ and $x=p/n$ we have $c_s^2=\frac{1.4x}{1+3.5x}$, and this is less than $\frac4{15}$ if and only if $x<\frac47$.
+\end{proof}
+
+\subsection{The theorem}\label{sec:burstthm}
+
+\begin{theorem}[bursts behind a shock]\label{thm:bursts}
+Let $(M,g,\dots)$ be a solution for the radiation fluid or for a gas, and let $q\in\Sigma$ be a shock point, for a gas with \textup{(W)}. Let $\Uc$ be a neighbourhood of $q$ and $\eta>0$. For radiation let $y$ be any constant in $(y_{\min},1)$, with $y_{\min}$ from \eqref{eq:ymin} for $\Lambda=\Lambda(q)$. There are non-empty open sets $O_1,O_2,\dots\subset\Uc$ behind $\Sigma$ whose closures are compact, disjoint, and converge to $q$, and for every $A\subset\NN$ there is a solution $(M,g_A,\dots)$ for the same law with the following properties.
+\begin{enumerate}
+\item \emph{Locality.} Each $O_j$ is bounded by a piece of $\Sigma$, by streamlines that start at the boundary of this piece, and by a later surface $E_j$, the \emph{end} of $O_j$. Metric and fluid are equal to the given ones outside $\bigcup_{j\in A}O_j$, and in a fixed chart $|g_A-g|+|\partial g_A-\partial g|\le\eta$ everywhere.
+\item \emph{In the bursts.} Let $j\in A$. In $O_j$ the metric $g_A$ is $C^2$ and solves Einstein's equations at every point, the velocity is continuous, and density and pressure are smooth. They are lower than before by an amount that does not depend on $\eta$: for radiation they are $y^4\eps$ and $y^4p$, for a gas they and $n$ are the solutions $\eps',p',n'$ of
+\begin{equation}\label{eq:gasstate}
+s(\eps',n')=\sst,\qquad\eps'-3p'=\eps-3p,\qquad p'=p(\eps',n')
+\end{equation}
+near the state in \textup{(W)}.
+\item \emph{Entropy.} The entropy produced by $g_A$ is that of the given solution, except for $j\in A$ on $\overline{O_j}$. No entropy is produced in $O_j$ and on the boundary formed by streamlines. Entropy is produced strictly at the shock and at the end. Per unit area of $\Sigma$, with $E_j$ parametrised by the streamlines through $\Sigma$, the amounts are
+\begin{center}
+\begin{tabular}{lll}
+& at $\Sigma\cap\partial O_j$ & at $E_j$\\[2pt]
+radiation: & $(1-\theta)\,j_b-j_a>0$ & $\theta\,j_b>0$\\
+gas: & $j\,(\sst-s_a)>0$ & $j\,(s-\sst)>0$
+\end{tabular}
+\end{center}
+Here $\theta\in(0,1)$ is a constant with \eqref{eq:window}, and $s$ is the entropy per particle of the given solution. The sum of the two is what the given solution produces at $\Sigma$. For a gas particles are conserved on all of $M$.
+\item \emph{The solutions are different.} If $A\ne A'$, there is no $C^2$ diffeomorphism $\psi$ of $M$ with $\psi^*g_{A'}=g_A$ that is the identity on some non-empty open subset of $M\setminus\overline{\bigcup_jO_j}$.
+\item \emph{Global hyperbolicity.} If $M$ has a smooth spacelike Cauchy surface $S_0$, $\overline\Uc$ is compact and lies in the future of $S_0$, and $\eta$ is small enough, then $S_0$ is a Cauchy surface for all $g_A$.
+\end{enumerate}
+\end{theorem}
+
+So behind any shock of a radiation fluid, and behind any shock of a gas with (W), at any moment of its life and at any place, a finite part of the pressure can turn into irregular motion and later back into heat, and nothing in the past announces it. We call this a \emph{burst}. The proof occupies the next three subsections.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.15,>={Stealth[length=2mm]}]
+\fill[blue!6] (-3.9,-0.2) rectangle (0,4.7);
+\begin{scope}
+\clip (0,-0.2) rectangle (3.4,4.7);
+\foreach \y in {0.1,0.8,...,9.2} \draw[gray!80,thin] (3.4,\y-4.25) -- (0,\y);
+\end{scope}
+\begin{scope}
+\clip (-3.9,-0.2) rectangle (0,4.7);
+\foreach \y in {-9.0,-8.3,...,4.5} \draw[gray!80,thin] (0,\y) -- (-6,\y+14.4);
+\end{scope}
+\filldraw[fill=orange!45,draw=black] (0,0.450) -- (0,1.500) -- (-0.875,3.600) -- (-0.875,2.550) -- cycle;
+\filldraw[fill=orange!45,draw=black] (0,2.150) -- (0,2.600) -- (-0.458,3.700) -- (-0.458,3.250) -- cycle;
+\filldraw[fill=orange!45,draw=black] (0,3.000) -- (0,3.200) -- (-0.208,3.700) -- (-0.208,3.500) -- cycle;
+\filldraw[fill=orange!45,draw=black] (0,3.450) -- (0,3.550) -- (-0.100,3.790) -- (-0.100,3.690) -- cycle;
+\draw[very thick] (0,-0.2) -- (0,4.7) node[above] {$\Sigma$};
+\fill (0,3.85) circle (1.5pt);
+\node[fill=white,inner sep=1.5pt] at (0.28,3.85) {$q$};
+\node at (-0.42,1.95) {$O_1$};
+\node[fill=white,inner sep=1.5pt] (O2) at (0.45,2.75) {$O_2$};
+\draw[thin] (O2.west) -- (-0.2,2.85);
+\node[fill=blue!6,inner sep=1.5pt] (E1) at (-1.75,2.75) {$E_1$};
+\draw[thin,->] (E1.east) -- (-0.90,3.0);
+\node[fill=blue!6,inner sep=1.5pt] at (-2.7,0.9) {behind};
+\node[fill=white,inner sep=1.5pt] at (2.5,1.6) {ahead};
+\draw[->] (-4.3,1.7) -- (-4.3,3.0) node[above] {time};
+\end{tikzpicture}
+\caption{Bursts behind a shock, in the rest frame of the shock. The fluid comes from the right, and its speed falls from $\frac45$ to $\frac5{12}$. Thin lines are streamlines. In the cells $O_j$ the pressure is lower and the velocity is only continuous. Outside the cells nothing is changed. For each cell one is free to have the burst or not.}
+\label{fig:bursts}
+\end{figure}
+
+\subsection{Proof: the cells and the subsolution}\label{sec:cells}
+We work in a chart around $q$, contained in $\Uc$, in which $g$ is $C^{1,1}$, $\Sigma$ is smooth, and metric and fluid are smooth on both sides up to $\Sigma$. All points of $\Sigma$ in this chart may be assumed to be shock points.
+
+\step{Coordinates along the streamlines.} The velocity $u_b$ behind $\Sigma$ is smooth up to $\Sigma$ and transversal to it. Extend it smoothly across $\Sigma$, and let $(\zeta,\sv)$, $\zeta\in\RR^3$, be the coordinates given by its flow, starting at the point $\zeta$ of $\Sigma$ at the parameter $\sv=0$. They are smooth coordinates near $q$; the side behind is $\sv>0$, and there $\sv$ is the proper time along the streamlines after the shock. Let $q$ be the origin. For a closed ball $\overline B\subset\RR^3$ around $0$ and $\sv_0>0$, both small, let $Q=\{(\zeta,\sv):\zeta\in B,\ 0<\sv<\sv_0\}$. On $Q$ we have $u=\partial_\sv$ and $\nabla_a(nu^a)=0$ by Lemma~\ref{lem:conservation}. So in these coordinates
+\begin{equation}\label{eq:flux}
+\sg\,nu=j_b(\zeta)\,\partial_\sv\qquad\text{on }Q,
+\end{equation}
+where $j_b(\zeta)\,d\zeta$ is the flux of $nu$ through $\Sigma$ on the side behind. Let $j_a(\zeta)$ be the corresponding function for the side ahead. In this normalisation, too, $j_b/j_a=\Lambda$ for radiation and $j_a=j_b=:j$ for a gas.
+
+\step{The new state for radiation.} Let $y\in(y_{\min},1)$. By \eqref{eq:ymin} and since $y^3<\Phi(y)$ we can choose $\theta\in(0,1)$ with \eqref{eq:window} and $(1-\theta)\Lambda(q)>1$. For small $B$
+\begin{equation}\label{eq:pay}
+(1-\theta)\,\Lambda>1\qquad\text{on }\overline B .
+\end{equation}
+Let $p'=y^4p$, $\eps'=3p'$, $n'=y^3n$, $J_0=(1-\theta)\,nu$ on $\overline Q$. By \eqref{eq:A0rad} and \eqref{eq:window} $A_0>0$ and $|J_0|=(1-\theta)n>n'$ on $\overline Q$. We have $\tr T[g]=0=3p'-\eps'$, and $J_0$ is conserved. So $(g,J_0,p')$ is a strict subsolution on $Q$ for the law of radiation, whose parameter is the pressure.
+
+\step{The new state for a gas.} Let $\sst$ and the state $(\eps',p',n')$ be those of (W). On $\{s=\sst\}$, near this state, $\eps$ is a smooth function of $n$ by \eqref{eq:gibbs}, so $\{s=\sst\}$ is there a law in the sense of Definition~\ref{def:sub}, with the parameter $n$. By \eqref{eq:jacobian} and $c_s'^2\ne\frac13$ the first two equations of \eqref{eq:gasstate} can be solved for $(\eps',n')$ if $(\eps,n)$ is near $(\eps_b,n_b)(q)$, and the solution is smooth. If $B$ and $\sv_0$ are small, this defines smooth functions $\eps',p',n'$ on $\overline Q$, the inequalities \eqref{eq:W} hold on $\overline Q$ with $(\eps,p,n)$ in place of $(\eps_b,p_b,n_b)$, and
+\begin{equation}\label{eq:sstar}
+s_a<\sst\ \text{ on }\overline B,\qquad\sst<s\ \text{ on }\overline Q .
+\end{equation}
+Let $J_0=nu$. By \eqref{eq:A0} with $\mu=1$ and \eqref{eq:algebra} $A_0>0$, and $|J_0|=n>n'$. The trace condition holds by \eqref{eq:gasstate}. So $(g,J_0,n')$ is a strict subsolution on $Q$ for the law $\{s=\sst\}$.
+
+\step{Uniform bounds.} In both cases $A_0$, $J_0$, $w'=\eps'+p'$ and $n'$ are continuous on the compact set $\overline Q$, $\tr A_0>0$ (by \eqref{eq:sub1}, \eqref{eq:sub2} $\tr A_0=\frac{w'}{n'^2}(|J_0|^2-n'^2)$), and $w',n'>0$. So \eqref{eq:bdcond} holds on $Q$ with one constant $K_0$, and on $Q$ the norms $|\cdot|_{J_0}$ and $|\cdot|$ are equivalent.
+
+\step{The cells.} Choose closed balls $\overline{B_j}\subset B\setminus\{0\}$, $j=1,2,\dots$, that are disjoint and converge to $0$, and numbers $\sv_j\in(0,\sv_0)$ with $\sv_j\to0$. Let
+\[
+O_j=\{(\zeta,\sv):\zeta\in B_j,\ 0<\sv<\sv_j\},\qquad\Omega=\bigcup_jO_j\subset Q .
+\]
+Then the closures $\overline{O_j}$ are disjoint and converge to $q$, and $q$ lies in none of them. The end of $O_j$ is $E_j=\{\zeta\in\overline{B_j},\ \sv=\sv_j\}$. The boundary of $\Omega$ is $\{q\}\cup\bigcup_j\partial O_j$; it is compact and has measure $0$.
+
+\subsection{Proof: the solutions}\label{sec:solutions}
+Let $\mathsf d(x)=\dist(x,\RR^4\setminus\Omega)$ in the chart. We may assume $\eta<1$. Apply Theorem~\ref{thm:P1} on $\Omega$ to the strict subsolution of Section~\ref{sec:cells} with
+\[
+\eta_0=\tfrac12\eta\,\min(1,\mathsf d^2),
+\]
+and choose the metric such that the bounds of Lemma~\ref{lem:P1boundary} hold on all of $\Omega$. This gives $g'\in C^2(\Omega)$ and a continuous $u'$ with
+\begin{equation}\label{eq:gprime}
+\begin{gathered}
+T[g']=w'u'u'+p'g'^{-1},\qquad\sqrt{|g'|}\,n'u'^a=\sg\,J_0^a+\partial_b\beta^{ab},\\
+|g'-g|+|\partial g'-\partial g|\le\eta_0,\qquad|\beta|\le\eta_0 .
+\end{gathered}
+\end{equation}
+The norm $|\cdot|_{J_0}$ in this lemma belongs to the given metric $g$, and by Section~\ref{sec:cells} it is equivalent to $|\cdot|$ on $Q$. As $w'$ is bounded there, the first two bounds of the lemma give $|\partial^2(g'-g)|\le K$ and $|u'|\le K$ on $\Omega$ with a constant $K$. By Theorem~\ref{thm:P1}(iii) $J_0$ is timelike for $g'$ and $g'(u',J_0)<0$, so $u'$ is future directed.
+
+For $A\subset\NN$ let $\Omega_A=\bigcup_{j\in A}O_j$. On $\Omega_A$ let the metric $g_A$ be $g'$, the velocity $u'$, and the other fluid variables $\eps',p',n'$, with the entropy $\sst$ per particle for a gas. On $M\setminus\Omega_A$ let all be as given. If $x\in O_j$, then a shortest segment from $x$ to $\RR^4\setminus\Omega$ ends at $\partial O_j$. Hence for $j\in A$ and $x\in O_j$ we have $\dist(x,\RR^4\setminus\Omega_A)=\mathsf d(x)$.
+
+\step{Regularity.} Let $k=1_{\Omega_A}(g'-g)$. We have $|k|+|1_{\Omega_A}\partial(g'-g)|\le\eta\min(1,\mathsf d^2)$. So $k$ is differentiable at the points of $\partial\Omega_A$ with derivative $0$, and $k$ is $C^1$ with $\partial k=1_{\Omega_A}\partial(g'-g)$. The derivative $\partial k$ is Lipschitz. To see this, let $x,x'$ be two points of a ball in the chart. If the segment between them lies in one $O_j$ with $j\in A$, use the bound for $\partial^2(g'-g)$. Otherwise, if $x\in\Omega_A$, the segment contains a point of $\partial\Omega_A$, so $\mathsf d(x)\le|x-x'|$ and $|\partial k(x)|\le\mathsf d(x)\le|x-x'|$; if $x\notin\Omega_A$, then $\partial k(x)=0$. The same is true for $x'$, and so $|\partial k(x)-\partial k(x')|\le2|x-x'|$. Hence $g_A=g+k$ is of class $C^{1,1}$.
+
+\step{Einstein's equations.} The curvature of $g_A$ is computed almost everywhere by the usual formula. The sets $\partial\Omega_A$ and $\Sigma$ have measure $0$. In the open set $\Omega_A$ equation \eqref{eq:einstein} holds by \eqref{eq:gprime}, and in the open set $M\setminus\overline{\Omega_A}$ it holds because nothing has been changed. So it holds almost everywhere on $M$. The fluid variables are locally bounded, and the states $(\eps',p',n')$ belong to the same law of the fluid.
+
+\step{Entropy.} Let $\beta_A=1_{\Omega_A}\beta$. As $\partial_b\beta^{ab}$ is bounded by \eqref{eq:gprime}, Lemma~\ref{lem:glue} gives $1_{\Omega_A}\partial_b\beta^{ab}=\partial_b\beta_A^{ab}$. This field has divergence $0$ on the whole chart. So
+\begin{equation}\label{eq:currentA}
+\sqrt{|g_A|}\,n_Au_A^a=\Jc_A^a+\partial_b\beta_A^{ab},\qquad\Jc_A=\begin{cases}(1-\theta1_{\Omega_A})\,\sg\,nu&\text{(radiation)}\\\sg\,nu&\text{(gas)}\end{cases}
+\end{equation}
+and $\partial_a(\sqrt{|g_A|}\,n_Au_A^a)=\partial_a\Jc_A^a$.
+
+\emph{Radiation.} $\Jc_A$ is piecewise smooth, so its divergence is the sum of the divergences in the smooth pieces, which are $0$, and of the jumps of its flux through $\Sigma$ and through $\partial\Omega_A$. In the coordinates $(\zeta,\sv)$ it is by \eqref{eq:flux}, for $\zeta\in B$ and $\sv<\sv_0$,
+\[
+\partial_a\Jc_A^a=\big(j_b(\zeta)-j_a(\zeta)\big)\delta(\sv)-\theta\,j_b(\zeta)\sum_{j\in A}1_{B_j}(\zeta)\big[\delta(\sv)-\delta(\sv-\sv_j)\big].
+\]
+There is no contribution of the sides of the cells, since they consist of streamlines. Over $B_j$, $j\in A$, the coefficient of $\delta(\sv)$ is $(1-\theta)j_b-j_a$. It is positive by \eqref{eq:pay}. So \eqref{eq:entB} holds, and we have proved the statement on entropy for radiation.
+
+\emph{Gas.} $\Jc_A=\sg\,nu$ has divergence $0$, so particles are conserved. The entropy per particle $s_A$ is $\sst$ on $\Omega_A$, and $\beta_A$ vanishes outside $\Omega_A$. Hence
+\[
+s_A\sqrt{|g_A|}\,n_Au_A^a=s_A\,\sg\,nu^a+\sst\,\partial_b\beta_A^{ab},
+\]
+and the last term has divergence $0$. The first term is piecewise smooth. In every smooth piece its divergence is $0$, at $\Sigma$ over $B_j$, $j\in A$, its flux jumps by $j(\sst-s_a)$, at $E_j$ by $j(s-\sst)$, and on the sides of the cells there is no jump. The signs follow from \eqref{eq:sstar}. So \eqref{eq:entG} holds.
+
+This proves (i), (ii) and (iii). For (v) note that $g_A=g$ outside the compact set $\overline\Uc$, and that $|g_A-g|\le\eta$ in the chart. By Lemma~\ref{lem:stable} with $\mathcal K=\overline\Omega$, $S_0$ is a Cauchy surface for all $g_A$ if $\eta$ is small.
+
+\subsection{Proof: the solutions are different}\label{sec:different}
+Let $M_0:=M\setminus\overline\Omega$.
+
+\step{$M_0$ is connected.} Two points of $M_0$ are joined by a curve in $M$ that avoids the point $q$, because $\dim M>1$. It meets only finitely many of the $\overline{O_j}$, as these converge to $q$. Each $\overline{O_j}$ is a closed cylinder in the coordinates $(\zeta,\sv)$, and a slightly larger open cylinder $N_j$ meets no other $\overline{O_i}$ and does not contain $q$ or the two given points. The set $N_j\setminus\overline{O_j}$ is connected. So we can replace the part of the curve between a point shortly before it first meets $\overline{O_j}$ and a point shortly after it last meets $\overline{O_j}$ by a curve in $N_j\setminus\overline{O_j}$. After finitely many such steps the curve lies in $M_0$.
+
+\step{$\psi$ is the identity on $M\setminus\Omega$.} Let $A\ne A'$ and let $\psi$ be as in (iv). On $M_0$ both metrics are equal to $g$, and $\psi$ is the identity on a non-empty open subset of $M_0$. By Lemma~\ref{lem:rigid}, with $N=M_0$, $\psi=\id$ on $M_0$, and by continuity on $\overline{M_0}$. This is $M\setminus\Omega$, because the interior of $\overline\Omega$ is $\Omega$: the point $q$ and the points of $\partial O_j$ are limits of points outside $\overline\Omega$.
+
+\step{Contradiction.} So $\psi$ maps $\Omega$ onto itself, and it maps each component $O_j$ onto a component with the same boundary, that is, onto itself. Exchanging $A$ and $A'$ if necessary, we may assume that there is a $j\in A\setminus A'$. In $O_j$ the metric $g_A=g'$ is $C^2$ and $g_{A'}=g$ is smooth. By \eqref{eq:isom} the second derivatives of $\psi$ are $C^1$ in $O_j$, so $\psi$ is $C^3$ there and maps the curvature of $g_A$ to that of $g_{A'}$. Therefore $\psi$ maps $T[g_A]$ to $T[g_{A'}]$. The tensor $T^a{}_b$ of a perfect fluid with $w>0$ has the threefold eigenvalue $p$ and the simple eigenvalue $-\eps\ne p$. We conclude $p(\psi(x))=p'(x)$ for all $x\in O_j$, and so $\sup_{O_j}p=\sup_{O_j}p'$. But $p-p'$ is bounded below by a positive constant on $O_j\subset Q$. This is a contradiction, and Theorem~\ref{thm:bursts} is proved. \qed
+
+\subsection{Consequences}\label{sec:consequences}
+
+\begin{corollary}[one shock is enough]\label{cor:oneshock}
+Let $M$ be a development of data on $S_0$, for radiation or for a gas, that has in the future of $S_0$ a shock point, for a gas with \textup{(W)}. Then the data have a continuum of developments for the same law, pairwise not isometric relative to $S_0$. Given a neighbourhood $\Uc$ of the shock point, they can be chosen on the same manifold $M$, equal to $M$ outside $\Uc$, metric included, and arbitrarily close to $M$ in $C^1$.
+\end{corollary}
+
+\begin{proof}
+Shrink $\Uc$ so that $\overline\Uc$ is compact and lies in the future of $S_0$, and take the solutions $g_A$, $A\subset\NN$, of Theorem~\ref{thm:bursts} with a small $\eta$. By (v) $S_0$ is a Cauchy surface for each of them, and near $S_0$ nothing has been changed. So they are developments of the same data. Let $\psi$ be an isometry relative to $S_0$ of $g_A$ and $g_{A'}$, that is, $\psi^*g_{A'}=g_A$. By the remark after Lemma~\ref{lem:rigid} $d\psi=1$ at the points of $S_0$. As $S_0\subset M\setminus\overline\Omega$, the lemma gives $\psi=\id$ on the connected open set $M\setminus\overline\Omega$. By Theorem~\ref{thm:bursts}(iv) $A=A'$.
+\end{proof}
+
+Corollary~\ref{cor:oneshock} does not ask how the shock came into being, and the data need not be smooth. It needs a solution that contains, near one point, an ordinary shock. For smooth data such solutions are the subject of Sections~\ref{sec:cusp} and~\ref{sec:open}.
+
+The new solutions also break symmetries of the data.
+
+\begin{proposition}[the symmetry is lost]\label{prop:symmetry}
+In the situation of Theorem~\textup{\ref{thm:bursts}} let $R:M\to M$ be a smooth isometry of the given solution that preserves the fluid, with $R(\overline\Uc)\cap\overline\Uc=\emptyset$, and let $A\ne\emptyset$. There is no $C^2$ diffeomorphism $\phi$ of $M$ with $\phi^*g_A=g_A$ that is equal to $R$ on some non-empty open subset of $M\setminus\big(\overline\Uc\cup R^{-1}(\overline\Uc)\big)$.
+\end{proposition}
+
+\begin{proof}
+Let $\phi$ be such a map and $W=M\setminus\big(\overline{\Omega_A}\cup R^{-1}(\overline{\Omega_A})\big)$. The two sets that are removed are disjoint, and as in Section~\ref{sec:different} one sees that $W$ is connected. For $x\in W$ neither $x$ nor $R(x)$ lies in $\overline{\Omega_A}$, so $R^*g_A=g_A$ on $W$. By Lemma~\ref{lem:rigid} $\phi=R$ on $W$, and by continuity on $\overline W$.
+
+Let $z$ be a point on the side of a cell $O_j$, $j\in A$, that lies neither on $\Sigma$ nor on $E_j$, and $x=R^{-1}(z)$. Then $x\in\partial R^{-1}(O_j)\subset\overline W$, so $\phi(x)=z$. The map $\phi$ satisfies \eqref{eq:isom} with $g=g'=g_A$, so its second derivatives are Lipschitz, and it maps $T[g_A]$ to itself almost everywhere. Hence the pressure $p_A$ of $g_A$ satisfies $p_A(\phi(x'))=p_A(x')$ for almost all $x'$. Near $x\notin\overline{\Omega_A}$ we have $p_A=p=p\circ R$, and this is continuous near $x$, since $p$ is smooth near $z$. So $p_A$ agrees almost everywhere near $z$ with a continuous function. But at $z$ it jumps from $p$ to $p'<p$.
+\end{proof}
+
+If the data are spherically symmetric and $M$ is their spherically symmetric solution with a shock, every rotation $R$ acts on $M$. Take $\Uc$ so small that $R(\overline\Uc)\cap\overline\Uc=\emptyset$ for one rotation $R$. Then the isometry $R$ of the data does not extend to an isometry of $g_A$, for any $A\ne\emptyset$. In this sense the spherical symmetry of the data is lost. The following proposition excludes every other spherical symmetry, too, if the given solution has no further symmetries. Nothing is said here about non-uniqueness within spherical symmetry.
+
+\begin{proposition}[no other spherical symmetry]\label{prop:nosphere}
+Let the given solution $M$ in Theorem~\textup{\ref{thm:bursts}} be spherically symmetric, $R$ a rotation with $R(\overline\Uc)\cap\overline\Uc=\emptyset$, and $A\ne\emptyset$. Suppose that there is a non-empty connected open set $N\subset M\setminus\big(\overline\Uc\cup R^{-1}(\overline\Uc)\big)$, invariant under all rotations, on which every $C^1$ Killing field of $g$ is the field of a one-parameter group of rotations. Then every action of $SO(3)$ on $M$ by isometries of $g_A$ of class $C^2$ whose Killing fields are $C^1$ is trivial.
+\end{proposition}
+
+\begin{proof}
+On $N$ the metric $g_A$ is $g$. So the Killing fields of the action, restricted to $N$, define a homomorphism of the Lie algebra $so(3)$ into the Lie algebra of the rotations, which is $so(3)$. As $so(3)$ is simple, this homomorphism is $0$ or an isomorphism. If it is $0$, every element of the action is the identity on $N$, and by Lemma~\ref{lem:rigid}, applied to $g_A$ on all of $M$, it is the identity on $M$. If it is an isomorphism, one of the Killing fields of the action is equal on $N$ to a field whose flow at the parameter $1$ is $R$. As $N$ is invariant under rotations, an element of the action is equal to $R$ on $N$. This contradicts Proposition~\ref{prop:symmetry}.
+\end{proof}
+
+\begin{remark}[how much freedom there is]\label{rem:freedom}
+(1) \emph{Large and lasting cells.} The proof needs small balls $B$ only to have \eqref{eq:pay} or \eqref{eq:W} and good coordinates. For radiation the same constants $y,\theta$ serve wherever $\Lambda\ge\Lambda_0>1$. So a single cell $O$ may be based on any closed ball in $\Sigma$ on which this holds, and it may follow the fluid as long as $(\zeta,\sv)$ are coordinates on $\overline O$ and the solution is smooth there.
+
+(2) \emph{A free function.} For radiation $y$ may be any smooth function on $\overline Q$ that satisfies \eqref{eq:window} with a fixed $\theta$ for which \eqref{eq:pay} holds, since the trace condition does not restrict it. The pressure in a burst is then a freely prescribed function between two bounds.
+
+(3) \emph{Size of the effect.} For a strong shock in radiation, $v_a=0.999$ in \eqref{eq:radshock}, we have $\Lambda=3.49$ and $y_{\min}^4=0.012$. Behind such a shock the pressure can fall to $1.2$ percent of its value. For weak shocks $\Phi(y)=1-\frac32(1-y)+O((1-y)^2)$ gives
+\begin{equation}\label{eq:weak}
+1-y_{\min}^4=\tfrac83\ln\Lambda\,(1+o(1)),\qquad\ln\Lambda=3\sqrt3\,\big(v_a-\tfrac1{\sqrt3}\big)^3(1+o(1)),
+\end{equation}
+so the possible drop of the pressure is of third order in the strength of the shock.
+
+(4) \emph{Entropy.} A burst does not produce more entropy than the ordinary shock but the same amount, later. By \eqref{eq:currentA} the entropy current of $g_A$ differs from that of the given solution by $-\theta1_{\Omega_A}\sg\,nu+\partial_b\beta_A^{ab}$, and for a gas by $(\sst-s)1_{\Omega_A}\sg\,nu+\sst\partial_b\beta_A^{ab}$. If $t$ is a time function of class $C^2$, the term with $\beta_A$ does not contribute to the flux through almost every level of $t$, because $\int\partial_b\beta_A^{ab}\,\partial_at\,\varphi(t)\,dx=-\int\beta_A^{ab}\,\partial_b\big(\varphi(t)\,\partial_at\big)\,dx=0$ for all $\varphi$ by antisymmetry. So at almost every time the total entropy of $g_A$ is at most that of the given solution, and during a burst it is less. A rule that asks for the largest total entropy at every time would therefore exclude these solutions. The equations and the entropy inequality do not.
+
+(5) \emph{The entropy rate.} The criterion of Dafermos \cite{Dafermos1973} is a different rule. It compares solutions that agree up to a time $\tau$ by the right derivatives of the total entropy at $\tau$. Let $A=\{j\}$, let $\tau$ be the minimum of $t$ on $\overline{O_j}$, and let $h>0$ be small. As $t$ increases along the streamlines, the minimum is taken on the base of the cell, and the end $E_j$ is not reached before $\tau+h$. By (4) the total entropy of $g_A$ at the time $\tau+h$ is, for almost every $h$, less than that of the given solution by
+\[
+F(h)=\theta\int_{B_j\cap\{t<\tau+h\}}j_b\,d\zeta,\qquad\text{for a gas}\quad F(h)=\int_{B_j\cap\{t<\tau+h\}}j\,(s-\sst)\,d\zeta .
+\]
+\emph{For a given $t$, if $B_j$ is a sufficiently small ball, $F(h)\le Ch^2$.} Since $\Sigma$ is timelike, the gradient of $t|_\Sigma$ has at least a length $\lambda>0$ near the cell. Let $K$ be a bound for half of the second derivatives of $t|_\Sigma$, and $r$ the radius of the ball. The minimum $\tau$ is taken at a boundary point $z_0$, and the gradient there is a multiple $\ge\lambda$ of the inner unit normal $\mathbf n$. In the ball $(z-z_0)\cdot\mathbf n\ge|z-z_0|^2/2r$. If $r\le\lambda/4K$, then
+\[
+t(z)-\tau\ \ge\ \lambda\,(z-z_0)\cdot\mathbf n-K|z-z_0|^2\ \ge\ \tfrac12\lambda\,(z-z_0)\cdot\mathbf n .
+\]
+So $B_j\cap\{t<\tau+h\}$ lies in a cap of height $2h/\lambda$, whose volume is at most $4\pi rh^2/\lambda^2$. Hence the entropies of the two solutions have the same right derivative at $\tau$, if one of them exists, and by this criterion the given solution does not exclude $g_A$. If the base begins on a level of $t$, that is, $B_j=\{\tau<t<\tau'\}\times B'$ in suitable coordinates of $\Sigma$, the proof of Theorem~\ref{thm:bursts} is the same. Then $F(h)=ch+o(h)$ with $c>0$, and the given solution does exclude $g_A$. How small the ball has to be depends on $t$: for a given burst there may be other time functions by which the given solution excludes it. Whether other solutions exclude the bursts on small balls, or the given solution, is not discussed here.
+\end{remark}

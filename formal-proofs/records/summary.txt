@@ -1,0 +1,173 @@
+== 1. checksums of the source files
+164 files OK
+== 2. build
+lake build: exit 0, 222 s, largest process 7.2 GB
+== 3. axioms of the main theorems
+113 theorems, 113 with at most the three standard axioms
+search for sorry and other axioms: 0 found; SCANNED 5877 declarations, 9 of them private, in 152 modules
+== 4. replay of every module by the kernel of Lean (leanchecker)
+leanchecker Flex.Basic: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Law: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Defs: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Tools: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Calc: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Statement: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Sanity: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.Jet: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Loop: exit 0, 4 s, largest process 6.1 GB
+leanchecker Flex.Point: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Patch: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.Limit: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Decomp: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.Term: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.Master: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.Main: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Stationary: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.Audit2: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.Closure: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.Oriented: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.ClosureOriented: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.ClosureText: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalVolume: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalRigid: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalPatch: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.LocalFar: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalNear: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalDecomp: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalTerm: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalMaster: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalPerturb: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalFine: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalMain: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalTree: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.LocalUnique: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.LocalDeterminism: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.BoundaryScale: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.BoundaryTerms: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.BoundaryDecomp: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.BoundaryFar: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.BoundaryState: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.BoundaryMaster: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.BoundaryStage: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.BoundaryMain: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.BoundaryGlue: exit 0, 4 s, largest process 6.1 GB
+leanchecker Flex.BoundaryCurrent: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.BoundaryApply: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.BoundaryBianchi: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.BoundaryMollify: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.BoundaryEnergy: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.BoundaryExample: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.BoundaryStationary: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactStatement: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.ExactMaster: exit 0, 4 s, largest process 6.1 GB
+leanchecker Flex.ExactNull: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactRadiation: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactOde: exit 0, 4 s, largest process 6.1 GB
+leanchecker Flex.ExactOsc: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactJet: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.ExactPatch: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactTerm: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactFarTerm: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.ExactTerms: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactNear: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactFar: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.ExactDecomp: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactMain: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.ExactOriented: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactSanity: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ShockGas: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.ExactBackground: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ShockFlux: exit 0, 4 s, largest process 6.1 GB
+leanchecker Flex.ShockGlue: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.ShockLocal: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ShockPrep: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.ShockPoint: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ShockMain: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.IsomCells: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.IsomFamily: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.IsomCov: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.IsomRigid: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.ShockIdeal: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ShockBoundary: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.ShockTheorem: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.IsomMain: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ShockMetric: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ShockOde: exit 0, 4 s, largest process 6.1 GB
+leanchecker Flex.ShockSide: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.ShockPlane: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ShockExample: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ShockAir: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.IsomAir: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.IsomSanity: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.AuditSmooth1: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactConstant: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.ExactFamily: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.AuditShock2: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadShockStatement: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.RadStageAlg: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadStageTerms: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadStage: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadLimit: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadLimitMain: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadStart: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.RadFlux: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadGlueOn: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.RadShockGlue: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadCovEinstein: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadCov: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.RadWedgeGeom: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadWedge: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadExample: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadShockTransfer: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadFlow: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.RadNull: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadShockMain: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadShockDomain: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadShockExtend: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadShockTheorem: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.RadShockBursts: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadShockBag: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.RadShockTest: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.AuditSecondRad: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.AuditSecondBursts: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataStatement: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataAssemblyCone: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataAssemblyOut: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.DataAssemblySol: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataAssembly: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataDustFun: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataDustLin: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.DataDustDiag: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.DataDust: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataStrictLimit: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.DataStrictForm: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataStrict: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataMetricForm: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataMetricGlue: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataMetricEntry: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.DataMetric: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataCurrentTools: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataCurrentForm: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataCurrentLip: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataCurrentWeak: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataCurrent: exit 0, 4 s, largest process 6.2 GB
+leanchecker Flex.DataMain: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataCov: exit 0, 3 s, largest process 6.1 GB
+leanchecker Flex.DataIso: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataEntropy: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataSanity: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.DataFinal: exit 0, 3 s, largest process 6.2 GB
+leanchecker Flex.AuditSecondData: exit 0, 3 s, largest process 6.2 GB
+== 5. the main theorems, with everything they use, in a second kernel (nanoda)
+export: 860 MB
+nanoda: exit 0, 18 s, largest process 1.2 GB
+Checked 76167 declarations with no typechecker errors, 1 pretty printer errors: [ "Unable to print axioms", ] 
+(The last message is about the printed list of axioms, not about the check of the proofs.)
+== 6. controls: planted gaps have to be found, a planted false theorem has to be rejected and its true twin accepted
+planted gap and planted axiom found by the search: as it should be
+true twin accepted by leanchecker: as it should be
+true twin accepted by nanoda: as it should be
+false theorem rejected by leanchecker: as it should be
+false theorem rejected by nanoda: as it should be
+theorem with sorry rejected by nanoda (axiom that is not permitted): as it should be
+ALL STEPS PASSED

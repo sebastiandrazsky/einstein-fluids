@@ -1,0 +1,23 @@
+OK      (3.2) means: mu_+ r_+ + mu_- r_- = 0, mu_+ r_+^2 + mu_- r_-^2 = sigma
+OK      Section 3: -g(P,P) = |J|^2 - sigma f^2 at both points
+OK      (5.2): kappa_tau N_tau^2 = w + 4 tau and N_tau^2 = n^2 (1 + 3y - y^2) solve (5.1) with the trace condition
+OK      Section 5.2: (kappa_tau - kappa) N_tau^2 = tau + tau^2/w
+OK      formula before (5.11): (kappa_tau - kappa_tau') N_tau^2
+OK      (5.12): 1 + zeta = (1 + y + y' + 4 y y')/(1 + 3y' - y'^2)
+OK      (5.12): zeta/y lies in [1/2, 2] for y' = y/9 and all tested y in (0, 1/2]   [from 0.778 to 0.865]
+OK      (5.13): every symmetric matrix is the sum of the 12 terms
+OK      Lemma 5.1(a): the matrix H is orthogonal and H^T diag(d) H has the constant diagonal tr d/4
+OK      symbol of the scalar curvature = trace of the symbol in (4.8) (20 random rational metrics)
+OK      (6.1): P_g(k, Theta) = 1
+OK      (9.7): S_g(xi)[S_g^+(X)] = X for X^{ab} xi_b = 0
+OK      (9.4), first equation
+OK      (9.4), second equation
+OK      (9.5)
+OK      (9.6)
+OK      Lemma 9.1: (r^2 psi^2 N')' = 4 pi r^2 psi^6 N (eps + S_r + 2 S_t)
+OK      Section 8.3: Pi'' = -(c_s^2)'/(3 c_s^2 - 1)^3
+OK      (2.9): dn/n = d eps/(eps + p)
+OK      Example 8.3: mean of eps^(1/2) = 1.5419..., 1.01 times it = 1.557..., n(5/2) = 1.5811...
+OK      comment (4) after Theorem D: both inequalities (2.8) are strict for 0.0582 < N^2 < 0.1113   [exactly for 0.05809 < N^2 < 0.11135]
+OK      Section 2.7: 8 pi t^2 (E, p, n) = (1.08, 0.12, 0.72), E/n = 1.5, 1.5^2.5 = 2.76
+RESULT: all checks passed

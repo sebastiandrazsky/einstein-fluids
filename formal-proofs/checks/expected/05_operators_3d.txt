@@ -1,0 +1,12 @@
+scalar curvature at 0: -2.5166  g(0) = [[-0.769, -0.24, -0.091, -0.072], [-0.24, 0.886, 0.042, -0.001], [-0.091, 0.042, 1.115, -0.135], [-0.072, -0.001, -0.135, 0.77]]
+[0.35, -0.2, 0.25] spacing 0.0500:  e = 1.667423  R e = 1.178287  L_g S e = 0.481722  remainder   7.4e-03
+[0.35, -0.2, 0.25] spacing 0.0333:  e = 1.667423  R e = 1.178017  L_g S e = 0.488084  remainder   1.3e-03
+[0.35, -0.2, 0.25] spacing 0.0250:  e = 1.667423  R e = 1.177970  L_g S e = 0.489196  remainder   2.6e-04
+OK      point [0.35, -0.2, 0.25]: the remainder falls with the spacing and is at most 1e-3 at the end   [7.4e-03 1.3e-03 2.6e-04]
+OK      point [0.35, -0.2, 0.25]: neither R e nor L_g S e alone is e
+[0.1, 0, 0.1] spacing 0.0500:  e = 0.729783  R e = 6.780883  L_g S e = -6.066982  remainder   1.6e-02
+[0.1, 0, 0.1] spacing 0.0333:  e = 0.729783  R e = 6.781942  L_g S e = -6.055158  remainder   3.0e-03
+[0.1, 0, 0.1] spacing 0.0250:  e = 0.729783  R e = 6.782122  L_g S e = -6.053088  remainder   7.5e-04
+OK      point [0.1, 0, 0.1]: the remainder falls with the spacing and is at most 1e-3 at the end   [1.6e-02 3.0e-03 7.5e-04]
+OK      point [0.1, 0, 0.1]: neither R e nor L_g S e alone is e
+RESULT: all checks passed

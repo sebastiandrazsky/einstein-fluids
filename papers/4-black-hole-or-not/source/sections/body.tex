@@ -1,0 +1,112 @@
+\section{Averaged matter}\label{sec:body}
+
+\subsection{The interval of stresses}
+\begin{lemma}\label{lem:window}
+Let $T[g_0]=\diag(E,P,Q,Q)$ in an orthonormal frame $e_0,\dots,e_3$, $E>0$, and $J_0=yEe_0$ with $0<y<1$. Put $X=(P+2Q)/E$. The algebraic conditions in Definition~\textup{\ref{def:strict}} hold if and only if
+\begin{equation}\label{eq:strict}
+P>0,\qquad Q>0,\qquad1-y<X<1-y^2 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+$n=E-P-2Q=(1-X)E$. So $|J_0|>n$ is $X>1-y$. The tensor $A_0$ is $\diag(E-y^2E/(1-X),P,Q,Q)$, and its first entry is positive if and only if $1-X>y^2$. Then also $n>0$.
+\end{proof}
+
+\subsection{A body for every thickness}
+Fix $\ell\ge0$, $r_0$ and $y_0$. The radial coordinate in the following lemma is the mass $m$ itself, which runs from $0$ at the inner surface to $1$ at the outer one. The functions $R(\tau)$, $U(\tau)$, $y(\tau)$ are the inner radius, the velocity and the rest mass per energy.
+
+\begin{lemma}[the averaged body]\label{lem:body}
+Let $R>0$, $U$, $0<y<1$ and $\chi>0$ be smooth functions of $\tau$ with
+\begin{equation}\label{eq:Ry}
+R'=U,\qquad y'=\frac{U\chi y}R,
+\end{equation}
+and let $\alpha=U'$, $h=\ell y/y_0$ with $\ell>0$, $r=R+hm$, $W^2=1+U^2-2m/r>0$. Let $Y(\tau,m)$ be a smooth solution of the linear equation
+\begin{equation}\label{eq:Y}
+\partial_mY=\frac\chi R-\varphi,\qquad\varphi=\frac1{W^2}\Big(\alpha+\frac Yr+\frac m{r^2}\,e^\Phi\Big),\qquad e^\Phi:=1+h\Big(\frac{\chi m}R-Y\Big)>0 .
+\end{equation}
+Consider the metric
+\begin{equation}\label{eq:g0}
+g_0=-e^{2\Phi}d\tau^2+\frac{h^2}{W^2}\,(dm+UY\,d\tau)^2+r^2d\Omega^2,\qquad e_0=e^{-\Phi}(\partial_\tau-UY\,\partial_m),\quad e_1=\frac Wh\,\partial_m .
+\end{equation}
+\begin{enumerate}
+\item\label{body:kin} $e_0(r)=U$, $e_1(r)=W$, and $m$ is the mass function. The acceleration of $e_0$ is $We^{-\Phi}\varphi\,e_1$, its expansion in the direction $e_1$ is $0$ and in the directions of the spheres $U/r$.
+\item\label{body:T} $T[g_0]=\diag(E,P,Q,Q)$ in the frame $e_0,e_1$, completed by unit vectors tangent to the spheres, with
+\begin{equation}\label{eq:EPQ}
+E=\frac1{4\pi hr^2},\qquad\frac PE=hYe^{-\Phi},\qquad\frac{2Q}E=\chi\,\frac rR\,e^{-\Phi}.
+\end{equation}
+\item\label{body:J} The current $J_0=yEe_0$ is conserved.
+\item\label{body:X} $\displaystyle X-\chi=h\,e^{-\Phi}\Big(\chi(1-\chi)\frac mR+(1+\chi)Y\Big)$ for $X=(P+2Q)/E$.
+\end{enumerate}
+\end{lemma}
+
+The first equation of \eqref{eq:Ry} defines $U$, the second one is the balance of energy: the work of the tangential stress $\chi$ changes the energy per rest mass. If the body is at rest, $U=0$, then $\chi$ may still depend on time; then $R$, $y$ and $h$ are constant.
+
+\begin{proof}
+From \eqref{eq:Ry} we get $h'/h=U\chi/R$, so $\partial_\tau r=U(1+h\chi m/R)$ and $e_0(r)=e^{-\Phi}(\partial_\tau r-hUY)=U$. Clearly $e_1(r)=W$. So $|\nabla r|^2=W^2-U^2=1-2m/r$.
+
+\emph{Rates of change.} We have $WW_\tau=U\alpha+\frac m{r^2}\,\partial_\tau r$ and $WW_m=-\frac1r+\frac{hm}{r^2}$. Therefore
+\begin{align}
+\frac Wh\Big(\partial_\tau\frac hW-\partial_m\frac{hUY}W\Big)
+&=U\Big[\frac\chi R-\partial_mY-\frac1{W^2}\Big(\alpha+\frac m{r^2}\Big(1+\frac{h\chi m}R-hY\Big)+\frac Yr\Big)\Big]=0,\label{eq:K11}\\
+e_0(W)&=\frac{e^{-\Phi}}W\Big(U\alpha+\frac m{r^2}\,\partial_\tau r+\frac{UY}r-\frac{hmUY}{r^2}\Big)=e^{-\Phi}UW\varphi .\label{eq:e0W}
+\end{align}
+The left side of \eqref{eq:K11}, multiplied by $e^{-\Phi}$, is the expansion of $e_0$ in the direction $e_1$. Since $\partial_me^\Phi=h(\chi/R-\partial_mY)=h\varphi$, the acceleration is $e_1(\Phi)\,e_1=We^{-\Phi}\varphi\,e_1$. This proves \ref{body:kin}.
+
+\emph{The energy tensor.} We evaluate \eqref{eq:hess} in the frame. The mixed component of $\nabla\nabla r$ is $e_0(W)-We^{-\Phi}\varphi\,U=0$ by \eqref{eq:e0W}, so $T(e_0,e_1)=0$. The component $(e_1,e_1)$ is $e_1(W)=\frac m{r^2}-\frac1{hr}$, and \eqref{eq:hess} says that it equals $\frac m{r^2}-4\pi rE$. The component $(e_0,e_0)$ is $e^{-\Phi}\alpha-W^2e^{-\Phi}\varphi=-\frac m{r^2}-\frac{Ye^{-\Phi}}r$, and it equals $-\frac m{r^2}-4\pi rP$. This gives $E$ and $P$. The conservation law in the direction $e_1$ reads
+\[
+2rQW=e_1(r^2P)+r^2(E+P)We^{-\Phi}\varphi=\frac{We^{-\Phi}}{4\pi h}\,(\partial_mY+\varphi)=\frac{We^{-\Phi}}{4\pi h}\,\frac\chi R,
+\]
+where we used $4\pi r^2P=Ye^{-\Phi}$ and $\partial_m\Phi=h\varphi e^{-\Phi}$. This gives $Q$.
+
+\emph{The current.} The volume density of $g_0$ is $e^\Phi\frac hWr^2$ times that of the sphere. So $\nabla_aJ_0^a=0$ is $\partial_\tau(y/W)=\partial_m(UYy/W)$, and this is \eqref{eq:K11}, as $h/y$ is constant. Statement \ref{body:X} follows from $X=e^{-\Phi}\big(hY+\chi(1+\frac{hm}R)\big)$ and the definition of $e^\Phi$.
+\end{proof}
+
+By \ref{body:kin} the proper thickness $\int h\,dm/W$ of the body is carried along without stretching. Statement \ref{body:X} shows why this coordinate is useful: if $Y\ge0$, then $X\ge\chi$, so the lower inequality in \eqref{eq:strict} holds for every thickness if $\chi>1-y$.
+
+\subsection{The equation in the radial direction}
+The surfaces of the body are $m=0$ and $m=1$. To attach vacuum there we need $P=0$, that is
+\begin{equation}\label{eq:BC}
+Y(\tau,0)=Y(\tau,1)=0 .
+\end{equation}
+Equation \eqref{eq:Y} is of first order, so the second condition determines $\alpha$, that is, the motion. Large radii will matter, so we scale out powers of $z:=1/R$. Put
+\[
+Y=z^2\Yh,\qquad\alpha=z^2\ah,\qquad\chi=z\ch,\qquad w=U^2 .
+\]
+Then \eqref{eq:Y} becomes
+\begin{equation}\label{eq:Yh}
+\begin{gathered}
+\partial_m\Yh=\ch-\frac1{W^2}\Big(\ah+\frac{z\Yh}{1+hzm}+\frac{m\,e^\Phi}{(1+hzm)^2}\Big),\\
+e^\Phi=1+hz^2(\ch m-\Yh),\qquad W^2=1+w-\frac{2mz}{1+hzm}.
+\end{gathered}
+\end{equation}
+
+\begin{lemma}\label{lem:bvp}
+Let $\mathcal P$ be a compact set of parameters $(z,w,\ch)\in[0,\infty)^3$ with $1+w>2z$. There is $h_0>0$ such that for $(z,w,\ch)\in\mathcal P$ and $h\in[0,h_0]$ there is exactly one number $\ah=\ah(z,w,\ch,h)$ for which \eqref{eq:Yh} has a solution $\Yh$ on $[0,1]$ with $\Yh(0)=\Yh(1)=0$. Both $\ah$ and $\Yh$ are smooth functions of $(z,w,\ch,h)$ and $m$, and $c\,m(1-m)\le\Yh\le C$ on $[0,1]$ with constants $c,C>0$. For $h=0$, with $W_-=\sqrt{1+w}$ and $W_+=\sqrt{1+w-2z}$,
+\begin{equation}\label{eq:thin}
+\begin{gathered}
+Y=(\chi+\tfrac12)(W_--W)(W-W_+)=\frac{4z^2(\chi+\frac12)\,m(1-m)}{(W_-+W)(W+W_+)},\\
+\alpha=z\Big[(\chi+\tfrac12)W_-W_+-\tfrac12W_-^2\Big].
+\end{gathered}
+\end{equation}
+\end{lemma}
+\begin{proof}
+The equation is linear in $(\Yh,\ah)$. If $\Yh(0)=0$, the derivative $\delta=\partial\Yh/\partial\ah$ satisfies $\partial_m\delta=-W^{-2}-q\delta$, $\delta(0)=0$, with a bounded function $q$. So $\delta(1)<0$, and $\Yh(1)=0$ has exactly one solution $\ah$, which depends smoothly on the parameters. For $h=0$ use $W$ as variable: $W\,dW=-z\,dm$ and \eqref{eq:Y} give $W\frac{dY}{dW}-Y=-(\chi+\frac12)W^2+R\alpha+\frac12W_-^2$. The solutions are $Y=CW-(\chi+\frac12)W^2-R\alpha-\frac12W_-^2$. The zeros must be $W_-$ and $W_+$, which gives \eqref{eq:thin}. Finally $\Yh/(m(1-m))$ is a continuous function of $m\in[0,1]$ and of the parameters, because $\Yh$ is smooth and vanishes at $m=0,1$. It is positive for $h=0$ by \eqref{eq:thin}, so it is bounded below by a positive constant for small $h$.
+\end{proof}
+
+\subsection{Rest mass}
+The rest mass of the body is $\int4\pi r^2\,yE\,\frac hW\,dm=y\int_0^1\frac{dm}W$. By \eqref{eq:K11} and \eqref{eq:BC} it does not change in time. Let $F(x)=1-\frac{2x}{r_0+\ell x}$, and let
+\begin{equation}\label{eq:mul}
+\mu_\ell=y_0\int_0^1F^{-1/2}dx
+\end{equation}
+be its value for the body at rest with $R=r_0$, $y=y_0$, $h=\ell$. For bodies that develop from it
+\begin{equation}\label{eq:restmass}
+\int_0^1\Big(1+w-\frac{2mz}{1+hzm}\Big)^{-1/2}dm=\frac{\mu_\ell}y,\qquad h=\frac{\ell y}{y_0}.
+\end{equation}
+The left side decreases strictly in $w$. So \eqref{eq:restmass} determines $U^2=w$ as a smooth function of $z$ and $y$,
+\begin{equation}\label{eq:Uell}
+U^2=\Uc_\ell(z,y),\qquad\Uc_\ell(0,y)=\frac{y^2}{\mu_\ell^2}-1 .
+\end{equation}
+For $\ell=0$ the integral is $R(W_--W_+)$. With $N=\mu_0/y$ this gives $W_--W_+=zN$, and as $W_-^2-W_+^2=2z$,
+\begin{equation}\label{eq:Wpm}
+W_\mp=\frac1N\pm\frac{zN}2,\qquad\Uc_0=W_-^2-1 .
+\end{equation}
+This is the equation of motion of a thin shell of proper mass $N$. It is valid as long as $W_+>0$, that is $zN^2<2$. On compact sets of $(z,y)$ with this property $\Uc_\ell$ is defined for small $\ell$ and depends smoothly on $(z,y,\ell)$, $\ell\ge0$.

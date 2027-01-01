@@ -1,0 +1,14 @@
+OK      R[g] = 0 and the kernel has dimension 1   [singular values 7.707 3e-15]
+OK      it is spanned by X^(-1/2)   [5e-14]
+OK      a wave v with L_g v = 0   [|L_g v| = 31.25 before the correction, 1e-06 after]
+OK      a wave v with L_g v = 0   [|L_g v| = 62.11 before the correction, 8e-06 after]
+OK      Lemma 6.4: <Q(v,v), phi> has both signs   [9.873 -13.757]
+OK      the supports of the two waves are disjoint
+   a     x      |h|_C2   |R| after    |R| for a*sum c v alone   sing. values of the kernel matrix   smallest/a^2
+ 0.80  2.4e-07    0.800    2.5e-09       2.36e-05                 7.7937    1.789e-03           0.0028   support 7e-17
+ 0.40  1.3e-07    0.400    1.3e-09       5.89e-06                 7.7290    4.435e-04           0.0028   support 4e-17
+ 0.20  6.5e-08    0.200    6.8e-10       1.47e-06                 7.7128    1.106e-04           0.0028   support 2e-17
+ 0.10  3.0e-08    0.100    3.4e-10       3.68e-07                 7.7088    2.764e-05           0.0028   support 9e-18
+OK      Proposition 6.5: R = 0 again after the deformation, support in B
+OK      Proposition 6.5: the kernel is 0; the smallest singular value is proportional to a^2
+RESULT: all checks passed

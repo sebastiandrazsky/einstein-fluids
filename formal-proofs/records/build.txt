@@ -1,0 +1,569 @@
+⚠ [9047/9206] Built Flex.Basic (2.3s)
+warning: Flex/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Flex/Basic.lean:30:8: automatically included section variable(s) unused in theorem `Flexibility.dyad_apply`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Flex/Basic.lean:66:0: automatically included section variable(s) unused in theorem `Flexibility.dyad_smul`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Flex/Basic.lean:69:0: automatically included section variable(s) unused in theorem `Flexibility.dyad_isSymm`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9048/9206] Built Flex.Law (2.2s)
+✔ [9049/9206] Built Flex.Defs (2.3s)
+✔ [9050/9206] Built Flex.Statement (2.3s)
+⚠ [9051/9206] Built Flex.LocalVolume (2.4s)
+warning: Flex/LocalVolume.lean: imports `Mathlib.MeasureTheory.Function.Jacobian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9052/9206] Built Flex.Tools (2.7s)
+✔ [9053/9206] Built Flex.Calc (3.9s)
+⚠ [9054/9206] Built Flex.LocalRigid (6.8s)
+warning: Flex/LocalRigid.lean: imports `Mathlib.Analysis.Calculus.ContDiff.RCLike` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Flex/LocalRigid.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9055/9206] Built Flex.Jet (10s)
+✔ [9056/9206] Built Flex.Sanity (14s)
+✔ [9057/9206] Built Flex.DataDustLin (5.2s)
+✔ [9058/9206] Built Flex.ShockMetric (7.4s)
+✔ [9059/9206] Built Flex.DataDustDiag (8.1s)
+✔ [9060/9206] Built Flex.Loop (24s)
+✔ [9061/9206] Built Flex.Point (3.8s)
+✔ [9062/9206] Built Flex.LocalPerturb (4.8s)
+✔ [9063/9206] Built Flex.ShockGas (8.9s)
+⚠ [9064/9206] Built Flex.ShockOde (3.8s)
+warning: Flex/ShockOde.lean: imports `Mathlib.Analysis.ODE.ExistUnique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9065/9206] Built Flex.Patch (14s)
+warning: Flex/Patch.lean:670:40: Variable name `hΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Flex/Patch.lean:1326:54: Variable name `hγ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hγ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Flex/Patch.lean:1579:70: Variable name `hΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Flex/Patch.lean:1580:5: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9066/9206] Built Flex.Decomp (16s)
+✔ [9067/9206] Built Flex.ShockSide (4.5s)
+⚠ [9068/9206] Built Flex.Limit (5.0s)
+warning: Flex/Limit.lean:233:46: Variable name `hKΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hKΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Flex/Limit.lean:292:40: Variable name `hΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Flex/Limit.lean:595:5: Variable name `hd'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9069/9206] Built Flex.LocalNear (2.9s)
+✔ [9070/9206] Built Flex.BoundaryGlue (4.2s)
+⚠ [9071/9206] Built Flex.Term (9.8s)
+warning: Flex/Term.lean:207:48: Variable name `he₂` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he₂
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Flex/Term.lean:624:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Flex/Term.lean:628:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Flex/Term.lean:1033:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Flex/Term.lean:1037:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Flex/Term.lean:1045:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Flex/Term.lean:1099:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Flex/Term.lean:1100:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Flex/Term.lean:1101:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Flex/Term.lean:1102:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [9072/9206] Built Flex.LocalPatch (10s)
+✔ [9073/9206] Built Flex.BoundaryScale (4.3s)
+✔ [9074/9206] Built Flex.LocalFar (4.2s)
+✔ [9075/9206] Built Flex.BoundaryCurrent (5.1s)
+✔ [9076/9206] Built Flex.LocalTerm (7.5s)
+✔ [9077/9206] Built Flex.RadGlueOn (5.8s)
+✔ [9078/9206] Built Flex.LocalDecomp (7.0s)
+✔ [9079/9206] Built Flex.ShockFlux (7.2s)
+✔ [9080/9206] Built Flex.Master (13s)
+✔ [9081/9206] Built Flex.BoundaryTerms (12s)
+✔ [9082/9206] Built Flex.LocalMaster (2.9s)
+✔ [9083/9206] Built Flex.Main (3.3s)
+✔ [9084/9206] Built Flex.LocalFine (3.8s)
+✔ [9085/9206] Built Flex.LocalMain (3.0s)
+✔ [9086/9206] Built Flex.ShockGlue (3.0s)
+✔ [9087/9206] Built Flex.ExactStatement (4.7s)
+✔ [9088/9206] Built Flex.BoundaryDecomp (5.0s)
+✔ [9089/9206] Built Flex.Stationary (4.8s)
+✔ [9090/9206] Built Flex.ExactFar (5.7s)
+✔ [9091/9206] Built Flex.ExactNear (7.7s)
+✔ [9092/9206] Built Flex.ExactJet (7.7s)
+✔ [9093/9206] Built Flex.Closure (14s)
+✔ [9094/9206] Built Flex.ExactOde (6.7s)
+✔ [9095/9206] Built Flex.ExactNull (6.7s)
+✔ [9096/9206] Built Flex.ExactMaster (4.0s)
+ℹ [9097/9206] Built Flex.Axioms (2.7s)
+info: Flex/Axioms.lean:21:0: Flexibility.theoremA : Flexibility.TheoremA
+info: Flex/Axioms.lean:22:0: 'Flexibility.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Axioms.lean:23:0: Flexibility.theoremA_stationary : Flexibility.TheoremAStationary
+info: Flex/Axioms.lean:24:0: 'Flexibility.theoremA_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Axioms.lean:25:0: 'Flexibility.einstein_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Axioms.lean:26:0: 'Flexibility.einstein_frw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Axioms.lean:27:0: 'Flexibility.einstein_deSitter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Axioms.lean:28:0: 'Flexibility.strictSub_frw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Axioms.lean:29:0: 'Flexibility.einstein_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Axioms.lean:30:0: 'Flexibility.strictSub_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9098/9206] Built Flex.BoundaryFar (4.9s)
+✔ [9099/9206] Built Flex.Oriented (4.8s)
+✔ [9100/9206] Built Flex.ExactTerm (15s)
+✔ [9101/9206] Built Flex.ShockLocal (5.1s)
+✔ [9102/9206] Built Flex.ExactDecomp (6.6s)
+✔ [9103/9206] Built Flex.ClosureText (4.3s)
+✔ [9104/9206] Built Flex.ExactOsc (11s)
+✔ [9105/9206] Built Flex.LocalTree (8.4s)
+✔ [9106/9206] Built Flex.BoundaryState (9.3s)
+✔ [9107/9206] Built Flex.ExactRadiation (11s)
+✔ [9108/9206] Built Flex.ClosureOriented (2.9s)
+✔ [9109/9206] Built Flex.ExactPatch (17s)
+✔ [9110/9206] Built Flex.ShockPrep (3.6s)
+✔ [9111/9206] Built Flex.IsomCells (5.7s)
+✔ [9112/9206] Built Flex.LocalUnique (3.6s)
+ℹ [9113/9206] Built Flex.Audit2 (23s)
+info: Flex/Audit2.lean:1209:0: 'Flexibility.Audit2.posDef_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1210:0: 'Flexibility.Audit2.pd_std_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1211:0: 'Flexibility.Audit2.volume_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1212:0: 'Flexibility.Audit2.contDiffOn_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1213:0: 'Flexibility.Audit2.strictSub_not_fluid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1214:0: 'Flexibility.Audit2.solution_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1215:0: 'Flexibility.Audit2.exists_strictSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1216:0: 'Flexibility.Audit2.einstein_pg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1217:0: 'Flexibility.Audit2.einstein_ks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1218:0: 'Flexibility.Audit2.curvature_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1219:0: 'Flexibility.Audit2.solution_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1220:0: 'Flexibility.Audit2.weak_iff_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1221:0: 'Flexibility.Audit2.exists_future_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1222:0: 'Flexibility.Audit2.divDens_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1223:0: 'Flexibility.Audit2.theoremA_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1224:0: 'Flexibility.Audit2.infinitely_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1225:0: 'Flexibility.Audit2.stationary_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1226:0: 'Flexibility.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/Audit2.lean:1227:0: 'Flexibility.theoremA_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9114/9206] Built Flex.ExactFarTerm (9.7s)
+✔ [9115/9206] Built Flex.ShockBoundary (3.5s)
+✔ [9116/9206] Built Flex.ShockPoint (5.1s)
+✔ [9117/9206] Built Flex.LocalDeterminism (4.3s)
+✔ [9118/9206] Built Flex.BoundaryMaster (7.6s)
+✔ [9119/9206] Built Flex.RadStageAlg (10s)
+ℹ [9120/9206] Built Flex.AllAxioms (2.8s)
+info: Flex/AllAxioms.lean:8:0: 'Flexibility.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:9:0: 'Flexibility.theoremA_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:10:0: 'Flexibility.theoremA_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:11:0: 'Flexibility.theoremA_stationary_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:13:0: 'Flexibility.Loc.locality_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:14:0: 'Flexibility.Loc.locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:15:0: 'Flexibility.Loc.nonuniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:16:0: 'Flexibility.Loc.theoremA2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:17:0: 'Flexibility.Loc.theoremA2_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:18:0: 'Flexibility.Loc.same_past' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:19:0: 'Flexibility.Loc.loss_of_determinism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:20:0: 'Flexibility.Loc.dust_indeterminism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:22:0: 'Flexibility.Closure.limit_dust' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:23:0: 'Flexibility.Closure.limit_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:24:0: 'Flexibility.Closure.limit_affine_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:25:0: 'Flexibility.Closure.limit_dust_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:26:0: 'Flexibility.Closure.limit_law_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:27:0: 'Flexibility.Closure.theoremA4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:28:0: 'Flexibility.Closure.weakL2_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:29:0: 'Flexibility.Closure.dust_characterisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AllAxioms.lean:30:0: 'Flexibility.Closure.law_characterisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9121/9206] Built Flex.BoundaryBianchi (5.6s)
+ℹ [9122/9206] Built Flex.LocalAxioms (2.7s)
+info: Flex/LocalAxioms.lean:8:0: 'Flexibility.Loc.locality_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:9:0: 'Flexibility.Loc.locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:10:0: 'Flexibility.Loc.tree_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:11:0: 'Flexibility.Loc.nonuniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:12:0: 'Flexibility.Loc.nonuniqueness_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:13:0: 'Flexibility.Loc.family_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:14:0: 'Flexibility.Loc.theoremA2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:15:0: 'Flexibility.Loc.theoremA2_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:16:0: 'Flexibility.Loc.same_past' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:17:0: 'Flexibility.Loc.mem_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:18:0: 'Flexibility.Loc.loss_of_determinism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:19:0: 'Flexibility.Loc.dust_indeterminism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/LocalAxioms.lean:20:0: 'Flexibility.Loc.card_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9123/9206] Built Flex.ShockMain (4.5s)
+✔ [9124/9206] Built Flex.ExactTerms (6.6s)
+✔ [9125/9206] Built Flex.BoundaryStage (4.6s)
+✔ [9126/9206] Built Flex.DataCov (4.4s)
+✔ [9127/9206] Built Flex.IsomCov (4.6s)
+✔ [9128/9206] Built Flex.ShockIdeal (4.2s)
+✔ [9129/9206] Built Flex.ShockPlane (4.3s)
+✔ [9130/9206] Built Flex.IsomFamily (4.3s)
+✔ [9131/9206] Built Flex.ExactMain (4.2s)
+✔ [9132/9206] Built Flex.IsomRigid (3.4s)
+✔ [9133/9206] Built Flex.BoundaryMain (4.7s)
+✔ [9134/9206] Built Flex.RadStageTerms (4.9s)
+✔ [9135/9206] Built Flex.BoundaryApply (3.2s)
+⚠ [9136/9206] Built Flex.ShockTheorem (3.3s)
+warning: Flex/ShockTheorem.lean: imports `Mathlib.SetTheory.Cardinal.Continuum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9137/9206] Built Flex.IsomMain (3.4s)
+✔ [9138/9206] Built Flex.RadShockStatement (3.5s)
+✔ [9139/9206] Built Flex.DataStatement (4.1s)
+✔ [9140/9206] Built Flex.BoundaryMollify (4.5s)
+✔ [9141/9206] Built Flex.ShockExample (4.3s)
+✔ [9142/9206] Built Flex.RadShockGlue (2.0s)
+✔ [9143/9206] Built Flex.RadCovEinstein (3.9s)
+✔ [9144/9206] Built Flex.RadStage (4.8s)
+✔ [9145/9206] Built Flex.RadLimit (4.9s)
+✔ [9146/9206] Built Flex.DataSanity (3.7s)
+ℹ [9147/9206] Built Flex.RadFlow (7.4s)
+info: Flex/RadFlow.lean:345:0: 'Flexibility.RadShock.smoothFlow' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9148/9206] Built Flex.RadFlux (7.3s)
+✔ [9149/9206] Built Flex.DataCurrentTools (4.5s)
+✔ [9150/9206] Built Flex.DataMetricForm (5.3s)
+✔ [9151/9206] Built Flex.DataMetricGlue (5.4s)
+✔ [9152/9206] Built Flex.DataStrictForm (5.4s)
+✔ [9153/9206] Built Flex.DataDustFun (4.3s)
+✔ [9154/9206] Built Flex.DataAssemblyCone (5.4s)
+✔ [9155/9206] Built Flex.ShockAir (4.4s)
+✔ [9156/9206] Built Flex.RadExample (4.8s)
+✔ [9157/9206] Built Flex.BoundaryEnergy (4.6s)
+✔ [9158/9206] Built Flex.RadCov (6.9s)
+✔ [9159/9206] Built Flex.DataCurrentForm (4.3s)
+✔ [9160/9206] Built Flex.RadLimitMain (7.2s)
+ℹ [9161/9206] Built Flex.RadNull (5.0s)
+info: Flex/RadNull.lean:532:0: 'Flexibility.RadShock.nullCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9162/9206] Built Flex.DataMetricEntry (7.4s)
+✔ [9163/9206] Built Flex.IsomAir (3.7s)
+✔ [9164/9206] Built Flex.DataAssemblyOut (4.8s)
+ℹ [9165/9206] Built Flex.AuditSmooth1 (3.9s)
+info: Flex/AuditSmooth1.lean:222:0: 'AuditSmooth.trivial_continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSmooth1.lean:223:0: 'AuditSmooth.continuum_of_metrics' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSmooth1.lean:224:0: 'AuditSmooth.air_continuum_of_metrics' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSmooth1.lean:225:0: 'AuditSmooth.bursts_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSmooth1.lean:226:0: 'AuditSmooth.matter_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSmooth1.lean:227:0: 'AuditSmooth.no_bursts_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSmooth1.lean:228:0: 'AuditSmooth.no_shockPoint_of_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9166/9206] Built Flex.DataDust (6.1s)
+✔ [9167/9206] Built Flex.DataStrictLimit (17s)
+✔ [9168/9206] Built Flex.BoundaryStationary (3.0s)
+✔ [9169/9206] Built Flex.ExactOriented (4.1s)
+ℹ [9170/9206] Built Flex.IsomSanity (3.0s)
+info: Flex/IsomSanity.lean:73:0: 'Flexibility.Isom.C2Iso.einstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:74:0: 'Flexibility.Isom.C2Iso.fluid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:75:0: 'Flexibility.Isom.rigid_c11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:76:0: 'Flexibility.Isom.Cells.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:77:0: 'Flexibility.Isom.exists_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:78:0: 'Flexibility.Isom.family_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:79:0: 'Flexibility.Isom.cells_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:80:0: 'Flexibility.Isom.member_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:81:0: 'Flexibility.Isom.not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:82:0: 'Flexibility.Isom.BurstsIsom.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:83:0: 'Flexibility.Isom.not_isometric_of_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:84:0: 'Flexibility.Isom.not_isometric_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:85:0: 'Flexibility.Isom.solution_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:86:0: 'Flexibility.Isom.air_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:87:0: 'Flexibility.Isom.air_not_isometric_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:88:0: 'Flexibility.Isom.isometricRel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/IsomSanity.lean:89:0: 'Flexibility.Isom.air_item4' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9171/9206] Built Flex.DataCurrentLip (4.3s)
+✔ [9172/9206] Built Flex.BoundaryExample (7.1s)
+✔ [9173/9206] Built Flex.DataMetric (7.2s)
+✔ [9174/9206] Built Flex.ExactSanity (3.2s)
+✔ [9175/9206] Built Flex.DataAssemblySol (5.0s)
+✔ [9176/9206] Built Flex.DataStrict (4.9s)
+✔ [9177/9206] Built Flex.DataCurrentWeak (4.4s)
+✔ [9178/9206] Built Flex.DataIso (3.4s)
+✔ [9179/9206] Built Flex.RadWedgeGeom (8.2s)
+✔ [9180/9206] Built Flex.ExactFamily (4.4s)
+✔ [9181/9206] Built Flex.ExactBackground (5.1s)
+✔ [9182/9206] Built Flex.DataAssembly (3.3s)
+✔ [9183/9206] Built Flex.DataEntropy (6.9s)
+ℹ [9184/9206] Built Flex.DataCurrent (3.0s)
+info: Flex/DataCurrent.lean:259:0: 'Flexibility.Data.current' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9185/9206] Built Flex.ExactConstant (3.5s)
+info: Flex/ExactConstant.lean:138:0: 'Flexibility.Exact.constant_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/ExactConstant.lean:139:0: 'Flexibility.Exact.constant_radiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9186/9206] Built Flex.RadWedge (5.3s)
+✔ [9187/9206] Built Flex.RadStart (4.6s)
+ℹ [9188/9206] Built Flex.DataMain (2.4s)
+info: Flex/DataMain.lean:60:0: 'Flexibility.Data.assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/DataMain.lean:61:0: 'Flexibility.Data.smoothData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/DataMain.lean:62:0: 'Flexibility.Data.continuum_of_futures' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9189/9206] Built Flex.AuditShock2 (3.4s)
+info: Flex/AuditShock2.lean:302:0: 'AuditShock2.air_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:303:0: 'AuditShock2.no_burst_without_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:304:0: 'AuditShock2.no_burstIsom_without_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:305:0: 'AuditShock2.no_bursts_without_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:306:0: 'AuditShock2.air_without_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:307:0: 'AuditShock2.no_bursts_at_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:308:0: 'AuditShock2.condW_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:309:0: 'AuditShock2.NotIsometricFamily.ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:310:0: 'Flexibility.Shock.bursts_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:311:0: 'Flexibility.Shock.bursts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:312:0: 'Flexibility.Shock.bursts_of_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:313:0: 'Flexibility.Shock.bursts_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:314:0: 'Flexibility.Shock.bursts_air' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:315:0: 'Flexibility.Shock.continuum_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:316:0: 'Flexibility.Shock.BurstsAt.not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:317:0: 'Flexibility.Shock.energyContent_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:318:0: 'Flexibility.Shock.shock_family_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:319:0: 'Flexibility.Shock.shock_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:320:0: 'Flexibility.Shock.exists_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:321:0: 'Flexibility.Shock.Gas.exists_condW' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:322:0: 'Flexibility.Shock.air_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:323:0: 'Flexibility.Shock.air_bursts_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:324:0: 'Flexibility.Shock.air_continuum_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:325:0: 'Flexibility.Isom.not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:326:0: 'Flexibility.Isom.not_isometric_of_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:327:0: 'Flexibility.Isom.not_isometric_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:328:0: 'Flexibility.Isom.cells_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:329:0: 'Flexibility.Isom.member_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:330:0: 'Flexibility.Isom.rigid_c11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:331:0: 'Flexibility.Isom.C2Iso.einstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:332:0: 'Flexibility.Isom.C2Iso.fluid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:333:0: 'Flexibility.Isom.air_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:334:0: 'Flexibility.Isom.air_not_isometric_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:335:0: 'Flexibility.Isom.air_item4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:336:0: 'Flexibility.Isom.isometricRel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:337:0: 'Flexibility.Isom.isometricRel_of_diffeo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:338:0: 'Flexibility.Exact.constant_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:339:0: 'Flexibility.Exact.constant_radiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:340:0: 'Flexibility.Exact.exactSolutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:341:0: 'Flexibility.Exact.exactSolutions_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:342:0: 'Flexibility.Exact.radiation_background' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:343:0: 'Flexibility.Exact.radiation_same_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditShock2.lean:344:0: 'Flexibility.Exact.exact_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9190/9206] Built Flex.DataFinal (2.4s)
+✔ [9191/9206] Built Flex.RadShockTransfer (3.3s)
+ℹ [9192/9206] Built Flex.RadShockMain (2.0s)
+info: Flex/RadShockMain.lean:53:0: 'Flexibility.RadShock.radShockLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockMain.lean:54:0: 'Flexibility.RadShock.rad_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9193/9206] Built Flex.AuditSecondData (2.9s)
+info: Flex/AuditSecondData.lean:157:0: 'Flexibility.AuditSecond.past_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondData.lean:158:0: 'Flexibility.AuditSecond.surface_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondData.lean:159:0: 'Flexibility.AuditSecond.surface_not_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondData.lean:160:0: 'Flexibility.AuditSecond.temperature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondData.lean:161:0: 'Flexibility.AuditSecond.gas_thermo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondData.lean:162:0: 'Flexibility.AuditSecond.data_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondData.lean:163:0: 'Flexibility.Data.two_streams_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondData.lean:164:0: 'Flexibility.Data.StreamsMeet.no_local_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondData.lean:165:0: 'Flexibility.Data.StreamsMeet.entropy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9194/9206] Built Flex.RadShockExtend (2.6s)
+✔ [9195/9206] Built Flex.RadShockDomain (2.6s)
+ℹ [9196/9206] Built Flex.RadShockTheorem (2.5s)
+info: Flex/RadShockTheorem.lean:264:0: 'Flexibility.RadShock.radShock_indeterminism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTheorem.lean:265:0: 'Flexibility.RadShock.rad_example_indeterminism' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9197/9206] Built Flex.RadShockBursts (3.0s)
+info: Flex/RadShockBursts.lean:397:0: 'Flexibility.RadShock.radShock_bursts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockBursts.lean:398:0: 'Flexibility.RadShock.rad_example_bursts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockBursts.lean:399:0: 'Flexibility.RadShock.radShock_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9198/9206] Built Flex.RadShockBag (2.0s)
+info: Flex/RadShockBag.lean:109:0: 'Flexibility.RadShock.bag_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9199/9206] Built Flex.RadShockTest (2.2s)
+info: Flex/RadShockTest.lean:99:0: 'Flexibility.RadShock.radShockNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:100:0: 'Flexibility.RadShock.radShockLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:101:0: 'Flexibility.RadShock.radShock_continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:102:0: 'Flexibility.RadShock.rad_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:103:0: 'Flexibility.RadShock.radShock_indeterminism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:104:0: 'Flexibility.RadShock.rad_example_indeterminism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:105:0: 'Flexibility.RadShock.bag_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:106:0: 'Flexibility.RadShock.bag_entropy_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:107:0: 'Flexibility.RadShock.bag_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:108:0: 'Flexibility.RadShock.bag_bursts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:109:0: 'Flexibility.RadShock.radShock_bursts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:110:0: 'Flexibility.RadShock.rad_example_bursts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:111:0: 'Flexibility.RadShock.radShock_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:112:0: 'Flexibility.RadShock.InDomain.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:113:0: 'Flexibility.RadShock.RadSolution.of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:114:0: 'Flexibility.RadShock.Member.ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:115:0: 'Flexibility.RadShock.Member.ne_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:116:0: 'Flexibility.RadShock.hypotheses_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:117:0: 'Flexibility.RadShock.null_hypotheses_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:118:0: 'Flexibility.RadShock.bag_hypotheses_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:119:0: 'Flexibility.RadShock.mink_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:120:0: 'Flexibility.RadShock.mink_not_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/RadShockTest.lean:121:0: 'Flexibility.RadShock.pressure_of_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9200/9206] Built Flex.AuditSecondRad (2.8s)
+info: Flex/AuditSecondRad.lean:268:0: 'Flexibility.AuditSecond.smooth_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondRad.lean:269:0: 'Flexibility.AuditSecond.universe_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondRad.lean:270:0: 'Flexibility.AuditSecond.deSitter_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondRad.lean:271:0: 'Flexibility.AuditSecond.radShock_indeterminismO' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondRad.lean:272:0: 'Flexibility.RadShock.radShock_bursts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondRad.lean:273:0: 'Flexibility.RadShock.radShock_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondRad.lean:274:0: 'Flexibility.RadShock.bag_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9201/9206] Built Flex.AuditSecondBursts (2.9s)
+info: Flex/AuditSecondBursts.lean:237:0: 'Flexibility.AuditSecond.radShock_burstsO' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondBursts.lean:238:0: 'Flexibility.AuditSecond.BurstsO.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Flex/AuditSecondBursts.lean:239:0: 'Flexibility.AuditSecond.rad_example_burstsO' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9202/9206] Built MainTheorems (2.1s)
+info: MainTheorems.lean:25:0: 'Flexibility.trace_stress' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:26:0: 'Flexibility.trace_stress_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:27:0: 'Flexibility.fluid_of_stress_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:30:0: 'Flexibility.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:31:0: 'Flexibility.theoremA_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:32:0: 'Flexibility.Audit2.theoremA_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:33:0: 'Flexibility.theoremA_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:34:0: 'Flexibility.theoremA_stationary_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:35:0: 'Flexibility.Audit2.stationary_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:38:0: 'Flexibility.Closure.theoremC_text' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:39:0: 'Flexibility.Closure.theoremA4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:40:0: 'Flexibility.Closure.weakL2_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:41:0: 'Flexibility.Closure.limit_law_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:42:0: 'Flexibility.Closure.law_characterisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:45:0: 'Flexibility.Closure.limit_affine_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:46:0: 'Flexibility.Closure.limit_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:47:0: 'Flexibility.Closure.limit_dust' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:48:0: 'Flexibility.Closure.limit_dust_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:49:0: 'Flexibility.Closure.dust_characterisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:52:0: 'Flexibility.Loc.locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:53:0: 'Flexibility.Loc.locality_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:56:0: 'Flexibility.Loc.theoremA2_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:57:0: 'Flexibility.Loc.theoremA2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:58:0: 'Flexibility.Loc.card_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:59:0: 'Flexibility.Loc.nonuniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:60:0: 'Flexibility.Loc.same_past' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:61:0: 'Flexibility.Loc.loss_of_determinism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:62:0: 'Flexibility.Loc.dust_indeterminism' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:65:0: 'Flexibility.theoremA_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:66:0: 'Flexibility.boundary_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:67:0: 'Flexibility.boundary_step_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:68:0: 'Flexibility.fill_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:69:0: 'Flexibility.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:70:0: 'Flexibility.glue_current' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:71:0: 'Flexibility.Conclusion.energy_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:72:0: 'Flexibility.dust_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:75:0: 'Flexibility.Exact.exactSolutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:76:0: 'Flexibility.Exact.exactSolutions_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:77:0: 'Flexibility.Exact.law_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:78:0: 'Flexibility.Exact.ExactConclusion.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:79:0: 'Flexibility.Exact.ExactConclusion.energy_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:80:0: 'Flexibility.Exact.radiation_background' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:81:0: 'Flexibility.Exact.radiationSolutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:82:0: 'Flexibility.Exact.example_radiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:85:0: 'Flexibility.einstein_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:86:0: 'Flexibility.einstein_frw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:87:0: 'Flexibility.einstein_deSitter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:88:0: 'Flexibility.einstein_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:89:0: 'Flexibility.strictSub_frw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:90:0: 'Flexibility.strictSub_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:91:0: 'Flexibility.Audit2.einstein_pg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:92:0: 'Flexibility.Audit2.einstein_ks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:93:0: 'Flexibility.Audit2.exists_strictSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:94:0: 'Flexibility.Audit2.strictSub_not_fluid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:95:0: 'Flexibility.Audit2.divDens_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:96:0: 'Flexibility.Audit2.weak_iff_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:97:0: 'Flexibility.Audit2.solution_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:102:0: 'Flexibility.Shock.Gas.exists_condW' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:103:0: 'Flexibility.Shock.strictAt_of_condW' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:104:0: 'AuditShock2.condW_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:107:0: 'Flexibility.Shock.bursts_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:108:0: 'Flexibility.Shock.bursts_of_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:109:0: 'Flexibility.Shock.bursts_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:110:0: 'Flexibility.Shock.bursts_air' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:111:0: 'Flexibility.Shock.continuum_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:114:0: 'Flexibility.Isom.not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:115:0: 'Flexibility.Isom.not_isometric_of_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:116:0: 'Flexibility.Isom.not_isometric_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:117:0: 'Flexibility.Isom.cells_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:118:0: 'Flexibility.Isom.rigid_c11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:119:0: 'Flexibility.Isom.C2Iso.einstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:120:0: 'Flexibility.Isom.C2Iso.fluid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:123:0: 'Flexibility.Shock.exists_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:124:0: 'Flexibility.Shock.air_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:125:0: 'AuditShock2.air_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:128:0: 'Flexibility.AuditSecond.radShock_burstsO' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:129:0: 'Flexibility.AuditSecond.radShock_indeterminismO' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:130:0: 'Flexibility.AuditSecond.rad_example_burstsO' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:131:0: 'Flexibility.RadShock.pressure_of_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:132:0: 'Flexibility.RadShock.radShockLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:133:0: 'Flexibility.RadShock.radShock_continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:134:0: 'Flexibility.RadShock.radShock_bursts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:135:0: 'Flexibility.RadShock.radShock_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:136:0: 'Flexibility.RadShock.bag_bursts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:139:0: 'Flexibility.weakDivT_c11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:140:0: 'AuditSmooth.matter_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:141:0: 'Flexibility.Exact.entropy_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:142:0: 'Flexibility.RadShock.entropyConserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:143:0: 'Flexibility.Shock.lens_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:144:0: 'Flexibility.RadShock.wedgeFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:145:0: 'Flexibility.Shock.glue_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:148:0: 'AuditShock2.no_burst_without_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:149:0: 'AuditShock2.no_burstIsom_without_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:150:0: 'AuditShock2.air_without_shock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:151:0: 'AuditShock2.no_bursts_at_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:152:0: 'AuditSmooth.no_shockPoint_of_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:153:0: 'Flexibility.Isom.isometricRel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:154:0: 'Flexibility.Isom.isometricRel_of_diffeo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:155:0: 'Flexibility.AuditSecond.smooth_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:156:0: 'Flexibility.AuditSecond.universe_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:157:0: 'Flexibility.AuditSecond.deSitter_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:158:0: 'Flexibility.RadShock.mink_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:159:0: 'Flexibility.RadShock.mink_not_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:162:0: 'Flexibility.Exact.constant_radiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:163:0: 'Flexibility.Exact.radiation_same_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:166:0: 'Flexibility.Data.two_streams_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:167:0: 'Flexibility.Data.futures_not_isometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:168:0: 'Flexibility.Data.StreamsMeet.no_local_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:169:0: 'Flexibility.Data.StreamsMeet.entropy_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:170:0: 'Flexibility.AuditSecond.past_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:171:0: 'Flexibility.AuditSecond.surface_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:172:0: 'Flexibility.AuditSecond.surface_not_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MainTheorems.lean:173:0: 'Flexibility.AuditSecond.gas_thermo' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9204/9206] Built Flex.Scan (4.1s)
+info: Flex/Scan.lean:21:0: SCANNED 5877 declarations, 9 of them private, in 152 modules
+✔ [9205/9206] Built Flex (1.9s)
+Build completed successfully (9206 jobs).

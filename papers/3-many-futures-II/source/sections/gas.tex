@@ -1,0 +1,862 @@
+\section{Ordinary gases}\label{sec:gas}
+
+In \cite[Sections 4 and 5]{Paper2} the fluid is barotropic: one function of state is enough. In this section the fluid is a gas. The number of its particles is conserved, the entropy per particle is a further unknown, and it jumps at a shock. We show that smooth data of a gas form a shock and have a continuum of futures after that, for every ideal gas of adiabatic index between $1$ and $2$ and for the monatomic gas of kinetic theory.
+
+\subsection{Results}\label{sec:gresults}
+
+\emph{The gas.} The definitions of solutions, shock points, developments and isometries relative to the initial surface are those of \cite[Section 2]{Paper2}. A gas has the density $n>0$ of its particles, the entropy $s$ per particle, the temperature $\Te>0$ and a law $p=p(\eps,n)$, with $w=\eps+p$ and
+\begin{equation}\label{eq:ggibbs}
+n\,\Te\,ds=d\eps-\frac wn\,dn .
+\end{equation}
+We write $p_\eps=\frac{\partial p}{\partial\eps}\big|_n$, $p_n=\frac{\partial p}{\partial n}\big|_\eps$ and $c=c_s$ for the speed of sound. So $c^2=\frac{\partial p}{\partial\eps}\big|_s=p_\eps+\frac nw\,p_n$, and we assume $0<c<1$. Solutions satisfy Einstein's equations almost everywhere, $\nabla_a(nu^a)=0$ and $\nabla_a(s\,nu^a)\ge0$. Two conditions on a state of the gas are used. The first is genuine nonlinearity at fixed entropy,
+\begin{equation}\label{eq:gG}
+N:=\frac12\Big(\frac1c-c+w\,\frac{\partial c}{\partial p}\Big|_s\Big)=\frac{(\eps+p)\,p''+2p'(1-p')}{4c^3}>0,\qquad{}'=\frac\partial{\partial\eps}\Big|_s .
+\end{equation}
+This is \cite[(1.2)]{Paper2} on the isentropes. The second is
+\begin{equation}\label{eq:gE}
+-c^2<p_\eps<2-c^2 .
+\end{equation}
+For the \emph{ideal gas} $p=(\Gamma-1)(\eps-n)$ with $1<\Gamma<2$, where $p_\eps=\Gamma-1$, and for the \emph{monatomic gas of kinetic theory} both hold at every state (Proposition~\ref{prop:kinetic}).
+
+\begin{theorem}[smooth data for a gas, many futures]\label{thm:gasmain}
+Let the fluid be an ideal gas with any $1<\Gamma<2$ or the monatomic gas of kinetic theory.
+\begin{enumerate}
+\item \emph{Data on a shell.} Let $0<r_1<r_2$. Consider the spherically symmetric $C^\infty$ data on the shell $r_1\le r\le r_2$ in which the area radius $r$ increases outwards and $2m<r$. They consist of four free functions of $r$, namely the pressure, the velocity, the entropy per particle and the slope of the surface, and of the mass at $r_1$. Among them there is a set $\Oc_I$ that is open in $C^3$, has elements in every $C^0$ neighbourhood of all data on polar slices, and has the following property. For every element of $\Oc_I$ the data on a smaller open shell $S'$ have a development $M$ with a sphere $X$ such that $M$ is $C^\infty$ outside $J^+(X)$. On $X$ a shock $\Sigma$ starts with strength $0$. If $t$ is a polar time and $t=t_*$ on $X$, then the strength of the shock grows like $\sqrt{t-t_*}$ and the jump of the entropy per particle like $(t-t_*)^{3/2}$. For every sphere $\mathcal A$ of $\Sigma\setminus X$ there is a continuum of developments of the same data that are equal to $M$ outside $J^+(\mathcal A)$, metric included, and no two of which are isometric relative to $S'$.
+\item \emph{Data on complete surfaces.} Let a background be given, for instance a static star of the gas with vacuum outside, or a static solution that is $C^\infty$, asymptotically flat and has $\eps>0$ on all of $\RR^3$, and let $|r-r_*|\le\delta_0$ be an admissible shell in it (see Section~\textup{\ref{sec:gopen}}). Among the spherically symmetric data that are equal to those of the background outside the shell there is a set that is open in $C^3$, has elements in every $C^0$ neighbourhood of the background data, and whose elements have all the properties in \textup{(i)}, with the complete initial surface in place of $S'$.
+\end{enumerate}
+\end{theorem}
+
+All these futures obey the same law of the gas, Einstein's equations, the conservation of particles and the second law, and they are equal until after the shock has formed. For any other gas the same holds near polar data with \eqref{eq:gG} and \eqref{eq:gE} at the sphere $r=r_*$, for all $\mathcal A$ close to $X$. The precise statements are Theorems~\ref{thm:gasshell}, \ref{thm:gasglobal} and~\ref{thm:wedge}. ``Open'' means open among spherically symmetric data. For $C^\infty$ data with $n>0$ everywhere the largest part that contains its own past and is common to all \emph{maximal} futures is exactly the part that the sphere $X$ cannot influence (Theorem~\ref{thm:gsharp}).
+
+\emph{The shock of a gas.} Behind the shock the entropy is not constant, and there is a third family of characteristics, the streamlines. One of them, $\mathcal L$, starts at the first singular sphere $X$. We show in Theorem~\ref{thm:gcusp} that every generic cusp of a smooth flow of the gas continues with exactly one shock, unique in its class, and we find the exact regularity at $\mathcal L$: if $\mathfrak q$ counts the particles outwards and $\mathfrak q=\mathfrak q_*$ on $\mathcal L$, then
+\begin{equation}\label{eq:gexact}
+s=\hat{\mathfrak s}(\mathfrak q)+\mathsf c\,(\mathfrak q-\mathfrak q_*)_+^{3/2}\,(1+\dots),\qquad\mathsf c>0,
+\end{equation}
+behind the shock, where $\hat{\mathfrak s}$ is the smooth entropy function of the flow before the shock. So the entropy, and for the gases in Theorem~\ref{thm:gasmain} the densities $n$ and $\eps$, too, are exactly of class $C^{1,1/2}$ across $\mathcal L$, while pressure and velocity are of class $C^{2,1/2}$. There is no contact discontinuity. The same picture, a weak contact singularity with $C^{1,1/2}$ entropy and $C^2$ pressure, is known for the shock development of the Euler equations in the plane with azimuthal symmetry \cite{BuckmasterDrivasShkollerVicol2022}. For the non-relativistic gas in spherical symmetry the shock was constructed in \cite{Yin2004}, and for relativistic barotropic fluids in Minkowski space in \cite{ChristodoulouLisibach2016}. Here gravity is added, and the result holds for every law with \eqref{eq:gG}.
+
+\emph{Why the metric is changed.} For $\frac43<\Gamma<\frac53$ and $c^2<\frac53-\Gamma$ at $X$ the futures can be chosen on the same manifold and equal to $M$, metric included, outside an arbitrarily small set (Corollary~\ref{cor:gkept}). For $\Gamma\le\frac43$ and for $\Gamma\ge\frac53$ this method cannot work: with the metric of the given solution convex integration in the form of \cite{Paper1} has no starting point behind the shock (Proposition~\ref{prop:gnoway}). So we first change the metric in a \emph{wedge} that starts at the sphere $\mathcal A$ of the shock. The wedge exists for every gas with \eqref{eq:gE} and for every barotropic law with $0<p'<1$ (Theorem~\ref{thm:wedge}).
+
+\emph{What the results rest on.} The theorems on formation and development of the shock, Theorems~\ref{thm:gcusp}, \ref{thm:gasshell} and~\ref{thm:gasglobal}, use only \cite[Sections 2, 4 and 5]{Paper2} and this section. The continuum of futures, Theorem~\ref{thm:wedge} and Corollary~\ref{cor:gkept}, uses in addition Theorem~B and Lemma~5.4 of the preprint \cite{Paper1}, in the form of \cite[Theorem 3.2 and Lemma 3.3]{Paper2}. Theorem~\ref{thm:gsharp} joins them with Section~\ref{sec:unique}.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.05,>={Stealth[length=2mm]}]
+\fill[blue!6] (0,0) .. controls (0.55,0.75) and (1.2,1.6) .. (1.75,2.2) -- (2.35,4.2) -- (-3.3,4.2) -- (-3.3,3.4) .. controls (-2.0,1.9) and (-0.9,0.9) .. (0,0);
+\fill[orange!45] (1.75,2.2) -- (2.35,4.2) -- (3.45,4.2) -- cycle;
+\draw[very thick] (0,0) .. controls (0.55,0.75) and (1.2,1.6) .. (1.75,2.2);
+\node at (0.62,1.35) {$\Sigma$};
+\draw[thick] (1.75,2.2) -- (2.35,4.2) node[above] {$S_-$};
+\draw[thick] (1.75,2.2) -- (3.45,4.2) node[above] {$S_+$};
+\node at (2.55,3.6) {$\Omega$};
+\draw[dashed] (1.75,2.2) -- (-0.45,4.2);
+\draw[dashed] (1.75,2.2) -- (4.15,4.2);
+\draw (0,0) .. controls (0.1,1.2) and (0.05,2.8) .. (0.0,4.2) node[above] {$\mathcal L$};
+\draw (0,0) .. controls (-0.9,0.9) and (-2.0,1.9) .. (-3.3,3.4) node[left] {$\Cc$};
+\fill (0,0) circle (1.6pt) node[below] {$X$};
+\fill (1.75,2.2) circle (1.6pt) node[right=2pt] {$\mathcal A$};
+\node at (-1.3,3.1) {behind};
+\node at (3.4,1.3) {ahead};
+\draw (-4.2,-1.0) -- (4.6,-1.0) node[right] {$S_0$};
+\draw[->] (-4.5,1.2) -- (-4.5,2.6) node[above] {time};
+\end{tikzpicture}
+\caption{The shock $\Sigma$ from the first singular sphere $X$, the streamline $\mathcal L$ and the ingoing sound ray $\Cc$ from $X$, and the wedge $\Omega$ that starts at a sphere $\mathcal A$ of the shock. In $\Omega$ density, pressure and entropy per particle are constant and the velocity is only continuous. Dashed: the future light cone of $\mathcal A$, outside of which nothing is changed. Between the dashed lines and the walls $S_-$, $S_+$ the solution is that behind the shock and the continued flow ahead.}
+\label{fig:gwedge}
+\end{figure}
+
+\subsection{Two gases}\label{sec:gtwo}
+
+\begin{proposition}\label{prop:kinetic}
+\begin{enumerate}
+\item \emph{Ideal gas.} Let $p=(\Gamma-1)(\eps-n)$ with $1<\Gamma<2$, for $0<n<\eps$. Then $c^2=\Gamma p/w<\Gamma-1=p_\eps$ and $N=\frac{\Gamma+1-3c^2}{4c}>0$, and \eqref{eq:gE} holds, at every state.
+\item \emph{The monatomic gas of kinetic theory} \cite{Juettner1911,Synge1957}. For particles of mass $1$ let
+\[
+p=n\,\Te,\qquad\frac wn=h(\Te):=\frac{K_3(1/\Te)}{K_2(1/\Te)},\qquad\Te>0,
+\]
+with the modified Bessel functions $K_\nu$. Then $p$ is a $C^\infty$ function of $(\eps,n)$ on $\{0<n<\eps\}$. With $c_v:=\frac{d(\eps/n)}{d\Te}$, \eqref{eq:ggibbs} holds for $s=\int c_v\,\frac{d\Te}\Te-\ln n$, and at every state
+\[
+c_v>\frac32,\qquad0<c^2<\frac5{12},\qquad N>0,\qquad c^2<p_\eps=\frac1{c_v}<\frac23 .
+\]
+So \eqref{eq:gG} and \eqref{eq:gE} hold at every state. Moreover $p/\eps$ increases strictly with $\Te$, from $0$ to $\frac13$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Equation \eqref{eq:ggibbs} holds with $\Te=p/n$ and $s=\frac1{\Gamma-1}\ln(p\,n^{-\Gamma})$. As $w=n+\frac{\Gamma p}{\Gamma-1}$ we have $c^2=\Gamma p/w<\Gamma-1$. On an isentrope $dw=(1+c^{-2})dp$, so $w\,\partial_pc=\frac c2\big(\frac wp-1-\frac1{c^2}\big)=\frac c2\big(\frac{\Gamma-1}{c^2}-1\big)$, and this gives $N$. It is positive because $3c^2<3\Gamma-3<\Gamma+1$. Finally $-c^2<0<\Gamma-1<1<2-c^2$.
+
+(ii) Let $z=1/\Te$ and $H=z\,h$. We use $K_\nu'=-K_{\nu+1}+\frac\nu zK_\nu=-K_{\nu-1}-\frac\nu zK_\nu$, $K_3=K_1+\frac4zK_2$ and $\int_1^\infty\gamma\sqrt{\gamma^2-1}\,e^{-z\gamma}\,d\gamma=\frac{K_2(z)}z$. Let $\mathbb E$ be the mean for the probability density on $\{\gamma>1\}$ that is proportional to $\gamma\sqrt{\gamma^2-1}\,e^{-z\gamma}$.
+
+\emph{Energy.} We have $\mathbb E[\gamma]=-\frac d{dz}\ln\frac{K_2}z=h-\Te=\frac\eps n$, so $c_v=z^2\,\mathrm{Var}\,\gamma>0$. As $\eps/n$ runs from $1$ to $\infty$, $\Te$ is a smooth function of $\eps/n>1$, and $p_\eps=1/c_v$. Moreover $d\eps-\frac wn\,dn=n\,c_v\,d\Te-\Te\,dn=n\Te\,ds$.
+
+\emph{$c_v>\frac32$.} The variable $x=z(\gamma-1)>0$ has a density proportional to $\varrho(x)=x^{1/2}(1+\frac xz)(2+\frac xz)^{1/2}e^{-x}$, and $c_v=\mathrm{Var}\,x$. We have
+\[
+(x\varrho)'=(a-x)\,\varrho,\qquad a(x)=\frac32+\frac x{z+x}+\frac x{2(2z+x)} .
+\]
+If we integrate this equation, and then the equation multiplied by $x$, we get $\mathbb E[x]=\mathbb E[a]$ and $\mathbb E[x^2]=\mathbb E[x]+\mathbb E[xa]$. So $c_v=\mathbb E[a]+\mathrm{Cov}(x,a)$. The function $a$ is increasing, so the covariance is not negative, and $a>\frac32$.
+
+\emph{Speed of sound.} $H=4+zK_1/K_2>4$. On an isentrope $\frac{d\Te}\Te=\frac1{c_v}\frac{dn}n$, hence $dp=p\,(1+\frac1{c_v})\frac{dn}n$ and $d\eps=h\,dn$. So $c^2=\frac1H(1+\frac1{c_v})<\frac14\cdot\frac53$.
+
+\emph{$N>0$.} A dot is $\Te\frac d{d\Te}=-z\frac d{dz}$. The rules for $K_\nu'$ give $\dot H=z^2+4H-H^2$. So $c_v=\frac{d(h-\Te)}{d\Te}=H+\dot H-1=z^2+5H-H^2-1$. We differentiate this and eliminate $z^2$:
+\[
+\dot H=c_v+1-H,\qquad\dot c_v=5H-(c_v+1)(2H-3) .
+\]
+On the isentrope $w\,\partial_p\ln c^2=\frac H{c_v+1}(\ln c^2)^{\textstyle\cdot}=\frac{(\ln c^2)^{\textstyle\cdot}}{c_vc^2}$, and $(\ln c^2)^{\textstyle\cdot}=-\frac{\dot c_v}{c_v(c_v+1)}-\frac{\dot H}H$. So
+\[
+4c_v^2\,c\,N=2c_v^2(1-c^2)+c_v\,(\ln c^2)^{\textstyle\cdot}=2c_v^2+c_v-3-\frac{3c_v(c_v+1)}H+\frac{(2c_v-3)H}{c_v+1} .
+\]
+The last term is positive and $H>4$, so $4c_v^2cN>\frac54c_v^2+\frac14c_v-3>\frac{45}{16}+\frac38-3=\frac3{16}$.
+
+\emph{The quotient $p/\eps=\frac1{H-1}$.} We have $\dot H=\frac{z^2}{K_2^2}\big(K_2^2-K_1K_3\big)<0$ by the Cauchy--Schwarz inequality for $K_\nu(z)=\frac12\int_\RR e^{-z\cosh\xi+\nu\xi}\,d\xi$. So $H$ decreases in $\Te$, from $\infty$ to $4$. Moreover $H>H+\dot H=c_v+1$, so $c^2=\frac{c_v+1}{Hc_v}<\frac1{c_v}$.
+\end{proof}
+
+\begin{remark}\label{rem:gkin}
+(1) \emph{The criterion of \cite[Lemma 3.6]{Paper2} never applies to the gas of kinetic theory.} It asks that $p_\eps=1/c_v$ lies strictly between $\frac13$ and $\frac23-c^2$. But $\frac1{c_v}>\frac13$ and $\frac1{c_v}+c^2>\frac23$ at every state. To see this let $g=H-4=zK_1/K_2>0$ and ${}'=\frac d{dz}$. By the proof above $zg'=g^2+4g-z^2$ and $c_v=z^2+3-3g-g^2$, so $3-c_v=zg'-g=z^2(K_1/K_2)'$. This is positive, because $-(\ln K_\nu)'$ is the mean of $\cosh\xi$ on $\{\xi>0\}$ for the density proportional to $e^{-z\cosh\xi}\cosh\nu\xi$, and $\cosh2\xi/\cosh\xi$ increases in $\xi$, so that this mean is larger for $\nu=2$ than for $\nu=1$. For the second inequality one computes
+\[
+3Hc_v\Big(\frac1{c_v}+c^2-\frac23\Big)=(5+2g)\big(R(g)-z^2\big),\qquad R(g):=\frac{12g+11g^2+2g^3}{5+2g} .
+\]
+$R$ is an increasing map of $(0,\infty)$ onto itself, $R'(g)=\frac{60+110g+52g^2+8g^3}{(5+2g)^2}$. Let $\gamma(z)=R^{-1}(z^2)$. Where $g=\gamma$ we have
+\[
+z(g'-\gamma')=g^2+4g-R-\frac{2R}{R'}=-\frac{30\,g\,(g+4)}{(5+2g)^3R'(g)}<0 .
+\]
+So if $g\le\gamma$ at some $z_0$, then $g<\gamma$ for all $z>z_0$. But for $z\to\infty$ the expansions of $K_1,K_2$ give $g=z-\frac32+\frac{15}{8z}-\frac{15}{8z^2}+O(z^{-3})$, and then $(5+2g)(R(g)-z^2)=\frac{15}{4z}+O(z^{-2})>0$, a contradiction.
+
+(2) The ideal gas with $\Gamma=\frac53$ is the gas of kinetic theory only in the limit of low temperature. It violates Taub's inequality $(h-\Te)(h-4\Te)\ge1$, which kinetic theory demands \cite{Taub1948}: for it the left side is $1-\frac94\Te^2$. (3) \emph{Known parts of Proposition~\textup{\ref{prop:kinetic}(ii)}.} That $c^2<\frac13$, which is more than we need, was proved in \cite{Calvo2013}. Genuine nonlinearity, $N>0$, was proved in \cite[Proposition 3.2]{RuggeriXiaoZhao2020}, together with $c^2<\frac13$ \cite[Theorem 3.1]{RuggeriXiaoZhao2020} and the solution of the Riemann problem for this gas in special relativity \cite[Theorem 1.1]{RuggeriXiaoZhao2020}; see also \cite{RuggeriXiaoZhao2021}. The proof above is a different one and does not use these results.
+\end{remark}
+
+\subsection{The equations with entropy}\label{sec:gequations}
+
+We use the notation of \cite[Section 4]{Paper2}: the static frame $e_0,e_1$, $\mathbf t(z)=\cosh z\,e_0+\sinh z\,e_1$, $u=\mathbf t(\psi)$, $e=\sinh\psi\,e_0+\cosh\psi\,e_1$, $c=\tanh\theta$, $f=1-2m/r$, the components $\mathsf e,\mathsf j,\mathsf s$ of $T$, the vector fields $L_\pm=u\pm ce$, the functions $F_\pm$ of \cite[(4.6)]{Paper2}, and $\mathsf h(z)=\sqrt f\,\big(\sinh z,\,4\pi r^2(\mathsf e\sinh z-\mathsf j\cosh z)\big)$. A label system consists of functions $\alpha,\beta$, constant on the ingoing and on the outgoing sound rays, and $\partial_\alpha=AL_-$, $\partial_\beta=BL_+$. For a gas we take the pressure and the entropy as variables of state and put
+\[
+\varkappa(p,s)=\frac1{cw},\qquad\omega_\pm=d\psi\pm\varkappa\,dp,\qquad P=\omega_+(\partial_\alpha),\qquad Q=\omega_-(\partial_\beta),\qquad\mathfrak p=4\pi r^2nc .
+\]
+For an isentropic flow $\omega_\pm=dR_\pm$. Let $\mathfrak q$ be the particle number, defined by $u(\mathfrak q)=0$ and $e(\mathfrak q)=4\pi r^2n$; such a function exists because $\nabla_a(nu^a)=0$. In a smooth flow $u(s)=0$, so $s=\mathfrak s(\mathfrak q)$ with one function $\mathfrak s$, the \emph{entropy function} of the flow.
+
+\begin{lemma}[the label system of a gas]\label{lem:glabels}
+Let $\lambda_\alpha=\frac12(P-AF_-)$ and $\lambda_\beta=\frac12(BF_+-Q)$.
+\begin{enumerate}
+\item[\textup{(a)}] A smooth solution for the gas satisfies
+\begin{equation}\label{eq:gcon}
+\begin{gathered}
+p_\alpha=cw\,\lambda_\alpha,\qquad\psi_\alpha=\tfrac12(P+AF_-),\qquad(r,m)_\alpha=\frac A{\cosh\theta}\,\mathsf h(\psi-\theta),\qquad\mathfrak q_\alpha=-\mathfrak p\,A,\\
+p_\beta=cw\,\lambda_\beta,\qquad\psi_\beta=\tfrac12(BF_++Q),\qquad(r,m)_\beta=\frac B{\cosh\theta}\,\mathsf h(\psi+\theta),\qquad\mathfrak q_\beta=\mathfrak p\,B,
+\end{gathered}
+\end{equation}
+and
+\begin{equation}\label{eq:gAB}
+\begin{gathered}
+A_\beta=-(N+c)\lambda_\beta A-N\lambda_\alpha B-\mathsf bAB,\ \ B_\alpha=-N\lambda_\beta A-(N+c)\lambda_\alpha B-\mathsf bAB,\ \ \mathsf b:=\tfrac{2\sqrt f\sinh\psi}r,\\
+P_\beta=(BF_+)_\alpha+\mathsf C,\qquad Q_\alpha=(AF_-)_\beta+\mathsf C,\qquad\mathsf C:=\varkappa_s\,(s_\beta\,p_\alpha-s_\alpha\,p_\beta),
+\end{gathered}
+\end{equation}
+where $s_\alpha=-\mathfrak s'(\mathfrak q)\,\mathfrak p A$ and $s_\beta=\mathfrak s'(\mathfrak q)\,\mathfrak p B$. With $V=(A,P,p,\psi,r,m,\mathfrak q)$ and $W=(B,Q)$ the $\beta$-equations for $V$ and the $\alpha$-equations for $W$ are a system
+\begin{equation}\label{eq:glabel}
+V_\beta=\Phi(V,W),\qquad W_\alpha=\Psi(V,W).
+\end{equation}
+Nothing in it is divided by $A$ or $B$. $\mathfrak s'$ occurs only in the equations for $P$ and $Q$, linearly, and $\mathfrak s''$ does not occur. Moreover
+\begin{equation}\label{eq:gAbeta}
+A_\beta=-\tfrac12NPB+A\cdot(\text{a smooth function of }V,W,s).
+\end{equation}
+\item[\textup{(b)}] Conversely, a smooth solution of \eqref{eq:gcon} and \eqref{eq:gAB} with $A,B>0$ is a solution for the gas.
+\item[\textup{(c)}] Let $\mathfrak s\in C^{1,1}$, let $V,W$ be Lipschitz functions that satisfy \eqref{eq:glabel}, and let $Z$ be the vector of the differences of the two sides in the first line of \eqref{eq:gcon}. Then $Z_\beta=\mathsf M\,Z$ almost everywhere on almost every line $\alpha=\mathrm{const}$, with a bounded matrix $\mathsf M$. So $Z=0$ on every $\beta$-segment that starts at a point with $Z=0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) As $u(s)=0$, the balance of energy is $u(p)=-c^2w\,\nabla_au^a$, and the balance of momentum contains only $e(p)$. So the two equations in $u(p),e(p),u(\psi),e(\psi)$ are those of the isentropic law $p(\cdot,s)$, and \cite[(4.6)]{Paper2} becomes $\omega_\pm(L_\pm)=F_\pm$. This and the definitions of $P,Q,\mathfrak q$ give \eqref{eq:gcon}. The equations for $A_\beta,B_\alpha$ express $[\partial_\alpha,\partial_\beta]=0$. As $[L_-,L_+]=2u(c)\,e+2c\,[u,e]$, only the derivative $u(c)=\frac{\partial c}{\partial p}\big|_su(p)$ of $c$ enters. So they are \cite[(4.8)]{Paper2} with the function $N$ of \eqref{eq:gG}. Finally $d\omega_\pm=\pm\varkappa_s\,ds\wedge dp$, and evaluation on $(\partial_\alpha,\partial_\beta)$ gives the equations for $P_\beta$ and $Q_\alpha$. In them $(BF_+)_\alpha$ and $(AF_-)_\beta$ are formed with \eqref{eq:gcon} and with the equations for $B_\alpha$ and $A_\beta$, so $\mathfrak s'$ occurs linearly. \eqref{eq:gAbeta} is seen from $\lambda_\alpha=\frac12(P-AF_-)$.
+
+(b) The proof of \cite[Lemma 4.1(b)]{Paper2} applies: $\omega_\pm(L_\pm)=F_\pm$ are the balance of momentum and $u(p)=-c^2w\nabla_au^a$; the equations for $\mathfrak q$ say $\nabla_a(nu^a)=0$ and, as $s=\mathfrak s(\mathfrak q)$, $u(s)=0$; and by \eqref{eq:ggibbs} these three give the balance of energy.
+
+(c) Let $D_\alpha,D_\beta$ be the formal derivatives of functions of $(V,W)$ that one gets from \eqref{eq:gcon} and \eqref{eq:gAB}. The right sides in the second line of \eqref{eq:gcon} do not contain $A,P$, and those in the first line do not contain $B,Q$. So for $x=p,\psi,r,m,\mathfrak q$ the derivative $\partial_\beta$ of the difference for $x$ is $D_\alpha D_\beta x-D_\beta D_\alpha x$ plus terms that are linear in $Z$ with bounded coefficients. We show that $D_\alpha D_\beta x=D_\beta D_\alpha x$ for all values of $(V,W)$.
+
+\emph{$x=p$.} We have $D_\beta\lambda_\alpha-D_\alpha\lambda_\beta=\frac12\big(P_\beta-(AF_-)_\beta-(BF_+)_\alpha+Q_\alpha\big)=\mathsf C$ and $p_\beta\lambda_\alpha=p_\alpha\lambda_\beta$. As $\lambda=\varkappa\,p_{\alpha}$ or $\varkappa\,p_\beta$ and $(cw)_s=-\varkappa_s/\varkappa^2$, we get $D_\beta(cw\lambda_\alpha)-D_\alpha(cw\lambda_\beta)=cw\,\mathsf C-\frac{\varkappa_s}\varkappa(s_\beta p_\alpha-s_\alpha p_\beta)=0$.
+
+\emph{$x=\psi$.} $D_\beta(P+AF_-)-D_\alpha(BF_++Q)=\mathsf C-\mathsf C=0$.
+
+\emph{$x=\mathfrak q$.} On an isentrope $\frac{dn}n=\frac{\varkappa\,dp}c$ and $\frac{dc}c=\varkappa\,(2N-\frac1c+c)\,dp$ by \eqref{eq:gG}, so $\partial_p\ln(nc)=\varkappa\,(2N+c)$. As $As_\beta+Bs_\alpha=0$,
+\[
+D_\beta(\mathfrak pA)+D_\alpha(\mathfrak pB)=\mathfrak p\Big[A_\beta+B_\alpha+(2N+c)(A\lambda_\beta+B\lambda_\alpha)+\frac2r\,(Ar_\beta+Br_\alpha)\Big],
+\]
+and $Ar_\beta+Br_\alpha=2\sqrt f\sinh\psi\,AB$. By \eqref{eq:gAB} the bracket is $0$.
+
+\emph{$x=r,m$.} The terms with $\mathfrak s'$ in $D_\beta\big(\frac A{\cosh\theta}\mathsf h(\psi-\theta)\big)-D_\alpha\big(\frac B{\cosh\theta}\mathsf h(\psi+\theta)\big)$ are $\mathfrak s'\mathfrak pAB\,\partial_s\big[\frac1{\cosh\theta}(\mathsf h(\psi-\theta)+\mathsf h(\psi+\theta))\big]$. The bracket is $2\sqrt f\,\sinh\psi\,(1,-4\pi r^2p)$, because $\mathsf e\sinh\psi-\mathsf j\cosh\psi=-p\sinh\psi$. It does not depend on $s$ at fixed $p$. The other terms are those of the isentropic law $p(\cdot,s)$, and their sum is $0$ for all values of $(V,W)$ by the proof of \cite[Lemma 4.1(c)]{Paper2}.
+\end{proof}
+
+\emph{Data.} Data of a gas on a surface $S$ over $I=[r_1,r_2]$ are four functions $p>0,\psi,s,\zeta\in C^\infty(I)$ and the number $m(r_1)$, with $2m<r$; the mass function is given by \cite[(4.12)]{Paper2}. The particle number on $S$ is given by
+\begin{equation}\label{eq:gqdata}
+\frac{d\mathfrak q}{dr}=\frac{4\pi r^2n\cosh(\psi-\zeta)}{\sqrt f\cosh\zeta}>0
+\end{equation}
+and its value at one point, and $\mathfrak s=s\circ\mathfrak q^{-1}$. On $S$ let $\alpha=-r$, $\beta=r$, let $A,B$ be as in \cite[(4.13)]{Paper2}, and
+\begin{equation}\label{eq:ginitial}
+P=BF_+-(\psi_r+\varkappa p_r),\qquad Q=\psi_r-\varkappa p_r+AF_- .
+\end{equation}
+Then $Z=0$ on $S$: as $\partial_r=\partial_\beta-\partial_\alpha$ on $S$, this is \eqref{eq:ginitial} for $p$ and $\psi$ and \cite[(4.12)]{Paper2} for $r$ and $m$, and for $\mathfrak q$ it follows from $\cosh(\psi-\theta-\zeta)+\cosh(\psi+\theta-\zeta)=2\cosh\theta\cosh(\psi-\zeta)$. With Lemma~\ref{lem:glabels}(c) in place of \cite[Lemma 4.1(c)]{Paper2}, \cite[Lemma 4.2]{Paper2} holds for the gas word for word, for functions $\mathfrak s$ that are defined in a neighbourhood of all values of $\mathfrak q$ and depend smoothly on parameters. The conditions (C) and (D) of \cite[Definition 4.3]{Paper2} are now conditions on data of a gas.
+
+\subsection{Weak shocks of a gas}\label{sec:gweak}
+
+A shock moves outwards into the fluid. Quantities ahead of it carry a hat, $[\,\cdot\,]$ is the value behind minus the value ahead, and $\mathbf t(z)$ is tangent to the shock. For a gas the jump conditions are \cite[(4.21)]{Paper2} and the conservation of particles, $\hat n\sinh(z-\hat\psi)=n\sinh(z-\psi)=:j$.
+
+\begin{lemma}[weak shocks of a gas]\label{lem:gweak}
+Let \eqref{eq:gG} hold for all $(\hat p,\hat s)$ in a compact set $\mathsf K$. There are $\delta_0>0$ and $C^\infty$ functions $E_0,\dots,E_4$ of $(\delta,\hat p,\hat s)$ on $(-\delta_0,\delta_0)\times\mathsf K$ such that for $0<\delta<\delta_0$ and all $\hat\psi$ the state $(p,\psi,s)$ with
+\begin{equation}\label{eq:gjump}
+\int_{\hat p}^p\varkappa(p',\hat s)\,dp'=\tfrac12\delta,\qquad\psi=\hat\psi+\tfrac12\delta+\delta^3E_0,\qquad s=\hat s+\delta^3E_4
+\end{equation}
+satisfies all jump conditions with a $z$ for which \cite[(4.23)]{Paper2} holds with these $E_1,E_2,E_3$. At $\delta=0$
+\[
+E_1=E_2=\frac N4,\qquad E_3=1,\qquad E_4=\frac{N\,w}{24\,n\,\Te}>0 .
+\]
+The shock is supersonic relative to the gas ahead and subsonic relative to the gas behind, $j>0$, and $s>\hat s$.
+\end{lemma}
+
+\begin{proof}
+\step{The adiabat.} Let $h=w/n$ and $\mathsf V=w/n^2$. By \eqref{eq:ggibbs} $dh=\frac{dp}n+\Te\,ds$. In the rest frame of the shock the conditions say that $j$, $p+j^2\mathsf V$ and $h^2+j^2\mathsf V^2$ are the same on both sides. If we eliminate $j^2=-[p]/[\mathsf V]$, we get Taub's equation \cite{Taub1948}
+\[
+\mathsf H(p,s):=h^2-\hat h^2-(p-\hat p)(\mathsf V+\hat{\mathsf V})=0 .
+\]
+At $p=\hat p$, $\partial_s\mathsf H=2h\Te>0$. So near $\hat p$ the equation determines $s$ as a smooth function of $(p,\hat p,\hat s)$. On the isentrope $\partial_p(h^2)=2\mathsf V$, hence $\mathsf H(p,\hat s)=2\int_{\hat p}^p\mathsf V\,dp'-(p-\hat p)(\mathsf V+\hat{\mathsf V})=-\frac16\mathsf V_{pp}\,(p-\hat p)^3+O((p-\hat p)^4)$, and
+\[
+s-\hat s=\frac{\mathsf V_{pp}}{12\,h\Te}\,(p-\hat p)^3+O\big((p-\hat p)^4\big).
+\]
+On the isentrope $\frac{dw}{dp}=1+c^{-2}$ and $\frac{dn}{dp}=\frac n{c^2w}$. So $\mathsf V_p=\frac{1-c^{-2}}{n^2}<0$ and $\mathsf V_{pp}=\frac2{n^2c^3w}\big(w\frac{\partial c}{\partial p}+\frac1c-c\big)=\frac{4N}{n^2c^3w}$. As $p-\hat p$ is a smooth function of $\delta$ with first term $\frac12cw\,\delta$, this gives $E_4$. Moreover $-[\mathsf V]/[p]$ is smooth and positive, so $j>0$ is well defined.
+
+\step{Comparison with the isentropic law.} The formulas for $\tanh^2(z-\hat\psi)$, $\tanh^2(z-\psi)$ and $\tanh^2(\psi-\hat\psi)$ in the proof of \cite[Lemma 4.5]{Paper2} follow from the balance of energy and momentum alone, so they hold here, with $\eps=\eps(p,s)$. We compare with the state $(p,\hat s)$, whose energy density differs from $\eps$ by $\delta^3$ times a smooth function. Then the first two expressions change by $\delta^2$ times a smooth function, and so does the third one divided by $(p-\hat p)^2$. So $z-\hat\psi$ and $z-\psi$ change by $O(\delta^2)$, $\psi-\hat\psi$ by $\delta^3$ times a smooth function, and $\theta$ by $O(\delta^3)$. For the state $(p,\hat s)$ \cite[Lemma 4.5]{Paper2} applies, with the law $p(\cdot,\hat s)$ and the smooth parameter $\hat s$. Its parameter $[R_+]$ is $\delta+O(\delta^3)$ here, a smooth function of $\delta$ and conversely. So $\psi=\hat\psi+\frac12\delta+\delta^3E_0$ with a smooth $E_0$. The statements on $E_1,E_2,E_3$ at $\delta=0$ are statements of zeroth and first order on $z-\hat\psi-\hat\theta$ and $\psi+\theta-z$, so they remain true. As $E_1,E_2>0$, the statement on the speeds follows.
+\end{proof}
+
+\begin{lemma}[matching]\label{lem:gmatch}
+\textup{\cite[Lemma 4.6]{Paper2}} holds for two solutions of the label system of the gas, one behind and one ahead, whose states at corresponding points are related by \eqref{eq:gjump}: the two curves have the same tangent vector $\mathfrak l\,\mathbf t(z)$ if and only if
+\begin{equation}\label{eq:gM}
+\alpha'A=\delta E_1B,\qquad\sigma'\hat A=-\delta E_2\,\chi'\hat B,\qquad B=E_3\,\chi'\hat B,
+\end{equation}
+and then $(r,m,\mathfrak q)=(\hat r,\hat m,\hat{\mathfrak q})$ along the curve if this holds at one point, or in the limit at one end while $\mathfrak l$ is bounded.
+\end{lemma}
+
+\begin{proof}
+The proof there uses only \cite[(4.23)]{Paper2} and the balance of energy and momentum. For $\mathfrak q$ we have $\mathbf t(z)\,\mathfrak q=4\pi r^2n\sinh(z-\psi)=4\pi r^2j$, and this is the same on both sides.
+\end{proof}
+
+\subsection{The shock from a generic cusp of a gas}\label{sec:gcusp}
+
+Let $(\hat V,\hat W)$ be a $C^\infty$ solution of \eqref{eq:gcon} and \eqref{eq:gAB} with a $C^\infty$ entropy function $\hat{\mathfrak s}$ in a neighbourhood of a point $p_*$ of the label plane, with $\hat B>0$ and with \eqref{eq:gG} at $p_*$, and let $p_*$ be a generic cusp:
+\begin{equation}\label{eq:gcusp}
+\hat A=0,\qquad\hat A_\alpha=0,\qquad\hat A_{\alpha\alpha}>0,\qquad\hat A_\beta<0\qquad\text{at }p_* .
+\end{equation}
+We move $p_*$ to the origin. An index $0$ or $*$ denotes values of this solution at $p_*$. By \eqref{eq:gAbeta} $P_0>0$. As in \cite[Section 4.6]{Paper2} let $\gamma_0=\frac12N_0P_0B_0>0$, and normalise $\alpha$ such that $\hat A=\gamma_0(3\alpha^2-\beta)+O(|\alpha|^3+|\alpha\beta|+\beta^2)$. Let $\kappa_0:=\mathfrak p_*B_0=\hat{\mathfrak q}_\beta(p_*)>0$. Behind the shock always $\beta=y^2$, and $\mathcal T=\mathcal T_{y_0}=\{(\alpha,y):0\le y\le\alpha\le y_0\}$.
+
+\begin{theorem}[shock from a cusp, exact regularity]\label{thm:gcusp}
+There are $y_0>0$, functions $\sigma,\chi\in C^{1,1}([0,y_0])\cap C^\infty((0,y_0])$, $V,W\in C^0(\mathcal T)$ and an entropy function $\mathfrak s_b\in C^1$ with the following properties.
+\begin{enumerate}
+\item \emph{Behind the shock.} For $y>0$ $(V,W)$ satisfies \eqref{eq:gcon} and \eqref{eq:gAB} with $s=\mathfrak s_b(\mathfrak q)$, and $(V,W)=(\hat V,\hat W)$ for $y=0$. For $\mathfrak q\le\mathfrak q_*$ we have $\mathfrak s_b=\hat{\mathfrak s}$. Moreover $B>0$ and $A\ge\gamma_0\alpha^2$.
+\item \emph{Ahead of the shock.} $\sigma=-y+O(y^2)$, $\chi=y^2+O(y^3)$, $\chi_y>0$ for $y>0$, and $\hat A\ge\gamma_0\alpha^2$ at all points $(\alpha,\beta)$ with $\beta=\chi(y)$, $0<y\le y_0$, $-y_0\le\alpha\le\sigma(y)$.
+\item \emph{At the shock.} For $0<y\le y_0$ the point $(\alpha,y)=(y,y)$ behind and the point $(\sigma(y),\chi(y))$ ahead have the same $r,m,\mathfrak q$, the two curves have there the same tangent vector $\mathfrak l\,\mathbf t(z)$, and the states satisfy all jump conditions, in the form \eqref{eq:gjump}, with
+\begin{equation}\label{eq:gstrength}
+\delta=2P_0\,y+O(y^2),\qquad[s]=8P_0^3E_4(p_*)\,y^3+O(y^4)>0 .
+\end{equation}
+\item \emph{Regularity.} Let $\mathcal L=\{\mathfrak q=\mathfrak q_*\}$ be the streamline from $p_*$. It is the curve $\alpha=(B_0\beta/\gamma_0)^{1/3}(1+O(\beta^{1/3}))$. For $\mathfrak q\ge\mathfrak q_*$
+\begin{equation}\label{eq:gsc}
+\mathfrak s_b(\mathfrak q)-\hat{\mathfrak s}(\mathfrak q)=\mathsf c\,(\mathfrak q-\mathfrak q_*)^{3/2}\big(1+O((\mathfrak q-\mathfrak q_*)^{1/2})\big),\qquad\mathsf c=8P_0^3E_4(p_*)\,\kappa_0^{-3/2}>0 .
+\end{equation}
+For $y>0$ $V$ and $W$ are $C^\infty$ off $\mathcal L$, up to the shock $\alpha=y$. Across $\mathcal L$, $y>0$, as functions of the labels, $s,\eps,n,P,Q$ are of class $C^{1,1/2}$, $A,B$ of class $C^{1,1}$, and $p,\psi,r,m,\mathfrak q$ of class $C^{2,1/2}$. For $s$ the exponent $\frac12$ cannot be improved, and for $\eps$ and $n$ it cannot be improved if $p_\eps\ne c^2$ and $p_\eps\ne0$ at $p_*$, which is true for both gases of Proposition~\ref{prop:kinetic}. Across $\beta=0$, $\alpha>0$, the fluid variables are of class $C^{1,1/2}$.
+\item \emph{Uniqueness.} Let two solutions with \textup{(i)} and with the matching and the jump conditions \eqref{eq:gjump} in \textup{(iii)}, $0<\delta<\delta_0$, be given on $\mathcal T_{y_1}$, for which the function $\mathbf x$ of \eqref{eq:gunknown} is Lipschitz on $[0,y_1]$. Then they agree for $y\le y_2$ with some $y_2>0$.
+\end{enumerate}
+\end{theorem}
+
+So there is no contact discontinuity. Entropy, density and temperature have the weak singularity $(\mathfrak q-\mathfrak q_*)_+^{3/2}$ on $\mathcal L$, and pressure and velocity do not see it to second order. In (v) nothing is assumed on the values $\mathbf x(0)$, that is, on speed and strength of the shock at its beginning. The class is smaller than in \cite[Theorem 4.7(iv)]{Paper2}, where $\mathbf x$ is only continuous.
+
+The proof follows that of \cite[Theorem 4.7]{Paper2}. What is new is this. The entropy behind the shock is an unknown function of $\mathfrak q$ that is made at the shock and transported along the streamlines, and $\mathfrak s_b'$ is a coefficient in the equations behind. So there are two more unknowns, and $\mathfrak s_b'$ is only H\"older continuous at $\mathcal L$. Hence the solution is not smooth in $y$, and the bounds for its derivatives are proved with a vector field that is tangent to $\mathcal L$, to the shock and to $\beta=0$.
+
+\begin{proof}
+$C$ denotes constants that do not depend on $K,\nu,L,y_0$, and $C_K$ constants that may depend on $K$. The numbers are chosen in the order $K$, $\nu$, $L$, $y_0$. $\langle\varphi\rangle(y)=\int_0^12\lambda\varphi(\lambda y)\,d\lambda$ or $\int_0^12\lambda\varphi(y,\lambda y)\,d\lambda$, and $\mathsf D=y\frac d{dy}$.
+
+\step{Step 1: unknowns and map.} The unknown is $\mathbf x=(e,k,q,\varsigma,\rho,\mathsf g)$, six functions on $[0,y_0]$, with
+\begin{equation}\label{eq:gunknown}
+W_d=\big(B_0(1+e),\,Q_0+\varsigma\big),\qquad\chi=y^2\langle1+k\rangle,\qquad\sigma=-y\,(1+q).
+\end{equation}
+$W_d$ prescribes $W$ on the shock. The functions $\rho,\mathsf g$ define the entropy behind: let
+\begin{equation}\label{eq:gsb}
+\begin{gathered}
+\zeta_{\rm sh}(y)=y\,\langle1+\rho\rangle^{1/2},\qquad\mathcal Y=\zeta_{\rm sh}^{-1},\qquad G=\mathsf g\circ\mathcal Y,\qquad\zeta=\Big(\frac{(\mathfrak q-\mathfrak q_*)_+}{\kappa_0}\Big)^{1/2},\\
+\mathfrak s_b=\hat{\mathfrak s}\ \text{ for }\mathfrak q\le\mathfrak q_*,\qquad\mathfrak s_b'(\mathfrak q)=\hat{\mathfrak s}'(\mathfrak q)+G(\zeta),
+\end{gathered}
+\end{equation}
+with $G$ constant beyond $\zeta_{\rm sh}(y_0)$. As $\zeta_{\rm sh}^2=\int_0^y2y'(1+\rho)\,dy'$, $\zeta_{\rm sh}$ is increasing for small $\rho$. At the fixed point $\kappa_0\zeta_{\rm sh}(y)^2$ will be the number of particles that have crossed the shock. For given $\mathbf x$ let $(V,W)$ be the solution of
+\begin{equation}\label{eq:ginner}
+V=\hat V(\alpha,0)+\int_0^y2y'\,\Phi\,dy',\qquad W=W_d(y)+\int_y^\alpha\Psi\,d\alpha',\qquad s=\mathfrak s_b(\mathfrak q),
+\end{equation}
+on $\mathcal T$ (Lemma~\ref{lem:ginner}). On the shock we write $V,W$ for the values at $(y,y)$ and hats for values at $(\sigma,\chi)$; $E_0,\dots,E_4$ are taken at $(\delta,\hat p,\hat s)$. Let
+\begin{equation}\label{eq:gquot}
+\begin{gathered}
+\mathsf A=\frac A{y^2}=\frac{\hat A(y,0)}{y^2}+\langle\Phi_A\rangle,\qquad\hat{\mathsf A}=\frac{\hat A(\sigma,\chi)}{y^2},\qquad\frac{p-\hat p}y=\frac{\hat p(y,0)-\hat p(\sigma,\chi)}y+y\,\langle\Phi_p\rangle,\\
+\mathsf d=\frac\delta y=2\,\frac{p-\hat p}y\int_0^1\varkappa\big(\hat p+\lambda(p-\hat p),\hat s\big)\,d\lambda,\qquad\mathsf J=\hat{\mathfrak p}\,\hat B\,(1+k)(1+\delta E_2),
+\end{gathered}
+\end{equation}
+where $\Phi_A,\Phi_p$ are the right sides of the equations for $A,p$. As in \cite[(4.30)]{Paper2} no derivative is lost by the division by powers of $y$. The map is $\mathcal F(\mathbf x)=\mathbf x^+$ with
+\begin{equation}\label{eq:gmap}
+\begin{aligned}
+1+e^+&=\frac{\mathsf A}{2B_0\,\mathsf dE_1},\qquad1+k^+=\frac{B_0(1+e^+)}{\hat BE_3},\qquad1+\rho^+=\frac{\mathsf J}{\kappa_0},\qquad\mathsf g^+=\frac{(\delta^3E_4)^{\textstyle\cdot}}{\mathsf J},\\
+q^+(y)&=\int_0^1\lambda^{5/2}\,\mathsf f(\lambda y)\,d\lambda,\qquad\mathsf f:=\tfrac52q-1+\frac{2(1+k)\hat B\,\mathsf dE_2}{\hat{\mathsf A}},\\
+Q_0+\varsigma^+&=(1+k)\big(\hat Q-\delta E_2\hat B\hat F_-\big)-\delta E_1BF_-+\mathsf R .
+\end{aligned}
+\end{equation}
+Here a dot is the derivative with respect to $\beta$ along the shock, written without derivatives of $\mathbf x$:
+\begin{equation}\label{eq:gdots}
+\begin{gathered}
+\dot\sigma=-\frac{(1+k)\hat B\,\mathsf dE_2}{y\,\hat{\mathsf A}},\qquad\dot p=cw\Big[\lambda_\beta+\frac{\lambda_\alpha}{2y}\Big],\qquad\dot{\hat p}=\hat c\hat w\big[\dot\sigma\,\hat\lambda_\alpha+(1+k)\hat\lambda_\beta\big],\qquad\dot{\hat s}=\hat{\mathfrak s}'(\hat{\mathfrak q})\,\mathsf J,\\
+\tfrac12\dot\delta=\varkappa(p,\hat s)\,\dot p-\varkappa(\hat p,\hat s)\,\dot{\hat p}+\dot{\hat s}\int_{\hat p}^p\varkappa_s(p',\hat s)\,dp',\\
+\mathsf R=\tfrac12\dot\delta+(\delta^3E_0)^{\textstyle\cdot}-\varkappa(p,\hat s+\delta^3E_4)\,\dot p+\varkappa(\hat p,\hat s)\,\dot{\hat p},
+\end{gathered}
+\end{equation}
+and $(\delta^3E_0)^{\textstyle\cdot}$, $(\delta^3E_4)^{\textstyle\cdot}$ are formed with these by the chain rule. The quantities $y\dot p$, $y\dot{\hat p}$, $y\dot\delta$ and $\mathsf J$ are smooth functions of $y$ and of the values of the unknowns, and $\delta=y\,\mathsf d$. In $\mathsf R$ the terms of order $\frac1y$ and $1$ cancel:
+\[
+\mathsf R=\big[\varkappa(p,\hat s)-\varkappa(p,\hat s+\delta^3E_4)\big]\,\dot p+\dot{\hat s}\int_{\hat p}^p\varkappa_s\,dp'+(\delta^3E_0)^{\textstyle\cdot} .
+\]
+So $\mathsf R$ and $(\delta^3E_4)^{\textstyle\cdot}$ are $y$ times smooth functions of $y$ and of the values of $\mathbf x$, $\langle k\rangle$, of $V,W$ on the shock, and of $\langle\Phi_p\rangle$. Let
+\[
+|\mathbf x|_*=\sup\max\big(|e|,\,|k|,\,\tfrac32|q|,\,K^{-1}|\varsigma|,\,K^{-1}|\rho|,\,|\mathsf g|\big),
+\]
+let $\mathrm{Lip}_*$ be the same expression with Lipschitz constants in place of absolute values, and
+\[
+\mathcal B_L=\{\mathbf x\in C^0([0,y_0]):\ \mathbf x(0)=0,\ |\mathbf x|_*\le\nu,\ \mathrm{Lip}_*(\mathbf x)\le L\}.
+\]
+With the distance $|\mathbf x-\mathbf x'|_*$ this is a complete metric space.
+
+\step{Step 2: the problem behind the shock for given $\mathbf x$.}
+
+\begin{lemma}\label{lem:ginner}
+Let $\nu\le\nu(K)$ and $y_0\le y_0(K,\nu,L)$ be small and $\mathbf x\in\mathcal B_L$.
+\begin{enumerate}
+\item[\textup{(a)}] \eqref{eq:ginner} has exactly one solution that satisfies \eqref{eq:gcon}. For it $|V-\hat V(\alpha,0)|\le C_Ky^2$, $|W-W_d(y)|\le C_K(\alpha-y)$, $A\ge\gamma_0\alpha^2$ and $\frac12\kappa_0\le\mathfrak q_\beta\le2\kappa_0$.
+\item[\textup{(b)}] For $\mathbf x,\mathbf x'\in\mathcal B_L$ and $d=|\mathbf x-\mathbf x'|_*$ we have $|V-V'|\le C_Ky^2d$ and $|(W-W')(\alpha,y)-(W_d-W_d')(y)|\le C_K(1+L)\,y_0^{1/2}d$.
+\item[\textup{(c)}] $V$ is Lipschitz with a constant $C_K$, and $|\partial_yW-W_d'(y)|\le C_K(1+Ly_0^{1/2})$ almost everywhere.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $x=(\mathfrak q-\mathfrak q_*)/\kappa_0$, so $\zeta=\sqrt{x_+}$.
+
+\emph{Two integrals.} If \eqref{eq:gcon}, $\frac12\le\mathfrak pB/\kappa_0\le2$ and $A\ge\gamma_0\alpha^2$ hold, then
+\begin{equation}\label{eq:gtwo}
+\int_{\{0<y'<y,\,x>0\}}x^{-1/2}\,2y'\,dy'\le Cy\ \ (\alpha\text{ fixed}),\qquad\int_{\{y<\alpha'<y_0,\,x>0\}}x^{-1/2}\,d\alpha'\le C\,\frac{y_0^{1/2}}y\ \ (y\text{ fixed}).
+\end{equation}
+The first is true because $x$ has a slope $\ge\frac12$ in the variable $y'^2$. For the second, $-x_\alpha=\mathfrak pA/\kappa_0\ge c_2\alpha^2\ge c_2y^2$ with some $c_2>0$; if $\alpha_1$ is the largest $\alpha'\le y_0$ with $x>0$, then $x(\alpha')\ge c_2y^2(\alpha_1-\alpha')$. If $|x-x'|\le\Delta$ for two such functions, then $|\zeta-\zeta'|\le\Delta\,\big(x^{-1/2}1_{x>0}+x'^{-1/2}1_{x'>0}\big)$.
+
+\emph{Existence.} Suppose first that $G=0$ near $\zeta=0$. Then $\mathfrak s_b'$ is Lipschitz in $\mathfrak q$, so $\Phi,\Psi$ are Lipschitz in $(V,W)$ (after a change far away, which is not seen for small $y_0$). \eqref{eq:ginner} is a contraction in the norm $\sup e^{-\lambda(\alpha+y)}|\cdot|$ for large $\lambda$. As $|\mathfrak s_b'|\le C$, the solution has the first two bounds in (a), with $C_K$ independent of the Lipschitz constant of $G$, and it is Lipschitz in $\alpha$ and $y$. On $y=0$ we have $V=\hat V$, $\mathfrak q=\hat{\mathfrak q}(\alpha,0)\le\mathfrak q_*$ and $\mathfrak s_b=\hat{\mathfrak s}$, so $W=\hat W$, because both solve the same ordinary differential equation and agree at $\alpha=0$. So \eqref{eq:gcon} holds on $y=0$, and by Lemma~\ref{lem:glabels}(c) on $\mathcal T$. By \eqref{eq:gAbeta} $\Phi_A\ge-\gamma_0(1+C\nu+C_Ky_0)$, so $A\ge(3\gamma_0-Cy_0)\alpha^2-\gamma_0(1+C\nu+C_Ky_0)y^2\ge\gamma_0\alpha^2$. For general $G$ let $\vartheta_1$ be a cut-off function, $1$ on $[0,1]$ and $0$ on $[2,\infty)$, and $G_j=(1-\vartheta_1(j\zeta))\,G$. As $|G|\le2L\zeta$, the Lipschitz constants of $G_j$ are at most $CL$, and $G_j\to G$ uniformly. By the estimate (b), which we prove now for all solutions that satisfy \eqref{eq:gcon}, the solutions for $G_j$ converge uniformly, and the limit solves \eqref{eq:ginner} and \eqref{eq:gcon}.
+
+\emph{\textup{(b)}.} Let $\delta_V=\sup|V-V'|/y^2$ and $\delta_W=\sup|W-W'|$. We have $\|G-G'\|\le\|\mathsf g-\mathsf g'\|+CL\sup|\mathcal Y-\mathcal Y'|\le C_K(1+Ly_0)\,d$ and
+\[
+|\mathfrak s_b'(\mathfrak q)-(\mathfrak s_b^\circ)'(\mathfrak q')|\le C\,|\mathfrak q-\mathfrak q'|+\|G-G'\|+CL\,|\zeta-\zeta'|,\qquad|x-x'|\le Cy^2\delta_V,
+\]
+where $\mathfrak s_b^\circ$ is the entropy function that belongs to $\mathbf x'$. With \eqref{eq:gtwo} the integral equations give
+\[
+\begin{gathered}
+y^2\delta_V\le C_Ky^2\big(y_0^2\delta_V+\delta_W+\|G-G'\|\big)+CLy_0\,y^2\delta_V,\\
+\big|(W-W')-(W_d-W_d')\big|\le C_Ky_0\big(\delta_V+\delta_W+\|G-G'\|\big)+CLy^2\,\delta_V\,\frac{y_0^{1/2}}y,
+\end{gathered}
+\]
+the first one after taking the supremum on the left. If $y_0$ is small depending on $L$, then $\delta_V\le C_K(\delta_W+d)$ and $\delta_W\le C_Kd$, and (b) follows. This gives uniqueness, too.
+
+\emph{\textup{(c)}.} For $G_j$ in place of $G$ we have $\partial_\alpha G(\zeta)=G'\,\frac{\mathfrak q_\alpha}{2\kappa_0\zeta}=O(L\alpha^2/\zeta)$ and $\partial_yG(\zeta)=G'\,\frac{y\,\mathfrak pB}{\kappa_0\zeta}=O(Ly/\zeta)$. By \eqref{eq:gtwo} their contributions to $V_\alpha$ and to $W_y$ are at most $CL\alpha^2y$ and $CLy_0^{1/2}$. All other terms in the linear equations for $V_\alpha$ and $W_y$ have bounded coefficients, $V_y=2y\Phi$, $W_\alpha=\Psi$, and $W_y(y,y)=W_d'-\Psi$. The bounds do not depend on $j$. Let $j\to\infty$.
+\end{proof}
+
+\step{Step 3: contraction.} We write $\mathsf p\equiv\mathsf p'$ if $\mathsf p-\mathsf p'$, as a function of $\mathbf x\in\mathcal B_L$, is Lipschitz with constant $C_K(\nu+(1+L)y_0^{1/2})$ for $|\cdot|_*$ and is $O(C_Ky_0)$ at $\mathbf x=0$. By Lemma~\ref{lem:ginner} and \eqref{eq:gAbeta} $\Phi_A\equiv-\gamma_0(1+e)$, and as in Step 3 of the proof of \cite[Theorem 4.7]{Paper2}
+\[
+\mathsf A\equiv\gamma_0(2-\langle e\rangle),\qquad\hat{\mathsf A}\equiv\gamma_0(2+6q-\langle k\rangle),\qquad\mathsf d\equiv P_0(2+q),\qquad E_1\equiv E_2\equiv\tfrac14N_0,\qquad E_3\equiv1,
+\]
+$\hat B\equiv B_0$ and $\mathsf J\equiv\kappa_0(1+k)$. So
+\begin{equation}\label{eq:gfrozen}
+e^+\equiv-\tfrac12\langle e\rangle-\tfrac12q,\qquad k^+\equiv e^+,\qquad\mathsf f\equiv k+\tfrac12\langle k\rangle,\qquad\varsigma^+\equiv Q_0k,\qquad\rho^+\equiv k,\qquad\mathsf g^+\equiv0 .
+\end{equation}
+($\rho$ enters the other components only through $\mathcal Y$, with a factor $C_KLy_0$, and $\varsigma$ only with a factor $C_Ky_0$.) As there, the components of the difference for two arguments, with the factors of $|\cdot|_*$, are bounded by $\frac56,\frac56,\frac9{14},\frac CK,\frac CK,0$ times $|\mathbf x-\mathbf x'|_*$, up to $C_K(\nu+(1+L)y_0^{1/2})$. Choose $K$ large, then $\nu$ small, and $y_0$ small depending on $L$. Then $\mathcal F$ is Lipschitz with constant $\frac9{10}$ on $\mathcal B_L$, and $|\mathcal F(0)|_*\le C_Ky_0\le\frac\nu{10}$.
+
+\emph{$\mathcal F$ maps $\mathcal B_L$ into itself for a suitable $L$.} At $y=0$ we have $\mathsf A=2\gamma_0$, $\mathsf d=2P_0$, $E_1=\frac14N_0$; so $e^+(0)=0$, and then $k^+$, $\mathsf f$, $\varsigma^+$, $\rho^+$, $\mathsf g^+$ and $q^+$ are $0$ at $y=0$. For the Lipschitz constants differentiate \eqref{eq:gmap}. A term with $\mathbf x'(y)$ has as its coefficient a first partial derivative of the functions in \eqref{eq:gmap}. So these terms are the linearisation above, applied to $\mathbf x'$; in the averages $\varphi(\lambda y)$ becomes $\lambda\varphi'(\lambda y)$, which makes them smaller. The derivative of $V(y,y)$ is bounded by $C_K$, that of $W(y,y)$ is $W_d'$, and in $\langle\Phi_A\rangle'$ the derivative $\partial_yW$ is $W_d'$ up to $C_K(1+Ly_0^{1/2})$; $\Phi_A$ and $\Phi_p$ do not contain $\mathfrak s_b'$. The terms with $\mathbf x'$ in $\mathsf R$ and $\mathsf g^+$ have a factor $y$. So $\mathrm{Lip}_*(\mathbf x^+)\le\frac9{10}L+C_K(1+L)Ly_0^{1/2}+C_K$. Take $L=20C_K+20$ or larger, and then $y_0$ small. So $\mathcal F$ has exactly one fixed point $\mathbf x$ in $\mathcal B_L$, and $|\mathcal F^n(0)-\mathbf x|_*\le\nu\,(\frac9{10})^n$.
+
+\step{Step 4: the fixed point solves the problem.} As for \cite[(4.31)]{Paper2}, the definition of $q^+$ gives $(1+q+yq_y)\hat{\mathsf A}=2(1+k)\hat B\mathsf dE_2$. So \eqref{eq:gM} holds and $\dot\sigma=\sigma_\beta$. Therefore $\dot{\hat p}$ is the true derivative of $\hat p$ along the shock, and that of $\hat{\mathfrak q}$ is $\hat{\mathfrak p}(\chi_\beta\hat B-\sigma_\beta\hat A)=\mathsf J$. By \eqref{eq:gcon} behind the shock $\dot p$ is the true derivative of $p(y,y)$. Hence $\dot\delta$, $(\delta^3E_0)^{\textstyle\cdot}$ and $(\delta^3E_4)^{\textstyle\cdot}$ are true derivatives.
+
+\emph{Entropy.} At the fixed point $\kappa_0(1+\rho)=\mathsf J=\dot{\hat{\mathfrak q}}$. So $\hat{\mathfrak q}=\mathfrak q_*+\kappa_0\zeta_{\rm sh}(y)^2$ on the shock, that is, $\zeta=\zeta_{\rm sh}(y)$ and $G(\zeta)=\mathsf g(y)$ at $\mathfrak q=\hat{\mathfrak q}$. Hence $\frac d{d\beta}(\mathfrak s_b-\hat{\mathfrak s})(\hat{\mathfrak q})=\mathsf g\,\mathsf J=(\delta^3E_4)^{\textstyle\cdot}$, and both sides vanish at $y=0$:
+\begin{equation}\label{eq:gsexact}
+\mathfrak s_b(\hat{\mathfrak q})=\hat s+\delta^3E_4\qquad\text{exactly.}
+\end{equation}
+
+\emph{The other jump conditions.} Let $\mathbf e=\big(r-\hat r,\ m-\hat m,\ \mathfrak q-\hat{\mathfrak q},\ \psi-\hat\psi-\frac12\delta-\delta^3E_0\big)$ with the values at $(y,y)$ and at $(\sigma,\chi)$. It is continuous, and $\mathbf e(0)=0$. By \eqref{eq:gsexact} $s-\hat s-\delta^3E_4=\mathfrak s_b(\mathfrak q)-\mathfrak s_b(\hat{\mathfrak q})=O(|\mathbf e|)$. By \eqref{eq:gM} the $\beta$-derivatives of $r,m,\mathfrak q$ behind and ahead are $B$ times smooth functions of $\delta$ and of the state. If $\mathbf e=0$ and $s=\hat s+\delta^3E_4$, these are equal by Lemma~\ref{lem:gmatch}. So $|\frac{d}{d\beta}\mathbf e_i|\le C|\mathbf e|$ for $i=1,2,3$. For $\psi$ we use $\dot\psi=Q+\frac A{2y}F_-+\varkappa(p,s)\dot p$ and $\dot{\hat\psi}=(1+k)\hat Q+\dot\sigma\hat A\hat F_-+\varkappa(\hat p,\hat s)\dot{\hat p}$. By \eqref{eq:gM} and the last line of \eqref{eq:gmap}
+\[
+Q+\frac A{2y}F_--(1+k)\hat Q-\dot\sigma\hat A\hat F_-=\mathsf R,\qquad\text{so by \eqref{eq:gdots}}\quad\dot{\mathbf e}_4=\big[\varkappa(p,s)-\varkappa(p,\hat s+\delta^3E_4)\big]\,\dot p=O(|\mathbf e|/y).
+\]
+Therefore $\big|\frac{d\mathbf e}{dy}\big|\le2y\cdot\frac Cy|\mathbf e|$, and $\mathbf e=0$. So \eqref{eq:gjump} holds with $\delta=y\,\mathsf d\in(0,\delta_0)$. With \eqref{eq:gM} and Lemmas~\ref{lem:gweak} and~\ref{lem:gmatch} this is (iii), and $\delta=2P_0y+O(y^2)$ because $\mathbf x$ is Lipschitz and $\mathbf x(0)=0$. (i) is Lemma~\ref{lem:ginner}(a), and (ii) is Step 6 of the proof of \cite[Theorem 4.7]{Paper2}. As $\mathsf Dq=\mathsf f-\frac72q$, the functions $\sigma_y=-1-q-\mathsf Dq$ and $\chi_y=2y(1+k)$ are Lipschitz, so $\sigma,\chi\in C^{1,1}$. At $\hat{\mathfrak q}=\mathfrak q_*+\kappa_0y^2(1+O(y))$ we have $\mathfrak s_b-\hat{\mathfrak s}=\delta^3E_4=8P_0^3E_4(p_*)y^3(1+O(y))$. This is \eqref{eq:gsc}.
+
+\emph{Uniqueness.} A solution as in (v) defines $\mathbf x$: $e,\varsigma$ are the values of $W$ on the shock, $k,q$ describe the curves, $1+\rho=\dot{\hat{\mathfrak q}}/\kappa_0$, and $\mathsf g(y)=(\mathfrak s_b'-\hat{\mathfrak s}')(\hat{\mathfrak q}(y))$. As \eqref{eq:gjump} holds with $\delta>0$ and the tangent vectors agree, \eqref{eq:gM} holds for $y>0$, and so do \eqref{eq:gmap} and \eqref{eq:gdots} with $\mathbf x^+=\mathbf x$; for $q$ this is true because $yq_y+\frac72q=\mathsf f$ has only one bounded solution. \emph{$\mathbf x(0)=0$:} $W$ is continuous on $\mathcal T$ and equal to $\hat W$ on $y=0$, so $e(0)=\varsigma(0)=0$. As $\delta\to0$, $E_3\to1$, and the third equation of \eqref{eq:gM} gives $k(0)=0$. Then $\rho(0)=k(0)=0$. By \eqref{eq:gAbeta} $A(y,y)/y^2\to2\gamma_0$, and the first equation of \eqref{eq:gM} gives $\delta/y\to\frac{4\gamma_0}{N_0B_0}=2P_0$. On the other hand $\delta/y\to P_0(2+q(0))$ by \eqref{eq:gquot}. So $q(0)=0$. Finally $\mathsf g=(\delta^3E_4)^{\textstyle\cdot}/\mathsf J=O(y)$. Now let two solutions be given, and choose $L$ in Step 3 so large that it is a Lipschitz constant for both. By \eqref{eq:gcon} $\mathfrak q(\alpha,y')\le\mathfrak q(y,y)=\hat{\mathfrak q}(y)$ for $y'\le y\le\alpha$. So on $\mathcal T_{y_2}$ only the values of $\mathsf g$ on $[0,y_2]$ are used, and the restriction of $\mathbf x$ to $[0,y_2]$ is a fixed point of the map $\mathcal F$ for $y_0=y_2$. For small $y_2$ it lies in $\mathcal B_L$. So the two solutions agree on $\mathcal T_{y_2}$.
+
+\step{Step 5: derivatives of all orders for $y>0$.} We show that
+\begin{equation}\label{eq:gclaim}
+\mathbf x\in C^\infty\big((0,\tfrac45y_0]\big)\qquad\text{and}\qquad|\mathsf D^k\mathbf x|\le C_k\ \text{ for all }k .
+\end{equation}
+
+\emph{A vector field.} Let $\xi=\beta/\alpha^3$ and $\xi_c=\gamma_0/B_0$. By \eqref{eq:gcon} and $\hat A(\alpha,0)=3\gamma_0\alpha^2+O(\alpha^3)$
+\begin{equation}\label{eq:gx}
+x=\frac{\mathfrak q-\mathfrak q_*}{\kappa_0}=\beta\,\big(1+O(\nu+y_0)\big)-\xi_c\,\alpha^3\big(1+O(\alpha)\big).
+\end{equation}
+So $x\ge\beta/3$ for $\xi\ge2\xi_c$, and $x<0$ for $\xi\le\frac12\xi_c$. Let $\vartheta_0(\xi)$ be a smooth cut-off function, $1$ on $[\frac12\xi_c,2\xi_c]$ and $0$ outside $[\frac14\xi_c,4\xi_c]$, and
+\[
+\mathcal X=\alpha\,\partial_\alpha+\phi\,\beta\,\partial_\beta,\qquad\phi=2+\vartheta_0(\xi)\,(\phi_1-2),\qquad\phi_1=\frac{\alpha A}{\beta B}.
+\]
+On the support of $\vartheta_0$ the function $\phi_1=\frac{A/\alpha^2}{\xi B}$ lies between positive constants, hence so does $\phi$ everywhere. We have $\mathcal X\mathfrak q=\mathfrak p\,\beta B\,(\phi-\phi_1)$. This is $0$ where $\vartheta_0=1$, so \emph{$\mathcal X$ is tangent to the streamlines near $\mathcal L$.} On the shock $\xi=1/y>4\xi_c$, so $\mathcal X=\mathsf D$ there, and on $\beta=0$ $\mathcal X=\alpha\partial_\alpha$. With $\mathsf m:=\partial_\beta(\phi\beta)$ and $\mu:=\phi_\alpha/\phi$ one checks
+\begin{equation}\label{eq:gcomm}
+\partial_\beta\mathcal X\varphi=(\mathcal X+\mathsf m)\,\varphi_\beta,\qquad\partial_\alpha\mathcal X\varphi=(\mathcal X+1-\alpha\mu)\,\varphi_\alpha+\mu\,\mathcal X\varphi .
+\end{equation}
+Since $\beta B_\beta=(\mathcal XB-\alpha\Psi_B)/\phi$ and $\alpha A_\alpha=\mathcal XA-\phi\beta\Phi_A$, the functions $\mathsf m-2$ and $\alpha\mu$, which are supported in $\supp\vartheta_0$, are smooth functions of $\alpha,\xi,A/\alpha^2,V,W$ and, linearly, of $\mathcal XB$ (for $\mathsf m$) or $\mathcal XA/\alpha^2$ and $\mathcal XB$ (for $\alpha\mu$; here $\alpha B_\alpha=\alpha\Psi_B$). Moreover $\mathcal X\alpha=\alpha$ and $\mathcal X\xi=(\phi-3)\xi$. For fixed $y$ the support of $\vartheta_0$ is an interval of $\alpha$ of bounded logarithmic length.
+
+\emph{Iterates.} Let $\mathbf x_n=\mathcal F^n(0)$, with the solution $(V_n,W_n)$ of \eqref{eq:ginner}. By \eqref{eq:gcon} $\zeta_n(\alpha,y)\le\zeta_n(y,y)$. For the fixed point $\zeta(y,y)=\zeta_{\rm sh}(y)$ by Step 4, and by Lemma~\ref{lem:ginner}(b) the squares of both sides change by at most $C_Ky^2|\mathbf x_n-\mathbf x|_*$. So
+\begin{equation}\label{eq:gcausal}
+\mathcal Y_n(\zeta_n(\alpha,y))\le(1+\epsilon_n)\,y,\qquad\epsilon_n:=C_K\,\nu\,(\tfrac9{10})^n .
+\end{equation}
+Let $y^{(0)}=y_0$ and $y^{(n+1)}=y^{(n)}/(1+2\epsilon_n)$. For small $\nu$ all $y^{(n)}\ge\frac45y_0$, and $\mathbf x_{n+1}$ on $[0,y^{(n+1)}]$ depends only on $\mathbf x_n$ on $[0,y^{(n)}]$. \emph{The case $k=1$} is contained in Steps 2 and 3: $|\mathsf D\mathbf x_n|_*\le Ly$; $\mathcal XV=\alpha V_\alpha+\phi\beta\Phi$ and $\mathcal XW=\alpha\Psi+\frac12\phi yW_y$ are bounded; and as $\Phi_A$ does not contain $\mathfrak s_b'$, $A_\alpha=O(\alpha)$, so $|\mathcal XA|\le C\alpha^2$ and $|\alpha\mu|\le C$. By induction on $k\ge2$ let $|\mathsf D^j\mathbf x_n|_*\le C_j$ on $(0,y^{(n)}]$ for $j<k$ and all $n$. For $\Lambda\ge1$ let
+\[
+\mathsf N_n=\sup_{0<y\le y^{(n)}}e^{-\Lambda y}\,|\mathsf D^k\mathbf x_n|_*(y),\qquad\mathsf E(y)=e^{\Lambda y}\,\mathsf N_n .
+\]
+We omit $n$. We may calculate as if $G=0$ near $\zeta=0$: replace $G$ by the functions $G_j$ of Step 2. This keeps the bounds of $(\zeta\partial_\zeta)^iG$, and everything is smooth for $y>0$. As $|G_j-G|\le CL/j$, the proof of Lemma~\ref{lem:ginner}(b) shows that $V$, and with it $\zeta^2$, changes by at most $C_KLy^2/j$. So for $j\ge j(n)$ \eqref{eq:gcausal} holds with $2\epsilon_n$ in place of $\epsilon_n$. The bounds below do not depend on $j$ and pass to the limit. $C_k$ denotes constants that do not depend on $\Lambda,n,j$. We use
+\begin{equation}\label{eq:gweights}
+\int_0^y\mathsf E\le\frac{\mathsf E(y)}\Lambda,\qquad(\alpha-y)\,\mathsf E(y)\le\frac{\mathsf E(\alpha)}\Lambda,\qquad\alpha\,\mathsf E(\tfrac\alpha2)\le\frac{\mathsf E(\alpha)}\Lambda,\qquad\int_0^\alpha2y'\mathsf E\,dy'\le\frac{2\alpha}\Lambda\,\mathsf E(\alpha).
+\end{equation}
+
+\emph{Bounds of order $k$.} For $\alpha\le y^{(n+1)}$ and $n$ so large that $e^{2\Lambda\epsilon_ny_0}\le2$ we claim
+\begin{gather}
+|\mathcal X^kV|(\alpha,y)\le C_k\big(1+\Lambda^{-1}\mathsf E(\alpha)\big),\qquad|\mathcal X^kW|(\alpha,y)\le C_k\big(1+\mathsf E(y)+\Lambda^{-1}\mathsf E(\alpha)\big),\label{eq:gorder}\\
+|\mathcal X^kW(\alpha,y)-\mathsf D^kW_d(y)|\le C_k\big(1+\Lambda^{-1}\mathsf E(\alpha)\big)\quad\text{for }\xi\ge4\xi_c,\label{eq:gorderd}
+\end{gather}
+and $|\mathcal X^jV|,|\mathcal X^jW|\le C_j$, $|\mathcal X^jA|\le C_j\alpha^2$ for $j<k$. We prove this for $k$ and assume it for smaller orders. As $k\ge2$, every quantity of order $k$ occurs linearly.
+
+(1) \emph{$\mathfrak s_b'$.} $\mathcal X^kG(\zeta)=0$ for $\xi<2\xi_c$, because there $G(\zeta)$ is constant along $\mathcal X$ or $0$. For $\xi\ge2\xi_c$ we have $\mathcal X\zeta/\zeta=\mathcal X\mathfrak q/(2(\mathfrak q-\mathfrak q_*))$ and $\mathfrak q-\mathfrak q_*\ge\kappa_0\beta/3$. So $|\mathcal X^kG(\zeta)|\le C_k\big(1+|(\zeta\partial_\zeta)^kG|+|\mathcal X^k\mathfrak q|/\beta\big)$. As $\zeta_{\rm sh}/(y\zeta_{\rm sh}')=\langle1+\rho\rangle/(1+\rho)=:\iota$, $(\zeta\partial_\zeta)^kG=(\iota\mathsf D)^k\mathsf g$ at the point $\mathcal Y(\zeta)\le(1+2\epsilon_n)y$, and this is at most $C_k(1+2\mathsf E(y))$. On $\beta=0$ $\mathcal X^k\mathfrak q=(\alpha\partial_\alpha)^k\hat{\mathfrak q}(\alpha,0)=O(\alpha^3)$, which for $\xi\ge2\xi_c$ is $O(\beta)$, and $\partial_\beta\mathcal X^k\mathfrak q=(\mathcal X+\mathsf m)^k(\mathfrak pB)$. So
+\[
+|\mathcal X^k\mathfrak s_b'|(\alpha,y)\le C_k\Big(1+\mathsf E(y)+\sup_{y'\le y}\big(|\mathcal X^kV|+|\mathcal X^kW|\big)(\alpha,y')\Big).
+\]
+
+(2) \emph{$V$.} $\partial_\beta\mathcal X^kV=(\mathcal X+\mathsf m)^k\Phi$. The terms of order $k$ are $\mathcal X^k\Phi$ and $\Phi\,\mathcal X^{k-1}\mathsf m$, the latter with $\mathcal X^kB$. So the right side is at most $C_k\big(1+|\mathcal X^kV|+|\mathcal X^kW|+|\mathcal X^k\mathfrak s_b'|\big)$, and $\mathcal X^kV=(\alpha\partial_\alpha)^k\hat V$ on $\beta=0$.
+
+(3) \emph{$W$.} By \eqref{eq:gcomm}, used $k$ times, $\partial_\alpha\mathcal X^kW$ consists of $\mathcal X^k\Psi$, of terms $\mathcal X^i\mu\cdot\mathcal X^{k-i}W$ with $i<k$, of $\Psi\,\mathcal X^{k-1}(\alpha\mu)$ and of lower terms. So
+\[
+|\partial_\alpha\mathcal X^kW|\le C_k\big(1+|\mathcal X^kV|+|\mathcal X^kW|+|\mathcal X^k\mathfrak s_b'|\big)+\frac{C_k}\alpha\,1_{\supp\vartheta_0}\Big(1+|\mathcal X^kW|+\frac{|\mathcal X^kA|}{\alpha^2}\Big),
+\]
+with $\mathcal X^kW=\mathsf D^kW_d(y)$ at $\alpha=y$. On $\supp\vartheta_0$ we have $\beta\le4\xi_c\alpha^3$, so by (2)
+\[
+\frac{|\mathcal X^kA|}{\alpha^2}\le C_k\Big(1+\alpha\sup_{y'\le y}\big(|\mathcal X^kV|+|\mathcal X^kW|+|\mathcal X^k\mathfrak s_b'|\big)(\alpha,y')\Big).
+\]
+
+(4) \emph{Gronwall.} Let
+\[
+\mathsf v(\alpha)=\sup_{y'\le\alpha'\le\alpha}|\mathcal X^kV|(\alpha',y'),\qquad\text{and for fixed $y$}\quad\mathsf w(\alpha)=\sup_{y'\le\min(y,\alpha)}|\mathcal X^kW|(\alpha,y').
+\]
+They are finite, because for $G=0$ near $\zeta=0$ the equations in (2) and (3) are linear integral equations for $\mathcal X^kV,\mathcal X^kW$ with bounded coefficients. By (1) $|\mathcal X^k\mathfrak s_b'|(\alpha',y')\le C_k(1+\mathsf E(y')+\mathsf v(\alpha')+\mathsf w(\alpha'))$ for $y'\le\min(y,\alpha')$.
+
+\emph{The terms with $\frac1\alpha$.} On $\supp\vartheta_0$ we have $y'\le C\alpha'^{3/2}\le\frac12\alpha'$. So the last inequality in (3) and (1) give there, for $y'\le y$,
+\[
+\frac1{\alpha'}\,\frac{|\mathcal X^kA|(\alpha',y')}{\alpha'^2}\le\frac{C_k}{\alpha'}+C_k\big(1+\mathsf E(\tfrac{\alpha'}2)+\mathsf v(\alpha')+\mathsf w(\alpha')\big):
+\]
+the factor $\alpha$ in (3) cancels $\frac1{\alpha'}$. What remains with $\frac1{\alpha'}$ is a constant and the value $|\mathcal X^kW|(\alpha',y')$ \emph{at the same $y'$}. For fixed $y'$ the integral of $\frac1{\alpha'}1_{\supp\vartheta_0}$ over $\alpha'$ is bounded.
+
+\emph{$W$.} Let $y'\le\min(y,\alpha)$, and integrate (3) at fixed $y'$ from the shock $\alpha'=y'$ to $\alpha$. The value at the shock is $|\mathsf D^kW_d(y')|\le C_k(1+\mathsf E(y'))$. Gronwall's inequality at fixed $y'$ removes the terms with $|\mathcal X^kW|(\alpha',y')$. With \eqref{eq:gweights} we get $|\mathcal X^kW|(\alpha,y')\le C_k\big(1+\mathsf E(y)+\Lambda^{-1}\mathsf E(\alpha)+\int_0^\alpha(\mathsf v+\mathsf w)\,d\alpha'\big)$, so $\mathsf w(\alpha)$ has this bound. Now the coefficient of $\mathsf w$ is bounded, and the other terms do not decrease in $\alpha$. So by Gronwall's inequality
+\begin{equation}\label{eq:gw}
+\mathsf w(\alpha)\le C_k\Big(1+\mathsf E(y)+\Lambda^{-1}\mathsf E(\alpha)+\int_0^\alpha\mathsf v\,d\alpha'\Big).
+\end{equation}
+
+\emph{$V$.} Integrate (2) at fixed $\alpha$ over $y'^2\le y^2\le\alpha^2$, and remove $\sup_{y''\le y'}|\mathcal X^kV|(\alpha,y'')$ by Gronwall's inequality. With (1), \eqref{eq:gw} for $y'$ in place of $y$, and \eqref{eq:gweights} we get $\mathsf v(\alpha)\le C_k(1+\Lambda^{-1}\mathsf E(\alpha)+\int_0^\alpha\mathsf v\,d\alpha')$. Gronwall's inequality in $\alpha$ gives the first bound in \eqref{eq:gorder}, and \eqref{eq:gw} the second.
+
+\emph{\eqref{eq:gorderd}.} On the path in (3) from the shock to $(\alpha,y)$ $\xi=y^2/\alpha'^3$ decreases. If $\xi\ge4\xi_c$ at its end, the path does not meet the interior of $\supp\vartheta_0$, and the integral of the right side in (3) is at most $C_k\big(1+(\alpha-y)\mathsf E(y)+\int_y^\alpha(\mathsf v+\mathsf w)\,d\alpha'\big)\le C_k(1+\Lambda^{-1}\mathsf E(\alpha))$. The bound for $\mathcal X^kA$, which is needed for the next order, follows from (3) once $\mathsf N_n$ is bounded; outside $\supp\vartheta_0$ it follows from $\mathcal X^kA=(\alpha\partial_\alpha)^k\hat A+\int_0^\beta(\mathcal X+\mathsf m)^k\Phi_A\,d\beta'$ and $\beta\le\alpha^2$.
+
+(5) \emph{The averages.} Let $I(\alpha,\beta)=\int_0^\beta\Phi_A\,d\beta'$. As $\mathcal X$ is tangent to $\beta=0$, \eqref{eq:gcomm} gives
+\[
+\mathsf D^k\langle\Phi_A\rangle=y^{-2}\big[(\mathcal X-2)^kI\big](y,y^2)=y^{-2}\int_0^{y^2}(\mathcal X+\mathsf m-2)^k\Phi_A\,d\beta .
+\]
+The part $\beta\le4\xi_cy^3$ is at most $C_ky\,\big(1+\mathsf E(\frac y2)+\Lambda^{-1}\mathsf E(y)\big)\le C_k(1+\Lambda^{-1}\mathsf E(y))$. In the rest $\mathsf m=2$, and by \eqref{eq:gAbeta}, \eqref{eq:gorder} and \eqref{eq:gorderd}
+\[
+\mathcal X^k\Phi_A=-\tfrac12NP\,B_0\,\mathsf D^ke(y')+O\big(C_k(1+\Lambda^{-1}\mathsf E(y))\big)+O\big(C_ky^2\,\mathsf E(y')\big).
+\]
+So $\mathsf D^k\langle\Phi_A\rangle=-(\gamma_0+O(\nu+y_0))\,\langle\mathsf D^ke\rangle+O(C_k(1+\Lambda^{-1}\mathsf E(y)))$. In the same way $\mathsf D^k(y\langle\Phi_p\rangle)=O(C_k(1+\Lambda^{-1}\mathsf E(y)))$. Moreover $\mathsf D^k[V(y,y)]=\mathcal X^kV(y,y)$, $\mathsf D^k[W(y,y)]=\mathsf D^kW_d$, $\mathsf D^k\langle k\rangle=\langle\mathsf D^kk\rangle$ and $\mathsf D^kq^+=\int_0^1\lambda^{5/2}(\mathsf D^k\mathsf f)(\lambda y)\,d\lambda$.
+
+\emph{Conclusion.} Apply $\mathsf D^k$ to \eqref{eq:gmap}. The terms with $\mathsf D^k\mathbf x_n$ have first partial derivatives as coefficients. So they form the map \eqref{eq:gfrozen}, applied to $\mathsf D^k\mathbf x_n$, up to a relative error $C_K(\nu+y_0)$ that does not depend on $k$, plus $O(C_k(1+\Lambda^{-1}\mathsf E(y)))$. $\mathsf E$ is increasing, so averages do not increase the bounds. Hence $\mathsf N_{n+1}\le(\frac9{10}+C_k\Lambda^{-1})\,\mathsf N_n+C_k$ for $n\ge n(\Lambda)$; for $n<n(\Lambda)$ the same estimates, with $\mathsf E(y)$ replaced by its supremum, show that $\mathsf N_n$ is finite. Take $\Lambda=20C_k$. So the $\mathsf N_n$ are bounded, and the limit $\mathbf x$ satisfies \eqref{eq:gclaim}. We rename $y_0$.
+
+\step{Step 6: regularity of the solution.} For the solution itself \eqref{eq:gorder} says that $\mathcal X^kV,\mathcal X^kW$ are bounded for all $k$.
+
+\emph{Off $\mathcal L$, $y>0$.} As $\mathsf g\in C^\infty((0,y_0])$, $\mathfrak s_b$ is $C^\infty$ for $\mathfrak q\ne\mathfrak q_*$. We have $V_\beta=\Phi$, $W_\alpha=\Psi$, $W_\beta=(\mathcal XW-\alpha\Psi)/(\phi\beta)$ and $V_\alpha=(\mathcal XV-\phi\beta\Phi)/\alpha$. By induction every derivative of $V,W$ is a smooth function of the $\mathcal X^kV,\mathcal X^kW$ and of derivatives of $\mathfrak s_b$ at $\mathfrak q$. So $V,W$ are $C^\infty$ off $\mathcal L$, up to $\alpha=y$.
+
+\emph{At $\mathcal L$, $y>0$.} By \eqref{eq:gcomm} the $\mathcal X^kV,\mathcal X^kW$ are Lipschitz. $\mathfrak s_b'$ is H\"older continuous with exponent $\frac12$, since $G$ is Lipschitz in $\zeta$. So the first derivatives of $P,Q$ are of class $C^{1/2}$. The equations for $A,B$ do not contain $\mathfrak s_b'$, so the first derivatives of $A,B$ are Lipschitz. By \eqref{eq:gcon} the first derivatives of $p,\psi,r,m,\mathfrak q$ are smooth functions of $V,W,s$, which are of class $C^{1,1/2}$. For $s=\mathfrak s_b(\mathfrak q)$, $\eps(p,s)$ and $n(p,s)$ use \eqref{eq:gsc} and $\mathfrak q_\beta>0$. By \eqref{eq:ggibbs}
+\begin{equation}\label{eq:gepss}
+\frac{\partial\eps}{\partial s}\Big|_p=\frac{(c^2-p_\eps)\,n\Te}{c^2},\qquad\frac{\partial n}{\partial s}\Big|_p=-\frac{p_\eps\,n^2\Te}{c^2w},
+\end{equation}
+so the exponent $\frac12$ is sharp for $s$ always, for $\eps$ if $p_\eps\ne c^2$ and for $n$ if $p_\eps\ne0$ at $p_*$.
+
+\emph{Across $\beta=0$, $\alpha>0$.} $|W(\alpha,y)-W(\alpha,0)|\le Cy=C\sqrt\beta$, so $V,W$ are H\"older continuous with exponent $\frac12$, and $p_\alpha/A$, $p_\beta/B$, $\psi_\alpha/A$, $\psi_\beta/B$ are functions of $V,W$. The form of $\mathcal L$ follows from \eqref{eq:gx}, in which $O(\nu+y_0)$ can be replaced by $O(\alpha)$, since $\mathbf x=O(y)$. This proves (iv) and the theorem.
+\end{proof}
+
+\begin{remark}\label{rem:gcusp}
+(1) With the reflection $e_1\to-e_1$, $\mathfrak q\to-\mathfrak q$ one gets shocks that move inwards into the fluid. (2) Also if the flow ahead is isentropic, $\hat{\mathfrak s}'=0$, the flow behind is not, by \eqref{eq:gsc}. So the solution is not that of \cite[Theorem 4.7]{Paper2} for the law $p(\cdot,\hat s)$. (3) The proof gives all derivatives with respect to $\mathcal X$ and all derivatives $(y\frac d{dy})^k$ of path and strength of the shock. We do not know whether $\sigma$ and $\chi$ are smooth functions of $y=\sqrt\beta$ up to $y=0$, as they are for barotropic laws.
+\end{remark}
+
+\subsection{Space-time, pulses and open sets of data}\label{sec:gopen}
+
+From the cusp to the space-time and to open sets of data the arguments are those of \cite[Sections 4.4, 4.7 and 5]{Paper2}. We state the results for the gas and give the steps that change.
+
+\emph{Space-time.} Let data of the gas satisfy (C). We take the label solution near $p_*$ as $(\hat V,\hat W)$ in Theorem~\ref{thm:gcusp} and glue it to the solution behind the shock as in \cite[Section 4.7]{Paper2}. The sets $\mathcal G$, $\mathcal N$, $\mathcal P$, the polar time $t$, the ingoing sound ray $\Cc=\{\beta=0,\alpha>0\}$ and the null coordinates $x^\pm$ are defined as there, and $\mathcal L$ is the streamline from $p_*$.
+
+\begin{proposition}\label{prop:gspace}
+\begin{enumerate}
+\item \textup{\cite[Proposition 4.10]{Paper2}} holds for the gas, with the following formulas in \textup{(b)} and \textup{(c)}. On $\Sigma$
+\[
+\delta=c_1\sqrt{t-t_*}\,\big(1+O(\sqrt{t-t_*})\big),\qquad[s]=c_3\,(t-t_*)^{3/2}\big(1+O(\sqrt{t-t_*})\big),
+\]
+with $c_1=2P_0\,(\partial_\beta t(p_*))^{-1/2}>0$ and $c_3=c_1^3E_4(p_*)>0$. On the slice $t=t_*$, with $r_\sharp=r(p_*)$,
+$\frac{p-p_*}{c_0w_0}$ and $\psi-\psi_*$ are both equal to
+\[
+-\tfrac12P_0\,\mathsf k\,(r-r_\sharp)^{1/3}\big(1+O(|r-r_\sharp|^{1/3})\big),\qquad\mathsf k=\Big(\frac{\cosh(\psi+\theta)}{2\gamma_0\sinh\theta\sqrt f}\Big)^{1/3}(p_*).
+\]
+\item \textup{\cite[Proposition 4.11]{Paper2}} holds for the gas with $\Cc\cup\mathcal L$ in place of $\Cc$: the metric is $C^{1,1}$ on $\mathcal P\times S^2$, also at $p_*$; metric and fluid are $C^\infty$ outside $\Sigma\cup\Cc\cup\mathcal L\cup\{p_*\}$ and on both sides up to $\Sigma\setminus\{p_*\}$; across $\Cc$ and $\mathcal L$ the fluid variables are $C^{1,1/2}$. $\mathcal P\times S^2$ is a solution for the gas with $\nabla_a(nu^a)=0$, and $\nabla_a(s\,nu^a)$ is the positive measure $j\,[s]$ on $\Sigma$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) The proof there uses only the equations for slices and for $dr/d\alpha$ along them, in which no derivative of the fluid occurs, the form of $\hat A$ at $p_*$, and (i), (ii) of Theorem~\ref{thm:gcusp}. The formulas follow from $t-t_*=\partial_\beta t(p_*)\,y^2(1+O(y))$ on $\Sigma$, from \eqref{eq:gstrength}, and from $p_\alpha=\frac12c_0w_0P_0+O(|\alpha|)$, $\psi_\alpha=\frac12P_0+O(|\alpha|)$ on the slice through $p_*$. The path $r=r_\Sigma(t)$ is $C^\infty$ for $t>t_*$, because $\sigma,\chi$ are $C^\infty$ for $y>0$ and $t,r$ are smooth ahead of $\Sigma$.
+
+(ii) The proof there uses the following facts, which hold for the gas: the fluid is continuous off $\Sigma\cup\{p_*\}$ and its derivatives in the directions $e_0,e_1$ are at most $C(1+\frac1A)$, because $L_-p=cw\lambda_\alpha/A$, $L_-\psi=\frac12(P/A+F_-)$, the corresponding expressions with $B$ are bounded, and $L_\pm s=\pm\mathfrak s'\,\mathfrak p$ is bounded; the Gauss curvature is $\frac{2m}{r^3}-4\pi w$; and the balance of energy and momentum on $\Sigma$. A light ray that does not pass through $p_*$ meets the timelike curves $\Cc$ and $\mathcal L$ at most once each and transversally, and there the fluid is $C^1$ by Theorem~\ref{thm:gcusp}(iv). So Steps 1 to 5 hold with $\Cc\cup\mathcal L$ in place of $\Cc$. In Step 7 the particle current is bounded, conserved outside a null set, and its flux through $\Sigma$ is continuous; so $\nabla_a(nu^a)=0$. The entropy current is treated in the same way.
+
+\emph{Step 6 needs a new argument.} The atlas there consists of the labels and of $(x^+,x^-)$ on $\mathcal V=\{x^\pm>x^\pm(p_*)\}$. So one has to show that $x^\pm$ are $C^\infty$ functions of the labels on $\mathcal V$ outside $\Sigma\cup\Cc\cup\mathcal L$. For barotropic laws this follows because the equation for light rays behind the shock is smooth in $(\alpha,y)$ up to $y=0$. For the gas it is not smooth at $\mathcal L$, and at $\Cc$ we know smoothness only along $\Cc$. But this is enough. We show that the flow map of the light rays from one side of $\Cc$ or $\mathcal L$ to the other is $C^\infty$; elsewhere the equation for the rays is smooth.
+
+\emph{At a point of $\Cc$.} There $\mathfrak q<\mathfrak q_*$, so $\mathfrak s_b=\hat{\mathfrak s}$ is smooth, and $V,W$ are continuous in $(\alpha,\beta)$. By induction on $k$ all derivatives $\partial_\alpha^kV,\partial_\alpha^kW$ are continuous for $\beta\ge0$: $\partial_\alpha^kW=\partial_\alpha^{k-1}\Psi$, and $\partial_\alpha^kV$ solves a linear differential equation in $\beta$ with continuous coefficients and the initial value $\partial_\alpha^k\hat V(\alpha,0)$. For $\beta\le0$ they are continuous, too, and at $\beta=0$ they agree. A light ray satisfies $\frac{d\alpha}{d\beta}=-\varrho^{\mp1}\frac BA$. The right side and all its $\alpha$-derivatives are continuous in $(\alpha,\beta)$, so the flow from $\{\beta=-\epsilon\}$ to $\{\beta=\epsilon\}$ is $C^\infty$ in $\alpha$.
+
+\emph{At a point of $\mathcal L$.} Take $(\mathfrak q,\beta)$ as coordinates. By \eqref{eq:gcon} the derivative with respect to $\beta$ at fixed $\mathfrak q$ is $\partial_\beta+\frac BA\,\partial_\alpha=\frac B{\alpha A}\,\mathcal X$, with the field $\mathcal X$ of Step 5 in the proof of Theorem~\ref{thm:gcusp}. By Steps 5 and 6 there all $\mathcal X^kV,\mathcal X^kW$ are continuous, and $\mathcal Xs=0$ near $\mathcal L$. As $l_\pm=e_0\pm e_1=e^{\mp\psi}(u\pm e)$, $l_\pm\mathfrak q=\pm4\pi r^2n\,e^{\mp\psi}\ne0$. So a light ray satisfies $\frac{d\beta}{d\mathfrak q}=\frac{l_\pm\beta}{l_\pm\mathfrak q}$, which by \cite[(4.15)]{Paper2} is a smooth function of $V,W,s$. It and all its $\beta$-derivatives at fixed $\mathfrak q$ are continuous in $(\mathfrak q,\beta)$, so the flow from $\{\mathfrak q=\mathfrak q_*-\epsilon\}$ to $\{\mathfrak q=\mathfrak q_*+\epsilon\}$ and back is $C^\infty$ in $\beta$.
+
+With this the rest of Step 6 holds. In the choice of coordinates at $p_*$ only the light rays through $p_*$ occur, near which, outside $p_*$, the solution is smooth.
+\end{proof}
+
+\begin{proposition}[openness]\label{prop:gopen}
+\textup{\cite[Proposition 5.1]{Paper2}} holds for the gas: if $C^\infty$ data on $I$ satisfy \textup{(C)}, or \textup{(C)} and \textup{(D)}, then so do all $C^\infty$ data on $I$ that are close to them in $C^3$, that is, for which $p,\psi,s,\zeta$ are close in $C^3(I)$ and $m(r_1)$ in $\RR$.
+\end{proposition}
+
+\begin{proof}
+By \eqref{eq:gqdata} $\mathfrak q$ is close in $C^4(I)$. Normalise $\mathfrak q$ by $\mathfrak q(r_1)=0$, $\mathfrak q(r_2)=1$; a constant factor in $\mathfrak q$ only replaces $\mathfrak p$ by a multiple. Then $\mathfrak s=s\circ\mathfrak q^{-1}$ is for all data a function on $[0,1]$. We continue it to $\RR$ by a fixed linear extension operator that is continuous in every $C^k$ \cite{Seeley1964}. As $\mathfrak q_r>0$, $\mathfrak s$ is close in $C^3$, so $\mathfrak s'$ is close in $C^2$. By \cite[(4.13)]{Paper2} and \eqref{eq:ginitial} the initial values $(V,W)$ are close in $C^2$. As $\Phi$ and $\Psi$ contain $\mathfrak s$ and $\mathfrak s'$, but not $\mathfrak s''$, the label solutions are close in $C^2(G)$. The rest is the proof of \cite[Proposition 5.1]{Paper2}. It uses only that $A$ is close in $C^2(G)$ and the equations for slices and light rays, which contain no derivative of the fluid.
+\end{proof}
+
+\begin{proposition}[pulses]\label{prop:gpulse}
+Let $(p_{\rm b},\psi_{\rm b},s_{\rm b},m_{\rm b})$ be $C^\infty$ polar data of the gas on $I=[r_1,r_2]$, let \eqref{eq:gG} hold at $r_*$, and let $r_1<r_1'<r_*-\delta_1<r_*+\delta_1<r_2'<r_2$. For every $\nu>0$ there are $C^\infty$ polar data on $I$ with the same entropy function $s_{\rm b}(r)$ that satisfy \textup{(C)} and \textup{(D)} with these $r_1',r_2'$ and with $G\subset\Delta_\nu$, that are equal to the given data for $|r-r_*|\ge\delta_1$, $m$ included, and for which $|p-p_{\rm b}|+|\psi-\psi_{\rm b}|+|m-m_{\rm b}|\le\nu$.
+\end{proposition}
+
+\begin{proof}
+This is the proof of \cite[Proposition 4.4]{Paper2} with the following changes.
+
+\emph{Data.} Let $\ell(p,s)=\int^p\varkappa(p',s)\,dp'$ with a fixed lower limit, and let $\Theta$ be the function there (not the temperature) for the isentropic law $p(\cdot,s_0)$, $s_0=s_{\rm b}(r_*)$, and the state at $r_*$. For $|r-r_*|\le\frac14\delta_1$ let
+\[
+\psi-\ell(p,s_{\rm b})=\psi_{\rm b}-\ell(p_{\rm b},s_{\rm b}),\qquad\psi+\ell(p,s_{\rm b})=\psi_{\rm b}+\ell(p_{\rm b},s_{\rm b})+\Theta\Big(\frac{r-r_*}\eta\Big),
+\]
+and $(p,\psi)=(p_{\rm b}+c_\eta b_+,\psi_{\rm b})$ otherwise. As $\frac{\partial\mathsf e}{\partial p}\big|_s=\frac{\cosh^2\psi}{c^2}+\sinh^2\psi>0$, a suitable $c_\eta=O(\eta)$ restores the mass. \emph{Far from the pulse} nothing changes. The number of particles in the pulse is in general not that of the given data, but a constant added to $\mathfrak q$ changes nothing in the equations.
+
+\emph{Near the pulse} let $\mathfrak q=0$ at $r_*$, $\mathfrak q=\eta\,\mathfrak q_1$, and scale the labels, $P$ and $Q$ as there. On the initial line $\mathfrak q_1$ is a smooth function of $(x,\eta)$ with $\partial_x\mathfrak q_1>0$. So $\mathfrak s=s_{\rm b}(r_*+\eta\,x(\mathfrak q_1,\eta))$ and $\mathfrak s'(\mathfrak q)=s_{\rm b}'(r)/\mathfrak q_r$ are smooth functions of $(\mathfrak q_1,\eta)$ up to $\eta=0$, and $\mathfrak s=s_0$ at $\eta=0$. In the equation for $\partial_{\beta_1}P_1=\eta^2P_\beta$ the terms with $\mathfrak s'$ are $\eta^2\varkappa_s\mathfrak s'\mathfrak p\,(Bp_\alpha+Ap_\beta)$ with $p_\alpha=\eta^{-1}p_{\alpha_1}$, $p_\beta=\eta^{-1}p_{\beta_1}$, and $-\eta^2B\,\frac{\partial F_+}{\partial s}\,\mathfrak s'\mathfrak pA$. So they have a factor $\eta$, and the same is true for $Q_1$. Moreover $\partial_{\beta_1}\mathfrak q_1=\mathfrak pB$. So the scaled system is smooth in $(V,W,\eta)$, and at $\eta=0$ it is the system there for the law $p(\cdot,s_0)$ together with an equation for $\mathfrak q_1$, which does not act back. The rest of the proof is unchanged.
+\end{proof}
+
+\begin{theorem}[data on a shell]\label{thm:gasshell}
+Let $I=[r_1,r_2]$, $r_1>0$, and let $\Oc_I$ be the set of all $C^\infty$ data of the gas on $I$ that satisfy \textup{(C)} and \textup{(D)}.
+\begin{enumerate}
+\item $\Oc_I$ is open in $C^3$. Let $\mathbf d$ be polar $C^\infty$ data of the gas on $I$, and let \eqref{eq:gG} hold at an interior point $r_*$ of $I$. Then every $C^0$ neighbourhood of $\mathbf d$ contains elements of $\Oc_I$ that are equal to $\mathbf d$ outside a given neighbourhood of $r_*$ and have the same entropy per particle as a function of $r$.
+\item Every $\mathbf d\in\Oc_I$ has on the open shell $S'=\{r_1'<r<r_2'\}$ of \textup{(C)} a development $M_I$. There is one sphere $X$ in it such that $M_I$ is $C^\infty$ outside $J^+(X)$. On $X$ a shock $\Sigma$ starts with strength $0$. All points of $\Sigma\setminus X$ are shock points, and near each of them metric and fluid are $C^\infty$ on both sides up to $\Sigma$. The fluid ahead enters $\Sigma$ faster than sound and leaves it slower than sound. The metric is $C^{1,1}$, also at $X$. Outside $X\cup\Sigma$ and two hypersurfaces from $X$, the ingoing sound ray $\Cc$ and the streamline $\mathcal L$, across which the fluid is $C^{1,1/2}$, $M_I$ is $C^\infty$. Strength and jump of the entropy are as in Proposition~\textup{\ref{prop:gspace}(i)}, where $t$ is any polar time, and at $\mathcal L$ \eqref{eq:gsc} holds.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) is Propositions~\ref{prop:gopen} and~\ref{prop:gpulse}. (ii) follows from Theorem~\ref{thm:gcusp} and Proposition~\ref{prop:gspace} as \cite[Theorem 5.3(ii)]{Paper2} does from the corresponding statements there. The proof that $S'$ is a Cauchy surface uses only the triangles in \cite[Proposition 4.11(a)]{Paper2} and \cite[Lemma 5.2]{Paper2}.
+\end{proof}
+
+\emph{Backgrounds.} A background for the gas is defined as in \cite[Definition 5.4]{Paper2}, with a solution for the gas in which vacuum is allowed outside the shell, and a shell $|r-r_*|\le\delta_0$ is admissible if near it at $t=0$ metric and fluid are $C^\infty$ with $p,n>0$ and if \eqref{eq:gG} holds at $r_*$.
+
+\begin{lemma}[backgrounds for the two gases]\label{lem:gback}
+\begin{enumerate}
+\item A static solution $(\eps,p)$ of Einstein's equations with isotropic pressure is, where $0<p<(\Gamma-1)\,\eps$, a static solution for the ideal gas with $n=\eps-\frac p{\Gamma-1}$, and where $0<p<\frac13\eps$, one for the gas of kinetic theory, with $\Te$ determined by $p/\eps$ and $n=p/\Te$.
+\item Let $\eps_1\in C_c^\infty(\RR^3)$ be radial, not increasing in $r$, positive for $r<R$ and $0$ for $r\ge R$. For small $\sigma>0$ there is a static star with $\eps=\sigma\eps_1$, with vacuum outside, $2m<r$, $p\in C_c^\infty(\RR^3)$ and $0<p\le C\sigma\eps$ for $r<R$. For small $\sigma$ it is a background for the ideal gas with given $1<\Gamma<2$ and for the gas of kinetic theory, and every shell in the star is admissible.
+\item Buchdahl's solution \cite[Proposition 5.5(ii)]{Paper2}, which is $C^\infty$ and asymptotically flat with $\eps>0$ on $\RR^3$, is for $q<\frac{3(\Gamma-1)}{3\Gamma-2}$ a background for the ideal gas and for $q<\frac12$ one for the gas of kinetic theory. Every shell is admissible.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $T^{ab}$ is that of the gas, $n$ is a positive function by Proposition~\ref{prop:kinetic}(ii), and $\nabla_a(nu^a)=0$, $u(s)=0$ are trivial in a static flow.
+
+(ii) $m=\int_0^r4\pi r'^2\eps\,dr'\le C\sigma r^3$ is given by $\eps$. Let $k=\frac{m+4\pi r^3p}{r^2(1-2m/r)}$ and solve $p'=-(\eps+p)\,k$ from $p(R)=0$ inwards as long as $p\le\sigma$. There $0\le k\le C\sigma$, so $p$ does not increase in $r$, and neither does $\eps$. So $p(r)=\int_r^R(\eps+p)\,k\,dr'\le C\sigma\,(\eps+p)(r)$, hence $p\le2C\sigma\eps\le C'\sigma^2$ for small $\sigma$. This is less than $\sigma$, so the solution reaches $r=0$ with these bounds, and $p>0$ for $r<R$. All derivatives of $\eps$ vanish at $R$, hence so do those of $p$, and at $r=0$ $k/r$ is a smooth function of $r^2$. It remains to show that the entropy current tends to $0$ at the surface. A smooth function $\eps\ge0$ satisfies $|\eps'|\le C_\sigma\sqrt\eps$, so $\eps\ge\frac12\eps(r)$ on an interval of length $c_\sigma\sqrt{\eps(r)}$ to the right of $r$. Near $R$ we have $k\ge c_\sigma>0$, so $p\ge c_\sigma'\,\eps^{3/2}$. As $\frac12\eps\le n\le\eps$, the temperature lies between $c\,\eps^{1/2}$ and a constant, and $|s|\le C_\sigma(1+|\ln\eps|)$ for both gases. So $sn\to0$.
+
+(iii) $\frac p\eps=\frac{\mathsf F}{3(1-\mathsf F)}$ with $0<\mathsf F\le q$. The condition is $\frac q{3(1-q)}<\Gamma-1$ or $<\frac13$.
+
+In all cases \eqref{eq:gG} holds at every state by Proposition~\ref{prop:kinetic}, and the speed of light is bounded as in the proof of \cite[Proposition 5.5]{Paper2}.
+\end{proof}
+
+\begin{theorem}[data on complete surfaces]\label{thm:gasglobal}
+Let a background for the gas and an admissible shell $|r-r_*|\le\delta_0$ in it be given. Let $\Dc$ be the set of all spherically symmetric data of the gas on $S_0=S_{\rm b}$ that are equal to those of the background for $|r-r_*|\ge\delta_0$ and are $C^\infty$ data for $r_1\le r\le r_2$. There is a set $\Oc\subset\Dc$ that is open in $C^3$ and has elements in every $C^0$ neighbourhood of the background data, such that every element of $\Oc$ has a development $M$ with the properties \textup{(i)} to \textup{(iv)} of \textup{\cite[Theorem 5.6]{Paper2}}, with these changes: the fluid is $C^{1,1/2}$ across the ingoing sound ray $\Cc$ and the streamline $\mathcal L$ from $X$, and $C^\infty$ in the shell outside $\Sigma\cup\Cc\cup\mathcal L\cup X$; strength and jump of the entropy are as in Proposition~\textup{\ref{prop:gspace}(i)}, and at $\mathcal L$ \eqref{eq:gsc} holds. The uniqueness statement near $X$ is Theorem~\textup{\ref{thm:gcusp}(v)}.
+\end{theorem}
+
+\begin{proof}
+The proof of \cite[Theorem 5.6]{Paper2} applies, with Propositions~\ref{prop:gspace}, \ref{prop:gopen} and~\ref{prop:gpulse} and Theorem~\ref{thm:gcusp} in place of the corresponding statements. Besides them it uses the light rays, the lapse $\mu$, the domain of dependence of the label problem, and the values of $A,B$ on the initial surface, for which nothing changes. Left of the pulse the particle number of the new solution differs from that of the background by a constant, which does not enter the equations.
+\end{proof}
+
+\subsection{When the metric can be kept, and when not}\label{sec:gkept}
+
+By Theorems~\ref{thm:gasshell} and~\ref{thm:gasglobal} smooth data of a gas have a development with a shock. First we ask whether the solution behind the shock can be changed as in \cite[Section 3]{Paper2}, where the given metric and its tensor $T$ are the starting point of the convex integration.
+
+\begin{corollary}\label{cor:gkept}
+Let $M$ be a development as in Theorem~\textup{\ref{thm:gasshell}} or~\textup{\ref{thm:gasglobal}} for the ideal gas with $\frac43<\Gamma<\frac53$, and let $c^2<\frac53-\Gamma$ at $X$. Let $\Uc$ be a neighbourhood of a point of $\Sigma$ that is close to $X$ and not on $X$. The data have a continuum of developments on the same manifold $M$ that are equal to $M$ outside $\Uc$, metric included, and pairwise not isometric relative to the initial surface. They can be chosen arbitrarily close to $M$ in $C^1$. The same is true for every gas for which $p_\eps$ lies strictly between $\frac13$ and $\frac23-c^2$ at $X$.
+\end{corollary}
+
+\begin{proof}
+The points of $\Sigma\setminus X$ are shock points. The hypothesis at $X$ is an open condition on the state, so it holds behind $\Sigma$ near $X$. By \cite[Lemma 3.6]{Paper2} these points satisfy the condition (W) there; for the ideal gas $p_\eps=\Gamma-1$, and $\Gamma-1<\frac23-c^2$ is $c^2<\frac53-\Gamma$. Now \cite[Corollary 3.8]{Paper2} is the claim.
+\end{proof}
+
+The hypothesis holds, for instance, near all stars of Lemma~\ref{lem:gback}(ii) with small $\sigma$, for every $\frac43<\Gamma<\frac53$. For the gas of kinetic theory it holds at no state (Remark~\ref{rem:gkin}(1)). For the ideal gas outside the range $\frac43<\Gamma<\frac53$ no choice of the constants, of the current or of the region helps, in the following sense.
+
+\begin{proposition}[what cannot work with the metric kept]\label{prop:gnoway}
+Let $p=(\Gamma-1)(\eps-n)$ with $1<\Gamma\le\frac43$ or $\frac53\le\Gamma<2$. Let $\Uc$ be an open subset of a solution for this gas with $\nabla_a(nu^a)=0$ on $\Uc$, and let $O\subset\Uc$ be open, connected and not empty, such that on $O$ the flow $(\eps,p,n,u)$ is continuous with $n>0$. Let $J$ be a bounded continuous vector field on $O$.
+\begin{enumerate}
+\item If $J=nu$, then at no point of $O$ there is a state $(\eps',p',n')$ of the gas with $p'\ge0$, $n'>0$ and
+\begin{equation}\label{eq:gsub}
+\tr T=3p'-\eps',\qquad T-p'\ginv-\frac{\eps'+p'}{n'^2}\,JJ>0,\qquad|J|>n' .
+\end{equation}
+\item Let the field that is $J$ on $O$ and $nu$ on $\Uc\setminus O$ be conserved in $\Uc$. Let there be an open set $\Uc'\subset\Uc$, a Lipschitz function $\tau$ on $\Uc'$ and a number $T_0$ such that $O_0:=\{x\in O\cap\Uc':\tau(x)<T_0\}$ is not empty and has compact closure in $\Uc'$, and such that $u^\flat=-\mathsf N\,d\tau$ with $\mathsf N>0$ on $O_0$. Then there are no functions $\eps',p'\ge0,n'>0$ on $O$ that belong to states of the gas and satisfy \eqref{eq:gsub} at every point of $O$.
+\end{enumerate}
+\end{proposition}
+
+By \cite[Definition 3.1]{Paper2} \eqref{eq:gsub} is what convex integration in the form of \cite[Theorem B]{Paper1} needs. No condition on the entropy is used.
+
+\begin{proof}
+Let $\mathsf a=-J\cdot u$, $k=\frac1{\Gamma-1}$ and $a=3-k$. Positivity in \eqref{eq:gsub} on covectors orthogonal to $u$ gives $\pi:=p-p'>0$, and on $u^\flat$ it gives $\eps+p'>\frac{\eps'+p'}{n'^2}\mathsf a^2$. As $J$ is timelike, $|J|\le|\mathsf a|$. So
+\begin{equation}\label{eq:gtwosided}
+n'^2<\mathsf a^2<n'^2\,\frac{\eps+p'}{\eps'+p'} .
+\end{equation}
+Since $\eps-3p=n-a\,p$, the trace condition says $n'=n-a\pi$.
+
+\emph{Let $\Gamma\le\frac43$.} Then $a\le0$, so $n'\ge n$ and $|\mathsf a|>n$.
+
+\emph{Let $\Gamma\ge\frac53$.} Then $\frac32\le a<2$. We show that the right side of \eqref{eq:gtwosided} is less than $n^2$, so $|\mathsf a|<n$. By scaling let $n=1$. Then $x:=a\pi\in(0,1)$, because $n'>0$. With $\mathsf D=\eps+p=1+(k+1)p$ we have $\eps+p'=\mathsf D-\pi$ and $\eps'+p'=\mathsf D-4\pi$, and
+\[
+n'^2(\eps+p')-(\eps'+p')=\pi\,\mathsf F,\qquad\mathsf F=3-2a\mathsf D+a^2\pi\mathsf D+2a\pi-a^2\pi^2 .
+\]
+As $\frac{\partial\mathsf F}{\partial\mathsf D}=a(x-2)<0$ and $p\ge\pi$, $\mathsf F$ is at most its value at $p=\pi$, which is $(3-2a)+(3a-6)\,x+(3-a)\,x^2$. This polynomial is strictly convex, $\le0$ at $x=0$ and $0$ at $x=1$. So $\mathsf F<0$.
+
+In both cases $|\mathsf a|\ne n$. This proves (i), where $\mathsf a=n$. In (ii) $\mathsf a$ is continuous and $O$ is connected. So $\mathsf a-n$ has no zero and one sign on $O$: for $\Gamma\ge\frac53$ it is negative; for $\Gamma\le\frac43$ either $\mathsf a>n$ on $O$ or $\mathsf a<-n$ on $O$. The field $\mathsf K$ that is $J-nu$ on $O$ and $0$ outside is conserved in $\Uc$. Let $\eta_1\in C_c^\infty(\Uc')$ be $1$ near $\overline{O_0}$, and let $\varphi=\eta_1\,(T_0-\tau)_+$, continued by $0$. This is a Lipschitz function with compact support in $\Uc$. Almost everywhere on $O\setminus O_0$ we have $d\varphi=0$, and on $O_0$ $d\varphi=-d\tau$. Hence
+\[
+0=\int_O\mathsf K^a\partial_a\varphi\,dV=-\int_{O_0}\frac{\mathsf a-n}{\mathsf N}\,dV .
+\]
+As $O_0$ is open and not empty, this is a contradiction.
+\end{proof}
+
+\begin{remark}\label{rem:gregions}
+\emph{Which regions are covered.} Let $M$ be a development as in Theorem~\ref{thm:gasshell} or~\ref{thm:gasglobal} for such a $\Gamma$. The conclusion of (ii) holds for all open connected sets $O\ne\emptyset$ behind $\Sigma$ of one of the following two kinds, with $\Uc=M$: (1) $\overline O$ is compact and contained in the part $t>t_*$ of the shell behind $\Sigma$, $\Sigma$ included; (2) $O$ consists of pieces of streamlines, as long as one likes, that start on $\Sigma$ at the points of an open connected set $B\subset\Sigma$ with compact closure in $\Sigma\setminus X$. The regions in the proof of \cite[Theorem 3.7]{Paper2} are of the second kind.
+
+\emph{Proof.} On compact subsets of the part $t>t_*$ behind $\Sigma$ the flow is a Lipschitz function of $(t,r)$, because $A,B>0$ there. So the lines orthogonal to the flow are the solutions of $\frac{dt}{dr}=\mathsf s_\perp(t,r)$ with a Lipschitz function $\mathsf s_\perp$, which we continue to a bounded Lipschitz function on the plane. Let $\tau(t,r)$ be the value at $r=r_*$ of the solution through $(t,r)$. It is Lipschitz on bounded sets, increases in $t$, and is constant along the lines orthogonal to the flow. So $u^\flat=-\mathsf N\,d\tau$ with $\mathsf N>0$. In case (1) take $T_0$ larger than all values of $\tau$ on $\overline O$ and $\Uc'$ a bounded neighbourhood of $\overline O$. In case (2) let $\mathcal A_0$ be the earliest sphere of $\Sigma$ that meets $\overline B$. The gas crosses $\Sigma$ only from ahead to behind, so $O$ lies between the streamline from $\mathcal A_0$ and $\Sigma$. Near $\mathcal A_0$ this is a sector with two timelike sides. $\tau$ is there larger than its value $\tau_0$ on $\mathcal A_0$, and the diameter of the part of the sector with $\tau<T_0$ tends to $0$ for $T_0\to\tau_0$. As $B$ has points close to $\mathcal A_0$, $O_0$ is not empty for $T_0>\tau_0$, and for $T_0$ close to $\tau_0$ its closure is compact in a small neighbourhood $\Uc'$ of $\mathcal A_0$. \qed
+
+Not covered are regions that begin at $X$ and regions without a beginning in the sense of (ii). The proposition excludes a method. It does not say that there are no other solutions with the metric of $M$.
+\end{remark}
+
+\subsection{The wedge}\label{sec:gwedge}
+
+Now we change the metric, too. Only the components of $T$ in the plane orthogonal to the spheres are kept, and only at one sphere $\mathcal A$ of the shock. The pressure in the directions of the sphere may jump, and so the trace of $T$ is free. The price is that the change is not confined to a small set given in advance. It starts at $\mathcal A$ and lies between two walls that move apart, see Figure~\ref{fig:gwedge}.
+
+\begin{theorem}[a continuum of futures from every sphere of a shock]\label{thm:wedge}
+Let $M$ be a spherically symmetric development of data on a connected surface $S_0$, for a gas or for a barotropic law with $0<p'<1$. Let $\Sigma$ be a spherically symmetric timelike hypersurface of shock points in the future of $S_0$, let $\mathcal A\subset\Sigma$ be a sphere, and suppose the following near $\mathcal A$: $r>2m$, and $r$ increases outwards; metric and fluid are $C^\infty$ on both sides up to $\Sigma$, with positive density; the fluid ahead of $\Sigma$ is on the side of larger $r$; and $\Sigma$ is faster than sound relative to the fluid ahead. Let $a$ be the state ahead of $\Sigma$ at $\mathcal A$ and $b$ the state behind. So $s_b>s_a$ for a gas, and for a law the flux of $nu$ increases strictly through $\Sigma$. For a gas let in addition \eqref{eq:gE} hold for the state $b$. Then there is a continuum of developments $M_\lambda$, $\lambda\in\mathsf\Lambda$, of the same data with the following properties.
+\begin{enumerate}
+\item $M_\lambda$ contains $M\setminus J^+(\mathcal A)$ with its metric and its fluid, and a neighbourhood of $\mathcal A$. In $J^+(\mathcal A)$ there is an open set $\Omega_\lambda$ that starts at $\mathcal A$ and lies between two smooth timelike walls: $S_+$, tangent to $\Sigma$ at $\mathcal A$, and $S_-$, which starts at $\mathcal A$ with a velocity strictly between those of $u_b$ and of $\Sigma$ that can be chosen. To the left of $S_-$ the solution is that of $M$ behind $\Sigma$. To the right of $S_+$ it is the flow ahead of $\Sigma$, continued as a $C^\infty$ solution beyond $\Sigma$. In it $S_+$ is a hypersurface that does not depend on $\lambda$.
+\item In $\Omega_\lambda$ the metric is of class $C^2$, the velocity is continuous, and $\eps,p,n$, for a gas also $s$, are constants $\eps'_\lambda<\eps_b$, $p'_\lambda<p_b$, $n'_\lambda<n_b$, $s_a<s'_\lambda<s_b$ that belong to the law. $\eps'_\lambda\ne\eps'_{\lambda'}$ for $\lambda\ne\lambda'$.
+\item The metric $g_\lambda$ is of class $C^{1,1}$. For a gas $\nabla_a(nu^a)=0$. The walls $S_+$ and $S_-$ produce entropy strictly.
+\item $g_\lambda$ is obtained from a spherically symmetric metric $g_0$ of class $C^{1,1}$ that is equal to $g$ outside $J^+(\mathcal A)$, by a change inside $\Omega_\lambda$ that is as small in $C^1$ as one likes.
+\item For $\lambda\ne\lambda'$ $M_\lambda$ and $M_{\lambda'}$ are not isometric relative to $S_0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For a barotropic law let $n(\eps)$ be the density of \cite[(2.1)]{Paper2}. The fluxes of $nu$ through $\Sigma$ at $\mathcal A$ on the two sides have the ratio $\Lambda_0>1$. For a gas let $\Lambda_0=1$. We write $x_b$ for the value of a quantity $x$ behind $\Sigma$ at $\mathcal A$.
+
+\step{Step 1: the numbers.} We look for a state $(\eps',p',n')$ of the law and a number $0\le\iota<1$, which is $0$ for a gas, with
+\begin{equation}\label{eq:gnumbers}
+0<p_b-p'<\eps_b-\eps',\qquad n'<(1-\iota)\,n_b,\qquad(1-\iota)^2n_b^2\,(\eps'+p')<n'^2(\eps_b+p'),
+\end{equation}
+and in addition $s_a<s'<s_b$ for a gas, and $0<\iota$, $(1-\iota)\Lambda_0>1$ for a law. Let $\eps'=\eps_b-\delta'$ with small $\delta'>0$.
+
+\emph{Gas.} Let $n'=n_b-\xi\,\frac{n_b}{w_b}\,\delta'$ with $0<\xi<\frac12$. As $\frac nw\,p_n=c^2-p_\eps$, we have $p_b-p'=\delta'\big(p_\eps+\xi\,(c^2-p_\eps)\big)+O(\delta'^2)$. The quotient of the two sides of the third condition is $1-\frac{1-2\xi}{w_b}\,\delta'+O(\delta'^2)$, and by \eqref{eq:ggibbs} $n\Te\,(s_b-s')=(1-\xi)\,\delta'+O(\delta'^2)$. So for small $\delta'$ all conditions hold if $0<p_\eps+\xi\,(c^2-p_\eps)<1$. For $0<\xi<\frac12$ this number takes all values strictly between $p_\eps$ and $\frac12(p_\eps+c^2)$, or it is constant and equal to $c^2\in(0,1)$. The interval meets $(0,1)$ if and only if \eqref{eq:gE} holds. We fix such a $\xi$.
+
+\emph{Law.} Let $p'=p(\eps')$, $n'=n(\eps')$, $\iota=\frac23\,\frac{\delta'}{w_b}$. Then $p_b-p'=c^2\delta'+O(\delta'^2)$, $n'/n_b=1-\frac{\delta'}{w_b}+O(\delta'^2)$, and the quotient of the two sides of the third condition is $1+\frac{\delta'}{w_b}-2\iota+O(\delta'^2)=1-\frac{\delta'}{3w_b}+O(\delta'^2)$.
+
+In both cases all small $\delta'$ are allowed. They are the parameters $\lambda$. We fix one of them, and we omit the index $\lambda$ until Step 7.
+
+\step{Step 2: the exteriors.} The flow ahead of $\Sigma$ continues beyond $\Sigma$ near $\mathcal A$ as a $C^\infty$ solution. For $\Sigma$ is faster than sound relative to it, so in a label system of this flow $\Sigma$ is a curve $(\sigma,\chi)$ with $\sigma'<0<\chi'$, and the Cauchy problem for the label system with the values on this curve has a $C^\infty$ solution on both sides of it, by the proof of \cite[Lemma 4.2]{Paper2}. Ahead of $\Sigma$ it is the given flow, by uniqueness. We use coordinates $(v,r)$ such that $v$ is constant on ingoing light rays,
+\begin{equation}\label{eq:gvr}
+g=-e^{2b}f\,dv^2+2e^b\,dv\,dr+r^2d\Omega^2,\qquad f=1-\frac{2m}r,
+\end{equation}
+with the future null vectors $l=e^{-b}\partial_v+\frac12f\,\partial_r$ and $k=-\partial_r$, $g(l,k)=-1$. On the right we use them for the flow ahead and its continuation, with functions $b_+,m_+$, and on the left for the solution behind $\Sigma$, with $b_-,m_-$. On $\mathcal A$ let $v=0$, $r=r_{\mathcal A}$ and $b_+=b_-=:b_0$. For a metric \eqref{eq:gvr} let $T:=\frac1{8\pi}G$, and
+\[
+\mathsf x=T(\partial_r,\partial_r),\qquad\mathsf y=T(l,k),\qquad\mathsf z=T(l,l),\qquad P_\perp=T(\mathsf e,\mathsf e)
+\]
+for unit vectors $\mathsf e$ tangent to the spheres. For every such metric
+\begin{gather}
+b_r=4\pi r\,\mathsf x,\qquad m_r=4\pi r^2\big(\mathsf y+\tfrac12f\,\mathsf x\big),\qquad m_v=4\pi r^2e^b\big(\mathsf z-\tfrac14f^2\,\mathsf x\big),\qquad\tr T=2P_\perp-2\mathsf y,\label{eq:gvrein}\\
+\mathsf y_r=e^{-b}\,\mathsf x_v+\tfrac12f\,\mathsf x_r+\tfrac1r\big(\mathsf x-2\mathsf y-2P_\perp\big)-8\pi r\,\mathsf x\,\mathsf y .\label{eq:gvrbianchi}
+\end{gather}
+The last equation is a component of $\nabla_aT^{ab}=0$. For a perfect fluid $\mathsf y=\frac12(\eps-p)$.
+
+\emph{Walls.} Let $\ell=\partial_v+\kappa\,\partial_r=e^bl+\vartheta k$ with $\vartheta=\frac12fe^b-\kappa>0$ be tangent to a timelike curve, across which $b$ and $m$ are continuous. The derivative of $m$ along $\ell$ is the same on both sides. By \eqref{eq:gvrein} this says $e^b[\mathsf z]+\frac12fe^b[\mathsf y]-\vartheta[\mathsf y]-\frac12f\vartheta[\mathsf x]=0$. So
+\begin{equation}\label{eq:gwall}
+[\mathsf y]=\vartheta e^{-b}[\mathsf x]\quad\Longrightarrow\quad[\mathsf z]=\vartheta^2e^{-2b}[\mathsf x],\qquad[T]=e^{-2b}[\mathsf x]\,\ell\ell\ \text{ in the plane of $(v,r)$},
+\end{equation}
+and then the flux $T(\nu,\cdot)$ of energy and momentum through the wall is continuous, $\nu(\ell)=0$. Conversely, on $\Sigma$ this flux is continuous, so there $[T]$ is a multiple of $\ell\ell$ in this plane and $[\mathsf y]=\vartheta e^{-b}[\mathsf x]$.
+
+Let $\ell_+=\partial_v+\kappa_+\partial_r$ be tangent to $\Sigma$ at $\mathcal A$, and let $\ell_-=\partial_v+\kappa_-\partial_r$ at $\mathcal A$ have the chosen velocity between $u_b$ and $\ell_+$. So $\kappa_-<\kappa_+$, because the fluid crosses $\Sigma$ from the right to the left. Let $\mathsf x_0,\mathsf y_0,\mathsf z_0$ be the values of $\mathsf x,\mathsf y,\mathsf z$ behind $\Sigma$ at $\mathcal A$.
+
+\step{Step 3: the metric between the walls.} Let $O=\{0<v<\delta,\ \kappa_-v<r-r_{\mathcal A}<\kappa_+v\}$, $K=\kappa_+-\kappa_->0$, and use $(v,z)$ with $r=r_{\mathcal A}+\kappa_-v+Kvz$, $0\le z\le1$, as coordinates. We construct in $O$ a metric \eqref{eq:gvr} with
+\[
+\tr T=\mathsf t_0:=3p'-\eps'
+\]
+exactly, which matches the right exterior on $S_+=\{z=1\}$ and the left exterior on $S_-=\{z=0\}$, and for which $\mathsf x,\mathsf y,\mathsf z\to\mathsf x_0,\mathsf y_0,\mathsf z_0$ at $\mathcal A$. If $\mathsf x$ is given in $O$, then by \eqref{eq:gvrein}, \eqref{eq:gvrbianchi} the metric is determined by its values on $S_+$ and
+\begin{equation}\label{eq:gradial}
+b_r=4\pi r\,\mathsf x,\quad m_r=4\pi r^2\big(\mathsf y+\tfrac12f\,\mathsf x\big),\quad\mathsf y_r=e^{-b}\,\mathsf x_v+\tfrac12f\,\mathsf x_r+\tfrac1r\big(\mathsf x-4\mathsf y-\mathsf t_0\big)-8\pi r\,\mathsf x\,\mathsf y .
+\end{equation}
+Indeed, for a solution of these equations the first two say that $\mathsf x,\mathsf y$ are the components of $T$, and by comparison with \eqref{eq:gvrbianchi} $2P_\perp=2\mathsf y+\mathsf t_0$. Let
+\[
+\mathsf x=\mathsf x_0+x_1(v)\,\varphi_1(z)+x_2(v)\,\varphi_2(z)
+\]
+with two functions $\varphi_1,\varphi_2\ge0$ in $C_c^\infty((0,1))$, not $0$, the support of $\varphi_1$ to the left of that of $\varphi_2$. On the left we need a new null coordinate: let $v\mapsto\bar v=v\,(1+x_3(v))$ be the relation between $v$ and the coordinate $\bar v$ of the left exterior. Then in the left exterior $b=b_-(\bar v,r)+\ln\bar v'(v)$, while $\mathsf x,\mathsf y,\mathsf z$ and $m$ do not change. We integrate \eqref{eq:gradial} from $z=1$ to $z=0$ with the values
+\[
+b=b_+,\qquad m=m_+,\qquad\mathsf y=\mathsf y_++\vartheta_+e^{-b_+}(\mathsf x_0-\mathsf x_+)\qquad\text{at }z=1,
+\]
+$\vartheta_+=\frac12fe^{b_+}-\kappa_+$. By \eqref{eq:gwall} this is the matching at $S_+$. At $z=0$ the matching requires
+\begin{equation}\label{eq:gleft}
+\mathsf y-\mathsf y_--\vartheta_-e^{-b}(\mathsf x_0-\mathsf x_-)=0,\qquad\tfrac1v\,(m-m_-)=0,\qquad1+x_3+\dot x_3=e^{b-b_-},
+\end{equation}
+with $\vartheta_-=\frac12fe^b-\kappa_-$ and the values of the left exterior at $(\bar v,r)$. A dot is $v\frac d{dv}$. These are three equations for $x_1,x_2,x_3$. As $\partial_r=\frac1{Kv}\partial_z$ and $\partial_v|_r=\partial_v|_z-\frac{\kappa_-+Kz}{Kv}\,\partial_z$, \eqref{eq:gradial} is $b_z=4\pi rKv\,\mathsf x$, $m_z=4\pi r^2Kv\,(\mathsf y+\frac12f\mathsf x)$,
+\begin{equation}\label{eq:gyz}
+\mathsf y_z=\sum_{j=1}^2\Big[e^{-b}\big(K\dot x_j\,\varphi_j-(\kappa_-+Kz)\,x_j\,\varphi_j'\big)+\tfrac12f\,x_j\,\varphi_j'\Big]+Kv\Big[\tfrac1r\big(\mathsf x-4\mathsf y-\mathsf t_0\big)-8\pi r\,\mathsf x\,\mathsf y\Big].
+\end{equation}
+So the left sides of \eqref{eq:gleft}, minus the right side in the third equation, are $C^\infty$ functions of $(v,x,\dot x)$ near $0$, also at $v=0$, where $x$ and $\dot x$ are regarded as independent variables; the second one because $m=m_-=m_{\mathcal A}$ for $v=0$. We compute them at $v=0$.
+
+Let $\bar\varphi_j=\int_0^1\varphi_j\,dz$ and $\hat\varphi_j=\int_0^1z\varphi_j\,dz$. At $v=0$ $b=b_0$, $f=f_0$, and $\mathsf y=\mathsf y_0$ at $z=1$, by the relation on $\Sigma$ in Step 2. With $\int\varphi_j'=0$, $\int z\varphi_j'=-\bar\varphi_j$, $\int z^2\varphi_j'=-2\hat\varphi_j$ we get from \eqref{eq:gyz}
+\[
+\begin{gathered}
+\mathsf y|_{z=0}-\mathsf y_0=-e^{-b_0}K\sum_j(\dot x_j+x_j)\,\bar\varphi_j,\\
+\int_0^1(\mathsf y-\mathsf y_0)\,dz=-\int_0^1z\,\mathsf y_z\,dz=-\sum_j\Big[e^{-b_0}\big(K(\dot x_j+2x_j)\,\hat\varphi_j+\kappa_-x_j\,\bar\varphi_j\big)-\tfrac12f_0\,x_j\,\bar\varphi_j\Big].
+\end{gathered}
+\]
+The derivative of $m_+$ along $\ell_+$ at $\mathcal A$ is the same as that of $m$ behind $\Sigma$, which is $m_{-,v}+\kappa_+m_{-,r}$. So at $v=0$
+\[
+\begin{aligned}
+\tfrac1v(m-m_-)\big|_{z=0}&=(m_{-,v}+\kappa_+m_{-,r})-4\pi r^2K\int_0^1\big(\mathsf y+\tfrac12f\mathsf x\big)dz-\big((1+x_3)\,m_{-,v}+\kappa_-m_{-,r}\big)\\
+&=-x_3\,m_{-,v}+4\pi r^2K\sum_j\Big[e^{-b_0}K(\dot x_j+2x_j)\,\hat\varphi_j+\big(e^{-b_0}\kappa_--f_0\big)\,x_j\,\bar\varphi_j\Big],
+\end{aligned}
+\]
+because $m_{-,r}=4\pi r^2(\mathsf y_0+\frac12f_0\mathsf x_0)$. The determinant $\bar\varphi_1\hat\varphi_2-\bar\varphi_2\hat\varphi_1$ is positive, by the position of the supports. So $Y=(\sum x_j\bar\varphi_j,\ \sum x_j\hat\varphi_j,\ x_3)$ are coordinates in place of $x$, and at $v=0$ \eqref{eq:gleft} is the linear system
+\[
+\dot Y=-\mathsf L\,Y,\qquad\mathsf L=\begin{pmatrix}1&0&0\\ a_1&2&a_2\\0&0&1\end{pmatrix}
+\]
+with constants $a_1,a_2$. By the implicit function theorem \eqref{eq:gleft} is equivalent to $\dot Y=-\mathsf LY+v\,H(v,Y)$ for small $v,Y,\dot Y$, with a $C^\infty$ function $H$. Solutions that are bounded for $v\to0$ satisfy
+\[
+Y(v)=v\int_0^1\varrho^{\mathsf L}\,H\big(\varrho v,Y(\varrho v)\big)\,d\varrho .
+\]
+For small $\delta$ the right side is a contraction in a small ball of $C^0([0,\delta])$. The iterates are bounded in every $C^k$, because the derivative of highest order is multiplied by at most $C\delta$. So there is a solution $Y\in C^\infty([0,\delta])$, and $Y(0)=0$.
+
+\emph{Result.} $b,m,\mathsf x,\mathsf y,\mathsf z$ are $C^\infty$ functions of $(v,z)\in[0,\delta]\times[0,1]$, and at $v=0$ $\mathsf x,\mathsf y,\mathsf z$ have the constant values $\mathsf x_0,\mathsf y_0,\mathsf z_0$; for $\mathsf z$ use the third equation in \eqref{eq:gvrein}. For a smooth function of $(v,z)$ that is constant at $v=0$ the derivatives in $(v,r)$ are bounded. So $T$ is Lipschitz in $(v,r)$ on $\overline O$. By \eqref{eq:gvrein} so are $b_r,m_r,m_v$. The same is true for $b_v$, which is at $v=0$ equal to $b_{+,v}+\kappa_+(b_{+,r}-4\pi r\mathsf x_0)$ for all $z$. Moreover $2P_\perp=2\mathsf y+\mathsf t_0\to\mathsf t_0+\eps_b-p_b$ at $\mathcal A$.
+
+\step{Step 4: the metric $g_0$ is $C^{1,1}$.} We glue the right exterior (to the right of $\Sigma$ for $v\le0$ and of $S_+$ for $v\ge0$), $\overline O$, and the left exterior (to the left of $\Sigma$ and of $S_-$). For $v\le0$ let $v$ on the left be the null coordinate that agrees with $v$ on $\Sigma$, so $\bar v=v$ and $b_+=b_-$ on $\Sigma$. Hence $b_{+,v}+\kappa_+b_{+,r}=b_{-,v}+\kappa_+b_{-,r}$ at $\mathcal A$. With the value of $b_v$ just found and $b_{-,r}=4\pi r\mathsf x_0$ the derivative of $\ln\bar v'=b-b_-$ along $S_-$ is $0$ at $v=0$, so $\bar v$ is a $C^{2,1}$ function of $v$ near $0$. In the coordinates $(v,r)$ the result is a metric \eqref{eq:gvr} near $\mathcal A$ for which $b$ and $m$ are continuous and piecewise $C^{1,1}$. We show that there are null coordinates $x^\pm$ in which it is $C^{1,1}$. This is Steps 2 to 5 in the proof of \cite[Proposition 4.11]{Paper2}, with $\Sigma\cup S_+\cup S_-$ in place of $\Sigma$, with $\mathcal A$ in place of $p_*$, and with a spacelike base curve $\mathcal S$ in $M$ shortly before $\mathcal A$. The facts used there are the following. (1) Light rays are unique, since they are the lines $v=\mathrm{const}$ and the solutions of $\frac{dr}{dv}=\frac12fe^b$; and each meets $\Sigma\cup S_+$ and $\Sigma\cup S_-$ at most once, transversally. (2) $r$, $m$ and the induced metric agree on both sides of the curves. So the static frame $e_0,e_1$ is the same on both sides, and the curves have the tangent vectors $\mathbf t(z)$ with the same $z$. (3) The connection form of the static frame is $\mathfrak a\,e^0+\mathfrak k\,e^1$ with $\mathfrak a=f^{-1/2}\big(\frac m{r^2}+4\pi rT(e_1,e_1)\big)$ and $\mathfrak k=\frac{4\pi r}{\sqrt f}T(e_0,e_1)$, for every spherically symmetric metric. On the tangent vector of a wall it does not jump, because $T(\nu,\cdot)$ is continuous there. (4) The Gauss curvature of the surface is $\frac{2m}{r^3}+4\pi\tr_hT-8\pi P_\perp$, where $\tr_hT=-2\mathsf y$ is the trace in the plane of $(v,r)$. It is bounded and piecewise Lipschitz. Here $\frac1A$ does not occur, and all estimates are simpler than there. The result is $g_0=-e^{2\varpi}dx^+dx^-+r^2d\Omega^2$ with $\varpi,r\in C^{1,1}$. Outside $J^+(\mathcal A)$ $x^\pm$ are the null coordinates of $M$ for the base curve $\mathcal S$. In $O$ they are $C^\infty$ functions of $(v,r)$, as one sees by following the light rays from $\mathcal S$ through the exteriors, which are smooth up to the walls. So $g_0$ is $C^\infty$ in $\Omega:=O\times S^2$.
+
+\step{Step 5: a strict subsolution in $\Omega$.} \emph{The current.} On $S_\pm$ let $\varphi_\pm(v)=r^2e^bn\,(\kappa_\pm u^v-u^r)$ with the values of the exterior flows; $\varphi_\pm\,dv\,d\omega$ is the number of particles that cross the wall from the right to the left. At $v=0$ $\varphi_\pm>0$, because $\ell_+$ is faster than the fluid ahead and $\ell_-$ is faster than $u_b$. For small $v$ this remains true. Let $\Psi_\pm(v)$ vanish at $v=0$, let $\Psi_+'=(1-\iota)\Lambda_0\,\varphi_+$, $\Psi_-'=(1-\iota)\,\varphi_-$, and
+\[
+\Psi=z\,\Psi_+(v)+(1-z)\,\Psi_-(v),\qquad r^2e^b\,(J_0^v,J_0^r)=(\Psi_r,-\Psi_v).
+\]
+So $\nabla_aJ_0^a=0$, and the flux of $J_0$ through $S_+$ and $S_-$ from the right to the left is $\Psi_+'$ and $\Psi_-'$. At $v=0$ these are the fluxes of $(1-\iota)\,n_bu_b$ through $\ell_+$ and $\ell_-$, for $\ell_+$ by the definition of $\Lambda_0$. A vector in the plane is determined by its fluxes through two directions, and $J_0$ is at $v=0$ independent of $z$. So $J_0\to(1-\iota)\,n_bu_b$ at $\mathcal A$, and like $T$ it is Lipschitz on $\overline O$.
+
+\emph{The conditions.} At $\mathcal A$ let $e_b\perp u_b$ be the unit vector in the plane and $h_S$ the inverse metric of the sphere. There
+\[
+T-p'\ginv-\frac{\eps'+p'}{n'^2}J_0J_0=(p_b-p')\,e_be_b+(P_\perp-p')\,h_S+\Big(\eps_b+p'-(\eps'+p')\frac{(1-\iota)^2n_b^2}{n'^2}\Big)u_bu_b,
+\]
+and $2(P_\perp-p')=(\eps_b-\eps')-(p_b-p')$. By \eqref{eq:gnumbers} this is positive definite, and $|J_0|=(1-\iota)\,n_b>n'$. The trace of $T$ is $3p'-\eps'$ exactly. By continuity $(g_0,J_0)$ is on $\Omega$ a strict subsolution \cite[Definition 3.1]{Paper2} for the law that consists of the constant functions $\eps',p',n'$, if $\delta$ is small, and all inequalities hold with a positive margin. So \cite[(3.3)]{Paper2} holds on $\Omega$ with one constant.
+
+\step{Step 6: the solutions.} Take $(\frac12(x^++x^-),(r_{\mathcal A}+\frac12(x^+-x^-))\,\mathbf n)$, $\mathbf n\in S^2$, as coordinates near $\mathcal A$ in $\RR^4$; we may assume that $x^\pm$ vanish on $\mathcal A$. Let $\mathsf d$ be the distance to the complement of $\Omega$ and $\eta>0$ small. \cite[Theorem 3.2 and Lemma 3.3]{Paper2} with $\eta_0=\eta\min(1,\mathsf d^2)$ give in $\Omega$ a metric $g_\lambda\in C^2(\Omega)$ and a continuous $u$ with
+\[
+\begin{gathered}
+G[g_\lambda]=8\pi\big((\eps'+p')\,uu+p'g_\lambda^{-1}\big),\\
+|g_\lambda-g_0|+|\partial(g_\lambda-g_0)|\le\eta\min(1,\mathsf d^2),\qquad|\partial^2(g_\lambda-g_0)|\le C,\\
+\sqrt{|g_\lambda|}\,n'u^a=\sqrt{|g_0|}\,J_0^a+\partial_b\beta^{ab},\qquad|\beta|\le\eta\min(1,\mathsf d^2),\qquad|\partial_b\beta^{ab}|\le C .
+\end{gathered}
+\]
+Outside $\Omega$ let $g_\lambda=g_0$ with the fluid of the exteriors. By the argument in \cite[Section 3.5]{Paper2} under ``Regularity'' $g_\lambda\in C^{1,1}$. Einstein's equations hold almost everywhere. By \cite[Lemma 3.4]{Paper2} the field $1_\Omega\,\partial_b\beta^{ab}$ has divergence $0$ across $\partial\Omega$. So the divergence of $nu$ on the walls is given by the difference of the fluxes of $J_0$ and of the exterior flows. For a gas it is $0$. For a law it is $\big((1-\iota)\Lambda_0-1\big)\varphi_+\,dv\,d\omega$ on $S_+$ and $\iota\,\varphi_-\,dv\,d\omega$ on $S_-$, and both are positive. For a gas the entropy per particle is constant in $\Omega$, so in the same way
+\[
+\nabla_a(s\,nu^a)=\varphi_+\,(s'-s|_{S_+})\,dv\,d\omega\ \text{ on }S_+,\qquad\nabla_a(s\,nu^a)=\varphi_-\,(s|_{S_-}-s')\,dv\,d\omega\ \text{ on }S_-,
+\]
+where $s|_{S_\pm}$ are the values in the exteriors. As $s_a<s'<s_b$, both are positive for small $\delta$. On $\Sigma$ before $\mathcal A$ nothing has changed.
+
+\step{Step 7: the space-time $M_\lambda$ and its Cauchy surface.} In $M$ let $x^\pm$ be null coordinates near $\mathcal A$ as in Step 4. The change from a chart of $M$ to $(x^\pm,\mathbf n)$ is $C^\infty$ on each side of $\Sigma$ and an isometry of $C^{1,1}$ metrics, so it is of class $C^{2,1}$. We may assume that $(x^\pm,\mathbf n)$ are $C^\infty$ coordinates of $M$ near $\mathcal A$: otherwise we replace the $C^\infty$ structure of $M$ near $\mathcal A$ by one that contains them, within the same $C^{2,1}$ structure. (With a cut-off function interpolate between $(x^\pm,\mathbf n)$ near $\mathcal A$ and an approximation that is $C^\infty$ on $M$.) For small $\rho>0$ let
+\[
+E_\rho=\{x^+>-\rho,\ x^->-\rho,\ x^++x^-<\rho\} .
+\]
+\emph{For small $\rho$ $J^+(\mathcal A)\cap(E_\rho\times S^2)=\{x^\pm\ge0\}$ in $M$.} Along future directed causal curves in $E_{\rho_0}\times S^2$, $\rho_0$ fixed, $x^+$ and $x^-$ do not decrease. If the claim is false, there are causal curves from $\mathcal A$ that leave $E_{\rho_0}\times S^2$ and end at points that tend to $\mathcal A$. $M$ is globally hyperbolic, so a subsequence converges to a causal curve $\gamma$ from a point of $\mathcal A$ to a point of $\mathcal A$ that is not contained in $\mathcal A$. A suitable rotation $R$ takes its end to its beginning. So the curves $\gamma,R\gamma,R^2\gamma,\dots$ form a causal curve without end in the past. It meets the invariant surface $S_0$ never or infinitely often, a contradiction.
+
+Let $D=M\setminus J^+(\mathcal A)$. It is open, because $M$ is globally hyperbolic and $\mathcal A$ is compact, it contains $S_0$, and causal curves that start in $D$ do not leave it to the past. Let $M_\lambda$ be the union of $D$ and of $E_\rho\times S^2$ with the metric $g_\lambda$ of Step 6, with $\rho$ so small that this is contained in the set constructed there, and with $\Omega$ now replaced by its part $\Omega_\lambda$ over $E_\rho$. The two parts are glued along $\{x^+<0\text{ or }x^-<0\}$, where the metrics are equal. $M_\lambda$ is Hausdorff: if points of the overlap converge in $E_\rho\times S^2$ to a point with $x^\pm\ge0$, they converge in $M$ to the point with the same coordinates, which does not lie in $D$. The walls are timelike, so $\Omega_\lambda\subset\{x^\pm>0\}$.
+
+\emph{$S_0$ is a Cauchy surface.} $F=x^++x^-$ has a timelike gradient for $g_0$, uniformly on $E_\rho\times S^2$. So for small $\eta$ it is strictly increasing along future directed causal curves of $g_\lambda$ there. Where $x^+<0$ or $x^-<0$ the metric is $g_0$, for which $x^\pm$ do not decrease along such curves. So a future directed causal curve does not leave $\{x^\pm\ge0\}$, and a past directed one does not enter it from $D$. For small $\rho$ the set $E_\rho\times S^2$ lies in the future of $S_0$ and does not meet $S_0$.
+
+Let $\gamma$ be a causal curve in $M_\lambda$ without endpoints. First let $\gamma$ contain a point $x$ with $x^\pm\ge0$, and follow it from there to the past. It cannot stay in $\{x^\pm\ge0,\ F\le F(x)\}$, which is compact, by \cite[Lemma 5.2]{Paper2}. So it enters $D$ at a point in the future of $S_0$ and stays in $D$. There it is a causal curve of $M$, and it has no past endpoint in $M$, because this would lie in $D$. So it meets $S_0$. Now let $\gamma$ be contained in $D$. Again it has no past endpoint in $M$. If it has a future endpoint in $M$, this lies in $J^+(\mathcal A)$; we continue $\gamma$ in $M$, and the added part lies in $J^+(\mathcal A)$ and does not meet $S_0$. So $\gamma$ meets $S_0$. In both cases it meets $S_0$ only once, since it does not come back to $D$ and in $D$ it is a causal curve of $M$.
+
+So $M_\lambda$ is a development of the same data, and (i) to (iv) are proved.
+
+\step{Step 8: different $\lambda$.} Let $\lambda\ne\lambda'$, and let $\Phi_1:M_\lambda\to M_{\lambda'}$ be an isometry relative to $S_0$. Let $N$ be the union of $D$ and of the right exterior up to $S_+$, over a set $E_\rho$ that is small enough for both. It is connected, because $S_0$ is connected and every point of $D$ is joined with $S_0$ by a causal curve in $D$. It is contained in $M_\lambda$ and in $M_{\lambda'}$, with the same metric, since $S_+=\{r=r_{\mathcal A}+\kappa_+v\}$ does not depend on $\lambda$. By the proof of \cite[Lemma 2.17]{Paper2} $\Phi_1$ is the identity on $N$. By continuity it is the identity on $S_+$, and it maps points of $\Omega_\lambda$ near $S_+$ to points of $\Omega_{\lambda'}$. In $\Omega_\lambda$ and $\Omega_{\lambda'}$ the metrics are $C^2$, so $\Phi_1$ is $C^3$ there and maps the tensor $T$ of the one to that of the other. $T^a{}_b$ has the simple eigenvalue $-\eps'_\lambda$, the other one is $p'_\lambda>-\eps'_\lambda$. So $\eps'_\lambda=\eps'_{\lambda'}$, a contradiction.
+\end{proof}
+
+\begin{corollary}[barotropic laws]\label{cor:gwlaw}
+Let $M$ be a development as in \cite[Theorem 5.3 or 5.6]{Paper2} for a law $p(\eps)$ with $0<p'<1$, radiation included. For every sphere $\mathcal A$ of $\Sigma\setminus X$ the data have a continuum of developments with the properties \textup{(i)} to \textup{(v)} of Theorem~\textup{\ref{thm:wedge}}. In particular, they are equal to $M$ outside $J^+(\mathcal A)$ and pairwise not isometric relative to the initial surface.
+\end{corollary}
+
+\begin{proof}
+All points of $\Sigma\setminus X$ are shock points, near which metric and fluid are $C^\infty$ on both sides, and by \cite[Lemma 4.5]{Paper2} $\Sigma$ is there faster than sound relative to the fluid ahead and produces entropy strictly. So the hypotheses of Theorem~\ref{thm:wedge} are satisfied.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:gasmain}}]
+By Proposition~\ref{prop:kinetic} the conditions \eqref{eq:gG} and \eqref{eq:gE} hold at every state of these gases. (i) Let $\Oc_I$ be the set in Theorem~\ref{thm:gasshell}. This theorem gives the openness, the elements in every $C^0$ neighbourhood of all polar data, and the development on $S'$, which is $C^\infty$ outside $J^+(X)$, with the stated growth of the strength and of the entropy. At every sphere $\mathcal A$ of $\Sigma\setminus X$ the hypotheses of Theorem~\ref{thm:wedge} are satisfied, by Lemma~\ref{lem:gweak}. (ii) follows in the same way from Theorem~\ref{thm:gasglobal}; the examples of backgrounds are those of Lemma~\ref{lem:gback}(ii) and (iii). For the smoothness outside $J^+(X)$ see \cite[Theorem 5.6(i)]{Paper2}: if the background is only $C^{1,1}$ at some places, then so is $M$ there.
+
+\emph{Other gases.} Let \eqref{eq:gG} and \eqref{eq:gE} hold at $r=r_*$ for the given polar data. Both conditions are open. For the data of Proposition~\ref{prop:gpulse} with small $\nu$, and for all data close to them in $C^3$, the state at $X$ is close to the state at $r_*$: the solution up to $X$ depends only on the data in a small shell, exists only for a short time, and its values of $(p,\psi,s)$ stay close to the initial ones. So \eqref{eq:gE} holds at $X$, and behind $\Sigma$ near $X$. The set of all elements of $\Oc_I$ or $\Oc$ with \eqref{eq:gE} at $X$ is open in $C^3$, because the state at $X$ depends continuously on the data. For them Theorem~\ref{thm:wedge} applies at all spheres $\mathcal A$ close to $X$.
+\end{proof}
+
+\subsection{Unique until the shock, for all these fluids}\label{sec:gsharp}
+
+The futures that show the loss of uniqueness in the proof of Theorem~\ref{thm:un-sharp} keep the metric outside small sets, and this restricts the fluid. With the wedge the same statement holds for all fluids of this section. Weak developments, their embeddings and the past $P^-$ of $S_0$ are those of Section~\ref{sec:un-class}. We join the part of $M$ in the future of $S_0$ to $P^-$ as in Lemma~\ref{lem:un-past} and call the result $M$ again.
+
+\begin{theorem}[unique until the shock, and not longer]\label{thm:gsharp}
+Let $M$ be one of the following developments, $S_0$ its initial surface and $X$ the sphere on which its shock $\Sigma$ starts.
+\begin{itemize}
+\item[\textup{(1)}] For an ideal gas with $1<\Gamma<2$ or the monatomic gas of kinetic theory: the development in Theorem~\textup{\ref{thm:gasmain}(i)}, with $S_0=S'$, or that in \textup{(ii)} on a $C^\infty$ background with $n>0$ everywhere.
+\item[\textup{(2)}] For a $C^\infty$ law \eqref{eq:un-L} with $c_s<1$: the development in \textup{\cite[Theorem 5.3]{Paper2}} for data with $\eps>\eps_s$, with $S_0=S'$, or that in \textup{\cite[Theorem 5.6]{Paper2}} on a $C^\infty$ background with $\eps>\eps_s$, or on the background of a static star in vacuum if the law is as in \textup{(B)} of Definition~\textup{\ref{def:un-strong}}.
+\end{itemize}
+Then the following holds.
+\begin{enumerate}
+\item Every maximal weak development of the data contains $M\setminus J^+(X)$.
+\item Let $N$ be a maximal weak development that contains $M$, and let $W\subset N$ be open with $J^-(W)\subset W$ and $P^-\setminus S_0\subset W$. If $W$ meets $J^+(X)$, then there is a maximal weak development of the data that does not contain $W$, in the sense of Theorem~\textup{\ref{thm:un-sharp}(ii)}.
+\item There is a continuum of maximal weak developments of the data such that no isometry between two different ones is the identity on $P^-$.
+\end{enumerate}
+\end{theorem}
+
+So $M\setminus J^+(X)$ is the largest open past set of $M$ that is contained in all maximal weak developments. For radiation this is Theorem~\ref{thm:un-sharp} with another proof.
+
+\begin{proof}
+(i) \emph{The gases satisfy \eqref{eq:un-G}.} For the ideal gas see Section~\ref{sec:un-class}. For the gas of kinetic theory $ds=c_v\,\frac{d\Te}\Te-\frac{dn}n$ and $d\eps=h\,dn+n\Te\,ds$ by Proposition~\ref{prop:kinetic}(ii), so $(n,s)\in(0,\infty)\times\RR$ are smooth coordinates on the set of states: at fixed $n$ the entropy $s$ increases with $\Te$ from $-\infty$ to $\infty$, because $c_v>\frac32$. At fixed $s$ we have $\frac{dp}p=(1+\frac1{c_v})\frac{dn}n$, so $p$ increases with $n$ from $0$ to $\infty$. At fixed $p$ we have $\frac{dn}n=-\frac{d\Te}\Te$, hence $ds=(c_v+1)\frac{d\Te}\Te$ and $\frac{\partial\Te}{\partial s}\big|_p=\frac\Te{c_v+1}>0$. Finally $c_s^2<\frac5{12}$.
+
+The data are strong, and $M$ is strong near every point outside $J^+(X)$: $M$ is $C^\infty$ there with $n>0$ or $\eps>\eps_s$, except for the surface of the star and the vacuum in the last case of (2), for which see the proof of Corollary~\ref{cor:un-A}. $X$ is compact and lies in the future of $S_0$. Every neighbourhood of every point of $X$ contains points of $\Sigma\setminus X$, where $s$ jumps, for a law $\eps$. So the hypotheses (a) and (b) of Theorem~\ref{thm:un-sharp} are satisfied, and its part (i) is the claim.
+
+\emph{A changed wedge is seen.} Let $\mathcal A$ be a sphere of $\Sigma\setminus X$, $a\in\mathcal A$, and let $\eps_a,\eps_b$ be the densities on the two sides of $\Sigma$ at $\mathcal A$. As we have seen in the proofs of Corollary~\ref{cor:gwlaw} and Theorem~\ref{thm:gasmain}, Theorem~\ref{thm:wedge} applies at $\mathcal A$. It changes $M$ only in the future of $S_0$. So by Lemma~\ref{lem:un-past} the $M_\lambda$ are weak developments of the same data with the past $P^-$. We use only those $\lambda$ with $\eps'_\lambda\ne\eps_a$; always $\eps'_\lambda<\eps_b$. Let $N_\lambda$ be a maximal weak development that contains $M_\lambda$. Let $R=M\setminus J^+(\mathcal A)$. This is an open past set of $M$, and also of $M_\lambda$ and of $N_\lambda$. We claim:
+\begin{itemize}
+\item[\textup{($*$)}] \emph{Let $\mathcal B$ be $M$ or one of the $M_{\lambda'}$, let $V\subset\mathcal B$ be an open past set with $a\in V$ and $P^-\setminus S_0\subset V$, and let $\chi:V\to N_\lambda$ be an injective isometric $C^2$ map that carries fluid to fluid and is the identity on $V\cap P^-$. Then in every neighbourhood of $a$ in $\mathcal B$ the density is equal to $\eps'_\lambda$ on a set of positive measure.}
+\end{itemize}
+Let $x\in V\cap R$. A past directed timelike curve from $x$ to a point of $P^-\setminus S_0$ stays in the open past set $V\cap R$. So by (U) in Section~\ref{sec:un-class} $\chi(x)=x$. By Step 7 in the proof of Theorem~\ref{thm:wedge} $J^+(\mathcal A)$ is near $a$ the set $\{x^\pm\ge0\}$, in $M$ and in $M_\lambda$. So $a$ is a limit of points of $V\cap R$, in $V$ and in $N_\lambda$, and $\chi(a)=a$ by continuity. The map $\chi$ is open, and $a$ is a limit of points of $\Omega_\lambda$. So $\chi$ maps a non-empty open subset of every given neighbourhood of $a$ into $\Omega_\lambda$, where the density is $\eps'_\lambda$. This proves ($*$).
+
+(ii) There is a point $y\in W\cap X$, since $W$ is a past set. $M$ is a past set of $N$. So $W\cap M$ is an open past set of $M$, and it contains a point $a\in\Sigma\setminus X$ close to $y$. Let $\mathcal A$ be the sphere of $a$. Suppose that $N_\lambda$ contains $W$, by a map $\chi$. By ($*$) with $\mathcal B=M$ and $V=W\cap M$ the density of $M$ takes the value $\eps'_\lambda$ on sets of positive measure arbitrarily near $a$. But near $a$ and outside $\Sigma$ it is as close as we like to $\eps_a$ or $\eps_b$, a contradiction. So $N_\lambda$ does not contain $W$.
+
+(iii) Fix $\mathcal A$ and $a$, and let $\lambda\ne\lambda'$. Suppose that an isometry of $N_{\lambda'}$ onto $N_\lambda$ is the identity on $P^-$. It carries fluid to fluid, because it carries $T$ to $T$. Apply ($*$) to its restriction to $V=\mathcal B=M_{\lambda'}$. Near $a$ and outside the walls the density of $M_{\lambda'}$ is close to $\eps_a$ or $\eps_b$, or it is $\eps'_{\lambda'}$. All these numbers are different from $\eps'_\lambda$, a contradiction. By Theorem~\ref{thm:wedge} the $\lambda$ form a continuum.
+\end{proof}
+
+\subsection{Remarks}\label{sec:gremarks}
+
+\begin{remark}[the wedge and the bursts of \cite{Paper2}]\label{rem:gcompare}
+In both constructions the state behind the shock is replaced by one with lower density and pressure, and the missing momentum flux is carried by irregular motion. In \cite[Theorem 3.7]{Paper2} the whole tensor $T$ is kept, so the angular pressure and the trace, too, and this ties $\eps'-3p'$ to $\eps_b-3p_b$. This is the origin of the restriction in Corollary~\ref{cor:gkept}. In return the metric is unchanged outside the region, and the region can be small and can end. In the wedge only the four components of $T$ in the plane of $(t,r)$ are kept, at one sphere, and \eqref{eq:gnumbers} is weaker. For radiation both constructions apply.
+\end{remark}
+
+\begin{remark}[duration; computed, without error bounds]\label{rem:gduration}
+The theorems do not give a lower bound for the time that the wedge lasts. We have computed the construction of Step 3 in floating point arithmetic for exteriors given by second order Taylor polynomials of flows of the gas, with $r=1$ and $m=0.1$ at $\mathcal A$, the gas behind at rest at $\mathcal A$, gradients of $\ln p,\psi,s$ between $0.1$ and $0.4$, and pressure ratios $p_b/p_a$ between $5$ and $40$. For ideal gases with $\Gamma=\frac43,\frac53,1.9$ and for the gas of kinetic theory all conditions of the proof hold up to a value of $v$ between $0.004$ and $0.05$. For weaker shocks this value is roughly proportional to $s_b-s_a$. This agrees with a simple estimate: because of $s'>s_a$ the number $\delta'$ in Step 1 is at most of the order $n\Te(s_b-s_a)$, and the margin in the subsolution, which is of the order $\delta'$, is used up at a rate that does not tend to $0$. So near the cusp we expect from this construction at most a time of the order $(t_1-t_*)^{3/2}$, where $t_1$ is the time of $\mathcal A$. This is not a theorem.
+\end{remark}
+
+\begin{remark}[what is open]\label{rem:gopen}
+(1) The data are spherically symmetric, and ``open'' means open among such data. (2) We do not know whether $\sigma,\chi$ and the strength of the shock of a gas are smooth functions of $\sqrt\beta$ at the cusp. (3) Uniqueness at the cusp is proved among solutions with one shock for which $\mathbf x$ in \eqref{eq:gunknown} is Lipschitz, and only near $X$. (4) We do not know whether the metric can be kept for $\frac43<\Gamma<\frac53$ if $c^2\ge\frac53-\Gamma$ at $X$, and for the gas of kinetic theory, nor, for the other values of $\Gamma$, in the regions that Remark~\ref{rem:gregions} does not cover. (5) Gases with states that violate \eqref{eq:gE} are not treated in Theorem~\ref{thm:wedge}. (6) On the future light cone of $\mathcal A$ we claim only that the metric is $C^{1,1}$. (7) Nothing is proved about long times, about the stability of the stars in Lemma~\ref{lem:gback}, or about a principle that selects one of the futures. The velocity in $\Omega_\lambda$ is irregular; whether such solutions are limits of solutions with viscosity is not addressed.
+\end{remark}
+
+\begin{remark}[prior work]\label{rem:glit}
+For barotropic fluids in Minkowski space the spherically symmetric shock development problem was solved in \cite{ChristodoulouLisibach2016}, and for the non-relativistic gas with entropy in \cite{Yin2004}, which we know only through later papers. The weak contact singularity at the streamline from the first singular point was found in \cite{BuckmasterDrivasShkollerVicol2022} for two-dimensional Euler flow with azimuthal symmetry; we have read only the abstract and summaries of this paper. New here, to our knowledge, are gravity, general relativistic gases, and open sets of data for the Einstein--Euler equations of a gas; the method is that of \cite[Section 4]{Paper2}. That a metric with shocks, which is at first only Lipschitz in convenient coordinates, is $C^{1,1}$ in others is known also at points where shocks of different families meet \cite{ReintjesTemple2015,Reintjes2017}. For laws $p=c_s^2\eps+\mathrm{const}$ with a constant $c_s^2\ne1$ a recent result, not refereed, gives this in spherical symmetry, away from the centre, for every weak solution with a Lipschitz metric and bounded curvature \cite{Chen2026PC44}. Our metric at $\mathcal A$ is found with null coordinates and not with these results. The gas of kinetic theory goes back to \cite{Juettner1911,Synge1957}, and the shock adiabat of Section~\ref{sec:gweak} to \cite{Taub1948}. That it is genuinely nonlinear and that $c^2<\frac13$ was known before, see Remark~\ref{rem:gkin}(3). Of \cite{RuggeriXiaoZhao2020} we have read the theorems quoted there and not their proofs, of \cite{Calvo2013} the abstract, and \cite{RuggeriXiaoZhao2021}, which seems to be the published version of \cite{RuggeriXiaoZhao2020}, we know only through later work. We have not made a complete search for earlier work on gases with entropy in general relativity.
+\end{remark}

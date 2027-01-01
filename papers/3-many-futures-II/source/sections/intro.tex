@@ -1,0 +1,75 @@
+\section{Introduction}\label{sec:intro}
+
+In \cite{Paper2}, below called the first paper, we proved that smooth data do not determine the future in general relativity with a perfect fluid, once a shock has formed: for radiation there are $C^\infty$ data with a continuum of futures, all with a $C^{1,1}$ metric, the exact equation of state, all conservation laws and the second law of thermodynamics. Three questions remained. Where does the loss of uniqueness begin? Does it happen for an ordinary gas, with conserved particles, a temperature and an entropy? Does it need symmetric data? We answer them here, in Theorems~\ref{thm:I} to~\ref{thm:IV}.
+
+\subsection{Results}\label{sec:introresults}
+The fluid is either barotropic, $p=p(\eps)$, for instance \emph{radiation}, $p=\eps/3$, or it is a \emph{gas}: its particles are conserved, and the entropy $s$ per particle is a further unknown. A \emph{development} of data on a $3$-manifold $S_0$ is in this introduction a future of the data: a solution of
+\begin{equation}\label{eq:introEE}
+G^{ab}[g]=8\pi\big[(\eps+p)\,u^au^b+p\,g^{ab}\big]
+\end{equation}
+on a manifold with the boundary $S_0$, on which it induces the data, such that $S_0$ is a Cauchy surface. \emph{We consider only the following class, which contains ordinary shock waves:} the metric is $C^{1,1}$, the equation holds almost everywhere, the fluid is measurable and locally bounded, and entropy does not decrease, also at $S_0$ (Section~\ref{sec:un-class}). Causality refers to the light cones. A development is \emph{contained} in another one if there is an injective isometric $C^2$ map between them that carries fluid to fluid and is the identity on $S_0$. It is \emph{maximal} if it is not a proper part of another one. Two developments are \emph{isometric relative to $S_0$} if there is an isometry between them that is the identity on $S_0$.
+
+A solution is \emph{strong} if the fluid variables are locally Lipschitz; vacuum and regular surfaces of stars are allowed, see Definition~\ref{def:un-strong}. All $C^\infty$ solutions with positive density are strong.
+
+\begin{mainthm}[uniqueness as long as the fluid is Lipschitz]\label{thm:I}
+Let $p(\eps)$ be a law of class $C^{1,1}$ for $\eps>0$ with $p\to0$ for $\eps\to0$ and $0<p'\le1$, or let the fluid be a gas that satisfies \eqref{eq:un-G}, for instance an ideal gas of adiabatic index $1<\Gamma\le2$. Let data on $S_0$ be given that are induced by a strong solution near $S_0$.
+\begin{enumerate}
+\item Every development is contained in a maximal one. Every strong development is contained in \emph{every} maximal one.
+\item All maximal developments contain the same largest strong development, up to isometry relative to $S_0$. If one maximal development is strong, it is the only one.
+\item If law and data are $C^\infty$ and $\eps>0$ on $S_0$, every maximal development contains the future of $S_0$ in the maximal globally hyperbolic $C^\infty$ development of Choquet-Bruhat and Geroch \cite{ChoquetBruhatGeroch1969}.
+\end{enumerate}
+\end{mainthm}
+
+So before the fluid becomes singular nothing else is possible, not even among solutions with a fluid that is only measurable. No symmetry is assumed, and the two solutions need not have common coordinates or a common gauge. Without the entropy inequality the theorem is false for every smooth solution for radiation (Proposition~\ref{prop:un-entropy}). At a shock uniqueness is lost, and we can say exactly where.
+
+\begin{mainthm}[unique until the shock, and not longer]\label{thm:II}
+Let the fluid be an ideal gas with $1<\Gamma<2$, the monatomic gas of kinetic theory, or a fluid with a $C^\infty$ law $p(\eps)$ for $\eps>0$ with $p\to0$ for $\eps\to0$ and $0<p'<1$, for instance radiation. Let $M$ be a development with a shock as in Theorem~\textup{\ref{thm:III}} or~\textup{\ref{thm:IV}} or, for a law $p(\eps)$, as in \textup{\cite[Theorems~5.3 and~5.6]{Paper2}}; if a background is involved, let it be $C^\infty$ with positive density. Let $X$ be the sphere, or the piece of a sphere, on which the shock starts.
+\begin{enumerate}
+\item Every maximal development contains $M\setminus J^+(X)$.
+\item Let $W\subset M$ be relatively open and contain with each point its causal past in $M$. If $W$ meets $J^+(X)$, there is a maximal development that does not contain $W$.
+\item There is a continuum of maximal developments, no two of which are isometric relative to $S_0$.
+\end{enumerate}
+\end{mainthm}
+
+``Until the shock'' is therefore not a statement about a moment of time. The part of $M$ that is determined by the data consists of the points whose causal past does not meet $X$. Some of them are late, and $X$ itself is not among them.
+
+\begin{mainthm}[ordinary gases]\label{thm:III}
+Let the fluid be an ideal gas $p=(\Gamma-1)(\eps-n)$ with any $1<\Gamma<2$, or the monatomic gas of kinetic theory.
+\begin{enumerate}
+\item Let $0<r_1<r_2$. Among the spherically symmetric $C^\infty$ data on the shell $r_1\le r\le r_2$ in which the area radius $r$ increases outwards and $2m<r$ there is a set that is open in $C^3$, that has elements in every $C^0$ neighbourhood of all data on polar slices, and that has the following property. For each element the data on a smaller open shell $S'$ have a development $M$ with exactly one shock $\Sigma$. It starts with strength $0$ on a sphere $X$, and $M$ is $C^\infty$ outside $J^+(X)$. If $t$ is a polar time and $t=t_*$ on $X$, its strength grows like $\sqrt{t-t_*}$, and the jump of the entropy per particle like $(t-t_*)^{3/2}$.
+\item For every sphere $\mathcal A\subset\Sigma\setminus X$ there is a continuum of developments of the same data that are equal to $M$ outside $J^+(\mathcal A)$, metric included, and no two of which are isometric relative to $S'$.
+\item The same is true with a complete initial surface in place of $S'$, for a set of data that are equal to those of a given background outside a shell. It is open in $C^3$ among such spherically symmetric data and has elements in every $C^0$ neighbourhood of the background data. The background can be a static star with vacuum outside, or a static $C^\infty$ solution on $\RR^3$ that is asymptotically flat and has positive density. Outside the shell $M$ is then as smooth as the background.
+\end{enumerate}
+\end{mainthm}
+
+\begin{mainthm}[data with many futures are dense]\label{thm:IV}
+Let the fluid be radiation or a gas as in Theorem~\textup{\ref{thm:III}}. Let any $C^\infty$ data with positive density on a connected $3$-manifold $S_0$ be given, a point $x_0\in S_0$, a neighbourhood $U$ of $x_0$, $\nu>0$ and $1\le\mathsf q<\infty$. There are $C^\infty$ data on $S_0$ that satisfy the constraint equations, are equal to the given data outside a compact subset of $U$, and differ from them by less than $\nu$ in $W^{2,\mathsf q}$ for $\bar g$ and in $W^{1,\mathsf q}$ for $k$, the density, the velocity and, for a gas, $s$, with the following properties.
+\begin{enumerate}
+\item They have a development $M$ with a surface $X$, a piece of a sphere, on which a shock $\Sigma$ starts with strength $0$, and $M$ is $C^\infty$ outside $J^+(X)$.
+\item Let $z\in\Sigma\setminus X$ be close to $X$, and let $\mathcal A$ be the piece in $M$ of the sphere through $z$. There is a continuum of developments of the new data that contain $M\setminus J^+(\mathcal A)$ with the same metric and the same fluid, and no two of which are isometric relative to $S_0$.
+\item There is a continuum of developments of the new data, no two of them isometric relative to $S_0$, each of which contains the future of $S_0$ in the maximal globally hyperbolic $C^\infty$ development of these data as a proper open subset.
+\end{enumerate}
+The same holds for every $C^\infty$ law $p(\eps)$ with $0<p'<1$, if $(\eps+p)\,p''+2p'(1-p')>0$ at $x_0$.
+\end{mainthm}
+
+Neither symmetry nor any condition at infinity is assumed. In $C^2\times C^1$ the change can be made smaller than $C_0\,\mathsf d(x_0)+\nu$, where $\mathsf d(x_0)$ measures how far the Weyl tensor at $x_0$ is from that of a spherically symmetric solution, and up to the constant $C_0$ this is optimal for the method (Theorem~\ref{thm:dense}(ii), Proposition~\ref{prop:sharp}). For radiation, and for ideal gases with $\frac43<\Gamma<\frac53$ and $c_s^2<\frac53-\Gamma$ at the start of the shock, the futures in Theorems~\ref{thm:III} and~\ref{thm:IV} can also be chosen equal to $M$, metric included, outside an arbitrarily small set. For $\Gamma\le\frac43$ and for $\Gamma\ge\frac53$ convex integration cannot start from the metric of $M$; Proposition~\ref{prop:gnoway} and Remark~\ref{rem:gregions} say for which regions this is proved. For these gases the metric behind the shock is changed first.
+
+\subsection{How the proofs work}
+\emph{Uniqueness.} Two solutions that agree in the past are compared on a small ball near the first point where they might differ. We choose on the weak solution surfaces of prescribed mean curvature with spatially harmonic coordinates, relative to the strong one. This elliptic gauge loses no derivative, so it exists for $C^{1,1}$ metrics. In it an energy for the metrics and the relative entropy of the fluids control each other, and the difference vanishes. A gluing argument leads from local to maximal developments.
+
+\emph{Gases.} The construction of the shock from a generic cusp in the first paper is extended to a flow with variable entropy. The new difficulty is the streamline that starts at the cusp: there the entropy is exactly of class $C^{1,1/2}$. For the other futures we replace the flow in a wedge behind a sphere of the shock by one with constant lower density and pressure. In the wedge only a part of the energy tensor is kept on average, which leaves enough freedom for every gas considered here, and the theorem of \cite{Paper1} turns the average into an exact solution.
+
+\emph{Data without symmetry.} Close to a point smooth data differ little from data of a suitable spherically symmetric solution. We replace them there by the data of this solution with a short compression pulse, and we cut off the difference by means of potentials, so that the constraint equations remain true. The shock forms in the domain of dependence of the small ball, and what lies outside has no influence on it.
+
+\subsection{Relation to other work}
+\emph{Our two earlier texts.} We use the definitions and elementary facts of \cite[Section~2]{Paper2}, the construction of the shock and of open sets of data in \cite[Sections~4 and~5]{Paper2}, and for changes with an unchanged metric \cite[Theorem~3.7]{Paper2}. Theorem~\ref{thm:I}, Theorem~\ref{thm:II}(i), Theorem~\ref{thm:III}(i) and the first statement of Theorem~\ref{thm:IV} do not depend on \cite{Paper1}. All statements on a continuum of developments, Theorem~\ref{thm:II}(ii) and Proposition~\ref{prop:un-entropy} depend on Theorem~B and Lemma~5.4 of the preprint \cite{Paper1}.
+
+\emph{Weak--strong uniqueness} by relative entropy is due to Dafermos \cite{Dafermos1979} and DiPerna \cite{DiPerna1979}; for the Euler equations on a given curved spacetime see LeFloch \cite{LeFloch2013}. We have not found a theorem of this kind in which the metric is unknown and only $C^{1,1}$. \emph{The development of shocks} was solved in spherical symmetry by Christodoulou and Lisibach for relativistic barotropic fluids in Minkowski space \cite{ChristodoulouLisibach2016} and by Yin for the non-relativistic gas \cite{Yin2004}; the singularity of the entropy at the streamline was found by Buckmaster, Drivas, Shkoller and Vicol \cite{BuckmasterDrivasShkollerVicol2022} in the plane. \emph{Dense sets of data with many solutions} are known for the Euler equations without gravity \cite{ChenVasseurYu2021,ChiodaroliFeireisl2024,BoutrosMarkfelder2026}. There the data that are constructed are not smooth. $C^\infty$ data with several admissible solutions were found in \cite{ChiodaroliKremlMachaSchwarzacher2021}. For dust in general relativity Nolan \cite{Nolan2003} found non-unique extensions beyond a shell crossing. More on earlier work is in Section~\ref{sec:un-remarks} and Remarks~\ref{rem:glit} and~\ref{rem:dlit}, and in \cite[Section~1.5]{Paper2}.
+
+\subsection{What is not claimed}\label{sec:intronot}
+Theorem~\ref{thm:IV} gives a dense set of data and no open one, and in the small ball the new data contain a tiny piece that is exactly spherically symmetric. Among all $C^\infty$ data with positive density, those with such a piece in a given compact set are nowhere dense in $C^2\times C^1$ (Proposition~\ref{prop:meagre}). Where $\mathsf d(x_0)\ne0$, closeness in $C^2\times C^1$ is not proved here; see the text after Proposition~\ref{prop:twokilling}. The set in Theorem~\ref{thm:III} is open only among spherically symmetric data. All statements on shocks hold for a time without a lower bound. We do not say that two given maximal developments have nothing more in common than $M\setminus J^+(X)$, or that no physical principle selects one of them; viscosity may do this. We do not refute strong cosmic censorship, which is about extensions beyond a Cauchy horizon. Gases that coexist with vacuum are not treated in Theorems~\ref{thm:I} and~\ref{thm:II}. More limits are listed in Section~\ref{sec:un-remarks} and Remarks~\ref{rem:gopen} and~\ref{rem:dnot}.
+
+\subsection{Organisation, and the use of AI}
+Section~\ref{sec:unique} proves Theorem~\ref{thm:I}, and the statement of Theorem~\ref{thm:II} for the data of \cite[Theorem~A]{Paper2}. Section~\ref{sec:gas} proves Theorem~\ref{thm:III} and, in Section~\ref{sec:gsharp}, Theorem~\ref{thm:II} for spherically symmetric data. Section~\ref{sec:density} proves Theorem~\ref{thm:IV} and the rest of Theorem~\ref{thm:II}. Sections~\ref{sec:unique} and~\ref{sec:gas} can be read independently of each other up to Section~\ref{sec:gsharp}.
+
+The results and proofs were developed with an AI system (Claude, by Anthropic) that was directed by the author. No human expert has checked the proofs at the date of this text. The same is true for the texts \cite{Paper1,Paper2}, on which we rely as described above; they have not been refereed. Section~\ref{sec:ai} says what was done to find errors, and what has not been verified.

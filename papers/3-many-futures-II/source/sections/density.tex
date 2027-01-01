@@ -1,0 +1,724 @@
+\section{Data without symmetry}\label{sec:density}
+
+So far the data were spherically symmetric. In this section no symmetry is assumed. We show that smooth data with a continuum of futures are dense. For radiation, for ideal gases of index $1<\Gamma<2$, and for every other law where it is genuinely nonlinear, the following is true: near any given point with matter, any smooth data can be changed in an arbitrarily small ball, and as little as one likes in $W^{2,\mathsf q}\times W^{1,\mathsf q}$ for every $\mathsf q<\infty$, so that a shock forms and the future is no longer determined (Theorem~\ref{thm:dense}). The new data contain, in this ball, a tiny piece of a spherically symmetric solution. What the data are elsewhere does not matter (Theorem~\ref{thm:rest}). No two of the futures fit into one space-time, there is no largest development, and the maximal \emph{smooth} development can be extended inside the domain of dependence of the initial surface (Theorem~\ref{thm:nocommon}). Also here the largest part that contains its own past and is common to all maximal futures is the part that the start of the shock cannot influence (Corollary~\ref{cor:dunique}). The last part of the section says how strong and how weak this kind of density is (Propositions~\ref{prop:sharp} to~\ref{prop:twokilling}). We do not prove that data without symmetry and with several futures contain an open set.
+
+\subsection{Results}\label{sec:dresults}
+
+\emph{Setting.} Solutions, shock points, developments and isometries relative to the initial surface are those of \cite[Definitions 2.1, 2.4, 2.7 and 2.16]{Paper2}. So metrics are of class $C^{1,1}$; the fluid is barotropic, $p=p(\eps)$, for instance radiation, $p=\eps/3$, or it is a gas with the density $n$ of particles and the entropy $s$ per particle; Einstein's equations hold almost everywhere; entropy does not decrease, and for a gas particles are conserved; the initial surface is a Cauchy surface. All notions of causality refer to the light cones of the metric and not to the sound cones. The sound speed is $c_s$, and we assume $0<c_s<1$ throughout. The energy tensor is written $\mathbf T$ in this section, because $T$ will be a time.
+
+Let $\mathbf d=(\bar g,k,\eps,u)$, for a gas with $n$ in addition, be data on a connected $3$-manifold $S_0$. Let $\mathsf n$ be the future unit normal of $S_0$, $k=\nabla\mathsf n$ (this sign is convenient for the constraints; in Section~\ref{sec:unique} it is the opposite one), and $u=\gamma(\mathsf n+v)$ with $v$ tangent to $S_0$ and $|v|<1$. We assume that $\mathbf d$ has a development $\hat M$, and we consider a point $x_0\in S_0$ near which $\hat M$ is $C^\infty$, with $\eps(x_0)>0$. \emph{If the data are $C^\infty$ with $\eps>0$ on all of $S_0$, the existence of $\hat M$ is no assumption}, because then there is a $C^\infty$ development \cite{FouresBruhat1958}. Nothing else is assumed: no symmetry, no completeness, nothing about infinity. If $\eps$ vanishes somewhere, $\hat M$ may be any development, for instance that of a star with a surface.
+
+We use the two conditions on a state from Section~\ref{sec:gas}: genuine nonlinearity \eqref{eq:gG}, which for a law $p(\eps)$ is $(\eps+p)\,p''+2p'(1-p')>0$, and for gases \eqref{eq:gE}. For radiation $(\eps+p)\,p''+2p'(1-p')=\frac49$. For the ideal gas $p=(\Gamma-1)(\eps-n)$ with any $1<\Gamma<2$, and for the monatomic gas of kinetic theory, both conditions hold at every state (Proposition~\ref{prop:kinetic}).
+
+Let $E_u$ and $B_u$ be the electric and the magnetic part of the Weyl tensor at $x_0$ \emph{in the rest frame of the fluid}. They are determined by the data, see \eqref{eq:dE1}, \eqref{eq:dB1}. We put
+\begin{equation}\label{eq:dd}
+\mathsf d(x_0)=\min_{\mu\in\RR,\ |\mathsf e|=1}\Big|E_u-\frac\mu2\,(3\,\mathsf e\otimes\mathsf e-1)\Big|+|B_u| .
+\end{equation}
+This number measures how far the Weyl tensor and the velocity of the fluid at $x_0$ are from those of a spherically symmetric solution. It depends on the space-time and the fluid at $x_0$ and not on the slice.
+
+\begin{theorem}[data with many futures are dense]\label{thm:dense}
+Let \eqref{eq:gG} hold at $x_0$, and for a gas also \eqref{eq:gE}. Let $U$ be a neighbourhood of $x_0$, $\nu>0$ and $1\le\mathsf q<\infty$. There are data $\mathbf d'=(\bar g',k',\eps',u')$ on $S_0$, for a gas with $n'$, that are $C^\infty$ near $x_0$ and wherever $\mathbf d$ is, and that have the following properties.
+\begin{enumerate}
+\item \emph{A small change in a small ball.} $\mathbf d'$ satisfies the constraint equations, is equal to $\mathbf d$ outside a compact set $K\subset U$, and
+\begin{equation}\label{eq:dnorm}
+\|\bar g'-\bar g\|_{W^{2,\mathsf q}}+\|k'-k\|_{W^{1,\mathsf q}}+\|\eps'-\eps\|_{W^{1,\mathsf q}}+\|v'-v\|_{W^{1,\mathsf q}}<\nu ,
+\end{equation}
+for a gas also $\|s'-s\|_{W^{1,\mathsf q}}<\nu$. For large $\mathsf q$ this contains closeness in $C^{1,a}\times C^{0,a}\times C^{0,a}\times C^{0,a}$, $a<1$ given.
+\item \emph{Second derivatives.} In normal coordinates of $\bar g$ at $x_0$
+\[
+\sup|\partial^2(\bar g'-\bar g)|+\sup|\partial(k'-k)|\le C_0\,\mathsf d(x_0)+\nu
+\]
+with a number $C_0$ that depends only on $|v(x_0)|$. So where $\mathsf d(x_0)=0$ the data are close in $C^2\times C^1\times C^0\times C^0$.
+\item \emph{A shock forms.} $\mathbf d'$ has a development $M$ with a surface $X$ in the future of $S_0$, a piece of a sphere. Outside $J^+(X)$ it is $C^\infty$ near $K$ and in the domain of dependence of $K$, and everywhere if $\hat M$ is $C^\infty$. On $X$ a shock $\Sigma$ starts with strength $0$. All points of $\Sigma\setminus X$ are shock points; near each of them metric and fluid are $C^\infty$ on both sides up to $\Sigma$. $X$ and $\Sigma$ lie in the domain of dependence of $K$. With $J(K)=J^+(K)\cup J^-(K)$, $S_0\setminus K$ is a Cauchy surface of $M\setminus J(K)$, with the data $\mathbf d$.
+\item \emph{A continuum of futures.} Let $q\in\Sigma\setminus X$ be close to $X$.
+\begin{enumerate}
+\item[\textup{(a)}] Let $\mathcal A\ni q$ be the piece in $M$ of the sphere through $q$. There is a continuum of developments of $\mathbf d'$ that contain $M\setminus J^+(\mathcal A)$, with the same metric and the same fluid, and a neighbourhood of $q$, and no two of which are isometric relative to $S_0$.
+\item[\textup{(b)}] Let the fluid be radiation, or a gas for which $p_\eps$ lies strictly between $\frac13$ and $\frac23-c_s^2$ at $x_0$. Given a neighbourhood $\Uc$ of $q$, there is also such a continuum of developments on the manifold $M$ itself that are equal to $M$, metric included, outside $\Uc$.
+\end{enumerate}
+\item \emph{Local symmetry.} On a small ball in $U$ the data $\mathbf d'$ are exactly those of a surface in a spherically symmetric solution. A centre of symmetry need not exist.
+\end{enumerate}
+\end{theorem}
+
+For radiation, for every ideal gas with $1<\Gamma<2$, and for the monatomic gas of kinetic theory $x_0$ is therefore \emph{any} point with matter. All futures obey the same law of the fluid, all conservation laws and the second law, and they are the same until after a shock has formed. By Lemma~\ref{lem:typeD} below, $\mathsf d(x_0)=0$ at every point near which the solution is spherically, plane or hyperbolically symmetric, for instance in a Friedmann universe or in a static star. At a centre of symmetry, where the orbits are not surfaces and the lemma does not apply, this follows by continuity. Moreover $\mathsf d(x_0)=0$ at every conformally flat point. All this is true on every slice, symmetric or not. The condition in (iv)(b) is that of \cite[Lemma 3.6]{Paper2}. For the ideal gas it says $\frac43<\Gamma<\frac53$ and $c_s^2<\frac53-\Gamma$.
+
+The next theorem is the reason why nothing has to be known about the data far away. For a hypersurface $B$ let $D^+(B)$ be the set of all points $x$ such that every past directed causal curve from $x$ that has no past endpoint meets $B$.
+
+\begin{theorem}[the rest of the universe does not matter]\label{thm:rest}
+Let $\mathbf d_0$ be spherically symmetric $C^\infty$ data on a shell that satisfy the conditions \textup{(C)} and \textup{(D)} of \cite[Definition 4.3]{Paper2}, for a gas those of Section~\textup{\ref{sec:gas}}. Let $M_I$ be their development on the smaller shell $S'$ in \cite[Theorem 5.3]{Paper2}, for a gas in Theorem~\textup{\ref{thm:gasshell}}, continued smoothly a little to the past of $S'$, and let $X$ be the sphere on which its shock $\Sigma$ starts. For a gas let \eqref{eq:gE} hold on $X$.
+\begin{enumerate}
+\item Let $B\subset M_I\setminus J^+(X)$ be a $C^\infty$ spacelike hypersurface that every causal curve of $M_I$ meets at most once, and let $q_*\in X\cap D^+(B)$. Let $\mathbf d$ be any data on a connected $3$-manifold $S_0$ that agree on an open set $S_1\subset S_0$ with the data of $B$ and that have a development which is $C^\infty$ near $S_1$. Then $\mathbf d$ has a development $M$ in which this shock starts on a neighbourhood of $q_*$ in $X$, and it has the continua of developments of Theorem~\textup{\ref{thm:dense}(iv)}, \textup{(b)} if the fluid is radiation or a gas for which $p_\eps$ lies strictly between $\frac13$ and $\frac23-c_s^2$ on $X$.
+\item Let $B\subset S'$ be open and contain $J^-(q_*)\cap S'$ for a point $q_*\in X$. Then \textup{(i)} holds with the same $B$ for all spherically symmetric $C^\infty$ data on the shell that are sufficiently close to $\mathbf d_0$ in $C^3$.
+\end{enumerate}
+\end{theorem}
+
+Data $\mathbf d_0$ of this kind exist in every $C^0$ neighbourhood of all polar data with \eqref{eq:gG} at one sphere \cite[Theorem 5.3(i)]{Paper2}. The set $B$ in (ii) can be a small ball in $S'$: by \cite[Proposition 4.4]{Paper2} the cusp forms as early as we like, so that $J^-(q_*)\cap S'$ is as small as we like.
+
+\begin{theorem}[no common space-time, no largest development]\label{thm:nocommon}
+Let $\mathbf d$ be the data $\mathbf d'$ of Theorem~\textup{\ref{thm:dense}} or the data $\mathbf d$ of Theorem~\textup{\ref{thm:rest}}, and let $\mathfrak F$ be one of the continua of developments in \textup{(a)} or \textup{(b)}.
+\begin{enumerate}
+\item Two different elements of $\mathfrak F$ cannot both be embedded in one space-time with a $C^{1,1}$ metric by isometric $C^2$ maps that preserve the time orientation and agree on $S_0$.
+\item $\mathbf d$ has a continuum of maximal developments, no two of which are isometric relative to $S_0$. There is no development in which all others can be embedded.
+\item Let $\mathbf d$ be $C^\infty$ with $\eps>0$ on all of $S_0$, and let $M_{\max}$ be the maximal globally hyperbolic $C^\infty$ development of $\mathbf d$, which is unique. There is a continuum of developments of $\mathbf d$, no two of them isometric relative to $S_0$, each of which contains $M_{\max}$ as a proper open subset.
+\end{enumerate}
+\end{theorem}
+
+In (iii) $S_0$ is a Cauchy surface of the larger space-times. So $M_{\max}$ is extended inside the domain of dependence of $S_0$. No Cauchy horizon is crossed, the metric has no singularity, and gravity need not be strong.
+
+\begin{corollary}[unique until the shock, without symmetry]\label{cor:dunique}
+Let the fluid be an ideal gas with $1<\Gamma<2$, the monatomic gas of kinetic theory, or a $C^\infty$ law \eqref{eq:un-L} with $\eps_s=0$ and $c_s<1$, for instance radiation. Let $\mathbf d$ be $C^\infty$ with $\eps>0$ on all of $S_0$, and let \eqref{eq:gG} hold at $x_0$. Let $\hat M$ be a $C^\infty$ development of $\mathbf d$; it exists. Let $\mathbf d'$, $M$ and $X$ be as in Theorem~\textup{\ref{thm:dense}} for this $\hat M$, so that $M$ is $C^\infty$ outside $J^+(X)$. Then the statements \textup{(i)}, \textup{(ii)} and \textup{(iii)} of Theorem~\textup{\ref{thm:gsharp}} hold for $\mathbf d'$, $M$ and $X$. So $M\setminus J^+(X)$ is the largest open past set of $M$ that is contained in all maximal weak developments of $\mathbf d'$.
+\end{corollary}
+
+How good is the topology \eqref{eq:dnorm}? \emph{Locally symmetric near a point} will mean: near this point there is a three-dimensional Lie algebra of Killing fields whose orbits are spacelike surfaces. This is spherical, plane or hyperbolic symmetry. By Theorem~\ref{thm:dense}(v) the data $\mathbf d'$ have this property.
+
+\begin{proposition}[Theorem~\ref{thm:dense}(ii) is sharp for this method]\label{prop:sharp}
+There is a number $c_0>0$ that depends only on $|v(x_0)|$ with the following property. For every $\nu_1>0$ there are $\nu_0>0$ and a neighbourhood $U_0$ of $x_0$ such that for all $C^\infty$ data $\mathbf d'$ that are $\nu_0$-close to $\mathbf d$ on $U_0$ in $C^1\times C^0\times C^0\times C^0$ and whose solution is locally symmetric near a point of $U_0$, in normal coordinates of $\bar g$ at $x_0$, as in Theorem~\textup{\ref{thm:dense}(ii)},
+\[
+\sup_{U_0}|\partial^2(\bar g'-\bar g)|+\sup_{U_0}|\partial(k'-k)|\ \ge\ c_0\,\mathsf d(x_0)-\nu_1 .
+\]
+\end{proposition}
+
+So with locally symmetric data one comes close to $\mathbf d$ in $C^2\times C^1$ at $x_0$ if and only if $\mathsf d(x_0)=0$, and otherwise the best distance lies between $c_0\,\mathsf d(x_0)$ and $C_0\,\mathsf d(x_0)$.
+
+\begin{proposition}[locally symmetric data are rare in finer topologies]\label{prop:meagre}
+Consider the set of all $C^\infty$ data on $S_0$ with $\eps>0$, with the topology of $C^j\times C^{j-1}$ convergence of $(\bar g,k)$ on compact sets, $2\le j\le\infty$; for a gas with convergence of $s$ in $C^{j-2}$ in addition. For $x\in S_0$ let $\mathsf d(x)$ be the number \eqref{eq:dd} at the point $x$, and let $K_0\subset S_0$ be compact. The data with $\mathsf d(x)>0$ for all $x\in K_0$ form an open and dense set. So the data whose solution is locally symmetric near some point of $K_0$ lie in a closed set without interior points.
+\end{proposition}
+
+So it depends on the topology how common the data $\mathbf d'$ of Theorem~\ref{thm:dense} are. Let $U$ be relatively compact. In the topology \eqref{eq:dnorm} there are such data in every neighbourhood of $\mathbf d$. But in $C^2\times C^1$ all data $\mathbf d'$ that the theorem gives for this $U$, for all $C^\infty$ data $\mathbf d$ with $\eps>0$ together, lie in one closed set without interior points; take $K_0=\overline U$. This says nothing about the set of \emph{all} data with several futures.
+
+\begin{proposition}[data with two commuting Killing fields]\label{prop:twokilling}
+In every neighbourhood of $\mathbf d$ in $C^2\times C^1\times C^0\times C^0$ there are data that are equal to $\mathbf d$ outside a compact subset of $U$, $C^\infty$ near $x_0$, and whose solution has two commuting Killing fields with spacelike two-dimensional orbits near $x_0$.
+\end{proposition}
+
+So density in $C^2\times C^1\times C^0\times C^0$ would follow, with the arguments below, from a theorem in one space dimension: that every solution with two such Killing fields can be changed by a pulse that is small in this topology so that a shock with smooth sides forms. We do not prove this here; in this class gravitational waves cross the shock. Weak solutions with shocks and gravitational waves exist globally in the related class of Gowdy symmetry on $T^3$, for data of low regularity \cite{LeFlochRendall2011,GrubicLeFloch2013}.
+
+\emph{What the results rest on.} Theorem~\ref{thm:dense}(iv) and what is derived from it use Theorem~B and Lemma~5.4 of the preprint \cite{Paper1}. For radiation nothing from Section~\ref{sec:gas} is needed if (iv)(a) is left out, and then the results use only \cite{Paper1,Paper2} and standard theorems on smooth solutions. Statement (iv)(a) and all statements on gases with an entropy use Section~\ref{sec:gas}. Theorem~\ref{thm:dense}(i), (ii), (v) and Propositions~\ref{prop:sharp} to~\ref{prop:twokilling} use no theorem about shocks. Corollary~\ref{cor:dunique} uses Section~\ref{sec:unique}, too; its first statement does not use \cite{Paper1}.
+
+\subsection{Domains of dependence}\label{sec:ddom}
+In this subsection $\mathcal N$ is a space-time with a metric of class $C^{1,1}$ and $B\subset\mathcal N$ is an embedded $C^\infty$ spacelike hypersurface, not necessarily closed, that every causal curve of $\mathcal N$ meets at most once. $D^-(B)$ is defined like $D^+(B)$ with ``future'' in place of ``past'', and $D(B)=D^+(B)\cup D^-(B)$.
+
+\begin{lemma}\label{lem:ddom}
+\begin{enumerate}
+\item[\textup{(a)}] $D(B)$ is open, and $B$ is a Cauchy surface of $D(B)$.
+\item[\textup{(b)}] Let $x\in D^+(B)\setminus B$. Then $J^-(x)\cap B$ is compact. If $B'\subset B$ is relatively open and contains $J^-(x)\cap B$, then a neighbourhood of $x$ is contained in $D^+(B')$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Let $x_j\to x\in D^+(B)$, and let $\gamma_j$ be past directed causal curves from $x_j$ without past endpoint. By \cite[Lemma 2.9]{Paper2} a subsequence converges locally uniformly to such a curve $\gamma$ from $x$. It meets $B$ at a point $b=\gamma(\sigma)$. Near $b$ there are coordinates in which $B$ is $\{y^0=0\}$ and $y^0$ increases strictly along future directed causal curves. If $\sigma>0$, then $y^0$ is positive just before $b$ on $\gamma$ and negative just after it. So for large $j$ the curve $\gamma_j$ crosses $B$ near $b$. If $\sigma=0$, that is $x=b\in B$, this is still true if $y^0(x_j)\ge0$. We conclude: \emph{for a subsequence $\gamma_j$ meets $B$ at points that converge to $b$, if $x\notin B$, or if $x\in B$ and $y^0(x_j)\ge0$.} For $x\in B$ and $y^0(x_j)<0$ the same holds with future directed curves.
+
+So $D(B)$ is open. For (b) let $b_j\in J^-(x_j)\cap B$ and let $\gamma_j$ run from $x_j$ through $b_j$. As $\gamma_j$ meets $B$ only once, a subsequence of $(b_j)$ converges to $b\in J^-(x)\cap B$. With $x_j=x$ this is the compactness. If points $x_j\to x$ were not in $D^+(B')$, there would be curves $\gamma_j$ as above that do not meet $B'$. For large $j$ $x_j\in D^+(B)$, so they meet $B$ in points $b_j\in B\setminus B'$, and a limit point is in $J^-(x)\cap B\setminus B'=\emptyset$.
+
+It remains to show that an inextendible causal curve $\gamma$ of $D(B)$ meets $B$. Let $x\in D^+(B)$ be a point of it; the other case is the same. Follow $\gamma$ from $x$ to the past, and beyond a possible endpoint in $\mathcal N$ to a curve without past endpoint in $\mathcal N$. It meets $B$ at one point $b$. Let $y$ lie on it between $x$ and $b$. Every past directed causal curve from $y$ without past endpoint, put behind the piece from $x$ to $y$, meets $B$, and this piece does not. So $y\in D^+(B)$. Hence the curve does not leave $D(B)$ before it reaches $b\in B$, and $b\in\gamma$.
+\end{proof}
+
+\subsection{One piece of a shock is enough}\label{sec:dpiece}
+We collect what is needed of a spherically symmetric solution with a shock. Consider the plane with coordinates $(x^+,x^-)$, and let $T=\frac12(x^++x^-)$. For a subset $\mathcal Q$ of this plane and $y\in\mathcal Q$ let
+\[
+\mathcal F(y)=\{x\in\mathcal Q:\ x^+(x)\ge x^+(y),\ x^-(x)\ge x^-(y)\}.
+\]
+
+\begin{definition}[shock piece]\label{def:piece}
+A \emph{shock piece} $(\Pc,B,q_*)$ consists of a spherically symmetric solution on $\Pc=\mathcal Q\times S^2$, $\mathcal Q$ a connected open subset of the plane, a $C^\infty$ spacelike hypersurface $B\subset\Pc$ and a point $q_*=(p_*,\omega_0)\in\Pc$ such that the following holds.
+\begin{itemize}
+\item[\textup{(P1)}] $g=-e^{2\varpi}\,dx^+dx^-+r^2d\Omega^2$, where $\varpi$ and $r$ are $C^{1,1}$ functions of $(x^+,x^-)$ and both coordinates increase to the future; they are of class $C^{2,1}$ for the $C^\infty$ structure of $\Pc$.
+\item[\textup{(P2)}] $\Pc$ is $C^\infty$ outside $\mathcal F(p_*)\times S^2$. A timelike curve $\Sigma\subset\mathcal Q\setminus\{p_*\}$ starts at $p_*$, and all points of $\Sigma\times S^2$ are shock points. The flow ahead of $\Sigma$, which is on the right, can be continued near each point of $\Sigma$ as a $C^\infty$ solution beyond $\Sigma$. There is a timelike curve in $\mathcal Q$ that ends at $p_*$, coming from the past, along which $|u(p)|\to\infty$, where $u(p)$ is the derivative of the pressure in the direction $u$.
+\item[\textup{(P3)}] For $y\in\{p_*\}\cup\Sigma$ and $x\in\mathcal F(y)$ the closed rectangle of all $x'$ with $x^\pm(y)\le x'^\pm\le x^\pm(x)$ is contained in $\mathcal Q$.
+\item[\textup{(P4)}] Every causal curve of $\Pc$ meets $B$ at most once, $B$ does not meet $\mathcal F(p_*)\times S^2$, and $q_*\in D^+(B)$.
+\end{itemize}
+\end{definition}
+
+A causal vector satisfies $r^2|d\omega|^2\le e^{2\varpi}dx^+dx^-$. So $x^+$ and $x^-$ do not decrease along future directed causal curves, and $T$ increases strictly. In particular $\mathcal F(y)\times S^2$ is a closed \emph{future set}: a future directed causal curve that enters it does not leave it. As $\Sigma$ is timelike, $\Sigma\subset\mathcal F(p_*)$, and $\mathcal F(y)$ lies in the interior of $\mathcal F(p_*)$ for $y\in\Sigma$. (P1) to (P3) persist if $x^+$ and $x^-$ are replaced by increasing $C^\infty$ functions of themselves.
+
+\begin{lemma}\label{lem:shellpiece}
+Let spherically symmetric $C^\infty$ data on a shell satisfy \textup{(C)} and \textup{(D)}. Their development $M_I$ on $S'$, together with a thin $C^\infty$ collar to the past of $S'$, has the properties \textup{(P1)} to \textup{(P3)}, where $\{p_*\}\times S^2$ is the sphere on which the shock starts, and $S'$ is $\{T=0\}$. Moreover, with a point $x$ above $S'$ the closed triangle $\{x'^\pm\le x^\pm(x),\ T\ge0\}$ is contained in $\mathcal Q$.
+\end{lemma}
+
+\begin{proof}
+$M_I$ is the product of $S^2$ with the set called $\Pc$ in \cite[Proposition 4.11]{Paper2}, where the base curve is the given surface. (P1), the statement on triangles and the regularity are (a) to (c) there. In the collar the null coordinates are continued as functions that are constant along light rays, and everything is smooth. The sets on which the solution is not $C^\infty$ are $p_*$, $\Sigma$ and the ingoing sound ray that starts at $p_*$, for a gas also the streamline that starts there. They are timelike curves from $p_*$, so they lie in $\mathcal F(p_*)$. The points of $\Sigma$ are shock points by (d) there. By \cite[Theorem 4.7(ii)]{Paper2} the function $\hat A$ of the solution ahead is positive on $\Sigma$. So by \cite[Lemma 4.1(b)]{Paper2} this solution goes on beyond $\Sigma$. (P3) follows from the statement on triangles, since the points of the rectangle have $T\ge T(y)>0$.
+
+For the last statement of (P2) consider the outgoing sound ray $\alpha=\alpha(p_*)$ in the labels of \cite[Section 4]{Paper2}. There $L_-R_+=P/A$, $L_+R_-=Q/B$ and $L_\pm R_\pm=F_\pm$, with $P,Q,F_\pm$ and $1/B$ bounded. As $u=\frac12(L_++L_-)$ and $\ell=\frac12(R_+-R_-)$,
+\begin{equation}\label{eq:dblow}
+u(\ell)=\frac P{4A}+O(1),\qquad u(p)=c_s\,(\eps+p)\,u(\ell).
+\end{equation}
+Before $p_*$ we have $A>0$ on this ray, and at $p_*$ $A=0$ and $P>0$. So $u(p)\to\infty$. For a gas $\ell$ is not a function of the state alone, but \cite[(4.5)]{Paper2} holds with $dp=c_s(\eps+p)\,d\ell$ along $u$ and along $e$, and the same computation gives $u(p)=\frac14c_s(\eps+p)P/A+O(1)$, where $P/A$ is $L_-\psi+(c_s(\eps+p))^{-1}L_-p$. For gases use Theorem~\ref{thm:gasshell} in place of the quoted statements.
+\end{proof}
+
+\begin{lemma}[changing data in a compact set]\label{lem:dchange}
+Let $\hat M$ be a development of $\mathbf d$, let $U\subset S_0$ be open and let $\hat M$ be $C^\infty$ near $U$. Let $\mathbf d'$ be data on $S_0$ that are $C^\infty$ on $U$, with $\eps,\eps'>0$ on $U$, and equal to $\mathbf d$ outside a compact set $K\subset U$. Then $\mathbf d'$ has a development $\hat M'$ that is $C^\infty$ near $U$ and that near $S_0\setminus U$ is a part of $\hat M$.
+\end{lemma}
+
+\begin{proof}
+Choose compact sets with $K\subset\intr K_1$, $K_1\subset\intr K_2$, $K_2\subset U$. Let $\xi$ be a $C^\infty$ future directed timelike vector field on $\hat M$ that near $K_2$ is the unit tangent field of the geodesics orthogonal to $S_0$, and let $t$ be the parameter of its integral curves with $t=0$ on $S_0$. So a neighbourhood of $S_0$ is a set of pairs $(t,x)$, $x\in S_0$, $|t|<\delta(x)$. Over $\intr K_2$ take the metric and the fluid of a local $C^\infty$ solution for $\mathbf d'$, written in the same way with its own orthogonal geodesics and proper time, and over $S_0\setminus K_1$ those of $\hat M$. By the uniqueness of $C^\infty$ solutions the two agree over $\intr K_2\setminus K_1$ for small $|t|$, uniformly, since the closure of this set is a compact subset of $U\setminus K$. So for a suitable $\delta$ we get a solution on $\{|t|<\delta(x)\}$. If $\delta$ is small, $dt$ is timelike and $S_0$ is met at most once by causal curves. Let $\hat M'$ be the domain of dependence of $S_0$ and use Lemma~\ref{lem:ddom}(a).
+\end{proof}
+
+\begin{proposition}[one piece of a shock is enough]\label{prop:piece}
+Let $(\Pc,B,q_*)$ be a shock piece. Let $\mathbf d$ be data on $S_0$ with a development $\hat M$ that agree on an open set $S_1\subset S_0$ with the data of $B$, where $S_1$ is identified with $B$, and let $\hat M$ be $C^\infty$ near $S_1$.
+\begin{enumerate}
+\item $\mathbf d$ has a development $M=M_0\cup M_1$, where $M_0$ is an open neighbourhood of $S_0$ in $\hat M$, and $M_1$ is an open neighbourhood of $q_*$ in $\Pc$ that is contained in the domain of dependence of $S_1$ in $M$. For $y\in\{p_*\}\cup\Sigma$ let $\mathcal A_y=(\{y\}\times S^2)\cap M_1$. Then
+\begin{equation}\label{eq:dJ}
+J^+_M(\mathcal A_y)=M_1\cap(\mathcal F(y)\times S^2),
+\end{equation}
+and this set is closed in $M$ and contained in the future of $S_0$.
+\item Let $q=(y_1,\omega_1)\in M_1$ with $y_1\in\Sigma$; this includes all $q$ near $q_*$ with $y_1\in\Sigma$. For a gas let \eqref{eq:gE} hold at $p_*$ and let $y_1$ be sufficiently close to $p_*$. Then there is a continuum of developments $M_\lambda$ of $\mathbf d$ that contain $M\setminus J^+(\mathcal A_{y_1})$, with the metric and the fluid of $M$, and a neighbourhood of $q$, and no two of which are isometric relative to $S_0$.
+\item Let the fluid be radiation, or a gas for which $p_\eps$ lies strictly between $\frac13$ and $\frac23-c_s^2$ at $p_*$ and let $y_1$ be sufficiently close to $p_*$. Given a neighbourhood $\Uc$ of $q$, there is such a continuum on the manifold $M$ that is equal to $M$ outside $\Uc$, metric included.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}[Proof of \textup{(i)}]
+\step{Choices.} By Lemma~\ref{lem:ddom}(b) $J^-(q_*)\cap B$ is compact. Let $B_2\Subset B_3\Subset B$ be open with $J^-(q_*)\cap B\subset B_2$, and let $M_1=D_{\Pc}(B_2)$. By the same lemma $M_1$ is open, $B_2$ is a Cauchy surface of it, and $q_*\in M_1$.
+
+By the uniqueness of $C^\infty$ solutions there is an isometry $\phi$ of a neighbourhood of $S_1$ in $\hat M$ onto a neighbourhood of $B$ in $\Pc$ that preserves the fluid and the time orientation and is the given identification on $S_1$. Let $\xi$ and $t$ be as in the last proof, and let $\pi(t,x)=x$; we say that $(t,x)$ lies over $x$. The compact set $\overline{B_3}\subset B$ does not meet the closed set $\mathcal F(p_*)\times S^2$. So there is a neighbourhood $\mathcal N=\{|t|<\delta(x)\}$ of $S_0$ such that $\phi$ is defined on the part of $\mathcal N$ over $\overline{B_3}$ and maps it into $\Pc\setminus(\mathcal F(p_*)\times S^2)$, and such that $t$ increases strictly along future directed causal curves of $\mathcal N$. Let $M_0$ be the domain of dependence of $S_0$ in $\mathcal N$. By Lemma~\ref{lem:ddom}(a) it is open and $S_0$ is a Cauchy surface of it. Let
+\[
+\mathcal Y=\{y\in M_0:\ \pi(y)\in B_3,\ \phi(y)\in M_1\},\qquad M=(M_0\sqcup M_1)\,/\,(y\sim\phi(y),\ y\in\mathcal Y).
+\]
+
+\step{$M$ is Hausdorff.} Let $y_i\in\mathcal Y$ with $y_i\to y\in M_0$ and $\phi(y_i)\to y'\in M_1$. We have to show $y\in\mathcal Y$ and $\phi(y)=y'$. As $\pi(y)\in\overline{B_3}$, $\phi$ is defined at $y$, and $\phi(y)=y'$. The integral curve of $\xi$ from $y$ to $\pi(y)$ is mapped by $\phi$ to a timelike curve from $y'$ to $\phi(\pi(y))\in B$. Extend it to an inextendible causal curve of $\Pc$. This curve goes through $y'\in D(B_2)$, so it meets $B_2$, and it meets $B$ only once. So $\phi(\pi(y))\in B_2$, that is, $\pi(y)\in B_2\subset B_3$, and $y\in\mathcal Y$.
+
+\step{$S_0$ is a Cauchy surface.} Let $\gamma$ be an inextendible causal curve of $M$. It has a point in $M_0$ or in $M_1$, and the part of $\gamma$ around this point in the open set $M_0$ or $M_1$ is inextendible there. So it meets $S_0$ or $B_2\subset S_0$. The futures of $S_0$ in $M_0$ and of $B_2$ in $M_1$ agree on $\mathcal Y$: the image of the integral curve of $\xi$ from $y\in\mathcal Y$ to $\pi(y)$ leads from $\phi(y)$ to $B_2$. The same is true for the pasts. So $M\setminus S_0$ is the union of two disjoint open sets $M^+$ and $M^-$, and a future directed causal curve that meets $S_0$ passes from $M^-$ to $M^+$. So it meets $S_0$ only once. Every point of $M_0$ or $M_1$ is connected to $S_0$ by a causal curve, so $M$ is connected, and $M$ is a development of $\mathbf d$. An inextendible causal curve of $M$ through a point of $M_1$ meets $B_2$, so $M_1$ lies in the domain of dependence of $S_1$.
+
+\step{Proof of \eqref{eq:dJ}.} Let $Z=M_1\cap(\mathcal F(y)\times S^2)$. \emph{$Z$ is closed in $M$.} It is closed in $M_1$. If points $z_i\in Z$ converge to a point of $M_0$, then $z_i\in M_0$ for large $i$; but no point over $B_3$ is mapped into $\mathcal F(p_*)\times S^2$. \emph{$J^+(\mathcal A_y)\subset Z$.} Let a future directed causal curve start in $\mathcal A_y$. The set of parameters at which it is in $Z$ is closed, and it is open, because $M_1$ is open and $\mathcal F(y)\times S^2$ is a future set of $\Pc$. \emph{$Z\subset J^+(\mathcal A_y)$.} Let $(x,\omega)\in Z$. A future directed causal curve from $(x,\omega)$ stays in $\mathcal F(p_*)\times S^2$, which does not meet $B$. So $(x,\omega)\notin D^-(B_2)$, hence $(x,\omega)\in D^+(B_2)$. By (P3) two pieces of light rays lead in $\mathcal F(y)\times\{\omega\}$ from $(x,\omega)$ to the past to $(y,\omega)$. They do not meet $B$. So every past directed causal curve from a point of them without past endpoint meets $B_2$. Hence they lie in $D^+(B_2)\subset M_1$, $(y,\omega)\in\mathcal A_y$, and $(x,\omega)\in J^+(\mathcal A_y)$. We have seen that $Z\subset D^+(B_2)\setminus B_2\subset M^+$.
+\end{proof}
+
+For (ii) we need the \emph{wedge} of Section~\ref{sec:gas}. Behind a sphere of the shock, in a thin wedge that starts there, the solution is replaced by one with a constant density that is a little lower.
+
+\begin{lemma}[a wedge over the cap]\label{lem:dwedge}
+In the situation of Proposition~\textup{\ref{prop:piece}(ii)} let $\mathcal F_1=\mathcal F(y_1)$. For every $\lambda$ in a set of the power of the continuum there are an open square $\mathsf v_\lambda\subset\mathcal Q$ around $y_1$ in the $(x^+,x^-)$-plane, as small as we like, and a solution $g_\lambda$ on $\mathsf v_\lambda\times S^2$ for the same law such that the following holds.
+\begin{enumerate}
+\item[\textup{(a)}] On $(\mathsf v_\lambda\setminus\mathcal F_1)\times S^2$ metric and fluid are those of $\Pc$.
+\item[\textup{(b)}] $T$ increases strictly along future directed causal curves of $g_\lambda$.
+\item[\textup{(c)}] In $\mathsf v_\lambda\cap\mathcal F_1$ there are two timelike curves from $y_1$, the left wall and the right wall. Between them $\eps$ is a constant $\eps_\lambda$ and the metric is $C^2$. For $\lambda\ne\lambda'$ we have $\eps_\lambda\ne\eps_{\lambda'}$.
+\item[\textup{(d)}] To the right of $\Sigma$ before $y_1$ and to the right of the right wall after $y_1$ the solution is the flow ahead of $\Sigma$, continued beyond $\Sigma$ up to the right wall. As a curve in this flow the right wall does not depend on $\lambda$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+This is Theorem~\ref{thm:wedge} at the sphere $\{y_1\}\times S^2$. The construction there takes place near this sphere. It uses that $r>2m$, that the solution is $C^\infty$ on both sides up to $\Sigma$, that the flow ahead continues beyond $\Sigma$, that $\Sigma$ is faster than sound relative to the fluid ahead and produces entropy strictly, and for a gas that \eqref{eq:gE} holds behind $\Sigma$. All this is true here; \eqref{eq:gE} is an open condition, and the state behind $\Sigma$ near $p_*$ is close to the state at $p_*$. No centre and no sign of $m$ is used. The construction starts with a spherically symmetric metric $g_0$ of class $C^{1,1}$ that is equal to $g$ outside $\mathcal F_1$, since $\Sigma$ and the walls are slower than light. Near the sphere it has null coordinates in which its coefficients are $C^{1,1}$. Every light ray near $y_1$ comes from outside $\mathcal F_1$. So $x^+$ and $x^-$ can be continued as constants along the light rays of $g_0$. Outside $\mathcal F_1$ they and the other null coordinates are functions of each other of class $C^{2,1}$, because both conformal factors are $C^{1,1}$. Hence $g_0=-e^{2\varpi}dx^+dx^-+r^2d\Omega^2$ with $\varpi,r\in C^{1,1}$ on a square. In the last step $g_0$ is changed only between the walls, by an amount that is as small in $C^0$ as we like. For $g_0$ the covector $dT$ is timelike, so this is true for $g_\lambda$, and (b) follows. The other statements are contained in Theorem~\ref{thm:wedge}.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\textup{\ref{prop:piece}(ii)}]
+Let $\mathcal A=\mathcal A_{y_1}$ and let $\Omega_0\ni\omega_1$ be a small disc in $S^2$ with $\mathsf v_\lambda\times\Omega_0\subset M_1$, where $\mathsf v_\lambda$ is so small that this set lies in $M^+$. As a manifold let
+\[
+\mathcal M_\lambda=\big(M\setminus J^+(\mathcal A)\big)\cup\big(\mathsf v_\lambda\times\Omega_0\big)\subset M .
+\]
+Its complement $J^+(\mathcal A)\setminus(\mathsf v_\lambda\times\Omega_0)$ is closed, so $\mathcal M_\lambda$ is open. By \eqref{eq:dJ} the two sets intersect in $(\mathsf v_\lambda\setminus\mathcal F_1)\times\Omega_0$. So with the metric and the fluid of $M$ on the first set and with $g_\lambda$ on the second $\mathcal M_\lambda$ is a solution. (We use the $C^{2,1}$ atlas in which $x^+,x^-$ are coordinates on $\mathsf v_\lambda\times\Omega_0$. It contains a $C^\infty$ atlas.)
+
+\emph{A past directed causal curve $\gamma$ of $\mathcal M_\lambda$ that starts in $M\setminus J^+(\mathcal A)$ stays there.} Otherwise let $\gamma(\sigma)$ be its first point in $(\mathsf v_\lambda\cap\mathcal F_1)\times\Omega_0$. Just before it $\gamma$ is in $(\mathsf v_\lambda\setminus\mathcal F_1)\times\Omega_0$, where $g_\lambda=g$, and there $x^+$ and $x^-$ do not increase along $\gamma$. So $x^\pm\ge x^\pm(\gamma(\sigma))\ge x^\pm(y_1)$ there, a contradiction. \emph{A past directed causal curve from $q$ is in $M\setminus J^+(\mathcal A)$ immediately after its start,} because $T$ decreases strictly along it and $T\ge T(y_1)$ on $\mathcal F_1$.
+
+So a causal curve of $\mathcal M_\lambda$ that ends on $S_0$ is, before that, a causal curve of $M$, and it meets $S_0$ only once. Let $M_\lambda$ be the domain of dependence of $S_0$ in $\mathcal M_\lambda$. By Lemma~\ref{lem:ddom}(a) it is open and $S_0$ is a Cauchy surface of it. A past directed causal curve from a point of $M\setminus J^+(\mathcal A)$ in the future of $S_0$, or from $q$, that has no past endpoint in $\mathcal M_\lambda$ has none in $M$, because such a point would lie in the past of points of $M\setminus J^+(\mathcal A)$. So it meets $S_0$. For points in the past of $S_0$ this is clear, because $J^+(\mathcal A)\subset M^+$. Hence $M_\lambda$ contains $M\setminus J^+(\mathcal A)$ and $q$, and with $q$ a neighbourhood of $q$. So $M_\lambda$ is a development of $\mathbf d$. That no two of them are isometric relative to $S_0$ is a special case of Theorem~\ref{thm:nocommon}(i), which is proved below: for an isometry $\psi:M_\lambda\to M_{\lambda'}$ relative to $S_0$ the maps $\psi$ and $\id$ embed both developments in $M_{\lambda'}$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\textup{\ref{prop:piece}(iii)}]
+$q$ is a shock point of $M$ in the future of $S_0$. For a gas the condition on $p_\eps$ is open, so it holds behind $\Sigma$ near $p_*$, and by \cite[Lemma 3.6]{Paper2} the shock point $q$ has the property (W) of \cite[Definition 3.5]{Paper2}. So the statement is \cite[Corollary 3.8]{Paper2}. The construction behind it takes place in $\Uc$, and only there smoothness is needed.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:rest}}
+(i) By Lemma~\ref{lem:shellpiece} the solution $M_I$ satisfies (P1) to (P3), and $J^+(X)=\mathcal F(p_*)\times S^2$ by (P3). So the hypotheses on $B$ and $q_*$ are (P4), and Proposition~\ref{prop:piece} gives the claim.
+
+(ii) $S'$ is the set $\{T=0\}$ in $M_I$, with the collar added, so every causal curve meets it at most once, and it is a Cauchy surface. So $J^-(q_*)\cap S'\subset B$ implies $q_*\in D^+(B)$. By \cite[Proposition 5.1]{Paper2}, for gases Theorem~\ref{thm:gasshell}, all data that are $C^3$-close to $\mathbf d_0$ satisfy (C) and (D) with the same $S'$, and for gases the conditions on the state on $X$ are open. So it is enough to show that $J^-(q_*(\mathbf d))\cap S'\subset B$ for all $\mathbf d$ close to $\mathbf d_0$, where $q_*(\mathbf d)=(p_*(\mathbf d),\omega_0)$ and $p_*(\mathbf d)$ is the cusp for the data $\mathbf d$.
+
+Suppose that there are $\mathbf d_j\to\mathbf d_0$ and points $b_j\in J^-(q_*(\mathbf d_j))\cap S'\setminus B$. Let $\mathcal T_j$ be the closed triangle in the $(x^+,x^-)$-plane that is bounded by $S'$ and the past light rays from $p_*(\mathbf d_j)$, $\mathcal T_0$ that for $\mathbf d_0$. By the proof of \cite[Proposition 5.1]{Paper2} the label solutions converge in $C^2$, $p_*(\mathbf d_j)$ converges, and so do its past light rays; so $\mathcal T_j\to\mathcal T_0$. Let $e>0$ and let $\mathcal T_j^e$ be the set of points of $\mathcal T_j$ at which $x^+$ or $x^-$ is smaller by at least $e$ than at the tip. With a point $\mathcal T_j^e$ contains the past light rays from it, and on this set $A,B\ge c(e)>0$ for large $j$. So there the light rays, the functions $x^\pm$ and $w_j:=e^{\varpi_j}/r_j$ converge uniformly to those for $\mathbf d_0$. Moreover the $w_j$ are bounded on $\mathcal T_j$ by one constant, since by Step 3 of the proof of \cite[Proposition 4.11]{Paper2} $2\varpi$ is a sum of integrals of bounded functions along light rays. Let $\gamma_j$ be causal curves from $q_*(\mathbf d_j)$ to $b_j$, with $-T$ as the parameter up to a constant. In the coordinates $(x^+,x^-,\omega)$ they satisfy
+\[
+dx^\pm\le0,\qquad|d\omega|\le w_j\,\sqrt{dx^+dx^-}\le\tfrac12w_j\,|dx^++dx^-| ,
+\]
+so they are Lipschitz with one constant. A subsequence converges uniformly to a curve $\gamma$ from $q_*(\mathbf d_0)$ to a point $b\in S'\setminus B$. Outside the tip $w_j\to w_0$ locally uniformly, so $\gamma$ is causal for $\mathbf d_0$. Hence $b\in J^-(q_*(\mathbf d_0))\cap S'\setminus B=\emptyset$, a contradiction. \qed
+
+\subsection{Proof of Theorem \ref{thm:nocommon}}
+Let $M$ be the development of Proposition~\ref{prop:piece}(i). Let $\iota:M'\to\mathcal X$ and $\iota':M''\to\mathcal X$ be embeddings of two developments of $\mathbf d$ as in (i), so $\iota=\iota'$ on $S_0$.
+
+\step{Two embeddings.} \emph{Let $\mathcal V$ be a connected open set that contains points of $S_0$ and is a part of $M'$ and of $M''$ with the same metric. Then $\iota=\iota'$ on $\mathcal V$.} On $S_0$ the differentials agree on vectors tangent to $S_0$, and both map $\mathsf n$ to the future unit normal of the same surface. So $d\iota=d\iota'$ on $S_0$. As in the proof of \cite[Lemma 2.17]{Paper2}, the set where $\iota=\iota'$ and $d\iota=d\iota'$ is closed in $\mathcal V$, since $\mathcal X$ is Hausdorff, and open, because $\partial_a\partial_b\iota^d=\Gamma^c_{ab}\,\partial_c\iota^d-\Gamma^d_{ef}(\iota)\,\partial_a\iota^e\partial_b\iota^f$ is along curves an ordinary differential equation with a Lipschitz right side.
+
+\step{\textup{(i)} for the family \textup{(a)}.} Let $M'=M_\lambda$, $M''=M_{\lambda'}$, and let $q$, $\mathcal A$ be as in Proposition~\ref{prop:piece}(ii). Let $\mathcal H$ be the part to the right of the right wall in a small neighbourhood of $q$. By Lemma~\ref{lem:dwedge}(d) it is contained in $M_\lambda$ and in $M_{\lambda'}$ with the same metric, if we identify its points as points of the flow ahead of $\Sigma$. Let $\mathcal V=(M\setminus J^+(\mathcal A))\cup\mathcal H$. It is connected: every point of $M\setminus J^+(\mathcal A)$ is connected to $S_0$ in this set by a causal curve, and from a point of $\mathcal H$ the ingoing light ray to the past leads out of $\mathcal F_1\times S^2$ without meeting the right wall. So $\iota=\iota'$ on $\mathcal V$, and by continuity at the points of the right wall near $q$. Let $x$ be such a point, not on $\mathcal A$. Embeddings between manifolds of the same dimension are open. So $\psi=\iota'^{-1}\circ\iota$ is defined near $x$, it is an isometry of class $C^2$, and it is the identity on the right wall and to the right of it. As it is injective, it maps the points to the left of the wall to points to the left. There both metrics are $C^2$, so $\psi$ maps the curvature, and therefore the energy tensor, of one metric to that of the other. The eigenvalue of $\mathbf T^a{}_b$ on its timelike eigenvector is $-\eps_\lambda$ for one and $-\eps_{\lambda'}$ for the other. So $\lambda=\lambda'$.
+
+\step{\textup{(i)} for the family \textup{(b)}.} The elements are the solutions $g_{\mathsf A}$, $\mathsf A\subset\NN$, of \cite[Theorem 3.7]{Paper2} on the manifold $M$. They are equal to $M$ outside $\bigcup_{j\in\mathsf A}O_j$, where the $O_j\subset\Uc$ are open and connected, and their closures are compact, disjoint and converge to $q$. Let $\iota$ embed $(M,g_{\mathsf A})$ and $\iota'$ embed $(M,g_{\mathsf A'})$, with $\mathsf A\ne\mathsf A'$, and let $j\in\mathsf A\setminus\mathsf A'$; otherwise exchange the two. The set $M\setminus\overline{\bigcup_iO_i}$ is connected by \cite[Section 3.6]{Paper2} and contains $S_0$. So $\iota=\iota'$ on its closure, which contains $\partial O_i$ for all $i$. Let $\mathcal Z=\iota(\partial O_j)=\iota'(\partial O_j)$. The set $\iota(O_j)$ is open and connected, and its closure is the compact set $\iota(O_j)\cup\mathcal Z$. So it is a component of $\mathcal X\setminus\mathcal Z$, and so is $\iota'(O_j)$. \emph{They are equal.} Let $b\in\partial O_j$, $b\ne q$, and let $V$ be a neighbourhood of $b$ in $M$ that meets no other $\overline{O_i}$ and does not contain $q$. Let $o\in O_j\cap V$ be so close to $b$ that $\iota(o)\in\iota'(V)$, $\iota(o)=\iota'(o')$. If $o'\notin O_j$, then $\iota'(o')=\iota(o')$, so $o'=o$, a contradiction. So $\iota(o)\in\iota'(O_j)$, and the two components have a common point. Hence $\iota'^{-1}\circ\iota$ is an isometry of $O_j$ with $g_{\mathsf A}$ onto $O_j$ with the metric of $M$. It preserves the pressure, the threefold eigenvalue of $\mathbf T^a{}_b$. But the pressure of $g_{\mathsf A}$ in $O_j$ is lower than that of $M$ by an amount that is bounded from below. So the suprema on $O_j$ are different, a contradiction.
+
+\step{\textup{(ii)}.} Consider the developments of $\mathbf d$ up to isometry relative to $S_0$, and write $M'\le M''$ if there is an embedding of $M'$ in $M''$ as in (i) that is the identity on $S_0$. By the first step such an embedding is unique, so this is a partial order. Let a chain be given, and let $\mathcal L$ be the union of its elements, glued by these embeddings. It is a connected manifold; its transition maps are of class $C^{2,1}$, since they are isometries of $C^{1,1}$ metrics. It is Hausdorff, because two points lie in one element of the chain. It has a countable basis: the points of $\mathcal L$ are the end points of broken geodesics from a point of $S_0$; those with $j$ pieces are described, by means of a parallel frame, by the points of an open subset of $\RR^{4j}$; so $\mathcal L$ is a countable union of continuous images of such sets, hence a Lindel\"of space. An inextendible causal curve of $\mathcal L$ has in one element of the chain an inextendible piece, which meets $S_0$. It does not meet $S_0$ twice, because a compact piece of it lies in one element. So $\mathcal L$ is a development. By Zorn's lemma every element of $\mathfrak F$ is contained in a maximal development. By (i) no two of them are contained in the same one, and so there is no development that contains all others.
+
+\step{\textup{(iii)}: the common part.} For smooth data with $\eps>0$ we take for $\hat M$ a $C^\infty$ development. Let $X=\mathcal A_{p_*}$ and $M_-=M\setminus J^+(X)$. By \eqref{eq:dJ} $J^+(X)=M_1\cap(\mathcal F(p_*)\times S^2)$ is closed and contained in $M^+$. By (P2) $M$ is $C^\infty$ on $M_-$. As in \cite[Proposition 2.11]{Paper2}, whose proof uses only these facts, $S_0$ is a Cauchy surface of $M_-$, and $M_-$ is connected. So $M_-$ is a globally hyperbolic $C^\infty$ development, and by the theorem of Choquet-Bruhat and Geroch \cite{ChoquetBruhatGeroch1969}, which holds for smooth fluids with $\eps>0$, too, there is an isometric embedding $\Psi$ of $M_-$ onto an open subset of $M_{\max}$, the identity on $S_0$.
+
+\step{\textup{(iii)}: a blow-up.} \emph{There is no sequence $y_i\in M_-$ with $y_i\to x\in M\setminus M_-$ for which $\Psi(y_i)$ converges in $M_{\max}$.} Suppose that $\Psi(y_i)\to y$. There is a point $z=(p_*,\omega)\in X$ with $x\in J^+(z)$. Let $z_j\to z$ be points $(a_j,\omega)$, $a_j$ on the timelike curve in (P2) that ends at $p_*$. Then $x$ is in the open set $I^+(z_j)$ of the points that can be reached from $z_j$ by future directed timelike curves. (This is true for $C^{1,1}$ metrics as for smooth ones, see \cite{ChruscielGrant2012,KunzingerEtAl2014}.) So there are $i(j)\ge j$ with $z_j\in J^-(y_{i(j)})$. The set $M_-$ contains the past of its points. So $z_j\in M_-$ and $\Psi(z_j)\in J^-(\Psi(y_{i(j)}))$. For large $j$ $z_j$ is in the future of $S_0$. As $M_{\max}$ is globally hyperbolic, the points of $J^+(S_0)$ in the past of the compact set $\{y\}\cup\{\Psi(y_i)\}$ form a compact set. So for a subsequence $\Psi(z_j)\to z'\in M_{\max}$. The function $u(p)$ is determined by the metric. It is continuous on $M_{\max}$, and at $\Psi(z_j)$ it has the same value as at $z_j$. By (P2) these values are unbounded, a contradiction.
+
+\step{\textup{(iii)}: the extension.} Let $M_\sharp$ be an element of $\mathfrak F$. It contains $M_-$ as an open subset. For the family (b) this is so if $\Uc$ is contained in the interior of $J^+(X)$, and for the family (a) because $J^+(\mathcal A)\subset J^+(X)$. Let
+\[
+X_\sharp=(M_{\max}\sqcup M_\sharp)\,/\,(\Psi(y)\sim y,\ y\in M_-).
+\]
+\emph{It is Hausdorff.} Otherwise there are $y_i\in M_-$ with $y_i\to x\in M_\sharp\setminus M_-$ and $\Psi(y_i)$ converging in $M_{\max}$. As a manifold $M_\sharp$ is $M$ or, for the family (a), an open subset of $M$. So this contradicts the last step. \emph{$S_0$ is a Cauchy surface}, for the same reason as in the proof of Proposition~\ref{prop:piece}(i): an inextendible causal curve of $X_\sharp$ has an inextendible piece in $M_{\max}$ or in $M_\sharp$, and the futures and the pasts of $S_0$ in $M_{\max}$ and $M_\sharp$ agree on $M_-$. So $X_\sharp$ is a development of $\mathbf d$. It contains $M_{\max}$, and it contains the points of $M_\sharp\setminus M_-$, which are not in $M_{\max}$. If two of the $X_\sharp$, belonging to different elements of $\mathfrak F$, were isometric relative to $S_0$, both elements would be embedded in one of them, against (i). \qed
+
+\begin{proof}[Proof of Corollary~\textup{\ref{cor:dunique}}]
+We use Definition~\ref{def:un-dev} with $P=M\setminus J^+(X)$. This is a $C^\infty$ solution with $\eps>0$ and with the Cauchy surface $S_0$, as we have seen in the last proof. So the data are strong, and $M$ is a weak development. The gases satisfy \eqref{eq:un-G} by the proof of Theorem~\ref{thm:gsharp}. By \eqref{eq:dJ} $X$ is a closed subset of $M$: $J^+(X)$ is closed in $M$ and contained in $M_1$, and $X$ is closed in $M_1$. By (P2) every neighbourhood of every point of $X$ contains points of $\Sigma\setminus X$, where $\eps$ jumps, for a gas $s$. So Theorem~\ref{thm:un-sharp}(i) gives (i). For (ii) and (iii) the proof of Theorem~\ref{thm:gsharp} applies, with the following change. For $a\in\Sigma\setminus X$ close to $X$ let $\mathcal A$ be the piece in $M$ of the sphere of $a$, and let $M_\lambda$ be the developments of Proposition~\ref{prop:piece}(ii) for $q=a$. Near $a$ they are given by the metrics $g_\lambda$ of Lemma~\ref{lem:dwedge}, and $J^+(\mathcal A)$ is there the set on which $x^+$ and $x^-$ are at least as large as at $a$, by \eqref{eq:dJ}. This is all that was used of the $M_\lambda$. In (ii) such a point $a$ exists in $W\cap M$, because $W$ contains a point of $X$.
+\end{proof}
+
+\begin{remark}\label{rem:timeor}
+In (i) the hypothesis on the time orientation is used only to exclude that $\iota$ and $\iota'$ map $\mathsf n$ to opposite normals. If they do, the second fundamental form of the surface $\iota(S_0)$ for one of these normals is $k$ and $-k$, and the momentum density is $j$ and $-j$. So for data with $k\ne0$ somewhere, or with $v\ne0$ at a point near which the fluid is continuous, the hypothesis is not needed.
+\end{remark}
+
+\subsection{The constraints and the Weyl tensor}\label{sec:dweyl}
+The rest of the section proves Theorem~\ref{thm:dense} and the propositions. We write $w=\eps+p$. For a gas we write $p=\hat p(\eps,s)$, so that $\partial_\eps\hat p=c_s^2$, and use $(\eps,s,u)$ as the fluid variables.
+
+With $\rho=\mathbf T(\mathsf n,\mathsf n)=w\gamma^2-p$ and $j=-\mathbf T(\mathsf n,\cdot)|_{S_0}=w\gamma^2v$ the constraints are
+\begin{equation}\label{eq:dconstr}
+16\pi\rho=R(\bar g)+(\tr k)^2-|k|^2,\qquad-8\pi j_i=\nabla^lk_{il}-\nabla_i\tr k .
+\end{equation}
+
+\begin{lemma}\label{lem:drho}
+For fixed $s$ the map $(\eps,v)\mapsto(\rho,j)$ is a diffeomorphism from the set of all $(\eps,v)$ with $|v|<1$ onto an open set, and its inverse depends smoothly on $s$.
+\end{lemma}
+
+\begin{proof}
+Since $\rho+p=w\gamma^2$, we have $v=j/(\rho+p)$, and $\eps$ is a zero of $F(\eps)=\eps-\rho+|j|^2/(\rho+p)$ in the interval on which $\rho+p>|j|$. There $F'=1-c_s^2|j|^2/(\rho+p)^2>0$. So there is at most one zero, and the claim follows from the implicit function theorem.
+\end{proof}
+
+So \eqref{eq:dconstr} can be read as the \emph{definition} of the fluid. If $(\bar g',k')$ are smooth and the resulting $(\rho',j')$ is close to that of given data, they define data, and bounds for $(\rho',j')$ in $C^0$, in $W^{1,\mathsf q}$ or for the gradient carry over to $(\eps',v')$.
+
+\emph{The Weyl tensor.} From the equation of Gauss $R_{ikjl}[g]=R_{ikjl}[\bar g]+k_{ij}k_{kl}-k_{il}k_{kj}$, its trace and Einstein's equations one gets for the electric part relative to $\mathsf n$
+\begin{equation}\label{eq:dE1}
+E=\big[\mathrm{Ric}(\bar g)+(\tr k)\,k-k^2-4\pi w\gamma^2\,v\otimes v\big]_{\text{trace-free}} .
+\end{equation}
+By the equation of Codazzi the magnetic part is
+\begin{equation}\label{eq:dB1}
+B_{ij}=\text{the symmetric part of }\ \epsilon_i{}^{kl}\nabla_kk_{lj} .
+\end{equation}
+The trace of $\epsilon_i{}^{kl}\nabla_kk_{lj}$ is $0$, and by \eqref{eq:dconstr} its antisymmetric part is a linear function of $j$. So, for given $\bar g,\partial\bar g,k$ and fluid at a point, $(E,B,\rho,j)$ is equivalent to the values of all the expressions of Gauss and Codazzi; these are $14$ numbers. The matrix $\mathsf W=E+\mathrm iB$ is complex, symmetric and trace-free. A change of the frame acts on it by conjugation with an element of $SO(3,\mathbb C)$, and the boost from $\mathsf n$ to $u$ has the norm $\big(\frac{1+|v|}{1-|v|}\big)^{1/2}$ on vectors. So it changes the norm of $\mathsf W$, and of differences of such matrices, by a factor of at most $\frac{1+|v|}{1-|v|}$.
+
+\subsection{The symmetric solution to compare with}\label{sec:dback}
+Let $\eps_0,v_0,\kappa$ be the values of $\eps,v,k$ at $x_0$, and for a gas let $s_0=s(x_0)$. For a gas all of Sections~\ref{sec:dback} to~\ref{sec:dcusp} is about the barotropic law $\hat p(\cdot,s_0)$ with $n(\eps)$ from $dn/n=d\eps/w$. A $C^\infty$ solution for this law with constant entropy $s_0$ is a solution for the gas. Let $(\mu,\mathsf e)$ be a minimiser in \eqref{eq:dd}. The vector $\mathsf e$ is orthogonal to $u$; its direction has nothing to do with that of $v_0$.
+
+\emph{The background.} Let $r_0>0$ be small. On $|r-r_0|\le\frac12r_0$ consider the polar data
+\[
+\eps=\eps_0,\qquad\psi=0,\qquad m(r)=r_0^3\Big(\frac{4\pi}3\eps_0-\frac\mu2\Big)+\frac{4\pi}3\eps_0\,(r^3-r_0^3) .
+\]
+Then $|2m/r|\le Cr_0^2<\frac12$. By \cite[Lemma 4.2]{Paper2}, applied in both directions of time, there is a $C^\infty$ spherically symmetric solution near this slice. We call it the background and mark its quantities by $\flat$. The mass may be negative, and there need not be a centre. In a spherically symmetric solution $B=0$ and
+\[
+E=\frac{\mu'}2\,(3e_1\otimes e_1-1),\qquad\mu'=-\frac{2m}{r^3}+\frac{8\pi}3\eps ,
+\]
+in every frame that contains the static frame $e_0,e_1$. (The component $R_{2323}=\frac{2m}{r^3}$ is the sum of $C_{2323}=-E_{11}$ and of $\frac{8\pi}3\eps$.) At $r=r_0$ we have $\mu'=\mu$.
+
+\emph{The slice.} Let $O$ be the point of the background with $r=r_0$ on the slice $t=0$ and with the direction $\omega_0\in S^2$. There $u^\flat=e_0$. Identify the frames at $x_0$ and at $O$ by an isometry with $u\mapsto e_0$ and $\mathsf e\mapsto e_1$. In normal coordinates $y^0,y^i$ of $g^\flat$ at $O$ for which $\partial_0$ is the image of $\mathsf n$, let $S^\flat$ be the surface
+\[
+y^0=\tfrac12\kappa_{ij}y^iy^j+\tfrac16c_{ijk}y^iy^jy^k,\qquad c\ \text{totally symmetric},
+\]
+and let $(\bar g^\flat,k^\flat)$ be its data. Then $k^\flat(O)=\kappa$, the state at $O$ relative to $S^\flat$ is $(\eps_0,v_0)$, and $\partial_lk^\flat_{ij}(O)=c_{ijl}+$ terms that do not depend on $c$. We write $\mathbf d$ in normal coordinates $x$ of $\bar g$ at $x_0$ and the data of $S^\flat$ in normal coordinates $x$ of $\bar g^\flat$ at $O$, with the frames identified as above. We choose $c$ such that the totally symmetric part of $\partial_l(k^\flat-k)_{ij}$ vanishes at $x=0$.
+
+\begin{lemma}\label{lem:dslice}
+We have $\bar g^\flat-\bar g=\mathsf a+O(|x|^3)$ and $k^\flat-k=\mathsf b+O(|x|^2)$, where $\mathsf a$ is homogeneous of degree $2$, $\mathsf b$ of degree $1$, $|\mathsf a|\le C_0|x|^2\mathsf d(x_0)$, $|\mathsf b|\le C_0|x|\,\mathsf d(x_0)$ with $C_0=C_0(|v_0|)$, and
+\begin{equation}\label{eq:dlin}
+\partial_i\partial_j\mathsf a_{ij}-\Delta\tr\mathsf a=0,\qquad\partial_j(\mathsf b_{ij}-\delta_{ij}\tr\mathsf b)=0 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In normal coordinates $\mathsf a_{ij}=-\frac13\bar R_{ikjl}x^kx^l$, where $\bar R$ is the difference of the curvature tensors of $\bar g^\flat$ and $\bar g$ at $0$. In dimension $3$ it is determined by the difference of the Ricci tensors. As $k,\eps,v$ agree at $0$, this is by \eqref{eq:dconstr} and \eqref{eq:dE1} the trace-free matrix $E^\flat-E$. The first expression in \eqref{eq:dlin} is the linearised scalar curvature, so it is the difference of the scalar curvatures at $0$, which vanishes. The second one is the difference of the momentum constraints at $0$, and it vanishes, too. So the matrix $\epsilon_{ikl}\partial_k\mathsf b_{lj}$, whose trace is $0$, is symmetric and equal to $B^\flat-B$. As the totally symmetric part of $\partial\mathsf b$ is $0$,
+\[
+3\,\partial_k\mathsf b_{ij}=(\partial_k\mathsf b_{ij}-\partial_i\mathsf b_{jk})+(\partial_k\mathsf b_{ij}-\partial_j\mathsf b_{ki})
+\]
+is a linear function of this matrix. In the rest frame of the fluid $|E^\flat-E|+|B^\flat-B|=\mathsf d(x_0)$, because of the choice of $\mu$ and of the frame. By Section~\ref{sec:dweyl} the change to the frame of $\mathsf n$ costs a factor that depends only on $|v_0|$.
+\end{proof}
+
+\subsection{Replacement by a cut-off of potentials}\label{sec:dcut}
+A cut-off function times $(\bar g^\flat-\bar g,k^\flat-k)$ would change the density of the fluid by an amount that does not tend to $0$, because the linearised constraints are destroyed. Therefore we cut off \emph{potentials}. For a symmetric matrix function $\mathsf F$ and a vector field $Z$ let
+\[
+(\operatorname{inc}\mathsf F)_{ij}=\epsilon_{ikl}\,\epsilon_{jmn}\,\partial_k\partial_m\mathsf F_{ln},\qquad(\mathcal LZ)_{ij}=\partial_iZ_j+\partial_jZ_i,\qquad\mathsf S\mathsf a=\mathsf a-\delta\tr\mathsf a,\quad\mathsf S^{-1}\mathsf a=\mathsf a-\tfrac12\delta\tr\mathsf a ,
+\]
+where $\delta$ stands here for $\delta_{ij}$. The matrix $\operatorname{inc}\mathsf F$ is symmetric and has divergence $0$. The equations \eqref{eq:dlin} say $\partial_i\partial_j(\mathsf S\mathsf a)_{ij}=0$ and $\partial_j(\mathsf S\mathsf b)_{ij}=0$.
+
+\begin{lemma}\label{lem:dpot}
+\textup{(a)} Let $\mathsf M$ be a symmetric matrix of homogeneous polynomials of degree $d$ with $\partial_j\mathsf M_{ij}=0$. Then $\mathsf M=\operatorname{inc}\mathsf F$ with a symmetric $\mathsf F$, homogeneous of degree $d+2$. \textup{(b)} There are a homogeneous cubic vector field $Z$ and symmetric homogeneous $\mathsf F$ of degree $4$ and $\mathsf H$ of degree $3$ with
+\begin{equation}\label{eq:dpot}
+\mathsf a=\mathcal LZ+\mathsf S^{-1}\operatorname{inc}\mathsf F,\qquad\mathsf b=\mathsf S^{-1}\operatorname{inc}\mathsf H .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+(a) Let $f$ be a homogeneous vector field of degree $d$ with $\operatorname{div}f=0$. Then
+\begin{equation}\label{eq:dcurl}
+\operatorname{curl}(f\times x)=3f+(x\cdot\partial)f-f=(d+2)f .
+\end{equation}
+Apply this to the rows of $\mathsf M$: $\mathsf M_{ij}=\epsilon_{jmn}\partial_m\beta_{in}$ with $\beta_{i\,\cdot}=\mathsf M_{i\,\cdot}\times x/(d+2)$. The symmetry of $\mathsf M$ gives $0=\epsilon_{pij}\mathsf M_{ij}=\partial_p\tr\beta-\partial_i\beta_{ip}$, so $\partial_i(\beta_{ip}-\delta_{ip}\tr\beta)=0$. By \eqref{eq:dcurl} for the columns $\beta_{in}=\epsilon_{ikl}\partial_k\zeta_{ln}+\delta_{in}\tr\beta$ with a homogeneous $\zeta$ of degree $d+2$. Hence
+\[
+\mathsf M_{ij}=\epsilon_{ikl}\,\epsilon_{jmn}\,\partial_k\partial_m\zeta_{ln}+\epsilon_{jmi}\,\partial_m\tr\beta .
+\]
+In the symmetric part the last term drops out, and $\zeta$ is replaced by its symmetric part.
+
+(b) For $\mathsf b$ apply (a) to $\mathsf S\mathsf b$. Let $\mathsf v_i=\partial_j(\mathsf S\mathsf a)_{ij}$. Its degree is $1$, and $\operatorname{div}\mathsf v=0$. For every vector field $Z$
+\[
+\partial_j(\mathsf S\mathcal LZ)_{ij}=\Delta Z_i-\partial_i\operatorname{div}Z=-(\operatorname{curl}\operatorname{curl}Z)_i .
+\]
+By \eqref{eq:dcurl} $-\mathsf v=\operatorname{curl}\mathsf u$ with $\mathsf u$ of degree $2$. The Laplacian maps the cubic polynomials onto the linear ones, so there is a cubic $f$ with $\Delta f=-\operatorname{div}\mathsf u$. Then $\mathsf u+\nabla f$ has divergence $0$ and is $\operatorname{curl}Z$ with a cubic $Z$. So $\operatorname{curl}\operatorname{curl}Z=-\mathsf v$, the divergence of $\mathsf S(\mathsf a-\mathcal LZ)$ is $\mathsf v-\mathsf v=0$, and (a) applies.
+\end{proof}
+
+\emph{The cut-off.} Let $\hat\chi\in C^\infty(\RR)$ with $\hat\chi=0$ on $(-\infty,1]$ and $\hat\chi=1$ on $[2,\infty)$. For $0<\delta<e^{-1}$ let
+\[
+\chi_\delta(x)=\hat\chi\Big(\frac{\log|x|}{\log\delta}\Big),\qquad\mathfrak l=\frac1{|\log\delta|} .
+\]
+So $\chi_\delta=1$ for $|x|\le\delta^2$, $\chi_\delta=0$ for $|x|\ge\delta$, and $|\partial^i\chi_\delta|\le C_i\,\mathfrak l\,|x|^{-i}$ for $i\ge1$. Let
+\[
+\mathsf a_\delta=\mathcal L(\chi_\delta Z)+\mathsf S^{-1}\operatorname{inc}(\chi_\delta\mathsf F),\qquad\mathsf b_\delta=\mathsf S^{-1}\operatorname{inc}(\chi_\delta\mathsf H) .
+\]
+They satisfy \eqref{eq:dlin} \emph{exactly}. In $\mathsf a_\delta-\chi_\delta\mathsf a$ and $\mathsf b_\delta-\chi_\delta\mathsf b$ at least one derivative falls on $\chi_\delta$, so
+\begin{equation}\label{eq:dcutest}
+|\partial^i(\mathsf a_\delta-\chi_\delta\mathsf a)|\le C\,\mathfrak l\,|x|^{2-i}\ (i\le3),\qquad|\partial^i(\mathsf b_\delta-\chi_\delta\mathsf b)|\le C\,\mathfrak l\,|x|^{1-i}\ (i\le2).
+\end{equation}
+
+\begin{lemma}[replacement]\label{lem:dreplace}
+Let
+\[
+\bar g_1=\bar g+\mathsf a_\delta+\chi_\delta(\bar g^\flat-\bar g-\mathsf a),\qquad k_1=k+\mathsf b_\delta+\chi_\delta(k^\flat-k-\mathsf b),
+\]
+and for a gas $s_1=s+\chi_\delta(s_0-s)$. For small $\delta$ they define by \eqref{eq:dconstr} $C^\infty$ data $\mathbf d_1$ near $x_0$ that are equal to $\mathbf d$ for $|x|\ge\delta$ and to the data of $S^\flat$ for $|x|\le\delta^2$, with
+\begin{gather}
+|\partial^2(\bar g_1-\bar g)-\chi_\delta\,\partial^2\mathsf a|+|\partial(k_1-k)-\chi_\delta\,\partial\mathsf b|\le C(\mathfrak l+\delta),\label{eq:dr1}\\
+|\eps_1-\eps|+|v_1-v|+|s_1-s|\le C\delta,\qquad|\partial(\eps_1-\eps)|+|\partial(v_1-v)|+|\partial(s_1-s)|\le C .\label{eq:dr2}
+\end{gather}
+\end{lemma}
+
+\begin{proof}
+The functions $\bar g^\flat-\bar g-\mathsf a=O(|x|^3)$ and $k^\flat-k-\mathsf b=O(|x|^2)$ are smooth. Multiplied by $\chi_\delta$ they have second and first derivatives $O(|x|)$, and third and second derivatives $O(1)$. The terms of $\partial^2(\chi_\delta\mathsf a)$ and $\partial(\chi_\delta\mathsf b)$ in which $\chi_\delta$ is differentiated are $O(\mathfrak l)$. With \eqref{eq:dcutest} this is \eqref{eq:dr1}. Since $s_0-s=O(|x|)$, the statements on $s_1$ are clear.
+
+Let $\mathsf h=\bar g_1-\bar g$ and $\mathsf k=k_1-k$. In the same way, since $\partial^3\mathsf a=0$ and $\partial^2\mathsf b=0$,
+\[
+|\partial^i\mathsf h|\le C|x|^{2-i}\ (i\le2),\quad|\partial^3\mathsf h|\le C\Big(1+\frac{\mathfrak l}{|x|}\Big),\qquad|\partial^i\mathsf k|\le C|x|^{1-i}\ (i\le1),\quad|\partial^2\mathsf k|\le C\Big(1+\frac{\mathfrak l}{|x|}\Big),
+\]
+and both vanish for $|x|\ge\delta$. Moreover $\bar g_{ij}-\delta_{ij}=O(|x|^2)$ and $\partial\bar g=O(|x|)$. \emph{The first constraint.} $R(\bar g+\mathsf h)-R(\bar g)$ is $\partial_i\partial_j\mathsf h_{ij}-\Delta\tr\mathsf h$ plus terms of the types
+\[
+(\bar g-\delta)\,\partial^2\mathsf h,\quad\mathsf h\,\partial^2\mathsf h,\quad\mathsf h\,\partial^2\bar g,\quad\partial\bar g\,\partial\mathsf h,\quad\partial\mathsf h\,\partial\mathsf h
+\]
+with smooth coefficients. These terms are $O(|x|^2)$. In their first derivatives $\partial^3\mathsf h$ occurs only with a factor $O(|x|^2)$, so these are $O(|x|)$. In the linear term $\mathsf a_\delta$ gives $0$, and the rest of $\mathsf h$ gives $O(|x|)$ with derivative $O(1)$. The terms quadratic in $k$ change by $O(|x|)$, with derivative $O(1)$. \emph{The second constraint.} The linear term $\partial_j(\mathsf S\mathsf k)_{ij}$ is $0$ for $\mathsf b_\delta$, and $O(|x|)$ with derivative $O(1)$ for the rest of $\mathsf k$. The other terms are of the types $(\bar g-\delta)\,\partial\mathsf k$, $\mathsf h\,\partial k$, $\mathsf h\,\partial\mathsf k$, $\partial\bar g\,\mathsf k$, $\partial\mathsf h\,k$, $\partial\mathsf h\,\mathsf k$. They are $O(|x|)$, and since $\partial^2\mathsf k$ occurs in their derivatives with a factor $O(|x|^2)$, these are $O(1)$. So $(\rho,j)$ changes by at most $C\delta$, with a bounded gradient, and Lemma~\ref{lem:drho} gives \eqref{eq:dr2}. For $|x|\le\delta^2$ we have $\bar g_1=\bar g^\flat$, $k_1=k^\flat$, $s_1=s_0$, and the fluid is that of the background by Lemma~\ref{lem:drho}.
+\end{proof}
+
+As $\mathsf a$ is quadratic and $\mathsf b$ is linear, Lemma~\ref{lem:dslice} and \eqref{eq:dr1} give
+\begin{equation}\label{eq:dr3}
+\sup|\partial^2(\bar g_1-\bar g)|+\sup|\partial(k_1-k)|\le C_0\,\mathsf d(x_0)+C(\mathfrak l+\delta),
+\end{equation}
+where $C_0=C_0(|v_0|)$ does not depend on the cut-off function. The change has its support in $|x|\le\delta$, and all derivatives in \eqref{eq:dnorm} are bounded. So the norms in \eqref{eq:dnorm} of $\mathbf d_1-\mathbf d$ are $O(\delta^{3/\mathsf q})$. \emph{We fix $\delta$ such that they are less than $\nu/2$, $C(\mathfrak l+\delta)<\nu/2$ and $K:=\{|x|\le\delta\}\subset U$.}
+
+\begin{remark}\label{rem:dcut}
+The logarithm keeps the constant in \eqref{eq:dr3} free of the cut-off function; the potentials keep the change of the fluid small. Potentials of polynomials are an elementary special case of solution operators for the linearised constraints with prescribed support, see \cite{MaoOhTao2023}. For the gluing of solutions of the constraints with matter see \cite{IsenbergMaxwellPollack2005}.
+\end{remark}
+
+\subsection{The pulse in null coordinates}\label{sec:dpulse}
+In the ball $|x|<\delta^2$ the data are now those of the slice $S^\flat$ of the background. This slice is tilted and bent against all symmetric slices, also along the spheres, because $k(x_0)$ and $v(x_0)$ are arbitrary. So on it one sees a pulse at different times. We therefore follow the pulse as long as it is smooth, in coordinates in which the metric does not feel its steepness.
+
+\emph{Gauge.} Let $x^\pm=T\pm z$, $\partial_\pm=\frac12(\partial_T\pm\partial_z)$ and
+\[
+g=e^{2\varpi}(-dT^2+dz^2)+r^2d\Omega^2=-e^{2\varpi}dx^+dx^-+r^2d\Omega^2 .
+\]
+Let $\hat\psi$ be the rapidity of $u$ relative to $e^{-\varpi}\partial_T$, $\ell=\int c\,d\eps/w$, $c=c_s=\tanh\theta$, $\hat R_\pm=\hat\psi\pm\ell$, and $L_\pm=u\pm c\nu$, where $\nu$ is the unit vector $\sinh\hat\psi\,e^{-\varpi}\partial_T+\cosh\hat\psi\,e^{-\varpi}\partial_z$. The mass is given by $1-\frac{2m}r=-4e^{-2\varpi}r_+r_-$. By \cite[(4.2), (4.42), (4.43)]{Paper2} Einstein's equations are
+\begin{gather}
+\varpi_{+-}=\frac14e^{2\varpi}\Big(\frac{2m}{r^3}-4\pi w\Big),\qquad r_{+-}=-\frac m{2r^2}\,e^{2\varpi}+\pi r\,e^{2\varpi}(\eps-p),\label{eq:dn1}\\
+\mathcal C_\pm:=r_{\pm\pm}-2\varpi_\pm r_\pm+4\pi r\,\mathbf T_{\pm\pm}=0 .\label{eq:dn2}
+\end{gather}
+The connection form of the frame $e^{-\varpi}\partial_T,e^{-\varpi}\partial_z$ is $\mathsf c=\varpi_z\,dT+\varpi_T\,dz$, and as for \cite[(4.6)]{Paper2} the equations of the fluid are
+\begin{equation}\label{eq:dn3}
+L_\pm\hat R_\pm=-\mathsf c(L_\pm)\mp\frac{2c\,u(r)}r .
+\end{equation}
+\emph{If \eqref{eq:dn1} and \eqref{eq:dn3} hold, then $\partial_\mp(r\,\mathcal C_\pm)=0$.} Indeed, then the components of $G-8\pi\mathbf T$ along the spheres and its $(+-)$ component vanish by \eqref{eq:dn1}, and the other two are $-\frac2r\mathcal C_\pm$. Since $\nabla_aG^{ab}=0$, and $\nabla_a\mathbf T^{ab}=0$ by \eqref{eq:dn3}, the divergence of this tensor vanishes, which is $\partial_\mp(r^2\cdot\frac2r\mathcal C_\pm)=0$. So it is enough to have $\mathcal C_\pm=0$ on $T=0$.
+
+\emph{A diagonal system.} The right sides of \eqref{eq:dn1} and \eqref{eq:dn3} contain no derivative of the fluid. So $\mathsf U=(\mathsf U_0;\mathsf U_1,\dots,\mathsf U_7)$ with $\mathsf U_0=\hat R_+$ and $(\mathsf U_j)_{j\ge1}=(\hat R_-,\varpi_+,\varpi_-,r_+,r_-,\varpi,r)$ satisfies
+\begin{equation}\label{eq:dsys}
+(\partial_T+\lambda_j\,\partial_z)\,\mathsf U_j=\mathsf f_j(\mathsf U),\qquad\lambda_0=\tanh(\hat\psi+\theta),\quad(\lambda_j)_{j\ge1}=\big(\tanh(\hat\psi-\theta),-1,1,-1,1,1,1\big)
+\end{equation}
+with smooth functions $\mathsf f_j$; for $\varpi$ and $r$ we use $\partial_+\varpi=\varpi_+$ and $\partial_+r=r_+$, and the relations $\partial_-\varpi=\varpi_-$, $\partial_-r=r_-$ persist, because $\partial_-\varpi_+=\partial_+\varpi_-$ and $\partial_-r_+=\partial_+r_-$. For states in a compact set
+\begin{equation}\label{eq:dgap}
+|\lambda_j-\lambda_0|\ge c_1>0\qquad(j\ge1).
+\end{equation}
+\emph{No other speed is equal to that of the pulse.} This is what the estimates below rest on.
+
+\emph{Geometry at the scale $\tau$.} In the background let $T=0$ be the slice $t=0$, with $z=r-r_0$ on it. So on it $r_T=0$ and $\hat\psi=0$, and $O$ has $T=z=0$. The coordinates exist for $|T|+|z|\le4L$ with some $L>0$. Let $\varpi_0=\varpi(O)$, and let $y=(y^2,y^3)$ be normal coordinates of the unit sphere at $\omega_0$, multiplied by $e^{-\varpi_0}r_0$. At $O$ the metric is $e^{2\varpi_0}(-dT^2+dz^2+|dy|^2)$. Since $u^\flat(O)$ is parallel to $\partial_T$ and has the speed $|v_0|$ relative to the normal of $S^\flat$, this slice is near $O$ a graph
+\begin{equation}\label{eq:dgraph}
+T=F(z,y)=\varsigma\,z+\varsigma'\cdot y+O(z^2+|y|^2),\qquad\varsigma^2+|\varsigma'|^2=|v_0|^2<1 .
+\end{equation}
+Both $x$ and $(z,y)$ are smooth coordinates on it. Let $c_*,N_0$ be the values of $c$ and of the function $N$ of \eqref{eq:gG} at the density $\eps_0$; $N_0>0$ by \eqref{eq:gG}. At $O$ we have $\hat\psi=0$, so by the remark after \cite[(4.4)]{Paper2}
+\[
+\frac{\partial\lambda_0}{\partial\hat R_+}(O)=(1-c_*^2)\,\frac{N_0c_*}{1-c_*^2}=c_*N_0=:\frac1{\mathsf t_*},\qquad\text{and we put}\quad\mathsf p:=(\mathsf t_*,c_*\mathsf t_*,0)\in\RR^{1+3} .
+\]
+In units of $\tau$ the shock will start at $\mathsf p$. In Minkowski space with coordinates $(\tilde T,\tilde z,\tilde y)$ let $\mathsf J$ be the solid past light cone of $\mathsf p$ and $\Pi$ the plane $\{\tilde T=\varsigma\tilde z+\varsigma'\cdot\tilde y\}$; see Figure~\ref{fig:dscale}.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=1.25,>={Stealth[length=5pt]}]
+\fill[gray!18] (1.3,2.2)--(-1.283,-0.386)--(2.722,0.816)--cycle;
+\draw[->] (-3.1,0)--(3.9,0) node[right]{$\tilde z$};
+\draw[->] (0,-1.15)--(0,2.75) node[above]{$\tilde T$};
+\draw[thick] (-2.9,-0.87)--(3.5,1.05) node[right]{$\Pi$};
+\draw (1.3,2.2)--(-1.75,-0.85);
+\draw (1.3,2.2)--(3.2,0.3);
+\draw[line width=2.2pt,gray!75] (-0.42,-0.711)--(1.3,2.2);
+\draw[densely dashed] (-2.9,1.75)--(3.5,1.75) node[right]{$\tilde T=\varkappa\,\mathsf t_*$};
+\fill (1.3,2.2) circle (1.6pt) node[above right]{$\mathsf p$};
+\node at (1.55,0.95) {$\mathsf J$};
+\node[left] at (0.42,1.35) {\small beam};
+\draw[very thick] (-1.75,-0.525)--(3.05,0.915);
+\node[below] at (2.2,0.55) {\small $\mathsf B_1$};
+\end{tikzpicture}
+\caption{The geometry in units of $\tau$, one space dimension suppressed. On the slice of the given data ($\Pi$) one sees the pulse, which travels in the thin beam, at different times before it breaks at $\mathsf p$. The part of the solid past cone $\mathsf J$ above the slice is shaded. The data are changed only near $\mathsf J\cap\Pi$.}
+\label{fig:dscale}
+\end{figure}
+
+\begin{lemma}\label{lem:dcone}
+The point $\mathsf p$ lies above $\Pi$, and $\mathsf J\cap\Pi$ is compact and convex and contains $0$. There are $\varkappa<1$, $C_1>0$ and convex neighbourhoods $\mathsf B_1\Subset\mathsf B_2\Subset\mathsf B_3$ of $\mathsf J\cap\Pi$ in $\Pi$, which depend only on $c_*,N_0,\varsigma,\varsigma'$, such that $-C_1\mathsf t_*<\tilde T<\varkappa\,\mathsf t_*$ on $\overline{\mathsf B_3}$.
+\end{lemma}
+
+\begin{proof}
+$\mathsf t_*-\varsigma\,c_*\mathsf t_*>0$. On $\Pi$ we have $|\tilde T|\le|v_0|\,|(\tilde z,\tilde y)|$, and in $\mathsf J$ we have $\mathsf t_*-\tilde T\ge|(\tilde z,\tilde y)|-c_*\mathsf t_*$. So $(1-|v_0|)\,|(\tilde z,\tilde y)|\le(1+c_*)\,\mathsf t_*$ on $\mathsf J\cap\Pi$. In $\mathsf J$ $\tilde T<\mathsf t_*$ except at $\mathsf p\notin\Pi$. So $\tilde T\le\varkappa_0\mathsf t_*$ on $\mathsf J\cap\Pi$ with some $\varkappa_0<1$. Take $\varkappa=\frac12(1+\varkappa_0)$ and small neighbourhoods. The origin is in $\mathsf J$ because $c_*<1$.
+\end{proof}
+
+\emph{The pulse.} Choose $\Theta\in C_c^\infty((-1,1))$ such that
+\begin{equation}\label{eq:dTheta}
+\Theta'\ge-1\ \text{with equality only at one point }\mathsf x_0,\qquad\Theta'''(\mathsf x_0)>0,\qquad\Theta'\le\frac1{2C_1} .
+\end{equation}
+For instance, with $\vartheta(x)=\exp\big(1-\frac1{1-x^2}\big)$ let $\Theta'(x)=-\vartheta\big(\frac{x-1/2}h\big)$ plus a positive bump in $(-1,0)$ with the same integral; for small $h$ the bump can be as low as required. So the pulse breaks at the time $\approx\mathsf t_*\tau$ in the future and not before $-2C_1\mathsf t_*\tau$ in the past. Its amplitude $\sigma$ and its width $\eta$ are
+\begin{equation}\label{eq:dscales}
+\sigma=\tau^{\mathsf m},\qquad\eta=\sigma\tau,\qquad\mathsf m\ge\mathsf q+2\ \text{an integer},
+\end{equation}
+with a small $\tau>0$. $C$ denotes constants that do not depend on $\tau$.
+
+\emph{Data.} Let the \emph{pulse solution}, marked by $\sharp$, have on $T=0$
+\[
+\varpi,\ \varpi_T,\ \hat R_-\ \text{as in the background},\qquad\hat R_+=\hat R_+^\flat+\sigma\,\Theta(z/\eta),
+\]
+and let $(r,r_z,r_T)$ solve the equations $\mathcal C_\pm=0$, which are
+\begin{equation}\label{eq:dode}
+r_{Tz}=\varpi_Tr_z+\varpi_zr_T-4\pi r\,\mathbf T_{Tz},\qquad r_{zz}=\varpi_Tr_T+\varpi_zr_z-4\pi r(\mathbf T_{++}+\mathbf T_{--})-2r_{+-},
+\end{equation}
+with $r_{+-}$ from \eqref{eq:dn1}. This is an ordinary differential equation in $z$. We take the values of the background at $z=-\eta$. By finite speed $\mathsf U^\sharp=\mathsf U^\flat$ for $z+\eta\le-|T|$. Let $\mathsf U^\natural$ be the solution with the fluid and $\varpi,\varpi_T$ of the background on $T=0$ and with the solution of \eqref{eq:dode} that is equal to that of the pulse solution at $z=\eta$. On $T=0$ the values of $(r,r_z,r_T)$ in the pulse solution and in the background differ by at most $C\sigma\eta$. So $\mathsf U^\natural$ is $C\sigma\eta$-close to $\mathsf U^\flat$ in every $C^i$ on $|T|+|z|\le2L$, and $\mathsf U^\sharp=\mathsf U^\natural$ for $z-\eta\ge|T|$.
+
+The \emph{beam} is the set of the points on characteristics of $\mathsf U^\sharp$ with the speed $\lambda_0$ that start in $\{T=0,\,|z|\le\eta\}$. Let $Y=\mathsf U^\sharp-\mathsf U^\flat$ and
+\[
+\mathcal R=\{-C_1\mathsf t_*\tau<T<\varkappa\,\mathsf t_*\tau,\ |z|<L\} .
+\]
+
+\begin{lemma}[the pulse before it breaks]\label{lem:dpulse}
+For small $\tau$ the pulse solution exists on $\mathcal R$ and is $C^\infty$, and the width of the beam is at most $C\eta$. For all derivatives of order $i\le2$ in $T,z$
+\begin{equation}\label{eq:dpest}
+|\partial^iY_j|\le C\sigma\eta^{1-i}\ \ (j\ge1),\qquad|\partial^iY_0|\le C\sigma\eta^{-i}\ \text{ in the beam},\qquad|\partial^iY_0|\le C\sigma\eta^{1-i}\ \text{ off the beam}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $T\ge0$; the other sign is treated in the same way. All suprema are over times in $[0,T]$ and over $|z|\le2L-T$; no characteristic enters this set from the side. All times are at most $C\tau$. The equations give the derivatives by $T$, so it is enough to bound $\partial_z^i$. A diagonal system has a $C^\infty$ solution as long as its $C^1$ norm is bounded and its values stay in the domain. So by continuity we may prove the bounds under the assumption that they hold with constants twice as large, if afterwards $\tau$ is taken small.
+
+\emph{At $T=0$} we have $Y_0=\sigma\Theta(z/\eta)$, and $Y_j=0$ for $\hat R_-,\varpi,\varpi_\pm$. By \eqref{eq:dode} the change of $(r,r_z,r_T)$ is $O(\sigma\eta)$, its first derivative $O(\sigma)$ and its second $O(\sigma/\eta)$. So \eqref{eq:dpest} holds.
+
+\emph{Crossing time.} In the beam $|\partial_z\lambda_0|\le C\sigma/\eta=C/\tau$. So the distance of two characteristics in it changes at most by the factor $e^C$, and the width of the beam is at most $C\eta$. By \eqref{eq:dgap}, and since $\lambda_0$ varies by at most $C\tau$ over distances of order $\tau$, a characteristic with the speed $\lambda_j$, $j\ge1$, that meets the beam has relative to its edges a speed of at least $c_1/2$ with a fixed sign. So it is in the beam for a time of at most $C\eta$. A characteristic with the speed $\lambda_0$ is always in the beam or never.
+
+\emph{Equations.} Let $\mathsf G_j=\mathsf f_j(\mathsf U^\sharp)-\mathsf f_j(\mathsf U^\flat)-(\lambda_j(\mathsf U^\sharp)-\lambda_j(\mathsf U^\flat))\,\partial_z\mathsf U_j^\flat$. This is a smooth function of $T,z,Y$ that vanishes for $Y=0$. With $\mathsf D_j=\partial_T+\lambda_j\partial_z$
+\[
+\mathsf D_jY_j=\mathsf G_j,\quad\mathsf D_j\partial_zY_j=-(\partial_z\lambda_j)\partial_zY_j+\partial_z\mathsf G_j,\quad\mathsf D_j\partial_z^2Y_j=-2(\partial_z\lambda_j)\partial_z^2Y_j-(\partial_z^2\lambda_j)\partial_zY_j+\partial_z^2\mathsf G_j .
+\]
+Let $m_i$ be the supremum of $|\partial_z^iY_j|$ over all $j\ge1$, $n_i$ that of $|\partial_z^iY_0|$ in the beam and $s_i$ off the beam.
+
+\emph{Order $0$.} $n_0\le C\sigma+C\tau(n_0+m_0)$, $s_0\le C\tau(s_0+m_0)$, and $m_0\le C\sigma\eta+C\tau(m_0+s_0)+C\eta(n_0+m_0)$, because for $j\ge1$ the beam contributes only for a time $C\eta$. So $n_0\le C\sigma$ and $m_0+s_0\le C\sigma\eta$.
+
+\emph{Order $1$, $\hat R_+$ in the beam.} $\lambda_0$ depends only on $\hat R_+$ and $\hat R_-$, and in the beam $|z|\le C\tau$, so $\partial\lambda_0/\partial\hat R_+=\mathsf t_*^{-1}+O(\tau)$ there. Hence $\mathsf y=\partial_zY_0$ satisfies along its characteristic
+\[
+\mathsf y'=-\big(\mathsf t_*^{-1}+O(\tau)\big)\,\mathsf y^2+O(1+m_1)\,\mathsf y+O(n_0+m_0+m_1),\qquad\mathsf y(0)=\tfrac1\tau\Theta'(\mathsf x),\quad\mathsf x=\tfrac z\eta .
+\]
+With $\mathsf y=\tau^{-1}\mathsf w$ and $T=\tau\mathsf t$ this is $\frac{d\mathsf w}{d\mathsf t}=-\mathsf t_*^{-1}\mathsf w^2+O(\tau)(1+\mathsf w^2)$, $\mathsf w(0)=\Theta'(\mathsf x)$. For $\tau\to0$ the solution tends to
+\begin{equation}\label{eq:dburgers}
+\frac{\Theta'(\mathsf x)}{1+\mathsf t\,\Theta'(\mathsf x)/\mathsf t_*} .
+\end{equation}
+For $0\le\mathsf t\le\varkappa\,\mathsf t_*$ the denominator is at least $1-\varkappa$, and for $-C_1\mathsf t_*\le\mathsf t\le0$ it is at least $\frac12$, by \eqref{eq:dTheta}. So $|\mathsf w|\le C$ for small $\tau$, that is, $n_1\le C/\tau=C\sigma/\eta$.
+
+\emph{Order $1$, the rest.} Off the beam the right sides are at most $C(1+s_1+m_1)(s_1+m_1)+C\sigma\eta$, and the time is at most $C\tau$. For $j\ge1$ the beam contributes at most
+\[
+C\eta\,\big[n_0+m_0+(1+n_1+m_1)\,m_1+n_1+m_1\big]\le C\sigma+C(\sigma+\eta)\,m_1 .
+\]
+So $m_1\le C\sigma$ and $s_1\le C\sigma$.
+
+\emph{Order $2$.} We have $|\partial_z^2\lambda_j|\le C(1+|\partial Y|+|\partial Y|^2+|\partial^2Y|)$ and $|\partial_z^2\mathsf G_j|\le C(|Y|+|\partial Y|+|\partial Y|^2+|\partial^2Y|)$, where $\partial=\partial_z$. In the beam the equation for $\partial_z^2Y_0$ is linear in it with a coefficient $O(1+n_1)$, whose integral over the time $C\tau$ is bounded. The other terms are $O(\sigma+n_1+n_1^2+n_1^3+(1+n_1)m_2)$, with an integral of at most $C(m_2+\tau^{-2})$. As $\tau^{-2}=\sigma^2/\eta^2$, we get $n_2\le C(\sigma/\eta^2+m_2)$. For $j\ge1$ the beam contributes at most
+\[
+C\eta\,\big[(1+n_1)m_2+(1+n_1+n_1^2+n_2+m_2)\,m_1+\sigma+n_1+n_1^2+n_2+m_2\big]\le C(\sigma+\eta)\,m_2+C\,\frac\sigma\eta ,
+\]
+since $\eta n_1=O(\sigma)$, $\eta n_1^2=O(\sigma/\tau)$ and $\eta n_2\le C(\sigma/\eta+\eta m_2)$. Off the beam the coefficients are bounded and the time is at most $C\tau$. So $m_2\le C\sigma/\eta$, and then $n_2\le C\sigma/\eta^2$ and $s_2\le C\sigma/\eta$.
+\end{proof}
+
+\subsection{The pulse in the slice}\label{sec:dinslice}
+Let $\tau\mathsf B_i$ be the set of the points of the graph \eqref{eq:dgraph} for which $(z,y)/\tau$ lies in the projection of $\mathsf B_i$. For small $\tau$ the closure of $\tau\mathsf B_3$ lies in $\mathcal R\times S^2$ by Lemma~\ref{lem:dcone}, and in the ball $|x|<\delta^2$, where $\mathbf d_1$ is the data of $S^\flat$. \emph{The part of $\tau\mathsf B_3$ in the beam has a volume of at most $C\eta\tau^2$}: for fixed $y$ and an edge $z=\zeta(T)$ of the beam, the function $z-\zeta(F(z,y))$ has a derivative of at least $1-|v_0|-C\tau>0$.
+
+Let $S^\sharp$ be the surface $T=F$ in the pulse solution, $(\bar g^\sharp,k^\sharp)$ its data, and on $\tau\mathsf B_3$, in the coordinates $x$, let $\mathsf h=\bar g^\sharp-\bar g^\flat$ and $\mathsf k=k^\sharp-k^\flat$. The metric $\bar g^\sharp$ is a smooth function of $x$ and of the values of $\varpi,r$ at $T=F$, and $k^\sharp$ depends also on $\varpi_\pm,r_\pm$. \emph{All these are unknowns $\mathsf U_j$ with $j\ge1$}, and the derivatives of $\varpi,r$ are again such unknowns. So by \eqref{eq:dpest}
+\begin{equation}\label{eq:dhk}
+|\mathsf h|+|\partial\mathsf h|+|\mathsf k|\le C\sigma\eta,\qquad|\partial^2\mathsf h|+|\partial\mathsf k|\le C\sigma,\qquad|\partial^3\mathsf h|+|\partial^2\mathsf k|\le C\sigma/\eta .
+\end{equation}
+In these coordinates the metric hardly notices the pulse. Let $\chi$ be a smooth function of $(z,y)/\tau$ that is $1$ on $\mathsf B_1$ and $0$ outside $\mathsf B_2$, and let
+\begin{equation}\label{eq:dprime}
+\bar g'=\bar g^\flat+\chi\mathsf h,\quad k'=k^\flat+\chi\mathsf k\ \text{ on }\tau\mathsf B_3,\qquad(\bar g',k')=(\bar g_1,k_1)\ \text{ elsewhere},
+\end{equation}
+and for a gas $s'=s_1$.
+
+\begin{lemma}\label{lem:dprime}
+For small $\tau$ \eqref{eq:dprime} and \eqref{eq:dconstr} define data $\mathbf d'$, $C^\infty$ near $x_0$. On $\tau\mathsf B_1$ they are the data of $S^\sharp$. For $\tau\to0$ $\mathbf d'-\mathbf d_1$ tends to $0$ in $C^2\times C^1\times C^0\times C^0$, and $\eps'-\eps_1$ and $v'-v_1$ tend to $0$ in $W^{1,\mathsf q}$.
+\end{lemma}
+
+\begin{proof}
+As $|\partial^i\chi|\le C\tau^{-i}$, \eqref{eq:dhk} gives $|\partial^2(\chi\mathsf h)|\le C(\sigma+\sigma\eta\tau^{-2})\to0$ and $|\partial(\chi\mathsf k)|\le C(\sigma+\sigma\eta\tau^{-1})\to0$. Let $(\rho^\flat,j^\flat)$ and $(\rho^\sharp,j^\sharp)$ be the states of the two surfaces. We claim that the state that belongs to \eqref{eq:dprime} is
+\begin{equation}\label{eq:drhoj}
+(1-\chi)(\rho^\flat,j^\flat)+\chi(\rho^\sharp,j^\sharp)+\mathsf r,\qquad|\mathsf r|+|\partial\mathsf r|\le C\sigma/\tau .
+\end{equation}
+The scalar curvature is of the form $a(\bar g)\,\partial^2\bar g+b(\bar g)\,\partial\bar g\,\partial\bar g$. So $R(\bar g^\flat+\chi\mathsf h)-(1-\chi)R(\bar g^\flat)-\chi R(\bar g^\flat+\mathsf h)$ consists of terms with a derivative of $\chi$, which are at most $C(|\partial\chi||\partial\mathsf h|+|\partial^2\chi||\mathsf h|+|\partial\chi||\mathsf h|)$, and of terms that are at least quadratic in $\mathsf h$, such as $\mathsf h\,\partial^2\mathsf h$. Together they are at most $C(\sigma\eta\tau^{-2}+\sigma^2\eta)$. Their derivative is at most $C(\sigma\tau^{-1}+\sigma\eta\tau^{-3}+\sigma^2)$; the first term comes from $\partial\chi\,\partial^2\mathsf h$ and the last from $\mathsf h\,\partial^3\mathsf h$. As $\eta=\sigma\tau$ and $\sigma\le\tau$, this is $O(\sigma/\tau)$. The terms quadratic in $k$ and the second constraint are treated in the same way; the largest term there is $\partial\chi\,\partial\mathsf k$ in the derivative.
+
+The difference $(\rho^\sharp-\rho^\flat,j^\sharp-j^\flat)$ is a smooth function of $x$ and of the values of $\mathsf U^\sharp,\mathsf U^\flat$ at $T=F$. By \eqref{eq:dpest} it is $O(\sigma)$, and its gradient is $O(1/\tau)$ in the beam and $O(\sigma)$ outside. As $\sigma/\tau\to0$, the data exist by Lemma~\ref{lem:drho} and are close in $C^0$. By Lemma~\ref{lem:drho} they are those of $S^\sharp$ where $\chi=1$. Finally
+\[
+\big\|\partial(\rho'-\rho^\flat,j'-j^\flat)\big\|_{L^{\mathsf q}}^{\mathsf q}\le C\Big(\tau^{-\mathsf q}\,\eta\,\tau^2+\Big(\frac\sigma\tau\Big)^{\mathsf q}\tau^3\Big)\le C\big(\tau^{\mathsf m+3-\mathsf q}+\tau^3\big)\to0 .\qedhere
+\]
+\end{proof}
+
+By \eqref{eq:dr3}, the choice of $\delta$ and Lemma~\ref{lem:dprime}, $\mathbf d'$ has the properties (i), (ii) and (v) of Theorem~\ref{thm:dense} if $\tau$ is small.
+
+\subsection{The cusp}\label{sec:dcusp}
+We pass to the labels of \cite[Section 4.2]{Paper2}: $\alpha$ is constant on outgoing and $\beta$ on ingoing sound rays, $\partial_\alpha=AL_-$, $\partial_\beta=BL_+$, and $V=(A,R_+,P,r,m)$, $W=(B,R_-,Q)$ with $P=\partial_\alpha R_+$, $Q=\partial_\beta R_-$ satisfy $V_\beta=\Phi(V,W)$, $W_\alpha=\Psi(V,W)$. Here $R_\pm=\psi\pm\ell$, and $\psi$ is the rapidity of $u$ relative to the static frame. The unknown $P$ is large in the pulse. It enters $\Phi$ and $\Psi$ only linearly, and the equations for $R_+,r,m,R_-$ not at all. More precisely, by \cite[(4.7) to (4.11)]{Paper2}
+\begin{equation}\label{eq:dlab}
+\begin{gathered}
+A_\beta=-\tfrac12NPB+[1],\qquad P_\beta=[1]P+[1],\qquad(R_+,r,m)_\beta=[1],\\
+B_\alpha=[1]P+[1],\qquad Q_\alpha=[1]P+[1],\qquad R_{-\alpha}=[1],
+\end{gathered}
+\end{equation}
+where $[1]$ stands for smooth functions of the unknowns other than $P$. For the pulse solution we put $\alpha=-z$ and $\beta=z$ on $T=0$. The rapidity of $\partial_T$ relative to the static frame is $\zeta$ with $\tanh\zeta=r_T/r_z$, so $\psi=\hat\psi+\zeta$. From $\partial_z=BL_+-AL_-$ one gets on $T=0$, as in \cite[(4.13)]{Paper2},
+\begin{equation}\label{eq:dABini}
+A=\frac{e^\varpi\cosh(\hat\psi+\theta)}{2\sinh\theta},\quad B=\frac{e^\varpi\cosh(\hat\psi-\theta)}{2\sinh\theta},\quad P=BF_+-\partial_zR_+,\quad Q=\partial_zR_-+AF_- .
+\end{equation}
+In the background $\zeta=0$ on $T=0$. In the pulse solution $\zeta=O(\sigma\eta)$ there, and by \eqref{eq:dode} $\zeta_z$ is a smooth function of $r,r_z,r_T,\varpi,\varpi_T,\varpi_z$ and the state. So $Q$ is bounded and
+\[
+P=-\frac1\tau\,\Theta'(z/\eta)+O(1) .
+\]
+Let $A_0,B_0$ be the values of the background at $O$. As $\hat\psi=0$ there, $A_0=B_0=e^{\varpi_0}/2c_*$. Let
+\[
+\mathsf b_*=\frac{2A_0}{N_0B_0}=\frac2{N_0},\qquad\mathsf l_1=2\mathsf b_*,\qquad\mathsf l_2=\frac{4\mathsf b_*}{c_*},\qquad\mathsf l_3=\mathsf l_2+2\,\mathsf l_1 .
+\]
+
+\begin{lemma}\label{lem:dcusp}
+For small $\tau$ the label solution of the pulse solution exists, is $C^\infty$ and has $B\ge\frac12B_0$ on $\{|\alpha|\le\mathsf l_3\tau,\ \beta\le\mathsf l_3\tau,\ 0\le\alpha+\beta\le\mathsf l_1\tau\}$. In this set there is a polar slice $\mathcal S_0$ with $0<\alpha+\beta\le C\tau^2$, and the polar data on $\mathcal S_0$ satisfy the conditions \textup{(C)} and \textup{(D)} of \cite[Definition 4.3]{Paper2}, where $J$ is the interval $|\alpha|\le\mathsf l_2\tau$. The cusp $p_*$ lies at $\alpha=-(\mathsf x_0+o(1))\,\eta$, $\beta=(\mathsf b_*+o(1))\,\tau$.
+\end{lemma}
+
+\begin{proof}
+\emph{Outside the beam.} For $\alpha\le-\eta$ the label solution is that of $\mathsf U^\natural$, for $\beta\le-\eta$ that of the background. Both are bounded in every $C^i$ uniformly in $\tau$. So there $A=A_0+O(\tau)$ and $B=B_0+O(\tau)$.
+
+\emph{The box $|\alpha|,|\beta|\le\eta$.} Let $\alpha=\eta\alpha_1$, $\beta=\eta\beta_1$ and $P=\tau^{-1}P_1$. As $\eta/\tau=\sigma$ and $\eta=\sigma\tau$, \eqref{eq:dlab} becomes a system whose right sides are $\sigma$ times smooth functions of the unknowns and of $\tau$. By \eqref{eq:dode} and \eqref{eq:dABini} the data on $\alpha_1+\beta_1=0$ are smooth in $(\beta_1,\sigma,\tau)$ up to $\sigma=\tau=0$, where they are constant except for $P_1=-\Theta'(\beta_1)$. By \cite[Lemma 4.2(b)]{Paper2} the solution exists for small $\sigma,\tau$ and is smooth in $(\alpha_1,\beta_1,\sigma,\tau)$. At $\sigma=\tau=0$ all unknowns are constant except for $P_1=-\Theta'(-\alpha_1)$.
+
+\emph{The beam after the box:} $|\alpha_1|\le1$, $\beta=\eta+\tau\beta_2$, $0\le\beta_2\le\mathsf l_1+1$. Now \eqref{eq:dlab} becomes
+\[
+A_{\beta_2}=-\tfrac12NP_1B+\tau[1],\quad P_{1,\beta_2}=\tau([1]P_1+\tau[1]),\quad(R_+,r,m)_{\beta_2}=\tau[1],\quad W_{\alpha_1}=\sigma([1]P_1+\tau[1]) .
+\]
+$V$ is given at $\beta_2=0$ by the box, and $W$ at $\alpha_1=-1$ by $\mathsf U^\natural$, both smoothly in $(\sigma,\tau)$. At $\sigma=\tau=0$ the solution of this problem is $W=\mathrm{const}$ and
+\begin{equation}\label{eq:dA0}
+A=A^0:=A_0\Big(1+\frac{\beta_2}{\mathsf b_*}\,\Theta'(-\alpha_1)\Big),\qquad P_1=-\Theta'(-\alpha_1) .
+\end{equation}
+So for small $\tau$ the solution exists and is close to this one in every $C^i$ in $(\alpha_1,\beta_2)$; the proof is that of \cite[Lemma 4.2]{Paper2}.
+
+\emph{Behind the beam:} $\eta\le\alpha\le\mathsf l_3\tau$, $-\eta\le\beta\le\mathsf l_1\tau$. $V$ is given on $\beta=-\eta$ by the background and $W$ on $\alpha=\eta$ by the first two steps. These data are bounded, $P$ included, and the sides have the length $O(\tau)$. So the solution exists, $V(\alpha,\beta)=V(\alpha,-\eta)+O(\tau)$ and $W(\alpha,\beta)=W(\eta,\beta)+O(\tau)$, and $A=A_0+O(\tau)$, $B=B_0+O(\tau)$. The four regions cover the set in the lemma.
+
+\emph{Polar slices} are the curves with $\frac{d\beta}{d\alpha}=-\frac{\cosh(\psi-\theta)}{\cosh(\psi+\theta)}\frac AB$ \cite[(4.16)]{Paper2}. On $T=0$ this is $-1+O(\sigma\eta)$ by \eqref{eq:dABini}. So outside the beam the slope is $-1+O(\tau)$ for $0\le\alpha+\beta\le\mathsf l_1\tau$, and in the beam it is bounded. Along a polar slice $\alpha+\beta$ therefore changes by at most $O(\tau^2)+O(\eta)=O(\tau^2)$. Let $\mathcal S_0$ be the polar slice over $|\alpha|\le(\mathsf l_1+\mathsf l_2)\tau$ that starts at the left end with $\alpha+\beta=C_2\tau^2$, $C_2$ large. On it $0<\alpha+\beta\le2C_2\tau^2$, so $\beta<\mathsf l_3\tau$, and $A\ge\frac12A_0$. We take $r$ as the variable on $\mathcal S_0$. Definition 4.3 of \cite{Paper2} uses labels that are $-r$ and $r$ on the initial slice. If we pass to them, the functions $A$ and $B$ are divided by positive smooth functions of $\alpha$ and of $\beta$, respectively. This changes neither the slices and light rays nor the conditions (C) and (D).
+
+(C0) The polar slice that starts at $\alpha=-\mathsf l_2\tau$ with $\alpha+\beta=\frac34\mathsf l_1\tau$ keeps $\alpha+\beta=\frac34\mathsf l_1\tau+O(\tau^2)$. The set $\mathcal K$ in (C) consists of the points between $\mathcal S_0$ and this slice with $|\alpha|\le\mathsf l_2\tau$. As the past set $G$ we take the union of the triangles over $\mathcal S_0$ with the tips $(\alpha_i,\mathsf l_1\tau-\alpha_i)$, where $\alpha_i=-\mathsf l_2\tau+\frac i8\mathsf l_1\tau$, $i=0,1,\dots$, as long as $\alpha_i\le(\mathsf l_1+\mathsf l_2)\tau$. In such a triangle $\alpha\le\alpha_i$, $\beta\le\mathsf l_1\tau-\alpha_i$ and $\alpha+\beta>0$. So on $G$ we have $|\alpha|,|\beta|\le(\mathsf l_1+\mathsf l_2)\tau$ and $0<\alpha+\beta\le\mathsf l_1\tau$, and the solution exists there, with $B>0$. For $(\alpha,\beta)\in\mathcal K$ the interval $(\alpha,\mathsf l_1\tau-\beta)$ is contained in $[-\mathsf l_2\tau,(\mathsf l_1+\mathsf l_2)\tau]$, because $\alpha\ge-\mathsf l_2\tau$ and $-\beta<\alpha\le\mathsf l_2\tau$. Its length is at least $\frac14\mathsf l_1\tau-O(\tau^2)$, for small $\tau$ more than the distance $\frac18\mathsf l_1\tau$ of neighbouring $\alpha_i$. So it contains one of the $\alpha_i$, and $(\alpha,\beta)$ is a point of the triangle with this tip that lies on neither of its two upper sides. Hence $\mathcal K$ lies in the interior of $G$, relative to the set of the points on and above $\mathcal S_0$.
+
+(C2) The function $A^0$ in \eqref{eq:dA0} satisfies $A^0=A^0_{\alpha_1}=0$, $A^0_{\alpha_1\alpha_1}=A_0\Theta'''(\mathsf x_0)>0$ and $A^0_{\beta_2}=-A_0/\mathsf b_*<0$ at $(-\mathsf x_0,\mathsf b_*)$. The map $(A,A_{\alpha_1})$ has there a Jacobian determinant $\ne0$. So $A$ has exactly one such point $p_*$ near it, and $N>0$ there because the state is close to that at $O$.
+
+(C1) In the beam the polar slice through $p_*$ is a graph $\beta_2=\mathsf g(\alpha_1)$ with $|\mathsf g'|\le C\sigma|A|$, since $\eta/\tau=\sigma$. Shift $p_*$ to $0$. Then $|\mathsf g'|\le C(|\mathsf g|+\alpha_1^2)$ near $0$, hence $|\mathsf g|\le C|\alpha_1|^3$, and $A\ge\frac14A_{\alpha_1\alpha_1}(0)\,\alpha_1^2>0$ on the slice near $p_*$, except at $p_*$. Below it $A$ is larger, because $A_{\beta_2}<0$. In the rest of the beam below the slice $A^0$ has a positive minimum by \eqref{eq:dTheta} and \eqref{eq:dA0}, and $A$ and $\mathsf g$ are close to $A^0$ and $\mathsf b_*$. In the box and outside the beam $A\ge\frac12A_0$. Outside the beam $\alpha+\beta=(\mathsf b_*+o(1))\tau$ on this slice, so it lies strictly between $\mathcal S_0$ and the slice in (C0).
+
+(D) On outgoing light rays $\frac{d\beta}{d\alpha}=-\varrho\frac AB$ and on ingoing ones $-\frac1\varrho\frac AB$, $\varrho=\frac{1+c}{1-c}$. Outside the beam $A/B=1+O(\tau)$, and in the beam $\beta$ changes by at most $C\eta$ along a ray. So the two rays from $p_*$ to the past reach $\mathcal S_0$ at
+\[
+\alpha=(1+o(1))\,\mathsf b_*\tau\,\frac{1-c_*}{2c_*}\qquad\text{and}\qquad\alpha=-(1+o(1))\,\mathsf b_*\tau\,\frac{1+c_*}{2c_*} .
+\]
+Both are in $|\alpha|\le\frac12\mathsf l_2\tau$.
+\end{proof}
+
+\subsection{End of the proof of Theorem \ref{thm:dense}}\label{sec:dend}
+By Lemma~\ref{lem:dcusp} and \cite[Theorem 5.3(ii)]{Paper2}, for a gas by Theorem~\ref{thm:gasshell}, the polar data on $\mathcal S_0$ have a development with a shock that starts at $p_*$. It is $\mathcal W\times S^2$, where $\mathcal W$ is the set called $\Pc$ in \cite[Proposition 4.11]{Paper2} for the part $|\alpha|<\mathsf l_2\tau$ of $\mathcal S_0$ as the base curve; we add to it a thin collar below this curve, with the pulse solution there. We extend $x^+=T+z$ and $x^-=T-z$ from $\mathcal S_0$ to $\mathcal W$ as constants along the ingoing and the outgoing light rays. On $\mathcal S_0$ they are smooth strictly monotone functions of $r$. So by Lemma~\ref{lem:shellpiece} $\mathcal W$ becomes a subset of the $(T,z)$-plane, and $\mathcal W\times S^2$ has the properties (P1) to (P3), with triangles over $\mathcal S_0$.
+
+\begin{lemma}\label{lem:dtime}
+$(T,z)(p_*)=\tau\,(\mathsf t_*,c_*\mathsf t_*)+o(\tau)$. In the triangle between $p_*$ and $\mathcal S_0$ that is bounded by the past light rays of $p_*$ we have $|T|+|z|\le C\tau$, $\varpi=\varpi_0+O(\tau)$ and $r=r_0+O(\tau)$.
+\end{lemma}
+
+\begin{proof}
+On $\mathcal S_0$ we have $|T|\le C\tau^2$, and the past light rays of $p_*$ start on $\mathcal S_0$ at $|\alpha|\le\frac12\mathsf l_2\tau$. So $|T|+|z|\le C\tau$ in the triangle. On $\mathcal S_0$ the functions $\varpi_\pm$ are bounded by \eqref{eq:dpest}, and $r_\pm=r_\pm^\flat(O)+O(\tau)$. By \eqref{eq:dn1} $\varpi_{+-}$ and $r_{+-}$ are bounded. So in the triangle $\varpi=\varpi_0+O(\tau)$, $r=r_0+O(\tau)$ and $r_\pm=r_\pm^\flat(O)+O(\tau)$, hence $\zeta=O(\tau)$. By the proof of Lemma~\ref{lem:dcusp} $R_\pm$ and $B$ are $o(1)$-close to their values in the background at $O$. So $\hat\psi=\psi-\zeta=o(1)$ and $c=c_*+o(1)$. On the line $\alpha=\alpha(p_*)$, which starts on $\mathcal S_0$ at a point with $|T|+|z|=O(\tau^2)$, we have $\partial_\beta=BL_+$, so
+\[
+\partial_\beta T=Be^{-\varpi}(\cosh\hat\psi+c\sinh\hat\psi)\to\frac1{2c_*},\qquad\partial_\beta z=Be^{-\varpi}(\sinh\hat\psi+c\cosh\hat\psi)\to\frac12 .
+\]
+The length of this line in $\beta$ is $(\mathsf b_*+o(1))\tau$, and $\frac{\mathsf b_*}{2c_*}=\frac1{c_*N_0}=\mathsf t_*$, $\frac{\mathsf b_*}2=c_*\mathsf t_*$.
+\end{proof}
+
+\step{The shock piece.} Let $\mathcal Q=\mathcal R\cup\mathcal W$, $\Pc=\mathcal Q\times S^2$, $B=\tau\mathsf B_1\subset S^\sharp$ and $q_*=(p_*,\omega_0)$. We show that for small $\tau$ this is a shock piece.
+
+\emph{The solutions on $\mathcal R$ and $\mathcal W$ agree on $\mathcal R\cap\mathcal W$.} In the collar this is so by definition. Let $y$ be a point of $\mathcal R\cap\mathcal W$ above $\mathcal S_0$. The triangle between $y$ and $\mathcal S_0$ bounded by the past light rays of $y$ lies in $\mathcal W$. It lies also in $\mathcal R$, because $|z|\le C\tau$ on $\mathcal W$. Since $\varkappa<1$, Lemma~\ref{lem:dtime} gives $T(p_*)>\varkappa\,\mathsf t_*\tau$ for small $\tau$. So $T<T(p_*)$ in this triangle, and it does not meet $\mathcal F(p_*)$. So both solutions are smooth in it. They have the same data on $\mathcal S_0$ and are written in the same coordinates $x^\pm$. So they are equal. This gives (P1), and (P2) is clear because $\mathcal R$ does not meet $\mathcal F(p_*)$. (P3): let $y\in\{p_*\}\cup\Sigma$ and $x\in\mathcal F(y)$. As $T(x)\ge T(p_*)$, $x\in\mathcal W$. The points of the rectangle have $T\ge T(p_*)>\sup_{\mathcal S_0}T$, so they lie in the triangle between $x$ and $\mathcal S_0$, and this triangle is contained in $\mathcal W$.
+
+(P4) In the coordinates $(\tilde T,\tilde z,\tilde y)=(T,z,y)/\tau$, for bounded values of them, on $\mathcal R$ and on the triangle in Lemma~\ref{lem:dtime}, the metric is $\tau^2e^{2\varpi_0}$ times a metric that differs by $O(\tau)$ from the Minkowski metric, and $S^\sharp$ is a graph that differs by $O(\tau)$ in $C^1$ from $\Pi$. So there $T-F$ increases strictly along future directed causal curves, with a rate of at least $\frac12(1-|v_0|)$ relative to $T$. A causal curve that meets $\tau\mathsf B_1$ twice would stay in between in such a region, because $T$, $x^+$ and $x^-$ are monotone along it and $|dy|\le C\,dT$. So there is no such curve. On $\tau\mathsf B_1$ we have $T<\varkappa\,\mathsf t_*\tau<T(p_*)$, so $B$ does not meet $\mathcal F(p_*)\times S^2$. Now let $\gamma$ be a past directed causal curve from $q_*$ without past endpoint in $\Pc$. As long as $T\ge F$ on $\gamma$, it stays in units of $\tau$ in a small neighbourhood of the compact part of $\mathsf J$ above $\Pi$. There it is in a compact subset of $\Pc$: above $\mathcal S_0$ it stays over the triangle of $p_*$; below $\mathcal S_0$ we have $-C_1\mathsf t_*\tau<F\le T\le C\tau^2$, so it is in $\mathcal R\times S^2$. $T$ decreases strictly along $\gamma$. So by \cite[Lemma 5.2]{Paper2} $\gamma$ cannot stay in this compact set. Hence it reaches a point with $T=F$, and this point lies in units of $\tau$ in a small neighbourhood of $\mathsf J\cap\Pi$, so in $\tau\mathsf B_1$. Therefore $q_*\in D^+(B)$.
+
+\step{Conclusion.} We fix a small $\tau$. (i), (ii) and (v) were proved in Section~\ref{sec:dinslice}; the ball in (v) is a part of $\tau\mathsf B_1$. By Lemma~\ref{lem:dchange} $\mathbf d'$ has a development that is $C^\infty$ near $U$ (if $U$ is small) and equal to $\hat M$ near $S_0\setminus U$. On $S_1=\tau\mathsf B_1$ the data $\mathbf d'$ are those of $B$. So Proposition~\ref{prop:piece} applies, with this development in place of $\hat M$, and with $X=\mathcal A_{p_*}$ it gives (iii), except for the smoothness in the domain of dependence of $K$ and for the last sentence, and (iv). In (iv) the conditions at $p_*$ hold because the state at $p_*$ is as close to the state at $x_0$ as we like.
+
+\emph{Smoothness in the domain of dependence of $K$.} In the proof of Proposition~\ref{prop:piece}(i) we choose $\delta(x)$ for $x$ in the compact set $K$ so small that the given development is $C^\infty$ at all points of $\mathcal N$ over $K$. Let $x\in M$ be a point outside $J^+(X)$ such that every past directed causal curve from $x$ without past endpoint meets $K$. If $x\in M_0$, one such curve begins with the integral curve of $\xi$ from $x$ to $\pi(x)\in S_0$. It meets $S_0$ only once, so $\pi(x)\in K$, and $M$ is $C^\infty$ near $x$. If $x\in M_1$, $M$ is $C^\infty$ near $x$ by (P2) and \eqref{eq:dJ}. For future directed curves the argument is the same.
+
+\emph{Outside $J(K)$.} $J(K)$ is closed, by the argument in the proof of \cite[Proposition 2.11]{Paper2}. Let $x\in M\setminus J(K)$ be in the future of $S_0$ and let $\gamma$ be a past directed causal curve from $x$. It does not meet $J^+(K)$. If it meets $J^-(K)$ at a point $z$ in the future of $S_0$ or on $S_0$, then $z\in K$, because $J^-(K)\setminus K$ lies in the past of $S_0$; this is excluded. So $\gamma$ stays in $M\setminus J(K)$ until it reaches $S_0$, and it reaches $S_0$ outside $K$. The past of $S_0$ is treated in the same way. So $S_0\setminus K$ is a Cauchy surface of $M\setminus J(K)$, and there $\mathbf d'=\mathbf d$. \qed
+
+\subsection{The Weyl tensor and closeness in \texorpdfstring{$C^2$}{C2}}\label{sec:dC2}
+
+\begin{lemma}\label{lem:typeD}
+If a $C^\infty$ solution is locally symmetric near a point $x'$ with $\eps(x')>0$, then $\mathsf d(x')=0$.
+\end{lemma}
+
+\begin{proof}
+The orbits have dimension $2$ and the algebra has dimension $3$, so there is a Killing field $\xi\ne0$ with $\xi(x')=0$. Let $\mathsf z$ be a vector field orthogonal to the orbits. We differentiate $g(\mathsf z,\xi)=0$ at $x'$ and get $\mathsf z_a\nabla_b\xi^a=0$. So the antisymmetric map $\nabla\xi(x')$ vanishes on the normal plane of the orbit, and it is an infinitesimal rotation of the tangent plane of the orbit. It is not $0$, because a Killing field with $\xi=0$ and $\nabla\xi=0$ at a point vanishes. The flow of $\xi$ preserves $g$, so also $\mathbf T$ and $u$, since $u$ is the only future directed timelike unit eigenvector of $\mathbf T$. Therefore $u(x')$ lies in the normal plane. Let $e_1$ be a unit vector of this plane orthogonal to $u$. $E_u$ and $B_u$ are symmetric, trace-free and invariant under the rotations about $e_1$. So both are multiples of $3e_1\otimes e_1-1$.
+
+It remains to show $B_u=0$. Near $x'$ $u$ and $e_1$ are invariant vector fields. The part of $[u,e_1]$ that is tangent to the orbits is invariant, so at every point it is a vector that is fixed by the rotation, and it is $0$. So the normal planes are integrable. The flows of $u$ and $e_1$ commute with the Killing fields and map orbits to orbits. They change the metric of an orbit, which is homogeneous and isotropic, only by a constant factor. So near $x'$ the metric is $\mathsf g+\mathsf r^2d\sigma^2$, where $\mathsf g$ is a metric and $\mathsf r$ a function on the surface of the orbits, and $d\sigma^2$ has constant curvature. The reflection of $d\sigma^2$ in a geodesic through the point defines a local isometry of $g$ that fixes $u$ and $e_1$ and reverses the orientation. It maps $B_u$ to $-B_u$, and it fixes $3e_1\otimes e_1-1$. So $B_u=0$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\textup{\ref{prop:sharp}}]
+Let $\varDelta$ be the left side of the inequality, and let $x'\in U_0$ be the point near which the solution of $\mathbf d'$ is locally symmetric. We may assume that $\varDelta$ is bounded by a fixed number larger than $c_0\mathsf d(x_0)$. By \eqref{eq:dE1} and \eqref{eq:dB1} $(E,B)$ depends linearly on $(\partial^2\bar g,\partial k)$, with coefficients that are continuous in $\bar g,\partial\bar g,k,\eps,v$. So at $x'$ the difference of $(E,B)$ for $\mathbf d'$ and for $\mathbf d$ is at most $C\varDelta+o(1)$, where $o(1)$ tends to $0$ with $\nu_0$; in normal coordinates at $x_0$ and for small $U_0$ $C$ is a number. The boosts to the rest frames of the two fluids are close to each other and bounded in terms of $|v(x_0)|$. So after an identification of the rest frames $|E'_{u'}-E_u|+|B'_{u'}-B_u|\le\varDelta/c_0+o(1)$ at $x'$, with $c_0=c_0(|v(x_0)|)>0$. As a function of $(E,B)$, $\mathsf d$ is a minimum of functions with the Lipschitz constant $1$ for the norm $|E|+|B|$. For $\mathbf d'$ we have $\mathsf d(x')=0$ by Lemma~\ref{lem:typeD}. So for $\mathbf d$ we get $\mathsf d(x')\le\varDelta/c_0+o(1)$, and $\mathsf d(x')\to\mathsf d(x_0)$ if $U_0$ shrinks to $x_0$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\textup{\ref{prop:meagre}}]
+The last statement follows from the first one by Lemma~\ref{lem:typeD}. Let $\mathsf W=E+\mathrm iB$ and $\mathsf W_u=E_u+\mathrm iB_u$. In orthonormal frames $\mathsf W_u=\Lambda\,\mathsf W\,\Lambda^{-1}$, where $\Lambda\in SO(3,\mathbb C)$ belongs to the boost from $\mathsf n$ to $u$ and depends smoothly on $v$.
+
+\step{Open.} By \eqref{eq:dconstr} to \eqref{eq:dB1} and Lemma~\ref{lem:drho} $\mathsf W$ and $v$ at a point $x$, and therefore $\mathsf d(x)$, depend continuously on $x$ and on the data. So the minimum of $\mathsf d$ on the compact set $K_0$ is a continuous function of the data.
+
+\step{Ten directions at a point.} Let $\mathbf d$ be given, let $x_1\in K_0$, let $x$ be normal coordinates of $\bar g$ at $x_1$ and $\varphi\in C^\infty$ a cut-off function that is $1$ near $x_1$ and has compact support in the domain of these coordinates. For symmetric trace-free matrices $E_1,B_1$ let $R^1$ be the algebraic curvature tensor in dimension $3$ with the Ricci tensor $E_1$, and let
+\[
+\mathfrak h_{ij}=-\tfrac13\,\varphi\,R^1_{ikjl}x^kx^l,\qquad\mathfrak k_{ij}=\tfrac13\,\varphi\,\big(\epsilon_{mki}(B_1)_{mj}+\epsilon_{mkj}(B_1)_{mi}\big)x^k .
+\]
+We add $\mathfrak h$ to $\bar g$ and $\mathfrak k$ to $k$ and keep $s$. At $x_1$ this does not change $\bar g,\partial\bar g$ and $k$, and $E_1$ is added to $\mathrm{Ric}(\bar g)$, because at the centre of normal coordinates the curvature is linear in $\partial^2\bar g$. There $\partial_j\mathfrak k_{ij}=0$, $\partial_i\mathfrak k_{jj}=0$ and $\epsilon_{ikl}\,\partial_k\mathfrak k_{lj}=(B_1)_{ij}$. As $\tr E_1=0$, $\rho$ and $j$ are not changed at $x_1$ by \eqref{eq:dconstr}, and so $\eps$ and $v$ are not changed. By \eqref{eq:dE1} and \eqref{eq:dB1} $E_1+\mathrm iB_1$ is added to $\mathsf W$ and $\Lambda(E_1+\mathrm iB_1)\Lambda^{-1}$ to $\mathsf W_u$. All complex symmetric trace-free matrices occur here, and they form a real vector space of dimension $10$.
+
+\step{A finite family.} Near $x_1$ we write $\mathsf W_u$ in the orthonormal frame that arises from a fixed smooth frame by the method of Gram and Schmidt. At $x_1$ this frame does not change with $\mathfrak h$. So there is a neighbourhood $\Oc$ of $x_1$ with compact closure and with the following property: for all $x\in\overline\Oc$ the derivatives of $\mathsf W_u(x)$ at $\mathbf d$ in the ten directions that belong to $x_1$ and to a basis of the space of the pairs $(E_1,B_1)$ span the space of all complex symmetric trace-free matrices. Finitely many such neighbourhoods $\Oc_1,\dots,\Oc_h$ cover $K_0$; each of them has its own frame. Let $(\mathfrak h_a,\mathfrak k_a)$, $1\le a\le10h$, be the directions that belong to their centres, and for small $\mathfrak a\in\RR^{10h}$ let
+\[
+\mathbf d_{\mathfrak a}:\qquad\bar g+\sum_a\mathfrak a_a\mathfrak h_a,\qquad k+\sum_a\mathfrak a_a\mathfrak k_a,\qquad s .
+\]
+By Lemma~\ref{lem:drho} these are $C^\infty$ data with $\eps>0$, since the changes have compact support, and they tend to $\mathbf d$ in every $C^j$ for $\mathfrak a\to0$. By continuity and since the sets $\overline{\Oc_i}$ are compact, for all $i$, all $x\in\Oc_i$ and all small $\mathfrak a$ the derivative by $\mathfrak a$ of $\mathsf W_u(x)$, written in the frame on $\Oc_i$, is surjective.
+
+\step{Dense.} We have $\mathsf d(x)=0$ if and only if $\mathsf W_u(x)=\frac\mu2(3\,\mathsf e\otimes\mathsf e-1)$ for some $\mu\in\RR$ and $\mathsf e\in S^2$; this does not depend on the frame. Let $1\le i\le h$. For $x\in\Oc_i$ and in the frame on $\Oc_i$ these are $10$ real equations for $(\mathfrak a,x,\mu,\mathsf e)$, and their differentials are linearly independent, because this is so for the derivatives by $\mathfrak a$. So the solutions with $x\in\Oc_i$ form a manifold of the dimension $(10h+3+1+2)-10=10h-4$. Its image under the projection to $\RR^{10h}$ is a null set, because the projection is smooth and $10h-4<10h$. There are finitely many $i$, and the $\Oc_i$ cover $K_0$. So for almost all small $\mathfrak a$ the data $\mathbf d_{\mathfrak a}$ satisfy $\mathsf d>0$ on $K_0$.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\textup{\ref{prop:twokilling}}]
+\step{The curvature of an orbit.} Let a solution have two commuting Killing fields with spacelike orbits. The orbits are flat. Let $e_2,e_3$ be an orthonormal frame of the orbits that is parallel on each orbit, and let $e_0,e_1$ be an orthonormal frame of the normal planes, all invariant. Let $\mathrm{II}_{CD}$ be the second fundamental form of the orbit, with values in the normal plane, $\omega_C=g(\nabla_{e_C}e_0,e_1)$, $\mathsf je_0=e_1$, $\mathsf je_1=e_0$, and $(\mathsf a_i)_{CD}=g(\mathrm{II}_{CD},e_i)$ for $i=0,1$. The equations of Gauss, Codazzi and Ricci for the orbit are
+\begin{equation}\label{eq:dorbit}
+\begin{gathered}
+g(R(e_2,e_3)e_3,e_2)=-g(\mathrm{II}_{22},\mathrm{II}_{33})+g(\mathrm{II}_{23},\mathrm{II}_{23}),\\
+\big(R(e_2,e_3)e_C\big)^\perp=\omega_2\,\mathsf j\,\mathrm{II}_{3C}-\omega_3\,\mathsf j\,\mathrm{II}_{2C},\qquad g(R(e_2,e_3)e_0,e_1)=[\mathsf a_0,\mathsf a_1]_{23} .
+\end{gathered}
+\end{equation}
+The second one holds because the invariant normal field $\mathrm{II}_{DC}$ has constant components on the orbit and $\nabla^\perp_{e_C}=\omega_C\,\mathsf j$ on such fields. These six components of the curvature are the only ones that are determined by first derivatives of the metric.
+
+\step{Solving \eqref{eq:dorbit} at a point.} Prescribe the curvature at one point by $(E,B)$ relative to $e_0$ and by a state $(\eps_0,v_0)$. Put $\omega_2=1$, $\omega_3=0$. As $\mathsf j^2=1$, the second equation gives $\mathrm{II}_{23}$ and $\mathrm{II}_{33}$. The other two are then linear equations for the two components of $\mathrm{II}_{22}$, with the determinant $\pm g(\mathrm{II}_{23},\mathrm{II}_{33})$. This is a polynomial in $(E,B)$, and it does not vanish identically, because its part of second order in $B$ is $\pm B_{12}B_{13}$. So for an open and dense set of $(E,B)$ there is a solution.
+
+\step{Data with this curvature.} On $\RR\times\RR^2$ take data $\bar g(x^1)$, $k(x^1)$, polynomials in $x^1$, with $\bar g_{11}=1$, $\bar g_{1C}=0$ and $\bar g_{CD}(0)=\delta_{CD}$. The numbers $\bar g_{CD}'(0)$, $k_{CD}(0)$ and $k_{1C}(0)$ are equivalent to $\mathrm{II}$ and $\omega$ at $x^1=0$. The $14$ expressions of Gauss and Codazzi of the slice are equivalent to $(E,B,\rho,j)$. Six of them are those in \eqref{eq:dorbit}. The other eight contain linearly, with a coefficient $\pm\frac12$ or $\pm1$ and up to terms of first order, the second derivatives $\bar g_{CD}''$ (in $R_{1C1D}$), $k_{CD}'$ (in the symmetric part of $R_{0C1D}$) and $k_{1C}'$ (in $R_{011C}$). So all $14$ can be prescribed at $x^1=0$. The constraints then define near this plane a fluid with the state $(\eps_0,v_0)$ on it, and there is a $C^\infty$ solution near it with the two Killing fields.
+
+\step{Conclusion.} Let $(E,B)$ and $(\eps_0,v_0)$ be the values for $\mathbf d$ at $x_0$ relative to $\mathsf n$. Choose $(E_1,B_1)$ in the open and dense set with $|E_1-E|+|B_1-B|\le\nu$, and the solution of the last step for $(E_1,B_1,\eps_0,v_0)$. Take in it the slice through the chosen point that is constructed as in Section~\ref{sec:dback}, with $k=k(x_0)$ at the point and a suitable $c$. Lemma~\ref{lem:dslice} holds with $|\mathsf a|\le C\nu|x|^2$ and $|\mathsf b|\le C\nu|x|$, with a number $C$, because its proof uses only the values of $\eps,v,k,E,B$ at the point. Lemma~\ref{lem:dreplace} gives data that are those of this slice for $|x|\le\delta^2$ and equal to $\mathbf d$ for $|x|\ge\delta$, and their distance from $\mathbf d$ in $C^2\times C^1\times C^0\times C^0$ is at most $C\nu+C(\mathfrak l+\delta)$. For a gas the solution is isentropic with the entropy $s(x_0)$.
+\end{proof}
+
+\subsection{Remarks}\label{sec:dremarks}
+
+\begin{remark}[the topology]\label{rem:dtop}
+(1) The changes have compact support. So Theorem~\ref{thm:dense} gives density also in the topology that is defined by the norms \eqref{eq:dnorm} for all $\mathsf q<\infty$ together, since a neighbourhood in it involves only finitely many of them, and in the corresponding fine (Whitney) topology.
+(2) In the pulse the gradient of the fluid is of the order $1/\tau$. Something like this cannot be avoided if $U$ is arbitrarily small: the shock has to form in the domain of dependence of $U$, that is, after a time that is at most of the order of the size of $U$. If the density and the velocity of $\mathbf d'$ stayed bounded in $H^s$ near $x_0$ for some $s>\frac52$, together with $\bar g'$ in $H^{s+1}$ and $k'$ in $H^s$, while $U$ shrinks to $x_0$, then by the classical existence theorem (see \cite{Disconzi2024}) the solution would stay smooth for a fixed time, a contradiction. For $\mathsf q=2$ \eqref{eq:dnorm} contains the energy norm $H^2\times H^1$ of $(\bar g,k)$.
+\end{remark}
+
+\begin{remark}[what the results say about determinism]\label{rem:dmeans}
+For smooth solutions the maximal globally hyperbolic development is unique \cite{ChoquetBruhatGeroch1969}; for a proof without Zorn's lemma see \cite{Sbierski2016}. In the class of space-times with a $C^{1,1}$ metric, bounded fluid variables and the entropy inequality, which contains the solutions with ordinary shocks, this is false for a dense set of smooth data, for the fluids in Theorem~\ref{thm:dense}. This does not contradict the strong cosmic censorship conjecture, which is about generic data and about extensions beyond a Cauchy horizon. By Theorem~\ref{thm:nocommon}(iii) the maximal smooth development of a fluid that forms shocks can be extended \emph{inside} the domain of dependence. So it is not the object with which one can ask what the data determine, and in the class in which one can go on there is no largest development. Whether the maximal developments in this class can be extended beyond the domain of dependence of $S_0$ is not studied here.
+\end{remark}
+
+\begin{remark}[what is not claimed]\label{rem:dnot}
+(1) \emph{No open set.} We do not show that data without symmetry and with several futures contain an open set, and we do not claim that such data are generic. By \cite[Corollary 3.8]{Paper2}, which needs no symmetry, it would be enough for radiation, and for the gases in Theorem~\ref{thm:dense}(iv)(b), to have an open set of data on a small ball whose solution contains one ordinary shock point, with both sides smooth, in the interior of the domain of dependence of the ball. Nothing about the shape of the shock or about later times is needed. To our knowledge no theorem on the development of a shock without symmetry is available for the full equations, with or without gravity; the restricted problem in \cite{Christodoulou2019} neglects the jump of the entropy. (2) \emph{Density in $C^2\times C^1$} is not proved here where $\mathsf d(x_0)\ne0$. By Proposition~\ref{prop:sharp} it needs solutions that are not locally symmetric; see the text after Proposition~\ref{prop:twokilling}. (3) \emph{Other laws.} We say nothing about points at which \eqref{eq:gG} fails or $\eps=0$, or about data with vacuum for which no development is known. For gases without \eqref{eq:gE} only Theorem~\ref{thm:dense}(iv)(a) is open; the other parts need only \eqref{eq:gG}, and the condition in (iv)(b) implies \eqref{eq:gE}. Futures with an unchanged metric outside small sets, as in (iv)(b), are not known to us for laws $p(\eps)$ other than radiation, for the other ideal gases, among them those with $\frac43<\Gamma<\frac53$ and $c_s^2\ge\frac53-\Gamma$, and for the monatomic gas of kinetic theory. (4) \emph{Size and duration.} The nearer $q$ is to the start of the shock, the weaker are the shock and the difference of the futures \cite[Remark 5.7]{Paper2}. We give no lower bound for either, nor for the duration. (5) $M$ itself is one of the futures, and near the start of the shock it is the only spherically symmetric one with an ordinary shock, in the class of \cite[Theorem 4.7(iv)]{Paper2}. In the others the velocity is rough in an open set behind the shock. A finer model of matter, for instance with viscosity, may select one of them.
+\end{remark}
+
+\begin{remark}[earlier work]\label{rem:dlit}
+\emph{Dense sets of data.} For the compressible Euler equations without gravity the data with infinitely many admissible solutions are dense, in $L^p$ or in the energy space \cite{ChenVasseurYu2021,ChiodaroliFeireisl2024b,ChiodaroliFeireisl2024,BoutrosMarkfelder2026}; the notion of admissibility is not the same in these papers. In \cite{ChiodaroliFeireisl2024b} convex integration starts from smooth local solutions. In \cite{ChiodaroliFeireisl2024} solutions of Riemann problems are pasted into such solutions, and the data are piecewise smooth. That density depends on the topology and on the class of data is shown by \cite{FeireislKlingenbergMarkfelder2020}: for a certain class of such data the complement of the closure is open and dense in $L^1$. In none of these results are the data that are constructed smooth. Here they are $C^\infty$, Einstein's equations hold, and the topology \eqref{eq:dnorm} is finer. The idea to change the data in a small set and to use the finite speed of propagation is also that of \cite{ChiodaroliFeireisl2024}.
+
+\emph{Several developments.} For dust, continuations beyond a shell crossing in the sense of the integrated equations are not unique in general \cite{Nolan2003}; piecewise smooth spherically symmetric weak solutions are unique under a condition of determinism \cite{Smith2026}. Certain subluminal quasilinear wave equations have several maximal globally hyperbolic developments, superluminal ones have only one \cite{EperonReallSbierski2019}. This is a statement about smooth solutions and the cones of the equation. The mechanism here is different: for the light cones the maximal smooth development is unique, and the solutions branch behind a shock, in a class of weak solutions. In the literature on fluids ``globally hyperbolic'' often refers to the sound cones. In that sense a weak solution can differ from the classical one even inside the maximal classical development, see \cite{AbbresciaBlueSbierskiSpeck2025} for a model equation.
+
+\emph{Shocks without symmetry.} All of the following is without gravity. The formation of shocks from open sets of smooth data was proved in \cite{Christodoulou2007} for relativistic irrotational fluids, in \cite{Speck2016} for quasilinear wave equations, and for the Euler equations with vorticity in \cite{LukSpeck2018,LukSpeck2024,BuckmasterShkollerVicol2023a,BuckmasterShkollerVicol2023b}; in \cite{KlainermanWangYangYu2026} it is proved for all small irrotational perturbations with compact support of a constant state in three dimensions. The set of the first singularities is studied in \cite{AbbresciaSpeck2022,ShkollerVicol2024}. For the structure of the relativistic Euler equations see \cite{DisconziSpeck2019,Disconzi2024}. We quote these works for the main results that they state and have not checked their proofs.
+\end{remark}

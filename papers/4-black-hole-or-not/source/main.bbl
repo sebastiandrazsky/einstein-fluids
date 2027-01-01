@@ -1,0 +1,205 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{AnYu2026}
+Xinliang An and Sifan Yu, \emph{Formation of trapped surfaces for the
+  {E}instein--{E}uler system}, 2026, Preprint, arXiv:2610.21124.
+
+\bibitem{Andreasson2011}
+H{\aa}kan Andr{\'e}asson, \emph{The {E}instein--{V}lasov system/kinetic
+  theory}, Living Rev. Relativ. \textbf{14} (2011), no.~1, Paper No. 4.
+
+\bibitem{BarkovBelinskiBisnovatyiKogan2002}
+M.~V. Barkov, V.~A. Belinski, and G.~S. Bisnovatyi-Kogan, \emph{An exact
+  general-relativity solution for the motion and intersections of
+  self-gravitating shells in the field of a massive black hole}, J. Exp. Theor.
+  Phys. \textbf{95} (2002), no.~3, 371--391.
+
+\bibitem{Bick2025}
+David Bick, \emph{Caustics in the spherically symmetric {E}instein-dust
+  system}, 2025, Preprint, arXiv:2512.07812.
+
+\bibitem{Bondi1947}
+Hermann Bondi, \emph{Spherically symmetrical models in general relativity},
+  Mon. Not. R. Astron. Soc. \textbf{107} (1947), 410--425.
+
+\bibitem{Burnett1989}
+Gregory~A. Burnett, \emph{The high-frequency limit in general relativity}, J.
+  Math. Phys. \textbf{30} (1989), no.~1, 90--96.
+
+\bibitem{CardosoRocha2016}
+Vitor Cardoso and Jorge~V. Rocha, \emph{Collapsing shells, critical phenomena,
+  and black hole formation}, Phys. Rev. D \textbf{93} (2016), no.~8, 084034.
+
+\bibitem{ChiodaroliDeLellisKreml2015}
+Elisabetta Chiodaroli, Camillo De~Lellis, and Ond{\v{r}}ej Kreml, \emph{Global
+  ill-posedness of the isentropic system of gas dynamics}, Comm. Pure Appl.
+  Math. \textbf{68} (2015), no.~7, 1157--1190.
+
+\bibitem{ChiodaroliEtAl2021}
+Elisabetta Chiodaroli, Ond{\v{r}}ej Kreml, V{\'a}clav M{\'a}cha, and Sebastian
+  Schwarzacher, \emph{Non-uniqueness of admissible weak solutions to the
+  compressible {E}uler equations with smooth initial data}, Trans. Amer. Math.
+  Soc. \textbf{374} (2021), no.~4, 2269--2295.
+
+\bibitem{ChoquetBruhatFriedrich2006}
+Yvonne Choquet-Bruhat and Helmut Friedrich, \emph{Motion of isolated bodies},
+  Classical Quantum Gravity \textbf{23} (2006), no.~20, 5941--5949.
+
+\bibitem{ChoquetBruhatGeroch1969}
+Yvonne Choquet-Bruhat and Robert Geroch, \emph{Global aspects of the {C}auchy
+  problem in general relativity}, Comm. Math. Phys. \textbf{14} (1969), no.~4,
+  329--335.
+
+\bibitem{Christodoulou1995}
+Demetrios Christodoulou, \emph{Self-gravitating relativistic fluids: a
+  two-phase model}, Arch. Rational Mech. Anal. \textbf{130} (1995), no.~4,
+  343--400.
+
+\bibitem{ChruscielGrant2012}
+Piotr~T. Chru{\'s}ciel and James D.~E. Grant, \emph{On {L}orentzian causality
+  with continuous metrics}, Classical Quantum Gravity \textbf{29} (2012),
+  no.~14, 145001.
+
+\bibitem{ClarkeODonnell1992}
+C.~J.~S. Clarke and N.~O'Donnell, \emph{Dynamical extension through a
+  space-time singularity}, Rend. Sem. Mat. Univ. Politec. Torino \textbf{50}
+  (1992), no.~1, 39--60.
+
+\bibitem{DeLellisSzekelyhidi2009}
+Camillo De~Lellis and L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr., \emph{The {E}uler
+  equations as a differential inclusion}, Ann. of Math. (2) \textbf{170}
+  (2009), no.~3, 1417--1436.
+
+\bibitem{DeLellisSzekelyhidi2010}
+\bysame, \emph{On admissibility criteria for weak solutions of the {E}uler
+  equations}, Arch. Ration. Mech. Anal. \textbf{195} (2010), no.~1, 225--260.
+
+\bibitem{Package}
+Sebastian Drazsky, \emph{Formal proofs and numerical checks for two papers on
+  perfect fluids in general relativity}, 2027, Version 1.0, Lean~4 and Python,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper1}
+\bysame, \emph{A {N}ash--{K}uiper theorem for perfect fluids in general
+  relativity}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper2}
+\bysame, \emph{Smooth data, many futures: non-uniqueness after shock formation
+  for the {E}instein--{E}uler equations}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Einstein1939}
+Albert Einstein, \emph{On a stationary system with spherical symmetry
+  consisting of many gravitating masses}, Ann. of Math. (2) \textbf{40} (1939),
+  no.~4, 922--936.
+
+\bibitem{FazziniMehmood2025}
+Francesco Fazzini and Hassan Mehmood, \emph{Weak solutions in {E}instein theory
+  and beyond}, Phys. Rev. D \textbf{112} (2025), 064064, arXiv:2505.01846.
+
+\bibitem{FouresBruhat1958}
+Yvonne Four{\`e}s-Bruhat, \emph{Th{\'e}or{\`e}mes d'existence en m{\'e}canique
+  des fluides relativistes}, Bull. Soc. Math. France \textbf{86} (1958),
+  155--175.
+
+\bibitem{FrauendienerKlein1995}
+J{\"o}rg Frauendiener and Christian Klein, \emph{On crossing dust shells}, J.
+  Math. Phys. \textbf{36} (1995), no.~7, 3632--3643.
+
+\bibitem{GreenWald2011}
+Stephen~R. Green and Robert~M. Wald, \emph{New framework for analyzing the
+  effects of small scale inhomogeneities in cosmology}, Phys. Rev. D
+  \textbf{83} (2011), no.~8, 084020.
+
+\bibitem{Hong2026}
+C.~M. Hong, \emph{Three impossible values in {E}instein's 1939 binding-energy
+  table and a threshold for gravitational collapse}, 2026, Preprint,
+  hexagon:2612.10650, \url{https://hexagonmath.org/abs/2612.10650}.
+
+\bibitem{HusainMehmood2025}
+Viqar Husain and Hassan Mehmood, \emph{Shock waves in classical dust collapse},
+  Phys. Rev. Research \textbf{7} (2025), 033215, arXiv:2504.14883.
+
+\bibitem{IdaNakao1999}
+Daisuke Ida and Ken-ichi Nakao, \emph{Collision of time-like shells in
+  spherically symmetric spacetime}, Progr. Theoret. Phys. \textbf{101} (1999),
+  no.~5, 989--1000.
+
+\bibitem{Kuiper1955a}
+Nicolaas~H. Kuiper, \emph{On {$C^1$}-isometric imbeddings. {I}}, Nederl. Akad.
+  Wetensch. Proc. Ser. A \textbf{58} (1955), 545--556.
+
+\bibitem{KunzingerEtAl2014}
+Michael Kunzinger, Roland Steinbauer, Milena Stojkovi{\'c}, and James~A.
+  Vickers, \emph{A regularisation approach to causality theory for
+  {$C^{1,1}$}-{L}orentzian metrics}, Gen. Relativity Gravitation \textbf{46}
+  (2014), no.~8, Paper No. 1738.
+
+\bibitem{KunzingerSteinbauerVickers2015}
+Michael Kunzinger, Roland Steinbauer, and James~A. Vickers, \emph{The {P}enrose
+  singularity theorem in regularity {$C^{1,1}$}}, Classical Quantum Gravity
+  \textbf{32} (2015), no.~15, 155010.
+
+\bibitem{Minguzzi2015}
+Ettore Minguzzi, \emph{Convex neighborhoods for {L}ipschitz connections and
+  sprays}, Monatsh. Math. \textbf{177} (2015), no.~4, 569--625.
+
+\bibitem{NakaoIdaSugiura1999}
+Ken-ichi Nakao, Daisuke Ida, and Naoshi Sugiura, \emph{Crossing of spherical
+  massive shells in vacuum space-time}, Progr. Theoret. Phys. \textbf{101}
+  (1999), no.~1, 47--71.
+
+\bibitem{Nash1954}
+John Nash, \emph{{$C^1$} isometric imbeddings}, Ann. of Math. (2) \textbf{60}
+  (1954), no.~3, 383--396.
+
+\bibitem{Nolan2003}
+Brien~C. Nolan, \emph{Dynamical extensions for shell-crossing singularities},
+  Classical Quantum Gravity \textbf{20} (2003), no.~4, 575--585.
+
+\bibitem{DAmbrosio2026}
+{Nth Research Collective} and Ian D'Ambrosio, \emph{Prescribing black hole mass
+  fractions in spherical {E}instein--{V}lasov collapse}, 2026, Preprint,
+  hexagon:2612.10112, \url{https://hexagonmath.org/abs/2612.10112}.
+
+\bibitem{NunezOliveiraSalim1993}
+Dar{\'i}o N{\'u}{\~n}ez, H.~P. de~Oliveira, and Jos{\'e} Salim, \emph{Dynamics
+  and collision of massive shells in curved backgrounds}, Classical Quantum
+  Gravity \textbf{10} (1993), no.~6, 1117--1126.
+
+\bibitem{OppenheimerSnyder1939}
+J.~Robert Oppenheimer and Hartland Snyder, \emph{On continued gravitational
+  contraction}, Phys. Rev. \textbf{56} (1939), 455--459.
+
+\bibitem{PapapetrouHamoui1967}
+A.~Papapetrou and A.~Hamoui, \emph{Surfaces caustiques
+  d{\'e}g{\'e}n{\'e}r{\'e}es dans la solution de {T}olman. {L}a singularit{\'e}
+  physique en relativit{\'e} g{\'e}n{\'e}rale}, Ann. Inst. H. Poincar{\'e}
+  Sect. A \textbf{6} (1967), no.~4, 343--364.
+
+\bibitem{Penrose1965}
+Roger Penrose, \emph{Gravitational collapse and space-time singularities},
+  Phys. Rev. Lett. \textbf{14} (1965), no.~3, 57--59.
+
+\bibitem{Smith2026}
+Matt Smith, \emph{Shell crossing and the dynamical formation of thin shells in
+  the collapse of self-gravitating relativistic dust}, 2026, Preprint,
+  arXiv:2611.22970.
+
+\bibitem{Tolman1934}
+Richard~C. Tolman, \emph{Effect of inhomogeneity on cosmological models}, Proc.
+  Natl. Acad. Sci. USA \textbf{20} (1934), 169--176.
+
+\bibitem{YodzisSeifertMuller1973}
+Peter Yodzis, Hans-J{\"u}rgen Seifert, and Henning M{\"u}ller~zum Hagen,
+  \emph{On the occurrence of naked singularities in general relativity}, Comm.
+  Math. Phys. \textbf{34} (1973), 135--148.
+
+\end{thebibliography}

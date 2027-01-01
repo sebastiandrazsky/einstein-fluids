@@ -1,0 +1,6 @@
+lean/.lake/
+lean/verify/out/
+checks/venv/
+checks/out/
+__pycache__/
+.DS_Store

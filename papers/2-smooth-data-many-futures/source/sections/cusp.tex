@@ -1,0 +1,566 @@
+\section{Formation and development of a shock}\label{sec:cusp}
+
+This section is the analytic part of Theorem~\ref{thm:C}. We follow a smooth spherically symmetric solution up to its first singularity and beyond it. Section~\ref{sec:open} turns the result into statements on open sets of data. The two sections do not use Section~\ref{sec:bursts}, except at the very end, and some letters, such as $\alpha,\beta,\theta,\psi,y$, have a new meaning in them. The fluid is barotropic, and $0<p'<1$ at the densities that occur.
+
+\subsection{The idea}\label{sec:cuspidea}
+Consider first the equation $\partial_tR+R\,\partial_xR=0$. Its solutions are constant along the characteristics. Give every characteristic a label $\alpha$ and let $R=\alpha$ on it. Up to a choice of origin and scales, and up to terms of higher order, a generic solution is near its first singularity
+\begin{equation}\label{eq:model}
+x=\alpha t-\alpha^3,\qquad R=\alpha,\qquad A:=-\frac{\partial x}{\partial\alpha}=3\alpha^2-t .
+\end{equation}
+As functions of $(\alpha,t)$ both $x$ and $R$ are smooth at all times. What fails is the change of variables. The distance $A$ between neighbouring characteristics is positive for $t<0$ and vanishes for the first time at $\alpha=t=0$, and there $A=A_\alpha=0$, $A_{\alpha\alpha}>0$, $A_t<0$. We call this a \emph{generic cusp}. For $t>0$ the entropy solution has a shock at $x=0$. It joins the label $-\sqrt t$ ahead to the label $\sqrt t$ behind, its strength is $2\sqrt t$, and the labels between, among them all points with $A\le0$, are cut out. See Figure~\ref{fig:cusp}.
+
+For the Einstein--Euler equations the part of $R$ is played by the Riemann invariant $R_+$, which is carried by the outgoing sound rays, and these get the label $\alpha$. The ingoing sound rays carry a second invariant $R_-$ and get a label $\beta$, which replaces the time. Three facts make the problem tractable.
+
+(1) \emph{In the labels the equations are regular.} They form a semilinear system with smooth coefficients, in which nothing is divided by $A$. So the solution ahead of the shock is a known smooth function of the labels, through the cusp and beyond. Gravity enters only through $r$ and $m$, and no derivative of the metric appears.
+
+(2) \emph{The metric matches by itself.} At a shock $r$ and $m$ have to be continuous. This is not a further condition: it follows from the conditions on the fluid (Lemma~\ref{lem:match}).
+
+(3) \emph{The free boundary can be fixed.} Behind the shock we choose the label $\beta$ such that the shock is the curve $\alpha=\sqrt\beta$. In the variables $(\alpha,y)$, $y=\sqrt\beta$, the region behind the shock is then a triangle. The unknown quantities are the state behind the shock and its path, five functions of the one variable $y$. The jump conditions are a fixed point equation for them. Its linear part at the cusp is explicit, and in a suitable sup norm its norm is at most $\frac56$ plus an arbitrarily small number. The same bound holds for the derivatives of all orders.
+
+This gauge was used by Christodoulou and Lisibach in Minkowski space \cite{ChristodoulouLisibach2016}. For earlier work on the formation and development of a shock in one space dimension and in spherical symmetry see \cite{ChenDong2001,Kong2002,Yin2004}.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>={Stealth[length=2mm]}]
+\begin{scope}[xscale=1.75,yscale=1.75]
+\begin{scope}
+\clip (-2.0,-1.1) rectangle (1.25,1.1);
+\foreach \a in {-1.68,-1.54,-1.40,-1.26,-1.12,-0.98,-0.84,-0.70,-0.56,-0.42,-0.28,-0.14,0,0.14,0.28,0.42,0.56,0.70,0.84,0.98,1.12,1.26,1.40,1.54,1.68}
+ {\pgfmathsetmacro\T{min(1.1,\a*\a)}
+  \draw[gray!75,thin] ({-0.55+0.35*(-1.1*\a-\a*\a*\a)},-1.1) -- ({0.5*\T+0.35*(\a*\T-\a*\a*\a)},\T);}
+\draw[densely dashed] (-1.1,1.1) -- (0,0) -- (1.1,1.1);
+\end{scope}
+\draw[very thick] (0,0) -- (0.55,1.1) node[above] {$\Sigma$};
+\draw[thick,blue!60!black] (0,0) -- (-0.55,1.1) node[above] {$\Cc$};
+\draw[thick] (-2.0,-1.1) -- (1.25,-1.1) node[below left] {$S_0$};
+\fill (0,0) circle (1.3pt);
+\node[fill=white,inner sep=1.2pt] at (0.2,-0.06) {$X$};
+\node[fill=white,inner sep=1.2pt] at (-1.35,0.72) {behind};
+\node[fill=white,inner sep=1.2pt] at (0.98,0.42) {ahead};
+\draw[->] (-1.9,-1.35) -- (-1.2,-1.35) node[right] {$r$};
+\draw[->] (-2.2,-0.4) -- (-2.2,0.3) node[above] {$t$};
+\end{scope}
+\begin{scope}[shift={(6.7,-0.45)},xscale=2.0,yscale=2.0]
+\fill[orange!30] plot[domain=0:1.05,samples=30] ({-\x},{\x*\x}) -- (-1.05,0) -- cycle;
+\fill[blue!7] plot[domain=0:1.05,samples=30] ({\x},{\x*\x}) -- (1.3,1.1025) -- (1.3,-0.6) -- (-1.35,-0.6) -- (-1.35,0) -- (0,0) -- cycle;
+\draw[very thick] plot[domain=0:1.05,samples=30] ({-\x},{\x*\x});
+\draw[very thick] plot[domain=0:1.05,samples=30] ({\x},{\x*\x});
+\draw[densely dotted,thick] plot[domain=-0.6:0.6,samples=30] ({\x},{3*\x*\x});
+\draw[thick,blue!60!black] (0,0) -- (-1.35,0);
+\draw[gray!90!black] plot[domain=-1.3:1.2,samples=40] ({-\x},{-0.3*\x*\x*\x});
+\draw[gray!90!black] plot[domain=-1.2:-0.5,samples=20] ({-\x},{0.25-0.3*(\x*\x*\x+0.125)});
+\draw[gray!90!black] plot[domain=0.5:1.25,samples=20] ({-\x},{0.25-0.3*(\x*\x*\x-0.125)});
+\draw[<->,densely dashed,thin] (-0.47,0.25) -- (0.47,0.25);
+\fill (0,0) circle (1.2pt) node[below=2pt] {$p_*$};
+\node at (-0.86,0.27) {$\mathcal T$};
+\node at (0.85,-0.33) {ahead};
+\node at (-1.17,1.12) {$\Sigma$};
+\node at (1.12,1.16) {$\Sigma$};
+\node at (0,1.2) {\small $A=0$};
+\node[left] at (-1.35,0) {$\Cc$};
+\draw[->] (2.0,-0.4) -- (2.0,0.2) node[above] {$\beta$};
+\draw[->] (2.0,-0.4) -- (1.65,-0.4) node[left] {$\alpha$};
+\end{scope}
+\end{tikzpicture}
+\caption{Left: outgoing sound rays (thin) run into each other at the sphere $X$. The shock $\Sigma$ starts there with strength $0$. The solution is $C^\infty$ up to $\Sigma$ from both sides, except on the ingoing sound ray $\Cc$ that leaves $X$. Dashed: the future light cone of $X$. Right: the same in the label plane; $\alpha$ increases to the left. The shock is seen twice, from behind (left branch) and from ahead (right branch), and corresponding points (double arrow) are identified. The points in between are cut out. $\mathcal T$ is a triangle in the variables $(\alpha,\sqrt\beta)$. Grey: two slices $t=\mathrm{const}$, one through the cusp $p_*$ and a later one.}
+\label{fig:cusp}
+\end{figure}
+
+\subsection{The equations along the sound rays}\label{sec:labels}
+\emph{The static frame.} A spherically symmetric metric is $g=h+r^2d\Omega^2$ with a Lorentzian metric $h$ on a surface. All functions below live on this surface. The mass is $m=\frac r2(1-|\nabla r|^2)$, and we put $f=1-2m/r$. We assume $f>0$ and that $r$ increases outwards, that is, to the right. The static frame is the orthonormal frame $e_0$ (to the future), $e_1$ (outwards) of $h$ with $e_0r=0$ and $e_1r=\sqrt f$; the dual frame is $e^0,e^1$. We write
+\[
+\mathbf t(z)=\cosh z\,e_0+\sinh z\,e_1,\qquad u=\mathbf t(\psi),
+\]
+and $\mathsf e=w\cosh^2\psi-p$, $\mathsf j=w\sinh\psi\cosh\psi$, $\mathsf s=w\sinh^2\psi+p$ for the components $T^{00},T^{01},T^{11}$. For such metrics $G_{ab}=-\frac2r(\nabla_a\nabla_br-h_{ab}\Box r)-\frac{2m}{r^3}h_{ab}$ on the surface, and on the spheres $G=(\frac1r\Box r-\mathsf K)\,r^2d\Omega^2$, where $\mathsf K$ is the Gauss curvature of $h$. So Einstein's equations on the surface are
+\begin{equation}\label{eq:hess}
+\nabla_a\nabla_br=\frac m{r^2}h_{ab}-4\pi r\,(T_{ab}-h_{ab}h^{cd}T_{cd}) .
+\end{equation}
+If one takes the components of \eqref{eq:hess} in the static frame and differentiates $m$, one finds that \eqref{eq:hess} is equivalent to
+\begin{equation}\label{eq:frame}
+\begin{gathered}
+e_0m=-4\pi r^2\sqrt f\,\mathsf j,\qquad e_1m=4\pi r^2\sqrt f\,\mathsf e,\qquad\nabla_{e_0}e_0=\mathfrak a\,e_1,\qquad\nabla_{e_1}e_0=\mathfrak k\,e_1,\\
+\mathfrak a:=\frac1{\sqrt f}\Big(\frac m{r^2}+4\pi r\,\mathsf s\Big),\qquad\mathfrak k:=-\frac{4\pi r\,\mathsf j}{\sqrt f} .
+\end{gathered}
+\end{equation}
+In particular $[e_0,e_1]=\mathfrak a\,e_0-\mathfrak k\,e_1$, $e_0\sqrt f=4\pi r\,\mathsf j$ and $e_1\sqrt f=\frac m{r^2}-4\pi r\,\mathsf e$.
+
+\emph{Riemann invariants.} Let $c=\sqrt{p'}=\tanh\theta$, $\ell=\int c\,d\eps/w$, and $R_\pm=\psi\pm\ell$. We use $\ell$ as the variable for the density. Let $e=\sinh\psi\,e_0+\cosh\psi\,e_1$ and
+\begin{equation}\label{eq:Lpm}
+L_\pm=u\pm c\,e=\frac{\mathbf t(\psi\pm\theta)}{\cosh\theta},\qquad N:=\frac12\Big(\frac1c-c+\frac{c_\ell}c\Big)=\frac{(\eps+p)\,p''+2p'(1-p')}{4c^3} .
+\end{equation}
+So genuine nonlinearity \eqref{eq:G} says $N>0$. As $\psi=\frac12(R_++R_-)$ and $\ell=\frac12(R_+-R_-)$, the derivative of $\psi+\theta$ with respect to $R_+$ at fixed $R_-$ is $\frac{Nc}{1-c^2}$. Let $\nabla_uu=\mathsf a\,e$ and $\nabla_eu=\mathsf k\,e$. Then $\nabla_aT^{ab}=0$ is equivalent to
+\begin{equation}\label{eq:fluid}
+u\ell=-c\Big(\mathsf k+\frac{2\sqrt f}r\sinh\psi\Big),\qquad e\ell=-\frac{\mathsf a}c,\qquad
+\begin{aligned}\mathsf a&=u\psi+\mathfrak a\cosh\psi+\mathfrak k\sinh\psi,\\\mathsf k&=e\psi+\mathfrak a\sinh\psi+\mathfrak k\cosh\psi .\end{aligned}
+\end{equation}
+Combining these equations we get
+\begin{equation}\label{eq:riemann}
+L_\pm R_\pm=F_\pm:=-\frac{\mathfrak a\cosh(\psi\pm\theta)+\mathfrak k\sinh(\psi\pm\theta)}{\cosh\theta}\mp\frac{2c\sqrt f}r\sinh\psi ,
+\end{equation}
+and $F_\pm$ is a smooth function of $(R_+,R_-,r,m)$.
+
+\emph{Labels.} Let $\alpha$ be constant on the outgoing sound rays, the integral curves of $L_+$, and increase inwards; let $\beta$ be constant on the ingoing sound rays and increase outwards. Then both increase to the future, and
+\[
+\partial_\alpha=A\,L_-,\qquad\partial_\beta=B\,L_+,\qquad P:=\partial_\alpha R_+,\qquad Q:=\partial_\beta R_-
+\]
+with $A,B>0$. Indices $\alpha,\beta$ denote derivatives. By \eqref{eq:riemann} $R_{+\beta}=BF_+$, $R_{-\alpha}=AF_-$, so
+\begin{equation}\label{eq:ell}
+\ell_\alpha=\tfrac12(P-AF_-),\qquad\ell_\beta=\tfrac12(BF_+-Q).
+\end{equation}
+The condition $[\partial_\alpha,\partial_\beta]=0$, with $[L_-,L_+]=2c\,\mathsf a\,u+2\big(c_\ell\,u\ell-c\,\mathsf k\big)e$ and \eqref{eq:fluid}, is equivalent to
+\begin{equation}\label{eq:AB}
+\begin{aligned}
+A_\beta&=-(N+c)\,\ell_\beta A-N\ell_\alpha B-\tfrac{2\sqrt f\sinh\psi}r\,AB,\\
+B_\alpha&=-N\ell_\beta A-(N+c)\,\ell_\alpha B-\tfrac{2\sqrt f\sinh\psi}r\,AB .
+\end{aligned}
+\end{equation}
+Let $\mathsf h(z)=\sqrt f\,\big(\sinh z,\ 4\pi r^2(\mathsf e\sinh z-\mathsf j\cosh z)\big)$; by \eqref{eq:frame} this is the derivative of $(r,m)$ in the direction $\mathbf t(z)$. So
+\begin{equation}\label{eq:constraints}
+R_{+\alpha}=P,\qquad R_{-\beta}=Q,\qquad(r,m)_\alpha=\frac A{\cosh\theta}\,\mathsf h(\psi-\theta),
+\end{equation}
+and $(r,m)_\beta=\frac B{\cosh\theta}\mathsf h(\psi+\theta)$. We differentiate $R_{+\beta}=BF_+$ by $\alpha$ and $R_{-\alpha}=AF_-$ by $\beta$ and insert all these formulas on the right. In this way $V=(A,R_+,P,r,m)$ and $W=(B,R_-,Q)$ satisfy a system
+\begin{equation}\label{eq:label}
+V_\beta=\Phi(V,W),\qquad W_\alpha=\Psi(V,W)
+\end{equation}
+with functions $\Phi,\Psi$ that are $C^\infty$ for $r>0$, $2m<r$, $\eps>0$ and polynomial in $A,B,P,Q$. \emph{Nothing is divided by $A$ or $B$}, so \eqref{eq:label} makes sense also where $A\le0$. By \eqref{eq:ell} and \eqref{eq:AB}
+\begin{equation}\label{eq:Abeta}
+A_\beta=-\tfrac12NPB+A\cdot(\text{a smooth function of }V,W).
+\end{equation}
+
+\begin{lemma}\label{lem:labels}
+\textup{(a)} A smooth solution of the Einstein--Euler equations with labels satisfies \eqref{eq:label} and \eqref{eq:constraints}. \textup{(b)} Conversely, a smooth solution of \eqref{eq:label}, \eqref{eq:constraints} with $A,B>0$ gives a solution of the Einstein--Euler equations. \textup{(c)} Let \eqref{eq:label} hold, and put $\mathsf Y=R_{-\beta}-Q$ and $\mathsf Z=\big(R_{+\alpha}-P,\ (r,m)_\alpha-\frac A{\cosh\theta}\mathsf h(\psi-\theta)\big)$. Then, with a locally bounded $C$,
+\[
+\mathsf Y_\alpha=A\,\frac{\partial F_-}{\partial R_-}\,\mathsf Y,\qquad|\mathsf Z_\beta|\le C\,(|\mathsf Y|+|\mathsf Z|).
+\]
+\end{lemma}
+
+\begin{proof}
+(a) has been shown. (b) Define $L_+=B^{-1}\partial_\beta$, $L_-=A^{-1}\partial_\alpha$, then $u,e,e_0,e_1$ by \eqref{eq:Lpm}, and let $h$ be the metric for which $e_0,e_1$ are orthonormal. The equations for $(r,m)$ say $e_0r=0$, $e_1r=\sqrt f$ and give $e_0m,e_1m$ as in \eqref{eq:frame}; so $m$ is the mass. Equation \eqref{eq:AB} says that $\nabla_uu=\mathsf a\,e$ and $\nabla_eu=\mathsf k\,e$ with the $\mathsf a,\mathsf k$ that the first two equations of \eqref{eq:fluid} assign to $u\ell,e\ell$. Now \eqref{eq:riemann} gives the two other equations of \eqref{eq:fluid} with the functions $\mathfrak a,\mathfrak k$ of \eqref{eq:frame}, that is, $\nabla_{e_0}e_0=\mathfrak a\,e_1$ and $\nabla_{e_1}e_0=\mathfrak k\,e_1$. So \eqref{eq:frame}, hence \eqref{eq:hess}, and $\nabla_aT^{ab}=0$ hold. By the Bianchi identity $E=G-8\pi T$, which has only a component $\mathsf x\,r^2d\Omega^2$ on the spheres, satisfies $0=\nabla_aE^{ab}=-\frac2r\mathsf x\nabla^br$. As $dr\ne0$, $\mathsf x=0$.
+
+(c) The first equation is the difference of $\partial_\beta(AF_-)$, computed from the solution, and the equation for $Q_\alpha$. In the same way $\partial_\beta(R_{+\alpha}-P)$ is $B$ times a linear combination of the components of $\mathsf Z$. For the other components of $\mathsf Z$ consider
+\[
+\partial_\alpha\Big(\frac B{\cosh\theta}\mathsf h(\psi+\theta)\Big)-\partial_\beta\Big(\frac A{\cosh\theta}\mathsf h(\psi-\theta)\Big).
+\]
+If one replaces $R_{+\alpha}$, $R_{-\beta}$, $(r,m)_\alpha$ in it by the right sides of \eqref{eq:constraints}, it changes by terms that are linear in $\mathsf Y,\mathsf Z$. After this replacement it is $0$ for all values of $(V,W)$. To see this we may assume $A,B>0$, because it is a polynomial in $A,B$. The rules \eqref{eq:label}, \eqref{eq:constraints} define derivatives of functions of $(R_\pm,r,m)$ in the directions $e_0,e_1$, and by \eqref{eq:AB} the claim is that $e_0(e_1x)-e_1(e_0x)=\mathfrak a\,e_0x-\mathfrak k\,e_1x$ for $x=r$ and $x=m$. For $x=r$ this is $e_0\sqrt f=-\mathfrak k\sqrt f$, which is true. For $x=m$ it is
+\[
+e_0\big(4\pi r^2\sqrt f\,\mathsf e\big)+e_1\big(4\pi r^2\sqrt f\,\mathsf j\big)=-4\pi r^2\sqrt f\,(\mathfrak a\,\mathsf j+\mathfrak k\,\mathsf e).
+\]
+This follows from the formulas for $e_0\sqrt f$, $e_1\sqrt f$ after \eqref{eq:frame} and from the balance of energy, $e_0\mathsf e+e_1\mathsf j=-(\mathsf e+\mathsf s)\,\mathfrak k-2\,\mathsf j\,\mathfrak a-\frac{2\sqrt f}r\,\mathsf j$, which is one of the two equations \eqref{eq:riemann} in another form.
+\end{proof}
+
+\subsection{Data, slices and light rays}\label{sec:data}
+\emph{Data.} Let $S$ be a spherically symmetric spacelike hypersurface with $2m<r$ on which $r$ increases with the radial proper length $l$. Its unit normal is $\mathbf t(\zeta)$ with a function $\zeta$, and its radial unit tangent is $\sinh\zeta\,e_0+\cosh\zeta\,e_1$. By \eqref{eq:frame}
+\begin{equation}\label{eq:data}
+\frac{dr}{dl}=\sqrt f\cosh\zeta,\qquad\mathbf t(\zeta)\,r=\sqrt f\sinh\zeta,\qquad\frac{dm}{dr}=4\pi r^2(\mathsf e-\mathsf j\tanh\zeta).
+\end{equation}
+Up to the sign convention for $k$, $\mathbf t(\zeta)r$ is $r$ times the eigenvalue of $k$ on the spheres. So $m$ and $\zeta$ are functions of $\bar g$ and $k$, and $\psi-\zeta$ is the rapidity of $u$ against the normal. The last equation in \eqref{eq:data} is a combination of the constraint equations. The other combination, the momentum constraint, gives the radial component of $k$, whose coefficient $\frac2r\frac{dr}{dl}$ is not zero. Hence \emph{data on a shell $I=\{r_1\le r\le r_2\}$ are the same as three functions $\eps>0,\psi,\zeta\in C^\infty(I)$ and a number $m(r_1)$, with $2m<r$}. We say that data on $I$ are close in $C^k$ if these functions of $r$ and this number are. In a chart of a surface $S$ this means the following. Let the area radius of $S$ increase and take all values in $I$, and let $\bar g$ be changed little in $C^{k+1}$ and $k,\eps,u$ in $C^k$, such that the new area radius still takes all values in $I$. Then the new data, as functions of the new area radius on $I$, are close to the old ones in $C^k$. One derivative of $\bar g$ is lost, because $dr/dl$ contains a derivative of $r$. The surface is \emph{polar} if $\zeta=0$.
+
+\emph{The label problem.} On $S$ let $\alpha=-r$ and $\beta=r$. Then $\partial_r=BL_+-AL_-$ along $S$, and this is $(\sqrt f\cosh\zeta)^{-1}$ times the unit tangent. So on the line $\{\alpha+\beta=0\}$
+\begin{equation}\label{eq:initial}
+A=\frac{\cosh(\psi+\theta-\zeta)}{2\sinh\theta\,\sqrt f\cosh\zeta},\quad B=\frac{\cosh(\psi-\theta-\zeta)}{2\sinh\theta\,\sqrt f\cosh\zeta},\quad P=BF_+-\partial_rR_+,\quad Q=\partial_rR_-+AF_- .
+\end{equation}
+In particular $A,B>0$, and
+\begin{equation}\label{eq:slopeS}
+\varrho^{-1}<\frac AB<\varrho\quad\text{on }S,\qquad\varrho:=e^{2\theta} .
+\end{equation}
+The constraints \eqref{eq:constraints} hold on this line, by the definition of $P,Q$ and by \eqref{eq:data}. For $p=(\alpha,\beta)$ let $T(p)=\{(\alpha',\beta'):\alpha'\le\alpha,\ \beta'\le\beta,\ \alpha'+\beta'\ge0\}$. A \emph{past set} is a finite union of such triangles whose tips have $\alpha\le-r_1$, $\beta\le r_2$. Let $\Delta_\omega=\{\alpha\le-r_1,\ \beta\le r_2,\ 0\le\alpha+\beta\le\omega\}$.
+
+\begin{lemma}\label{lem:picard}
+Consider \eqref{eq:label} with initial values \eqref{eq:initial} on $\{\alpha+\beta=0\}$. The solution at $(\alpha,\beta)$ depends only on the data on $[-\alpha,\beta]$, and \eqref{eq:constraints} holds.
+\begin{enumerate}
+\item[\textup{(a)}] If the initial values lie in a compact set $\mathsf C$ of values $(V,W)$ with $r>0$, $2m<r$, $\eps>0$, there is an $\omega>0$ that depends only on $\mathsf C$ such that a $C^\infty$ solution exists on $\Delta_\omega$, with values in a small neighbourhood of $\mathsf C$.
+\item[\textup{(b)}] If a $C^\infty$ solution exists on a past set $G$, then for all initial values that are close to its initial values in $C^k$ the solution exists on $G$ and is close to it in $C^k(G)$. The same is true if $\Phi,\Psi$ depend smoothly on parameters.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The problem is $V(\alpha,\beta)=V(\alpha,-\alpha)+\int_{-\alpha}^\beta\Phi\,d\beta'$, $W(\alpha,\beta)=W(-\beta,\beta)+\int_{-\beta}^\alpha\Psi\,d\alpha'$, and the segments stay in $T(\alpha,\beta)$. Change $\Phi,\Psi$ outside a neighbourhood of the values in question such that they and their derivatives are bounded. Then the right sides define a contraction in the norm $\sup e^{-\lambda(\alpha+\beta)}|\cdot|$ for large $\lambda$, and the fixed point depends continuously on the initial values. In (a) for small $\omega$, and in (b) for close initial values, the change is not seen. The derivatives solve linear equations of the same type. The constraints hold by Lemma~\ref{lem:labels}(c): first $\mathsf Y=0$, then $\mathsf Z=0$.
+\end{proof}
+
+\emph{Slices and light rays.} From \eqref{eq:Lpm} one has
+\begin{equation}\label{eq:rays}
+2\sinh\theta\,e_1=\cosh(\psi-\theta)L_+-\cosh(\psi+\theta)L_-,\qquad2\sinh\theta\,(e_0\pm e_1)=e^{\mp\psi}\big(e^{\theta}L_\pm-e^{-\theta}L_\mp\big).
+\end{equation}
+Let $l_\pm=e_0\pm e_1$. The \emph{slices}, that is, the integral curves of $e_1$, are therefore graphs $\beta=\varphi(\alpha)$ in the label plane, and so are the light rays:
+\begin{equation}\label{eq:slopes}
+\varphi'=-\frac{\cosh(\psi-\theta)}{\cosh(\psi+\theta)}\,\frac AB\ \text{ (slices)},\quad\varphi'=-\varrho\,\frac AB\ \text{ (outgoing light)},\quad\varphi'=-\frac1\varrho\,\frac AB\ \text{ (ingoing light)}.
+\end{equation}
+These equations are regular wherever $B>0$, whatever the sign of $A$ is. Where $A>0$, the slope of a slice lies strictly between the two others. By \eqref{eq:slopeS} so does the slope $-1$ of $S$, and $S$ is a slice if it is polar. Along a slice
+\begin{equation}\label{eq:drda}
+\frac{dr}{d\alpha}=-\frac{2\sinh\theta\,\sqrt f}{\cosh(\psi+\theta)}\,A .
+\end{equation}
+If $t$ is constant on the slices and increases to the future, let $\mu$ be defined by $e_0t=e^{-\mu}f^{-1/2}$. The commutator of $e_0,e_1$ applied to $t$ gives $e_1(\mu+\frac12\ln f)=\mathfrak a$, and so
+\begin{equation}\label{eq:polar}
+g=-e^{2\mu}f\,dt^2+f^{-1}dr^2+r^2d\Omega^2,\qquad\partial_r\mu=\mathfrak m:=\frac{4\pi r(\mathsf e+\mathsf s)}f .
+\end{equation}
+We call $t$ a \emph{polar time}.
+
+\begin{definition}\label{def:CD}
+Data on $I=[r_1,r_2]$ satisfy condition \textup{(C)} if there are $r_1<r_1'<r_2'<r_2$ and a past set $G$ on which the label solution exists with $B>0$, such that with $J:=[-r_2',-r_1']$ the following is true.
+\begin{itemize}
+\item[\textup{(C0)}] There is a slice $\beta=\varphi_1(\alpha)>-\alpha$, $\alpha\in J$, such that $\mathcal K:=\{\alpha\in J,\,-\alpha\le\beta\le\varphi_1(\alpha)\}$ lies in the interior of $G$ relative to $\{\alpha+\beta\ge0\}$.
+\item[\textup{(C1)}] There is a point $p_*=(\alpha_*,\beta_*)$, $\alpha_*$ in the interior of $J$, on a slice $\varphi_*$ with $-\alpha<\varphi_*(\alpha)<\varphi_1(\alpha)$ on $J$, such that $A>0$ on $\mathcal K_*:=\{\alpha\in J,\,-\alpha\le\beta\le\varphi_*(\alpha)\}$ except at $p_*$.
+\item[\textup{(C2)}] At $p_*$ we have $N>0$ and
+\begin{equation}\label{eq:cusp}
+A=0,\qquad A_\alpha=0,\qquad A_{\alpha\alpha}>0,\qquad A_\beta<0 .
+\end{equation}
+\end{itemize}
+They satisfy condition \textup{(D)} if in addition the two light rays from $p_*$ to the past, the outgoing one with $\alpha\ge\alpha_*$ and the ingoing one with $\alpha\le\alpha_*$, reach $\{\alpha+\beta=0\}$ at points with $\alpha$ in the interior of $J$.
+\end{definition}
+
+So (C) says that up to the slice $\varphi_*$ the solution is smooth, except at one sphere of this slice, where it has a generic cusp. (D) says that this sphere lies in the domain of dependence of the shell $r_1'<r<r_2'$. \emph{The light rays in \textup{(D)} lie below $\varphi_*$, where $A>0$.} To see this for the outgoing ray $\lambda(\alpha)$, $\alpha\ge\alpha_*$, consider $\mathsf D=\varphi_*-\lambda$. By \eqref{eq:slopes} and \eqref{eq:cusp} both curves differ from $\beta_*$ by at most $C(\alpha-\alpha_*)^3$, so on both $A=\frac12A_{\alpha\alpha}(p_*)(\alpha-\alpha_*)^2(1+O(\alpha-\alpha_*))$, and $\mathsf D'>0$ just after $\alpha_*$. At a later first zero of $\mathsf D$ we would have $\mathsf D'\le0$, but there $A>0$ and $\mathsf D'>0$ by \eqref{eq:slopes}. The other ray is treated in the same way.
+
+\subsection{Short pulses form a cusp}\label{sec:pulses}
+
+\begin{proposition}\label{prop:pulse}
+Let $(\mathring\eps,\mathring\psi,\mathring m)$ be $C^\infty$ polar data on $I=[r_1,r_2]$, let \eqref{eq:G} hold at $\mathring\eps(r_*)$, and let $r_1<r_1'<r_*-\delta_1<r_*+\delta_1<r_2'<r_2$. For every $\nu>0$ there are $C^\infty$ polar data $(\eps,\psi,m)$ on $I$ that satisfy \textup{(C)} and \textup{(D)} with these $r_1',r_2'$ and with $G\subset\Delta_\nu$, that are equal to the given data for $|r-r_*|\ge\delta_1$, $m$ included, and for which $|\eps-\mathring\eps|+|\psi-\mathring\psi|+|m-\mathring m|\le\nu$.
+\end{proposition}
+
+On a polar slice $\bar g=f^{-1}dr^2+r^2d\Omega^2$, and the only component of $k$ is $\pm\mathfrak k$. So $\bar g$ and $k$ are close to those of the given data, too. The pulse has a small width $\eta$ and an amplitude $h$. It breaks after a time of the order $\eta/h$, before gravity and curvature matter.
+
+\begin{proof}
+\step{The data.} Let $\vartheta(x)=e^{-1/(1-x^2)}$ for $|x|<1$ and $\vartheta=0$ otherwise. As $\vartheta''=\frac{6x^4-2}{(1-x^2)^4}\vartheta$, the function $\vartheta'$ has exactly one minimum, at $x_0=3^{-1/4}$, and $\vartheta'(x_0)<0<\vartheta'''(x_0)$. Let the index $0$ denote values of the given data at $r_*$. The function $\tanh(\psi+\theta)$ is strictly increasing in $R_+$ near these values, since $N>0$. So for small $h>0$ there is a small $\Theta\in C_c^\infty([-1,1])$ such that for the states $R_+=R_{+0}+\Theta(x)$, $R_-=R_{-0}$
+\[
+\mathsf L(x):=\tanh(\psi+\theta)=\tanh(\psi_0+\theta_0)+h\,\vartheta(x),\qquad|\Theta|\le Ch .
+\]
+Fix $h$. Then $\mathsf L'\ge-1/\mathsf T_0$ with $\mathsf T_0:=1/(h|\vartheta'(x_0)|)$, with equality only at $x_0$, and $\mathsf L''(x_0)=0<\mathsf L'''(x_0)$. Let $b_+\ge0$, $b_+\ne0$, be a fixed smooth function with support in $(r_*+\frac14\delta_1,r_*+\frac34\delta_1)$. For small $\eta>0$ let $\mathbf d_\eta$ be the polar data with $m=\mathring m$ at $r_1$ and
+\[
+R_-=\mathring R_-,\ \ R_+=\mathring R_++\Theta\Big(\frac{r-r_*}\eta\Big)\ \text{ for }|r-r_*|\le\tfrac14\delta_1,\qquad(\eps,\psi)=(\mathring\eps+c_\eta b_+,\mathring\psi)\ \text{ otherwise}.
+\]
+On polar slices $m_r=4\pi r^2\mathsf e(\eps,\psi)$, and $\partial_\eps\mathsf e=\cosh^2\psi+p'\sinh^2\psi>0$. So $m-\mathring m$ at $r_*+\delta_1$ is $O(\eta)+c_\eta\int4\pi r^2\,\partial_\eps\mathsf e\,b_+\,dr+O(c_\eta^2)$, and it vanishes for a suitable $c_\eta=O(\eta)$. With this choice $\mathbf d_\eta$ is equal to the given data for $|r-r_*|\ge\delta_1$ and close to it in $C^0$ if first $h$ and then $\eta$ is small.
+
+\step{Far from the pulse.} Let $\mathbf d_\eta^+$ be the data $(\mathring\eps+c_\eta b_+,\mathring\psi)$ on all of $I$ with the mass function that agrees with that of $\mathbf d_\eta$ for $r\ge r_*+\eta$. They are bounded in $C^\infty(I)$ uniformly in $\eta$. By Lemma~\ref{lem:picard}(a) their label solution, and that of the given data, exist on some $\Delta_{\omega_0}$ with $C^{-1}\le A,B\le C$, where $\omega_0$ and $C$ do not depend on $\eta$. The solution of $\mathbf d_\eta$ is equal to that of $\mathbf d^+_\eta$ where $-\alpha\ge r_*+\eta$, and to that of the given data where $\beta\le r_*-\eta$.
+
+\step{Near the pulse.} Put $\alpha=-r_*+\eta\alpha_1$, $\beta=r_*+\eta\beta_1$, $P_1=\eta P$, $Q_1=\eta Q$, and keep the other unknowns. In these variables \eqref{eq:label} becomes a system whose right sides are smooth in the unknowns and in $\eta$, also at $\eta=0$, because every term with $F_\pm$, $1/r$, $(r,m)_\alpha$ or $(r,m)_\beta$ gets a factor $\eta$. The initial values at $\alpha_1+\beta_1=0$, as functions of $x=\beta_1$, are smooth in $(x,\eta)$ up to $\eta=0$. At $\eta=0$ they are $r=r_*$, $m=m_0$, $R_-=R_{-0}$, $Q_1=0$, $R_+=R_{+0}+\Theta(x)$, $P_1=-\Theta'(x)$, and the system is (we drop the index $1$)
+\[
+R_{+\beta}=R_{-\alpha}=P_\beta=Q_\alpha=0,\qquad A_\beta=-N\ell_\alpha B,\qquad B_\alpha=-(N+c)\,\ell_\alpha B,\qquad\ell_\alpha=\tfrac12P,
+\]
+with $r$ and $m$ constant.
+So $R_+=R_{+0}+\Theta(-\alpha)$, the state depends only on $\alpha$, and $B(\alpha,\beta)=B(-\beta,\beta)\exp\big(-\int_{-\beta}^\alpha(N+c)\,d\ell\big)$ lies between two positive constants. The solution exists for all $\alpha+\beta\ge0$. Let $C_\pm=\cosh(\psi\pm\theta)/\cosh\theta$, and let $\mathsf T$ be defined by $\mathsf T=0$ on $\{\alpha+\beta=0\}$ and $\mathsf T_\beta=\sqrt{f_0}\,B\,C_+$. We claim that
+\begin{equation}\label{eq:simple}
+A=\frac{C_+}{2c\sqrt{f_0}}\,\big(1+\mathsf L'(-\alpha)\,\mathsf T\big),\qquad\mathsf T_\alpha=\sqrt{f_0}\,A\,C_- .
+\end{equation}
+($\mathsf T$ is the time, and \eqref{eq:simple} is the formula $A\propto-\partial x/\partial\alpha$ for a simple wave.) On $\{\mathsf T=0\}$ the first formula is \eqref{eq:initial} with $\zeta=0$. The $\beta$-derivative of its right side is $\frac{C_+^2}{2c}\mathsf L'(-\alpha)B$. As $R_-$ is constant, $\frac{d}{d\alpha}(\psi+\theta)=\frac{2Nc}{1-c^2}\ell_\alpha$, hence $-\mathsf L'(-\alpha)=\frac{2Nc}{C_+^2}\ell_\alpha$, and the derivative is $-N\ell_\alpha B=A_\beta$. On $\{\mathsf T=0\}$ the second formula holds because there $\mathsf T_\alpha=\mathsf T_\beta=\sqrt{f_0}\,BC_+=\frac{C_-C_+}{2c}=\sqrt{f_0}\,AC_-$. The $\beta$-derivatives of its two sides are $\sqrt{f_0}\,\partial_\alpha(BC_+)$ and $\sqrt{f_0}\,A_\beta C_-$, and they agree if $-(N+c)\,C_++\frac{dC_+}{d\ell}=-NC_-$. Here $\psi_\alpha=\ell_\alpha$, so $\frac{dC_+}{d\ell}=(1+c_\ell)\sinh\psi+c\cosh\psi$, and the equation reduces to $2Nc=1-c^2+c_\ell$, the definition of $N$.
+
+\step{The cusp at $\eta=0$.} By \eqref{eq:simple} and \eqref{eq:slopes} the slices are the curves $\mathsf T=\mathrm{const}$. For $\mathsf T\le\mathsf T_0$ we have $A\ge0$, with equality only at the point $p_0$ given by $\alpha=-x_0$, $\mathsf T=\mathsf T_0$. At $p_0$ in turn $\mathsf T_\alpha=0$; $A_\alpha=0$, because $\mathsf L''(x_0)=0$; $\mathsf T_{\alpha\alpha}=0$; and
+\[
+A_{\alpha\alpha}=\frac{C_+}{2c\sqrt{f_0}}\,\mathsf L'''(x_0)\,\mathsf T_0>0,\qquad A_\beta=\frac{C_+}{2c\sqrt{f_0}}\,\mathsf L'(x_0)\,\mathsf T_\beta<0 .
+\]
+The past light rays from $p_0$ reach $\{\mathsf T=0\}$. They stay in $\{\mathsf T\le\mathsf T_0\}$, on them $\mathsf T$ decreases by \eqref{eq:slopes} and \eqref{eq:simple}, and for $|\alpha|>1$, where $A$ is a positive constant, it decreases at least at a constant rate in $\alpha$.
+
+\step{Small $\eta$.} By Lemma~\ref{lem:picard}(b) the solution near the pulse converges in $C^\infty$ to that at $\eta=0$, uniformly on bounded sets of $(\alpha_1,\beta_1)$. Let $c_2>0$ be a lower bound of $\mathsf T_{\beta_1}$ at $\eta=0$; then $\mathsf T\le2\mathsf T_0$ implies $\alpha_1+\beta_1\le2\mathsf T_0/c_2$. Along a slice $\varphi$ of the solution of $\mathbf d_\eta$ let $\mathsf w(\alpha)=(\alpha+\varphi(\alpha))/\eta$. In the far regions $\varphi'+1$ vanishes for $\alpha+\beta=0$, as $S$ is a slice, so $|\frac{d\mathsf w}{d\alpha}|\le C\mathsf w$ there. Hence in these regions $\mathsf w$ changes at most by a factor $C'$ that does not depend on $\eta$. Let $\mathsf w_1=C'(2\mathsf T_0/c_2+1)$. A point with $0\le\alpha+\beta\le(\mathsf w_1+1)\eta$ that lies in none of the two far regions has $|\alpha_1|,|\beta_1|\le\mathsf w_1+2$. So for small $\eta$ the solution of $\mathbf d_\eta$ exists on $\Delta_\omega$, $\omega=(\mathsf w_1+1)\eta$, with $B>0$. The slice $\varphi_1$ through the point $\alpha_1=-2$, $\mathsf T=\frac32\mathsf T_0$ is close to the curve $\mathsf T=\frac32\mathsf T_0$ near the pulse and satisfies $0<\mathsf w\le\mathsf w_1$ everywhere. If $G\subset\Delta_\omega$ is a past set whose tips lie close together on $\alpha+\beta=\omega$, this is (C0).
+
+The rest is perturbation. The map $(A,A_\alpha)$ has at $p_0$ the Jacobian determinant $-A_\beta A_{\alpha\alpha}>0$. So for small $\eta$ it has exactly one zero $p_*$ near $p_0$, and (C2) holds there. The argument that $A>0$ on and below the slice through $p_*$, except at $p_*$, is the one in the proof of Proposition~\ref{prop:open} below, with $\eta$ in place of the change of the data; in the far regions $A\ge C^{-1}$. So (C1) holds. The light rays from $p_*$ converge to those from $p_0$. They reach $\{\alpha+\beta=0\}$ transversally by \eqref{eq:slopeS}, at bounded values of $\alpha_1$, that is, at $r=r_*+O(\eta)$. This is (D).
+\end{proof}
+
+\subsection{Weak shocks}\label{sec:weak}
+Let a shock move outwards into the fluid. We mark the state ahead of it, on its right side, by a hat; the state behind has no mark, and $[\,\cdot\,]$ is the value behind minus the value ahead. If $r$ and $m$ are continuous, the static frame is the same on both sides. Let $\mathbf t(z)$ be tangent to the shock. The jump conditions $[T^{ab}]\nu_b=0$ are
+\begin{equation}\label{eq:RH}
+[\mathsf j]=\tanh z\,[\mathsf e],\qquad[\mathsf s]=\tanh z\,[\mathsf j].
+\end{equation}
+
+\begin{lemma}[weak shocks]\label{lem:weak}
+Let \eqref{eq:G} hold for all $\hat\eps$ in a compact set $\mathsf C$. There are $\delta_0>0$ and $C^\infty$ functions $E_0,E_1,E_2,E_3$ on $(-\delta_0,\delta_0)\times\mathsf C$ such that for every state $(\hat\psi,\hat\eps)$, $\hat\eps\in\mathsf C$, and every $\delta\in(0,\delta_0)$ there are a state $(\psi,\eps)$ with $\eps>\hat\eps$ and a $z$ that satisfy \eqref{eq:RH} and
+\begin{gather}
+R_+=\hat R_++\delta,\qquad R_-=\hat R_-+\delta^3E_0(\delta,\hat\eps),\label{eq:jumpR}\\
+\frac{\sinh(\psi+\theta-z)}{\sinh(z-\psi+\theta)}=\delta E_1,\qquad\frac{\sinh(z-\hat\psi-\hat\theta)}{\sinh(z-\hat\psi+\hat\theta)}=\delta E_2,\qquad\frac{\sinh\hat\theta\,\sinh(z-\psi+\theta)}{\sinh\theta\,\sinh(z-\hat\psi+\hat\theta)}=E_3,\label{eq:E123}
+\end{gather}
+with $E_1=E_2=\frac N4$ and $E_3=1$ at $\delta=0$. The shock is supersonic relative to the fluid ahead and subsonic relative to the fluid behind, $z-\hat\psi>\hat\theta$ and $0<z-\psi<\theta$, and it produces entropy, $\Lambda>1$ in Definition~\textup{\ref{def:shock}}.
+\end{lemma}
+
+\begin{proof}
+\step{The states.} In the rest frame of the shock let $v$ be the normal speed of the fluid, $\mathsf q=w\gamma^2v$ the flux of energy and $\Pi=\mathsf qv+p$ that of momentum, $\gamma^2=1/(1-v^2)$. Then $p=\Pi-\mathsf qv$ and $\eps=\mathsf q/v-\Pi$. If $\mathsf q,\Pi$ are the same on both sides, $\hat v$ ahead and $v$ behind, then $p-\hat p=\mathsf q(\hat v-v)$, $\eps-\hat\eps=\mathsf q\,\frac{\hat v-v}{\hat vv}$, $\hat\eps+p=\mathsf q\,\frac{1-\hat vv}{\hat v}$ and $\eps+\hat p=\mathsf q\,\frac{1-\hat vv}v$. Hence
+\begin{equation}\label{eq:speeds}
+\hat v^2=\frac{(p-\hat p)(\eps+\hat p)}{(\eps-\hat\eps)(\hat\eps+p)},\qquad v^2=\frac{(p-\hat p)(\hat\eps+p)}{(\eps-\hat\eps)(\eps+\hat p)} .
+\end{equation}
+Conversely, if $\hat v,v$ are given by \eqref{eq:speeds} and $\mathsf q:=(p-\hat p)/(\hat v-v)$, the four equations follow, and with them the equality of the fluxes. So \eqref{eq:RH} is equivalent to $z-\hat\psi=\mathsf S(\hat\eps,\eps)$ and $z-\psi=\mathsf S(\eps,\hat\eps)$, where
+\[
+\tanh^2\mathsf S(x,x')=\frac{p(x)-p(x')}{x-x'}\cdot\frac{x'+p(x)}{x+p(x')} .
+\]
+$\mathsf S$ is smooth near the diagonal, and $\mathsf S(x,x)=\theta(x)$. So $\psi-\hat\psi=\mathsf S(\hat\eps,\eps)-\mathsf S(\eps,\hat\eps)$, and by \eqref{eq:speeds} its hyperbolic tangent $\frac{\hat v-v}{1-\hat vv}$ has the square $\frac{(p-\hat p)(\eps-\hat\eps)}{(\hat\eps+p)(\eps+\hat p)}$. So $\psi-\hat\psi=\frac cw(\eps-\hat\eps)+O((\eps-\hat\eps)^2)$, and this is also the first term of $\ell-\hat\ell$. The function $\mathsf D:=(\psi-\hat\psi)-(\ell-\hat\ell)$ is smooth and antisymmetric in $(\eps,\hat\eps)$. So $\mathsf D=(\eps-\hat\eps)\mathsf D_1$ with $\mathsf D_1$ smooth, symmetric, and zero on the diagonal. On the diagonal the two partial derivatives of $\mathsf D_1$ are equal by symmetry, and their sum is zero. So $\mathsf D_1$ is divisible by $(\eps-\hat\eps)^2$, and $\mathsf D=(\eps-\hat\eps)^3\cdot\text{smooth}$. Let $\delta=[R_+]=[\psi]+[\ell]$. Its derivative with respect to $\eps$ at $\eps=\hat\eps$ is $2c/w>0$. So $\eps$ is a smooth function of $(\delta,\hat\eps)$, and $[R_-]=\mathsf D=\delta^3E_0$.
+
+\step{The factors.} All arguments in \eqref{eq:E123} depend only on $(\delta,\hat\eps)$. Let $\varkappa$ be the derivative of $\mathsf S(x,x')$ with respect to $x'$ on the diagonal. Then $z-\hat\psi-\hat\theta=\mathsf S(\hat\eps,\eps)-\mathsf S(\hat\eps,\hat\eps)$ and $\psi+\theta-z=\mathsf S(\eps,\eps)-\mathsf S(\eps,\hat\eps)$ are both $\varkappa\,(\eps-\hat\eps)+O((\eps-\hat\eps)^2)$. Their sum is $[\psi+\theta]=\frac{Nc}{1-c^2}\delta+O(\delta^2)$, so each of them is $\frac{Nc}{2(1-c^2)}\delta+O(\delta^2)$. The denominators in \eqref{eq:E123} tend to $\sinh2\theta=\frac{2c}{1-c^2}$. This gives $E_1,E_2$, and $E_3=1$ at $\delta=0$ is clear. As $E_1,E_2>0$, the statement on the speeds follows.
+
+\step{Entropy.} In the rest frame of the shock let $v$ run from $\hat v$ down to the speed $v$ behind, call the running speed $v'$, and let $\eps(v')$ be defined by $w\gamma^2v'=\mathsf q$ with the fixed flux $\mathsf q$. With $\Pi=\mathsf qv'+p$ and $j=n\gamma v'$ one computes, using $dn/n=d\eps/w$,
+\[
+d\Pi=\mathsf q\,\frac{v'^2-c^2}{(1+c^2)v'^2}\,dv',\qquad d\ln j=-\frac{\gamma^2v'}{\mathsf q}\,d\Pi,\qquad\frac{d(v'^2-c^2)}{dv'}\Big|_{v'=c}=\frac{2c^2(1-c^2)+wp''}{c\,(1-c^2)}>0 .
+\]
+For a weak shock all these $v'$ are close to $c$, so $v'^2-c^2$ is increasing. Therefore $\Pi$ first falls and then rises as $v'$ increases from $v$ to $\hat v$, and it is equal at the ends to a value $\Pi_0$. So $\Pi<\Pi_0$ in between, and integration by parts gives $\ln\Lambda=\frac1{\mathsf q}\int_v^{\hat v}\gamma^2v'\,d\Pi=\frac1{\mathsf q}\int_v^{\hat v}(\Pi_0-\Pi)\,d(\gamma^2v')>0$.
+\end{proof}
+
+\begin{lemma}[matching with gravity]\label{lem:match}
+Let two solutions of \eqref{eq:label}, \eqref{eq:constraints} with $A,B>0$ be given, one behind and one ahead, the latter marked by hats. In the label plane let a curve behind be $\beta\mapsto(\alpha(\beta),\beta)$ and a curve ahead $\beta\mapsto(\sigma(\beta),\chi(\beta))$, $\chi'>0$. Let the states at corresponding points be related by \eqref{eq:jumpR} with some $\delta\in(0,\delta_0)$. The tangent vectors of the two curves are the same vector $\mathfrak l\,\mathbf t(z)$, $\mathfrak l>0$, in the static frames, if and only if
+\begin{equation}\label{eq:M}
+\alpha'A=\delta E_1\,B,\qquad\sigma'\hat A=-\delta E_2\,\chi'\hat B,\qquad B=E_3\,\chi'\hat B .
+\end{equation}
+Then, if $(r,m)=(\hat r,\hat m)$ at one point, or in the limit at one end while $\mathfrak l$ is bounded, it follows that $(r,m)=(\hat r,\hat m)$ along the whole curve.
+\end{lemma}
+
+\begin{proof}
+The tangent vectors are $\mathbf T=\alpha'AL_-+BL_+$ and $\hat{\mathbf T}=\sigma'\hat A\hat L_-+\chi'\hat B\hat L_+$. For $\mathbf t(x)\wedge\mathbf t(x')=\sinh(x'-x)\,e_0\wedge e_1$ and \eqref{eq:Lpm} the condition $\mathbf T\wedge\mathbf t(z)=0$ is $\alpha'A\sinh(z-\psi+\theta)=B\sinh(\psi+\theta-z)$, which is the first equation of \eqref{eq:M}, and $\hat{\mathbf T}\wedge\mathbf t(z)=0$ is the second. The wedge products with $\mathbf t(\psi-\theta)$ and $\mathbf t(\hat\psi-\hat\theta)$ give the lengths
+\begin{equation}\label{eq:tau}
+\mathfrak l=\frac{2B\sinh\theta}{\sinh(z-\psi+\theta)},\qquad\hat{\mathfrak l}=\frac{2\chi'\hat B\sinh\hat\theta}{\sinh(z-\hat\psi+\hat\theta)},
+\end{equation}
+and these are equal if and only if the third equation holds. Along the curve $\frac d{d\beta}(r,m)=\mathfrak l\,\mathsf h(z)=\mathfrak l\sqrt f\,\big(\sinh z,\ 4\pi r^2(\mathsf e\sinh z-\mathsf j\cosh z)\big)$. By \eqref{eq:RH} $\mathsf e\sinh z-\mathsf j\cosh z$ is the same on both sides. So $(r,m)$ and $(\hat r,\hat m)$ solve the same ordinary differential equation with the same initial value.
+\end{proof}
+
+\subsection{The shock from a generic cusp}\label{sec:shockcusp}
+Let $(\hat V,\hat W)$ be a $C^\infty$ solution of \eqref{eq:label} and \eqref{eq:constraints} in a neighbourhood of a point $p_*$ of the label plane, with $\hat B>0$, $N>0$ and \eqref{eq:cusp} at $p_*$. We move $p_*$ to the origin. The index $0$ denotes values of this solution at $p_*$. By \eqref{eq:Abeta} $\hat A_\beta(0)=-\frac12N_0P_0B_0$, so $P_0>0$: the wave is compressive. Let $\gamma_0:=\frac12N_0P_0B_0>0$. If we replace $\alpha$ by a multiple of itself, $\hat A$, $P$ and $\partial_\alpha$ are multiplied by the same number. So we may assume $\hat A_{\alpha\alpha}(0)=6\gamma_0$, and then
+\begin{equation}\label{eq:Ahat}
+\hat A(\alpha,\beta)=\gamma_0\,(3\alpha^2-\beta)+O\big(|\alpha|^3+|\alpha\beta|+\beta^2\big).
+\end{equation}
+Behind the shock we use $\beta=y^2$, and $\alpha=y$ on the shock. For $\eta>0$ let $\mathcal T_\eta=\{(\alpha,y):0\le y\le\alpha\le\eta\}$.
+
+\begin{theorem}[the shock from a generic cusp]\label{thm:cusp}
+There are $y_0>0$, functions $\sigma,\chi\in C^\infty([0,y_0])$ and $V,W\in C^\infty(\mathcal T_{y_0})$ with the following properties.
+\begin{enumerate}
+\item \emph{Behind the shock.} With $\beta=y^2$, $(V,W)$ satisfies \eqref{eq:label} and \eqref{eq:constraints} for $y>0$, and $(V,W)=(\hat V,\hat W)$ for $y=0$. Moreover $B>0$ and $A\ge\gamma_0\alpha^2$.
+\item \emph{Ahead of the shock.} $\sigma=-y+O(y^2)$, $\chi=y^2+O(y^3)$, and $\chi_y>0$ for $y>0$. We have $\hat A\ge\gamma_0\alpha^2$ at all points $(\alpha,\beta)$ with $\beta=\chi(y)$, $0<y\le y_0$, $-y_0\le\alpha\le\sigma(y)$.
+\item \emph{At the shock.} For $0<y\le y_0$ the point $(\alpha,y)=(y,y)$ behind and the point $(\sigma(y),\chi(y))$ ahead have the same $r$ and $m$, the two curves have there the same tangent vector $\mathfrak l\,\mathbf t(z)$, and the states satisfy the jump conditions \eqref{eq:RH} and
+\begin{equation}\label{eq:strength}
+[R_+]=\delta=2P_0\,y+O(y^2)>0,\qquad[R_-]=\delta^3E_0=O(y^3).
+\end{equation}
+\item \emph{Uniqueness.} Let $0<y_1\le y_0$. Let $V',W'$ be continuous on $\mathcal T_{y_1}$, let $\sigma',\chi'$ be continuous on $[0,y_1]$, continuously differentiable for $y>0$, and $0$ at $y=0$, with values $(\sigma'(y),\chi'(y))$ at which $(\hat V,\hat W)$ is defined, and let them solve the same problem: \eqref{eq:label} and \eqref{eq:constraints} hold behind the shock for $y>0$, $V'=\hat V$ for $y=0$, and for $0<y\le y_1$ the states on both sides of the shock satisfy \eqref{eq:jumpR} with some $\delta'\in(0,\delta_0)$, and \eqref{eq:M} holds. If $\delta'/y$ does not tend to $0$ for $y\to0$, this solution is the one of \textup{(i)} to \textup{(iii)}.
+\end{enumerate}
+\end{theorem}
+
+By Lemma~\ref{lem:weak} the shock is supersonic relative to the fluid ahead, subsonic relative to the fluid behind, and produces entropy. (iv) says that a generic cusp determines strength and path of the shock. No smallness is assumed there. The class is the following. Behind the shock the label $\beta$ is normalised such that the shock is the curve $\alpha=\sqrt\beta$. In these labels $A,B,R_\pm,R_{+\alpha},R_{-\beta},r,m$ are continuous functions up to the cusp, and the strength $\delta'$ of the shock is not $o(\sqrt\beta)$. As the normalisation uses the shock, the continuity of $B$ and $R_{-\beta}$ at the cusp is also a condition on its path. Apart from this nothing is assumed about the path, except that it stays where the solution ahead is defined. By Remark~\ref{rem:regularity}(1) the last condition can also be stated with the time: the strength is not $o(\sqrt{t-t_*})$.
+
+\begin{proof}
+\step{Step 1: the problem behind the shock for given values on the shock.} For a function $\varphi$ of $y$, or of $(\alpha,y)$, let
+\[
+\langle\varphi\rangle(y)=\int_0^12\lambda\,\varphi(\lambda y)\,d\lambda,\qquad\text{or}\qquad\langle\varphi\rangle(y)=\int_0^12\lambda\,\varphi(y,\lambda y)\,d\lambda=\frac1{y^2}\int_0^y2y'\varphi(y,y')\,dy' .
+\]
+
+\begin{lemma}\label{lem:inner}
+Let $W_d$ be a continuous function on $[0,y_0]$ with values in a compact set. If $y_0$ is small, the problem
+\[
+V_y=2y\,\Phi(V,W),\quad W_\alpha=\Psi(V,W)\ \text{ on }\mathcal T_{y_0},\qquad V(\alpha,0)=\hat V(\alpha,0),\quad W(y,y)=W_d(y)
+\]
+has exactly one continuous solution. With constants $C$ that do not depend on $y_0$ or $k$ the following holds.
+\begin{enumerate}
+\item[\textup{(a)}] $|V-V_0|+|W(\alpha,y)-W_d(y)|\le Cy_0$.
+\item[\textup{(b)}] For the solutions of two functions $W_d,W_d'$ we have, in sup norms, $|V-V'|\le Cy_0^2\|W_d-W_d'\|$ and $\big|(W-W')(\alpha,y)-(W_d-W_d')(y)\big|\le Cy_0\|W_d-W_d'\|$.
+\item[\textup{(c)}] If $W_d\in C^k$, $k\ge1$, then $V,W\in C^k(\mathcal T_{y_0})$ and $|\partial_y^kW(\alpha,y)-W_d^{(k)}(y)|\le Cy_0\|W_d^{(k)}\|+C_k$. All other derivatives of $V,W$ of order at most $k$ are bounded by $C_k$. Here $C_k$ depends on $k$ and on a bound of $W_d$ in $C^{k-1}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The problem says $V=\hat V(\alpha,0)+\int_0^y2y'\Phi\,dy'$, $W=W_d(y)+\int_y^\alpha\Psi\,d\alpha'$, and the segments stay in $\mathcal T_{y_0}$. The right sides define a contraction for small $y_0$; solutions are unique for every $y_0$, as one sees with the weight $e^{-\lambda(\alpha+y)}$. This gives (a) and (b). For (c) let $V,W\in C^{k-1}$. Then $W_\alpha=\Psi$ and $V_y=2y\Phi$ are in $C^{k-1}$. $V$ solves an ordinary differential equation in $y$ whose parameter $\alpha$ enters through $W$, and $\partial_\alpha^kW=\partial_\alpha^{k-1}\Psi$ is continuous; so $\partial_\alpha^kV$ exists and is continuous. In the same way $\partial_y^kW$ exists. So $V,W\in C^k$. For the bounds suppose that all derivatives of order at most $k-1$ are bounded by $C_k$. A derivative $\partial_\alpha^i\partial_y^jW$ of order $k$ with $i\ge1$ is a derivative of order $k-1$ of $\Psi(V,W)$, and $\partial_\alpha^i\partial_y^jV$ with $j\ge1$ is one of $2y\Phi(V,W)$. The derivative $\partial_\alpha^kV$ solves a linear equation in $y$ whose inhomogeneous terms are of these kinds. So all of them are bounded by $C_k$. Finally $\partial_\alpha(\partial_y^kW)=\Psi_W\,\partial_y^kW+O(C_k)$ and
+\[
+W_d^{(k)}(y)=(\partial_\alpha+\partial_y)^kW\big|_{\alpha=y}=\partial_y^kW(y,y)+O(C_k).\qedhere
+\]
+\end{proof}
+
+\step{Step 2: the fixed point problem.} The unknown is $\mathbf x=(e,k,q,\rho,\varsigma)$, five functions on $[0,y_0]$, with
+\begin{equation}\label{eq:unknown}
+W_d=\big(B_0(1+e),\ R_{-0}+\rho,\ Q_0+\varsigma\big),\qquad\chi=y^2\langle1+k\rangle,\qquad\sigma=-y\,(1+q).
+\end{equation}
+So $\chi_\beta=\chi_y/2y=1+k$. (In this proof $e$ and $k$ are these functions, not the vector $e$ and the second fundamental form.) For given $\mathbf x$ let $(V,W)$ be the solution of Lemma~\ref{lem:inner}. On the shock we write $V,W$ for the values at $(y,y)$, and hats for values at $(\sigma,\chi)$. Let $\delta=R_+-\hat R_+$ and
+\begin{equation}\label{eq:quotients}
+\begin{gathered}
+\mathsf A:=\frac A{y^2}=\frac{\hat A(y,0)}{y^2}+\langle\Phi_A\rangle,\qquad\hat{\mathsf A}:=\frac{\hat A(\sigma,\chi)}{y^2},\\
+\mathsf d:=\frac\delta y=\frac{\hat R_+(y,0)-\hat R_+(\sigma,\chi)}y+y\,\langle BF_+\rangle ,
+\end{gathered}
+\end{equation}
+where $\Phi_A$ is the right side of the equation for $A$. By Taylor's formula and \eqref{eq:Ahat} the first term of $\mathsf A$ is a smooth function of $y$, and $\hat{\mathsf A}$ and the first term of $\mathsf d$ are smooth functions of $(y,q,\langle k\rangle)$. At $y=0$ these three are $3\gamma_0$, $\gamma_0\big(3(1+q)^2-1-\langle k\rangle\big)$ and $P_0(2+q)$. \emph{So no derivative is lost by the division by powers of $y$.}
+
+On the shock $\alpha_\beta=\frac1{2y}$ and $\sigma_\beta=-\frac1{2y}(1+q+yq_y)$. So \eqref{eq:M} is equivalent to
+\begin{equation}\label{eq:My}
+\mathsf A=2B\,\mathsf dE_1,\qquad(1+q+yq_y)\,\hat{\mathsf A}=2(1+k)\hat B\,\mathsf dE_2,\qquad B=(1+k)\hat BE_3 ,
+\end{equation}
+with $E_i$ taken at $(\delta,\hat\eps)$. The second equation is an equation for $q$ with a singular point at $y=0$. Written as $(y^{7/2}q)_y=y^{5/2}\mathsf f$ it can be integrated. We are led to the map $\mathcal F(\mathbf x)=\mathbf x^+=(e^+,k^+,q^+,\rho^+,\varsigma^+)$,
+\begin{equation}\label{eq:map}
+\begin{aligned}
+1+e^+&=\frac{\mathsf A}{2B_0\,\mathsf dE_1},\qquad1+k^+=\frac{B_0(1+e^+)}{\hat BE_3},\qquad R_{-0}+\rho^+=\hat R_-+\delta^3E_0,\\
+q^+(y)&=\int_0^1\lambda^{5/2}\,\mathsf f(\lambda y)\,d\lambda,\qquad\mathsf f:=\tfrac52q-1+\frac{2(1+k)\hat B\,\mathsf dE_2}{\hat{\mathsf A}},\\
+Q_0+\varsigma^+&=(1+k)\big(\hat Q-\delta E_2\hat B\hat F_-\big)-\delta E_1BF_-+\mathsf R .
+\end{aligned}
+\end{equation}
+The last line is what one gets by differentiating $R_-=\hat R_-+\delta^3E_0$ along the shock by $\beta$, with \eqref{eq:constraints} and \eqref{eq:M}. In it $\mathsf R$ stands for $\frac d{d\beta}\big(\delta^3E_0(\delta,\hat\eps)\big)$, written without derivatives of $\mathbf x$:
+\begin{equation}\label{eq:dots}
+\begin{gathered}
+\mathsf R=\delta^2\,\partial_\delta(\delta E_0)\,\dot\delta+2\delta^2E_0\,\dot\delta+\delta^3\,\partial_{\hat\eps}E_0\,\dot\eps,\qquad\dot\sigma=-\frac{(1+k)\hat B\,\mathsf dE_2}{y\,\hat{\mathsf A}},\\
+\dot\delta=\frac P{2y}+BF_+-\dot\sigma\hat P-(1+k)\hat B\hat F_+,\qquad\dot\eps=\dot\sigma\,\hat\eps_\alpha+(1+k)\,\hat\eps_\beta .
+\end{gathered}
+\end{equation}
+Since $y\dot\delta$, $y\dot\eps$ are smooth functions of $y$ and of the values of the unknowns, and $\delta=y\,\mathsf d$, $\mathsf R$ is $y$ times such a function.
+
+\step{Step 3: contraction.} For $K\ge1$ let $|\mathbf x|_*=\sup\max\big(|e|,|k|,\frac32|q|,K|\rho|,K^{-1}|\varsigma|\big)$, and consider the ball $\{|\mathbf x|_*\le\nu\}$, $\nu\le1$ small. For two expressions we write $\mathsf p\equiv\mathsf p'$ if $\mathsf p-\mathsf p'$, as a function of $\mathbf x$ in this ball, is Lipschitz with a constant $C_K(\nu+y_0)$ in the norm $|\cdot|_*$, and is at most $C_Ky_0$ at $\mathbf x=0$. Here $C_K$ depends on $K$, while constants $C$ do not. By Lemma~\ref{lem:inner} $V\equiv V_0$ and $W(\alpha,y)\equiv W_d(y)$ on $\mathcal T_{y_0}$; moreover $A=O(y_0^2)$ with a Lipschitz constant $C_Ky_0^2$. So by \eqref{eq:Abeta} $\varsigma$ enters $\Phi_A$ only with a small factor, and $\Phi_A\equiv-\gamma_0(1+e)+c_1\rho$ with a constant $c_1$. Hence
+\[
+\begin{gathered}
+\mathsf A\equiv\gamma_0(2-\langle e\rangle)+c_1\langle\rho\rangle,\qquad\hat{\mathsf A}\equiv\gamma_0(2+6q-\langle k\rangle),\qquad\mathsf d\equiv P_0(2+q),\\
+E_1\equiv E_2\equiv\tfrac14N_0,\qquad E_3\equiv1,\qquad\hat B\equiv B_0 .
+\end{gathered}
+\]
+As $\frac12N_0P_0B_0=\gamma_0$, this gives
+\begin{equation}\label{eq:frozen}
+\begin{gathered}
+1+e^+\equiv\frac{2-\langle e\rangle+\frac{c_1}{\gamma_0}\langle\rho\rangle}{2+q}\equiv1-\tfrac12\langle e\rangle-\tfrac12q+\tfrac{c_1}{2\gamma_0}\langle\rho\rangle,\qquad k^+\equiv e^+,\\
+\mathsf f\equiv\tfrac52q-1+\frac{(1+k)(2+q)}{2+6q-\langle k\rangle}\equiv k+\tfrac12\langle k\rangle,\qquad\rho^+\equiv0,\qquad\varsigma^+\equiv Q_0k .
+\end{gathered}
+\end{equation}
+Now $\langle\cdot\rangle$ has norm $1$, and $\int_0^1\lambda^{5/2}d\lambda=\frac27$. So for the difference of two arguments, divided by $|\mathbf x-\mathbf x'|_*$, we have up to $C_K(\nu+y_0)$ the bounds
+\[
+|e^+|,\,|k^+|:\ \tfrac12+\tfrac12\cdot\tfrac23+\tfrac CK=\tfrac56+\tfrac CK,\qquad\tfrac32|q^+|:\ \tfrac32\cdot\tfrac27\cdot\tfrac32=\tfrac9{14},\qquad K^{-1}|\varsigma^+|:\ \tfrac CK,\qquad K|\rho^+|:\ 0 .
+\]
+Choose first $K$ large, then $\nu$ small, then $y_0$ small. Then $\mathcal F$ is Lipschitz with the constant $\frac9{10}$, and $|\mathcal F(0)|_*\le C_Ky_0\le\frac\nu{20}$. So $\mathcal F$ maps the ball into itself and has exactly one fixed point $\mathbf x$ in it. It satisfies $|\mathbf x|_*\le\frac\nu2$, and $\mathbf x_n:=\mathcal F^n(0)\to\mathbf x$ uniformly. The values of $\mathcal F(\mathbf x)$ on $[0,y]$ depend only on those of $\mathbf x$ on $[0,y]$. So all this is true on every smaller interval, too; in particular $|\mathbf x(y)|\le C_Ky$, and $\mathbf x(0)=0$.
+
+\step{Step 4: all derivatives.} Let $k'\ge1$, and let the $\mathbf x_n$ be bounded in $C^{k'-1}([0,y_0])$ uniformly in $n$. Apply $\partial_y^{k'}$ to \eqref{eq:map}. A term that contains a derivative of order $k'$ of $\mathbf x_n$ has as its coefficient a \emph{first} partial derivative of the functions in \eqref{eq:map}. So these terms are given by the linearisation used in Step 3, applied to $\mathbf x_n^{(k')}$, with two changes: in the averages $\varphi(\lambda y)$ is replaced by $\lambda^{k'}\varphi^{(k')}(\lambda y)$, which makes them smaller, and by Lemma~\ref{lem:inner}(c) $\partial_y^{k'}W$ is equal to $W_d^{(k')}$ up to $Cy_0\|W_d^{(k')}\|+C_{k'}$. With the \emph{same} $K$, $\nu$, $y_0$ we obtain
+\[
+|\mathbf x_{n+1}^{(k')}|_*\le\tfrac9{10}\,|\mathbf x_n^{(k')}|_*+C_{k'} .
+\]
+So the $\mathbf x_n$ are bounded in every $C^{k'}([0,y_0])$, and $\mathbf x\in C^\infty([0,y_0])$. By Lemma~\ref{lem:inner} $V,W\in C^\infty(\mathcal T_{y_0})$.
+
+\step{Step 5: the fixed point solves the problem.} For the fixed point $(y^{7/2}q)_y=y^{5/2}\mathsf f$, and this is the second equation of \eqref{eq:My}; the first and the third are immediate. $\delta=y\,\mathsf d$ with $\mathsf d(0)=2P_0>0$, so $0<\delta<\delta_0$ for small $y>0$, and \eqref{eq:jumpR} and \eqref{eq:M} hold. It remains to prove the constraints. Let $\mathsf Y,\mathsf Z$ be as in Lemma~\ref{lem:labels}(c). For $y=0$ we have $V=\hat V$, and $W=\hat W$ because both solve $W_\alpha=\Psi$ and agree at $\alpha=0$; so $\mathsf Z(\alpha,0)=0$. On the shock $R_{-\beta}=\frac d{d\beta}R_-(y,y)-\frac1{2y}AF_-$, since $R_{-\alpha}=AF_-$ is one of the equations \eqref{eq:label}. By \eqref{eq:M} and the definition of $\mathsf R$ the right side would be $Q$ if $\dot\delta$ in \eqref{eq:dots} contained $R_{+\alpha}$ in place of $P$. So
+\[
+\mathsf Y(y,y)=\frac{\partial(\delta^3E_0)}{\partial\delta}\,\frac1{2y}\,(R_{+\alpha}-P)(y,y),\qquad|\mathsf Y(y,y)|\le Cy\,|\mathsf Z(y,y)| .
+\]
+By Lemma~\ref{lem:labels}(c) $|\mathsf Y(\alpha,y)|\le Cy|\mathsf Z(y,y)|$ and $|\mathsf Z(\alpha,y)|\le\int_0^y2y'C(|\mathsf Z|+|\mathsf Y|)(\alpha,y')\,dy'$. Gronwall's inequality for $\sup_\alpha|\mathsf Z(\alpha,y)|$ gives $\mathsf Z=0$ and $\mathsf Y=0$. So \eqref{eq:constraints} holds. By \eqref{eq:tau} $\mathfrak l$ is bounded, and for $y\to0$ both curves tend to $p_*$. So $r=\hat r$ and $m=\hat m$ on the shock by Lemma~\ref{lem:match}. This proves (iii).
+
+\step{Step 6: signs.} We have $\Phi_A=-\gamma_0+O(y_0)$ on $\mathcal T_{y_0}$. For small $y_0$ therefore $A=\hat A(\alpha,0)+\int_0^y2y'\Phi_A\,dy'\ge(3\gamma_0-Cy_0)\alpha^2-(\gamma_0+Cy_0)y^2\ge\gamma_0\alpha^2$, and $B\ge\frac12B_0$. This is (i). In (ii) $\beta=\chi(y)\le(1+C|\alpha|)\alpha^2$, because $|\alpha|\ge|\sigma(y)|=y(1+O(y))$. By \eqref{eq:Ahat} $\hat A\ge\gamma_0(2-C|\alpha|)\alpha^2\ge\gamma_0\alpha^2$ for small $y_0$.
+
+\step{Step 7: $\chi_y/y$ and $\sigma/y$ have limits.} Let a solution as in (iv) be given; we omit the primes. All limits are for $y\to0$. We have $\delta=R_+(y,y)-\hat R_+(\sigma,\chi)\to0$. So \eqref{eq:jumpR} gives $R_-(0,0)=R_{-0}$, the state at the origin is that of $p_*$, and $E_1,E_2\to\frac14N_0$, $E_3\to1$. Let $E=B(0,0)/B_0$ and $\mathsf d=\delta/y>0$. As $\alpha_\beta=\frac1{2y}$ and $\sigma_\beta=\frac{\sigma_y}{2y}$, \eqref{eq:M} says
+\begin{equation}\label{eq:Mlimit}
+\frac{A(y,y)}{y^2}=2B\,\mathsf dE_1,\qquad-\sigma_y\,\hat A(\sigma,\chi)=2y^2\,\mathsf d\,B\,\frac{E_2}{E_3},\qquad\chi_\beta=\frac B{\hat BE_3}\to E .
+\end{equation}
+So $\chi=y^2(E+o(1))$. By \eqref{eq:Abeta} and \eqref{eq:Ahat} $A(y,y)/y^2\to\gamma_0(3-E)$. If $E<0$, the first equation of \eqref{eq:Mlimit} is impossible, because $\mathsf d>0$.
+
+\emph{$E=0$ is impossible, too.} In this case $B\,\mathsf d\to6\gamma_0/N_0=3P_0B_0$ and $B\to0$, so $\mathsf d\to\infty$. We have $R_+(y,y)=R_{+0}+P_0y+O(y^2)$ and $\hat R_+(\sigma,\chi)=R_{+0}+\sigma\,(P_0+O(|\sigma|))+O(y^2)$, hence
+\begin{equation}\label{eq:sigmad}
+\mathsf d=P_0-\frac\sigma y\,\big(P_0+O(|\sigma|)\big)+O(y).
+\end{equation}
+So $-\sigma/y\to\infty$. Then $\chi=o(y^2)=o(\sigma^2)$, and $\hat A(\sigma,\chi)=3\gamma_0\sigma^2(1+o(1))$ by \eqref{eq:Ahat}. The second equation of \eqref{eq:Mlimit} becomes $-\sigma_y\,\sigma^2=y^2(1+o(1))$. Integration gives $|\sigma|^3=y^3(1+o(1))$, a contradiction.
+
+So $E>0$, and by \eqref{eq:Mlimit} $\mathsf d$ has the limit $P_0(3-E)/E$. This limit is not negative, and it is not $0$ by hypothesis. By \eqref{eq:sigmad} $\sigma/y$ has a limit, too, which we call $-s$. We have
+\begin{equation}\label{eq:Elimit}
+\mathsf d\to P_0(1+s)>0,\qquad s>-1,\qquad E=\frac3{2+s} .
+\end{equation}
+
+\step{Step 8: uniqueness.} Define $\mathbf x$ by \eqref{eq:unknown}. By Step 7 it is continuous on $[0,y_1]$, with $q(0)=s-1$, $e(0)=k(0)=E-1$ and $\rho(0)=0$, and $(V,W)$ is the solution of Lemma~\ref{lem:inner} for its $W_d$. Let $\kappa=1+k(0)=E$. Then $\hat{\mathsf A}\to\gamma_0(3s^2-\kappa)$, and the second equation of \eqref{eq:My} says
+\[
+-\sigma_y\,\hat{\mathsf A}=2(1+k)\hat B\,\mathsf dE_2\ \to\ \gamma_0\,\kappa\,(1+s)>0 .
+\]
+If $\hat{\mathsf A}\to0$, then $|\sigma_y|\to\infty$ with a fixed sign, and $\sigma/y$ is unbounded, in contradiction to Step 7. So $\sigma_y$ has a limit. It is equal to $\lim\sigma/y=-s$, and $s(3s^2-\kappa)=\kappa(1+s)$. With $\kappa=\frac3{2+s}$ this is
+\begin{equation}\label{eq:quartic}
+s^4+2s^3-2s-1=(s-1)(s+1)^3=0 .
+\end{equation}
+Hence $s=1$ and $E=\kappa=1$. By \eqref{eq:constraints} the last line of \eqref{eq:map} holds with $\varsigma^+=\varsigma$, and for $y\to0$ it gives $\varsigma(0)=0$. So $\mathbf x(0)=0$. On every interval $[0,y_2]$ on which $|\mathbf x|_*\le\nu$, $\mathbf x$ is a fixed point of $\mathcal F$: for $q$ this is true because $(y^{7/2}q)_y=y^{5/2}\mathsf f$ and $y^{7/2}q\to0$. So there $\mathbf x$ is equal to the fixed point $\mathbf x^\circ$ of Step 3. The set of all $y_2\in[0,y_1]$ such that $\mathbf x=\mathbf x^\circ$ on $[0,y_2]$ is closed and contains $0$. It is also open in $[0,y_1]$, because $|\mathbf x^\circ|_*\le\frac\nu2$ and $\mathbf x$ is continuous. So $\mathbf x=\mathbf x^\circ$ on $[0,y_1]$.
+\end{proof}
+
+\begin{remark}\label{rem:regularity}
+(1) \emph{The excluded case.} If $\delta'/y\to0$ in Theorem~\ref{thm:cusp}(iv), Step 7 gives $E=3$ and $\sigma'/y\to1$. Then the curve ahead lies to first order on $\{\hat A=0\}$, and no shock of the order $\sqrt\beta$ starts. We do not know whether this can happen. For the model \eqref{eq:model} it cannot. Let $a$ be the label behind and $\lambda a$, $\lambda\ne1$, the label ahead. Since $x$ is continuous, $t=(1+\lambda+\lambda^2)a^2$, and the shock has the speed $\frac12(1+\lambda)a$. It follows that $a\,\frac{d\lambda}{da}=\frac{2(1-\lambda^2)}{1+2\lambda}$. So $|\lambda-1|$ grows when $a$ decreases to $0$ and $\lambda$ is close to $1$, and it does not tend to $0$.
+
+In every case $\chi'=y^2(E+o(1))$ with $E>0$ and $\sigma'=O(y)$. A polar time $t$ that is smooth ahead of the shock has $\partial_\alpha t=O(|\hat A|)$, as \eqref{eq:slopes} shows. So on the shock $t-t_*=E\,\partial_\beta t(p_*)\,y^2(1+o(1))$. Hence $\delta'/y\to0$ is the same as $\delta'=o(\sqrt{t-t_*})$.
+
+(2) \emph{Where the solution is not smooth.} Behind the shock $V,W$ are smooth functions of $\alpha$ and $\sqrt\beta$, not of $\beta$. Across the ingoing sound ray $\Cc=\{\beta=0,\ \alpha>0\}$, on which the solutions behind and ahead are joined, the derivatives $L_-R_+=P/A$, $L_+R_-=Q/B$ and $L_\pm R_\pm=F_\pm$ are continuous, and H\"older continuous with the exponent $\frac12$. We prove no more. In Minkowski space it is known that higher derivatives along $L_+$ are in general unbounded there \cite[Section 7.4]{ChristodoulouLisibach2016}; for a similar weak singularity in two dimensions see \cite{BuckmasterDrivasShkollerVicol2022}.
+\end{remark}
+
+\subsection{The space-time near the cusp}\label{sec:spacetime}
+Let data satisfy (C). We take the label solution near $p_*$ as $(\hat V,\hat W)$ in Theorem~\ref{thm:cusp}. Near $p_*$ we use the labels of Section~\ref{sec:shockcusp}, in which $p_*=0$, but we go on to write $\{\alpha=-r_2'\}$ and $\{\alpha=-r_1'\}$ for the two lines that bound $\mathcal K$. Let
+\[
+\mathcal A=\big\{(\alpha,\beta)\in\mathcal K:\ \beta\le0,\ \text{or }\alpha\le\sigma(y_0),\ \text{or }\beta=\chi(y)\text{ and }\alpha\le\sigma(y)\text{ for some }y\in(0,y_0]\big\},
+\]
+and let $\mathcal G$ be the surface that one gets from $\mathcal A$ and $\mathcal T_{y_0}$ by gluing them along $\{\beta=0,\ 0\le\alpha\le y_0\}$ and along the shock $\Sigma$, $(\sigma(y),\chi(y))\sim(y,y)$. By Theorem~\ref{thm:cusp} $(V,W)$ is continuous on the first of these curves, and on $\Sigma$ the functions $r$, $m$ and the tangent vector of $\Sigma$, expressed in the static frame, agree. Let $t$ be a smooth function with positive derivative on the line $\{\alpha=-r_2'\}$, and constant on slices.
+
+\begin{proposition}[slices]\label{prop:slices}
+Let $t_*=t(\varphi_*)$. For small $\tau>0$ and $|t-t_*|<\tau$ the slice with the time $t$ runs in $\mathcal G$ from the line $\{\alpha=-r_2'\}$ to the line $\{\alpha=-r_1'\}$. For $t<t_*$ it does not meet $\Sigma$, for $t=t_*$ it passes through $p_*$, and for $t>t_*$ it crosses $\Sigma$ exactly once. Let $\mathcal N$ be the union of these slices.
+\begin{enumerate}
+\item[\textup{(a)}] On $\mathcal N\setminus\{p_*\}$ we have $A,B>0$. The map $(t,r)$ is a homeomorphism of $\mathcal N$ onto a set $\{|t-t_*|<\tau,\ r^-(t)\le r\le r^+(t)\}$ with continuous $r^\pm$. For $t>t_*$ the shock is a $C^\infty$ curve $r=r_\Sigma(t)$ in it, and $t$ is $C^\infty$ on both sides up to $\Sigma$.
+\item[\textup{(b)}] \emph{Strength.} $[R_+]=c_1\sqrt{t-t_*}\,\big(1+O(\sqrt{t-t_*})\big)$ with $c_1=2P_0\,(\partial_\beta t(p_*))^{-1/2}>0$.
+\item[\textup{(c)}] \emph{Profile.} On the slice $t=t_*$, with $r_\sharp=r(p_*)$,
+\[
+R_+-R_{+0}=-c_0\,(r-r_\sharp)^{1/3}\big(1+O(|r-r_\sharp|^{1/3})\big),\qquad c_0=P_0\Big(\frac{\cosh(\psi+\theta)}{2\gamma_0\sinh\theta\,\sqrt f}\Big)^{1/3}(p_*)>0 .
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Near $0$ we have $\hat A=O(\alpha^2+|\beta|)$, so \eqref{eq:slopes} gives $|\varphi_*(\alpha)|\le C|\alpha|^3$.
+
+\emph{$t\le t_*$.} These slices lie on or below $\varphi_*$. For small $\alpha>0$ we have $\varphi_*<0$, and for small $\alpha<0$ a point with $0<\beta\le C|\alpha|^3$ lies in $\mathcal A$ and not on $\Sigma$, since there $\Sigma$ is $\beta=\alpha^2(1+O(\alpha))$. So the slices stay in $\mathcal A$, and by (C1) $A>0$ on them except at $p_*$.
+
+\emph{$t>t_*$.} Let $\varphi_t$ be the slice of the solution $(\hat V,\hat W)$ with the same starting point on $\{\alpha=-r_2'\}$. For small $t-t_*$ it is uniformly close to $\varphi_*$. Seen from ahead $\Sigma$ is a graph $\beta=\mathsf b(\alpha)$, $\alpha\le0$, with $\mathsf b=\alpha^2(1+O(\alpha))$ and $\mathsf b'=2\alpha(1+O(\alpha))$. For a fixed small $\alpha_1<0$ we have $\varphi_t(\alpha_1)<\mathsf b(\alpha_1)$, while $\varphi_t(0)>0=\mathsf b(0)$; and at a common point $\varphi_t'-\mathsf b'\ge2|\alpha|(1-C|\alpha|)-C\alpha^2>0$. So $\varphi_t$ meets $\Sigma$ exactly once, at the parameter $y=y_c$. Before this point it runs in $\mathcal A$, where $\hat A>0$ by Theorem~\ref{thm:cusp}(ii), \eqref{eq:Ahat}, (C1) and compactness. Behind $\Sigma$ the slice starts at $(y_c,y_c)$, and $d(y^2)/d\alpha\le-C^{-1}A\le-C^{-1}\alpha^2$ by Theorem~\ref{thm:cusp}(i). So $y$ reaches $0$ at a value $\alpha_c$ of $\alpha$ with $\alpha_c^3\le Cy_c^2$, which is less than $y_0$ if $\tau$ is small. From $(\alpha_c,0)$ on it is again a slice of $(\hat V,\hat W)$. It starts near $p_*$, so it is close to $\varphi_*$ and reaches $\{\alpha=-r_1'\}$. On it $\hat A>0$, near $p_*$ by \eqref{eq:Ahat} with $\beta\le0$ and elsewhere by (C1) and compactness.
+
+(a) $A,B>0$ has been shown. The function $r$ is continuous on $\mathcal N$ and strictly decreasing along each slice by \eqref{eq:drda}, and $t$ is continuous, also at $p_*$, because slices through points near $p_*$ are close to $\varphi_*$. So $(t,r)$ is continuous and injective, and a homeomorphism on compact parts. Ahead of $\Sigma$ $t$ is a smooth function of the labels, and on $\Sigma$, $y>0$, it is a smooth function of $y$ with $\frac{dt}{d\beta}=\mathfrak l\cosh z\,e_0t>0$. In $\mathcal T_{y_0}$ the slices are, by \eqref{eq:slopes} with $\beta=y^2$, the solutions of
+\[
+\frac{d\alpha}{dy}=-2y\,\frac BA\,\frac{\cosh(\psi+\theta)}{\cosh(\psi-\theta)} .
+\]
+The right side is smooth in $(\alpha,y)$ up to $y=0$ as long as $\alpha>0$, because $A\ge\gamma_0\alpha^2$, and it is negative for $y>0$, while $\alpha$ increases with $y$ on $\Sigma$. So the slices are transversal to $\Sigma$, and behind $\Sigma$ $t$ is a smooth function of $(\alpha,y)$ for $\alpha>0$, up to $\Sigma$ and up to $\Cc=\{y=0\}$. Since $A>0$ on $\Cc$, the slices cross $\Cc$ transversally, and beyond it they solve the regular equation \eqref{eq:slopes} for $(\hat V,\hat W)$. So $t$ is a smooth function of the labels up to $\Cc$ from the other side, too.
+
+(b) Ahead of $\Sigma$ the equation $e_1t=0$ gives $t_\alpha=\frac{\cosh(\psi-\theta)}{\cosh(\psi+\theta)}\frac{\hat A}{\hat B}t_\beta$, which vanishes at $p_*$ together with its $\alpha$-derivative. So on $\Sigma$ $t-t_*=t(\sigma,\chi)-t(0,0)=\partial_\beta t(p_*)\,y^2(1+O(y))$, while $\delta=2P_0y(1+O(y))$.
+
+(c) On $\varphi_*$ we have $A=3\gamma_0\alpha^2+O(|\alpha|^3)$. So $r-r_\sharp=-\frac{2\sinh\theta\sqrt f}{\cosh(\psi+\theta)}(p_*)\,\gamma_0\,\alpha^3(1+O(\alpha))$ by \eqref{eq:drda}, and $R_+-R_{+0}=P_0\,\alpha+O(\alpha^2)$.
+\end{proof}
+
+The strength may be measured in other ways. All jumps are smooth functions of $\delta=[R_+]$, and those of $\eps$, $p$ and the velocity have a nonzero derivative at $\delta=0$, so they are of the same form as in (b). The jump of $R_-$ and $\ln\Lambda$ are $O(\delta^3)$.
+
+\emph{Null coordinates.} Now we show that the metric is $C^{1,1}$, also at the cusp. There the first derivatives of the fluid variables are unbounded, but they are integrable along slices and light rays, because $dr/A$ is comparable to $|d\alpha|$. Let $\mathcal G_+=\mathcal K_*\cup\mathcal N$. A \emph{base curve} $\mathcal S$ is either $S$ over $J$, or a slice $t=t_1$ in $\mathcal N$, $t_1<t_*$. Let $\mathcal P$ be the set of all points of $\mathcal G_+$ on or to the future of $\mathcal S$ from which both light rays to the past reach $\mathcal S$ at interior points. If $\mathcal S=S$, then $p_*\in\mathcal P$ is condition (D); and if $t_1$ is close to $t_*$, it is true, since the speed of light $e^\mu f$ is bounded in the coordinates $(t,r)$. For $x\in\mathcal P$ let $x^+$ be the value of $r$ at the foot of the ingoing ray through $x$, and $-x^-$ the value of $r$ at the foot of the outgoing one. So on $\mathcal S$ we have $x^+=r=-x^-$.
+
+\begin{proposition}[the metric is $C^{1,1}$]\label{prop:metric}
+Let $p_*\in\mathcal P$.
+\begin{enumerate}
+\item[\textup{(a)}] $\mathcal P$ is open in the part of $\mathcal G_+$ on and above $\mathcal S$. With a point $x$ it contains the closed triangle that is bounded by the two past light rays from $x$ and by $\mathcal S$. The functions $(x^+,x^-)$ are a homeomorphism of $\mathcal P$ onto a relatively open subset of $\{x^++x^-\ge0\}$.
+\item[\textup{(b)}] In these coordinates $g=-e^{2\varpi}\,dx^+dx^-+r^2d\Omega^2$, and $\varpi$ and $r$ are of class $C^{1,1}$ on all of $\mathcal P$.
+\item[\textup{(c)}] $\mathcal P$ carries a $C^\infty$ structure for which $x^+,x^-$ are $C^{2,1}$ coordinates, so that $g$ is $C^{1,1}$, and for which metric and fluid are $C^\infty$ outside $\Sigma\cup\Cc\cup\{p_*\}$ and $C^\infty$ on both sides up to $\Sigma\setminus\{p_*\}$. Across $\Cc$ the fluid variables are $C^{1,1/2}$.
+\item[\textup{(d)}] $\mathcal P\times S^2$ is a solution in the sense of Definition~\textup{\ref{def:solution}}. All points of $\Sigma\setminus\{p_*\}$ are shock points in the sense of Definition~\textup{\ref{def:shock}}.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+All constants are uniform on compact subsets of $\mathcal P$. Functions of the state and of $r,m$ have derivatives of order $1$ in the directions $e_0,e_1,l_\pm$ that are at most
+\begin{equation}\label{eq:oneoverA}
+C\Big(1+\frac1A\Big),
+\end{equation}
+since $L_-R_+=P/A$, $L_+R_-=Q/B$ and $L_\pm R_\pm=F_\pm$.
+
+\step{Step 1: $\mu$ is Lipschitz in $(t,r)$, and light rays are unique.} Consider $\mathcal N$ and define $\mu$ by \eqref{eq:polar}. Across $\Sigma$ $e_0t$ is continuous, because $t$ is continuous on $\Sigma$ and $\mathbf t(z)t=\cosh z\,e_0t$ with the same $z$ on both sides. Across $\Cc$ it is continuous, too. For $t$ is smooth up to $\Cc$ from both sides by Proposition~\ref{prop:slices}, $\Cc$ is an integral curve of $L_-$, and $A$ is continuous on it, so $L_-t=A^{-1}\partial_\alpha t$ is the same on both sides; and $L_-t=\frac{\cosh(\psi-\theta)}{\cosh\theta}\,e_0t$ because $e_1t=0$. So $\mu$ and $m$ are continuous along the slices, and
+\[
+\mu(t,r)=\mu(t,r_e)-\int_r^{r_e}\mathfrak m(t,r')\,dr',
+\]
+where $r_e$ is a fixed radius near $\{\alpha=-r_2'\}$ at which all is smooth. As $\mathfrak m$ is bounded, and continuous off $\Sigma$, $\mu$ is continuous on $\mathcal N$. So $\partial_r=f^{-1/2}e_1$ and $\partial_t=e^\mu\sqrt f\,e_0$ have continuous coefficients, and by Remark~\ref{rem:regularity}(2) $R_\pm,r,m$ are $C^1$ in $(t,r)$ off $\Sigma\cup\{p_*\}$. For $t\ne t_*$ the slice does not pass through $p_*$, and we may differentiate under the integral:
+\begin{equation}\label{eq:mut}
+|\partial_t\mu(t,r)|\le C+|[\mathfrak m]\,r_\Sigma'(t)|+C\int\Big(1+\frac1A\Big)dr'\le C+C\int|d\alpha|\le C .
+\end{equation}
+Here we have used \eqref{eq:drda} and that $\alpha$ is monotone on the two pieces of the slice in $\mathcal A$ and in $\mathcal T_{y_0}$. So $\mu$ is Lipschitz in $(t,r)$; for $m$ this is clear from \eqref{eq:frame}. By the same formula $\partial_t\mu$ is continuous off $\Sigma$ for $t\ne t_*$. Hence near points of $\Cc$, where $t>t_*$, $\mu$ is $C^1$ in $(t,r)$, and so are $l_\pm,\mathfrak a,\mathfrak k$. Light rays in $\mathcal N$ are the solutions of $dr/dt=\pm e^\mu f$. So through each point there is exactly one of each family, and it depends continuously on the point. In $\mathcal K_*$ this is so by \eqref{eq:slopes}.
+
+\step{Step 2: \textup{(a)}.} Light rays cross $\mathcal S$ transversally, by \eqref{eq:slopeS} if $\mathcal S=S$. So $\mathcal P$ is open and $x^\pm$ are continuous. To the future an outgoing ray crosses an ingoing one from the left to the right, so two such rays meet at most once. Hence $(x^+,x^-)$ is injective. Let $x\in\mathcal P$ and let $x'$ be a point of the triangle. To the past the outgoing ray from $x'$ cannot cross the outgoing side. It cannot cross the ingoing side either, because it would have been outside the triangle after that. So it stays in the triangle, which is compact, and as $t$ (in $\mathcal N$) or $\beta$ (in $\mathcal K_*$) decreases strictly along it, it ends on $\mathcal S$. The same is true for the ingoing ray, with $\alpha$ in place of $\beta$: by \eqref{eq:rays} $l_+\beta>0$ and $l_-\alpha>0$ where $A,B>0$. So $x'\in\mathcal P$. Continuous, injective maps between surfaces are open. We apply this to $(x^+,x^-)$ after an extension across $\mathcal S$, where all is smooth, and this proves (a).
+
+\step{Step 3: null coordinates.} From $[e_0,e_1]=\mathfrak a\,e_0-\mathfrak k\,e_1$ we have $d(e^0\pm e^1)=(\pm\mathfrak k-\mathfrak a)\,e^0\wedge e^1$. Let $H_+$ solve $l_-H_+=\mathfrak k-\mathfrak a$ along the ingoing rays and $H_-$ solve $l_+H_-=\mathfrak k+\mathfrak a$ along the outgoing rays, with initial values on $\mathcal S$ such that the forms
+\[
+\xi^+=e^{-H_+}(e^0+e^1),\qquad\xi^-=e^{-H_-}(e^0-e^1)
+\]
+have the values $1$ and $-1$ on the tangent vector $\partial_r$ of $\mathcal S$. Since $\mathfrak a,\mathfrak k$ are bounded and continuous off $\Sigma$, and a light ray meets the timelike curve $\Sigma$ at most once, $H_\pm$ are continuous on $\mathcal P$. Let $\mathcal E$ be the union of $\Sigma$, $p_*$ and the light rays through $p_*$. \emph{Off $\mathcal E$ the functions $H_\pm$ are $C^1$.} Indeed, a light ray that does not pass through $p_*$ crosses $\Sigma$ and $\Cc$ transversally; on both sides of $\Sigma$ all is smooth up to $\Sigma$; near $\Cc$ the field $l_\mp$ and the right sides are $C^1$ in $(t,r)$ by Step 1; elsewhere all is smooth. So $H_\pm$ is obtained by integration along the flow of a piecewise $C^1$ field from smooth initial values. By the choice of $H_\pm$ we have $d\xi^\pm=0$ off $\mathcal E$. The forms are continuous on $\mathcal P$, and $\mathcal E$ consists of finitely many Lipschitz curves. So $\xi^\pm$ are closed on $\mathcal P$. As $\xi^+$ vanishes on $l_-$ and $\xi^-$ on $l_+$, it follows that $\xi^\pm=dx^\pm$. Hence $x^\pm$ are $C^1$ in $(t,r)$ and in the labels, and
+\begin{equation}\label{eq:null}
+h=-e^{2\varpi}\,dx^+dx^-,\qquad2\varpi=H_++H_-,\qquad\partial_\pm:=\frac\partial{\partial x^\pm}=\tfrac12e^{H_\pm}\,l_\pm .
+\end{equation}
+
+\step{Step 4: the equation for $\varpi$.} The connection form of the static frame is $\omega=\mathfrak a\,e^0+\mathfrak k\,e^1$. By \eqref{eq:null} and the definition of $H_\pm$ it is $\omega=\partial_+H_-\,dx^+-\partial_-H_+\,dx^-$. It is bounded and, off $\Sigma\cup\{p_*\}$, of class $C^1$ with $d\omega=\mathsf K\,e^0\wedge e^1$. By Einstein's equations on the spheres and the trace of \eqref{eq:hess} the Gauss curvature is
+\begin{equation}\label{eq:gauss}
+\mathsf K=\frac{\Box r}r-8\pi p=\frac{2m}{r^3}-4\pi(\eps+p),
+\end{equation}
+so it is bounded. On the tangent vector $\mathbf t(z)$ of $\Sigma$ the jump of $\omega$ is $\cosh z\,[\mathfrak a]+\sinh z\,[\mathfrak k]=\frac{4\pi r}{\sqrt f}\big(\cosh z\,[\mathsf s]-\sinh z\,[\mathsf j]\big)=0$ by \eqref{eq:RH}. The point $p_*$ gives no contribution, because $\omega$ is bounded. So $d\omega=\mathsf K\,e^0\wedge e^1$ holds on $\mathcal P$ in the sense of distributions. As $e^0\wedge e^1=-\frac12e^{2\varpi}dx^+\wedge dx^-$, this says
+\begin{equation}\label{eq:wave}
+\partial_+\partial_-\varpi=\mathfrak S:=\tfrac14\,e^{2\varpi}\,\mathsf K .
+\end{equation}
+
+\step{Step 5: \textup{(b)}.} Near $\mathcal S$ everything is smooth. $\varpi$ is continuous and $\mathfrak S$ is bounded, so \eqref{eq:wave} and the triangles in (a) give the formula of d'Alembert, and
+\begin{equation}\label{eq:dalembert}
+\partial_-\varpi(x^+,x^-)=(\partial_-\varpi)(-x^-,x^-)+\int_{-x^-}^{x^+}\mathfrak S(x',x^-)\,dx' .
+\end{equation}
+The integral is over a piece of an outgoing light ray. $\mathfrak S$ is continuous off $\Sigma$, and the ray meets $\Sigma$ at most once. So $\partial_-\varpi$ is continuous, and it is Lipschitz in $x^+$. In the same way $\partial_+\varpi$ is continuous. Now let $x^-\ne x^-(p_*)$. Then the ray does not pass through $p_*$, and we may differentiate \eqref{eq:dalembert} by $x^-$. The derivative is bounded by $C$, which contains the contribution of the jump of $\mathfrak S$ at the timelike curve $\Sigma$, plus $\int|\partial_-\mathfrak S|\,dx'$, and by \eqref{eq:oneoverA}
+\[
+\int|\partial_-\mathfrak S|\,dx'\le C\int\Big(1+\frac1A\Big)ds\le C+C\int|d\alpha|\le C,
+\]
+where $s$ is the parameter with $\frac d{ds}=l_+$. Here we have used that by \eqref{eq:rays} $\frac{d\alpha}{ds}=-\frac{e^{-\psi-\theta}}{2\sinh\theta}\,\frac1A$ along the ray, and that $\alpha$ is monotone on its pieces in $\mathcal A$ and in $\mathcal T_{y_0}$. As $\partial_-\varpi$ is continuous, it is Lipschitz. For $\partial_+\varpi$ use the ingoing rays. So $\varpi\in C^{1,1}$. The derivatives $\partial_\mp H_\pm$ are bounded by definition, and $\partial_\pm H_\pm=2\,\partial_\pm\varpi-\partial_\pm H_\mp$. So $H_\pm$ are Lipschitz, and so are $m$ and $\partial_\pm r=\pm\frac12e^{H_\pm}\sqrt f$. Hence $r\in C^{1,1}$.
+
+\step{Step 6: \textup{(c)}.} $\Sigma$ and $\Cc$ start at $p_*$ and are timelike, so they lie in $\mathcal V=\{x^+>x^+(p_*),\,x^->x^-(p_*)\}$. The light rays that reach $\mathcal V$ do not pass through $p_*$. In $\mathcal A$ their equation is smooth in $(\alpha,\beta)$. In $\mathcal T_{y_0}$ it is $\frac{d\alpha}{dy}=-2y\,\varrho^{\mp1}\frac BA$, which is smooth in $(\alpha,y)$ up to $y=0$, $\alpha>0$, and up to $\Sigma$. So in $\mathcal V\cap\mathcal A$ the functions $x^\pm$ are smooth in the labels up to $\Sigma$ and $\Cc$, and in $\mathcal V\cap\mathcal T_{y_0}$ they are smooth in $(\alpha,y)$. We take the labels as coordinates on $\mathcal P\setminus(\Sigma\cup\Cc\cup\{p_*\})$ and $(x^+,x^-)$ on $\mathcal V$. This is a $C^\infty$ atlas of $\mathcal P\setminus\{p_*\}$ with the stated properties at $\Sigma$. At $\Cc$ the first derivatives of $R_\pm$ in $x^\pm$ are products of $e^{H_\pm}$ and functions of the state with $P/A$, $Q/B$, $F_\pm$, which are H\"older continuous with exponent $\frac12$.
+
+It remains to choose coordinates near $p_*$ that are smooth for this atlas outside $p_*$. We may move the origin of $(x^+,x^-)$ to $p_*$. The function $x^+$ is not smooth in the labels only on the ray $\{x^+=0,\,x^->0\}$: the ingoing light rays that pass just before $p_*$ stay in $\mathcal A$, and those that pass just after $p_*$ have crossed $\Sigma$. Let $\tilde x^+$ be the value of $r$ at the point where the ingoing light ray of $(\hat V,\hat W)$ meets $\mathcal S$, minus this value for the ray through $p_*$. By \eqref{eq:slopes} with $\hat B>0$ these rays are the solutions of a regular equation, also where $\hat A\le0$. So $\tilde x^+$ is a smooth function of the labels near $p_*$ with $\partial_\beta\tilde x^+>0$, and it is equal to $x^+$ for $x^+\le0$. Near the ray $\{x^+=0,x^->0\}$ we have $\tilde x^+=\Xi(x^+)$ with $\Xi(\xi)=\xi$ for $\xi\le0$ and $\Xi$ smooth for $\xi>0$. There $h=-e^{2\tilde\varpi}d\tilde x^+dx^-$ with a smooth function $\tilde\varpi$ of $(\tilde x^+,x^-)$, so $\ln\Xi'(x^+)=2\varpi(x^+,x^-)-2\tilde\varpi(\Xi(x^+),x^-)$ for fixed $x^-$. By (b) $\Xi$ is $C^1$, then $C^2$, then $C^{2,1}$. So $|\Xi^{(j)}(\xi)-\id^{(j)}(\xi)|\le C\max(\xi,0)^{3-j}$ for $j\le3$ and $\xi\ne0$. Let $\varkappa(x^+,x^-)$ be homogeneous of degree $0$ and smooth outside $0$, equal to $1$ near the ray $\{x^+=0,x^->0\}$ and with support in a small cone around it. Then
+\[
+\check x^+=x^++\varkappa\,\big(\Xi(x^+)-x^+\big)
+\]
+is a smooth function for our atlas outside $p_*$, and $\check x^+-x^+$ has bounded third derivatives and vanishes at $0$ of third order. In the same way one gets $\check x^-$. So $(\check x^+,\check x^-)$ are $C^{2,1}$ coordinates near $p_*$, and with them we have a $C^\infty$ atlas of $\mathcal P$.
+
+\step{Step 7: \textup{(d)}.} The metric is $C^{1,1}$ and the fluid variables are locally bounded. By Lemma~\ref{lem:labels}(b) Einstein's equations hold outside $\Sigma\cup\Cc\cup\{p_*\}$, hence almost everywhere. The current $nu$ is bounded, conserved off this set, continuous across $\Cc$, and its flux through $\Sigma$ increases by Lemma~\ref{lem:weak}. A sphere, which has codimension two, gives no contribution. So $\nabla_a(nu^a)\ge0$, with strict production on $\Sigma$. By (c) the conditions of Definition~\ref{def:shock} are satisfied at $\Sigma\setminus\{p_*\}$.
+\end{proof}

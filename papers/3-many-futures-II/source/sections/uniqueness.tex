@@ -1,0 +1,676 @@
+\section{The future is unique up to the shock}\label{sec:unique}
+
+By \cite[Theorem~A]{Paper2} smooth data for a radiation fluid can have a continuum of futures after a shock has formed. We now show where this begins. We stay in the class of solutions in which the many futures live: the metric is of class $C^{1,1}$, the fluid is only bounded and measurable, and entropy does not decrease. In this class a solution with a Lipschitz fluid is contained in \emph{every} maximal solution with the same data (Theorem~\ref{thm:un-max}). For the data of \cite[Theorem~A]{Paper2} the largest part that contains its own past and is common to all maximal futures is exactly the part that the sphere on which the shock begins cannot influence (Theorem~\ref{thm:un-sharp} and Corollary~\ref{cor:un-A}). Neither symmetry nor common coordinates are assumed. The uniqueness results hold for general fluids and gases, and vacuum regions and regular surfaces of stars are allowed. Theorem~\ref{thm:gsharp} and Corollary~\ref{cor:dunique} give the same exact answer for the gases of Section~\ref{sec:gas} and for the data without symmetry of Section~\ref{sec:density}.
+
+The first statement is a theorem on weak--strong uniqueness for the coupled system: the metric is unknown, too. We compare the fluids by the relative entropy of Dafermos \cite{Dafermos1979} and DiPerna \cite{DiPerna1979}, and the metrics by an energy. The difficulty is the gauge. In wave coordinates the energy estimates control the second derivatives of the change of coordinates in $L^2$ and not in $L^\infty$ if the curvature is only bounded, so one cannot expect to stay in the class $C^{1,1}$. We use an \emph{elliptic} gauge relative to the strong solution instead: surfaces of prescribed mean curvature with spatially harmonic coordinates, on a small ball on whose boundary the two solutions agree already. This gauge loses no derivative. It is a local form of the gauge of Andersson and Moncrief \cite{AnderssonMoncrief2003}.
+
+\subsection{Solutions and data}\label{sec:un-class}
+We use the conventions of \cite[Section~2]{Paper2}; in particular $J^\pm$ and Cauchy surfaces are defined by causal curves and depend only on the light cones. $I^\pm$ are the corresponding sets for timelike curves. Manifolds have dimension $4$, are Hausdorff, have a countable basis and are of class $C^{2,1}$; metrics are time-oriented and of class $C^{1,1}$. A structure of class $C^{2,1}$ contains one of class $C^\infty$, so this is the setting of \cite{Paper2}. Charts of class $C^{2,1}$ are convenient, because isometries of $C^{1,1}$ metrics have this regularity. We do not assume that manifolds are connected.
+
+\emph{Barotropic laws.} Let $0\le\eps_s<\eps_*\le\infty$. The pressure is a continuous function $p(\eps)$ on $[\eps_s,\eps_*)$, of class $C^{1,1}_{loc}$ on $(\eps_s,\eps_*)$, with
+\begingroup\renewcommand{\theHequation}{tag.L}
+\begin{equation}\label{eq:un-L}
+p(\eps_s)=0,\qquad0<c_s^2=p'(\eps)\le1\quad\text{for }\eps>\eps_s .\tag{L}
+\end{equation}\endgroup
+Where there is fluid, $\eps\in[\eps_s,\eps_*)$ and $\eps>0$; in vacuum we put $\eps=p=n=0$. For radiation and for ordinary gases $\eps_s=0$; the case $\eps_s>0$ describes liquids. The function $n(\eps)$ of \cite[(2.1)]{Paper2} is continuous up to $\eps_s$, and $n\to0$ for $\eps\to0$ if $\eps_s=0$. Let $w=\eps+p$, $h=w/n$ and $h_s=\lim_{\eps\to\eps_s}h\ge0$. Then
+\begin{equation}\label{eq:un-thermo}
+d\eps=h\,dn,\qquad dp=n\,dh,\qquad\frac{dh}h=c_s^2\,\frac{dn}n,\qquad p\le\eps,\qquad\frac nh\ \text{is nondecreasing in }n ,
+\end{equation}
+the last two because $c_s^2\le1$.
+
+\emph{Gases.} The states are $(n,s)\in(0,\infty)\times I$ with an open interval $I$. The density $\eps(n,s)>0$ is of class $C^{2,1}_{loc}$. With $h=\partial_n\eps=w/n$ and the temperature $\Te=\frac1n\partial_s\eps$ we assume
+\begingroup\renewcommand{\theHequation}{tag.G}
+\begin{equation}\label{eq:un-G}
+\Te>0,\qquad0<c_s^2=\frac{\partial_np}h\le1,\qquad\frac{\partial\Te}{\partial s}\Big|_p>0,\tag{G}
+\end{equation}\endgroup
+and that for every $s$ the map $n\mapsto p$ is a bijection of $(0,\infty)$. The third condition in \eqref{eq:un-G} says that the heat capacity at constant pressure is positive. We have $dh=\frac1n\,dp+\Te\,ds$. The ideal gas $p=(\Gamma-1)(\eps-n)$, $1<\Gamma\le2$, satisfies \eqref{eq:un-G}: here $p=e^{(\Gamma-1)s}n^\Gamma$, $\Te=p/n$ and $c_s^2=\Gamma p/w$, and $h-1$ is a constant multiple of $p^{(\Gamma-1)/\Gamma}e^{(\Gamma-1)s/\Gamma}$, which is strictly convex in $s$ at fixed $p$.
+
+\begin{definition}[weak solutions]\label{def:un-weak}
+A \emph{weak solution} for a law \eqref{eq:un-L} is a manifold with a metric $g$ as above, a measurable function $\eps$ whose values lie locally in a compact subset of $\{0\}\cup[\eps_s,\eps_*)$, and, where $\eps>0$, a measurable field $u$ of future directed unit timelike vectors, such that $G^{ab}[g]=8\pi T^{ab}$ almost everywhere, $T=w\,uu+p\,\ginv$, and $\nabla_a(nu^a)\ge0$. For a gas $(n,s)$ is measurable with values locally in a compact subset of the set of states, and $\nabla_a(nu^a)=0$, $\nabla_a(s\,nu^a)\ge0$.
+\end{definition}
+
+\begin{lemma}\label{lem:un-bounds}
+Let $v$ be a unit timelike vector at a point, $\lambda=-g(u,v)$ and $T(v,v)\le C_0$. Then $\eps\le C_0$, $w\lambda^2\le2C_0$ and $n\lambda\le C$, where $C$ depends only on $C_0$ and the law, for a gas also on the compact set of its states. For a weak solution $T$ and $nu$ are locally bounded, and $\nabla_aT^{ab}=0$.
+\end{lemma}
+
+\begin{proof}
+$T(v,v)=w\lambda^2-p=\eps+w(\lambda^2-1)$. So $p\le\eps\le C_0$ and $w\lambda^2\le2C_0$. Here $p\le\eps$ holds also for a gas, because \eqref{eq:un-thermo} holds on every isentrope and $p\to0$ for $n\to0$. Moreover $(n\lambda)^2=\frac nh\,w\lambda^2$, and $n/h$ is bounded for $\eps\le C_0$ by \eqref{eq:un-thermo}, for a gas on the compact set of the states. $T$ is locally bounded, because the curvature is. The last statement is \cite[Lemma~2.2]{Paper2}.
+\end{proof}
+
+\begin{definition}[strong solutions]\label{def:un-strong}
+A weak solution for a gas is \emph{strong} if $(n,s,u)$ is locally Lipschitz. A weak solution for a law \eqref{eq:un-L} is \emph{strong} if every point has a neighbourhood of one of three kinds:
+\begin{itemize}
+\item[\textup{(F)}] there is fluid with $\eps>\eps_s$, and $(\eps,u)$ is Lipschitz;
+\item[\textup{(V)}] there is vacuum;
+\item[\textup{(B)}] \emph{a regular surface of a star.} The law has $\eps_s=0$, $h_s>0$, and for small $n$ one has $\frac{dh}{dn}=n^{\varsigma-1}b(n)$ with $0<\varsigma\le1$ and bounded functions $b,\frac1b,n\frac{db}{dn}$. There are a Lipschitz function $\bar h>0$ and a Lipschitz field $\bar u$ of future directed unit timelike vectors, such that $\eps=\eps(\bar h)$ and $u=\bar u$ where $\bar h>h_s$, there is vacuum where $\bar h\le h_s$, and
+\begin{equation}\label{eq:un-R}
+R^1_b=\bar h\,\bar u^a\nabla_a\bar u_b+\partial_b\bar h+\bar u_b\,\bar u^a\partial_a\bar h,\qquad R^2=\bar u^a\partial_a\bar h+\bar h\,c_s^2\,\nabla_a\bar u^a
+\end{equation}
+satisfy $|R^1|+|R^2|\le C(h_s-\bar h)_+$ almost everywhere. Here $c_s:=0$ where $\bar h\le h_s$.
+\end{itemize}
+\end{definition}
+
+In case (F) let $\bar h=h(\eps)$ and $\bar u=u$. Then $R^1=0$ and $R^2=0$ almost everywhere, since the part of $\nabla_aT^{ab}$ orthogonal to $u$ is $nR^1$ and $-u_b\nabla_aT^{ab}=nR^2/c_s^2$. In case (B) $\frac{dn}{dh}=n^{1-\varsigma}/b$ is bounded, so $n,\eps,p$ are Lipschitz functions of $\bar h$. In all cases $T$ is locally Lipschitz. A $C^\infty$ solution with $\eps>\eps_s$ is strong. The surface in (B) is the boundary to vacuum that is usual for polytropes of index $1+\varsigma\le2$:
+
+\begin{lemma}\label{lem:un-star}
+Let the law be as in \textup{(B)}. A static, spherically symmetric star with this law and with vacuum outside is a strong solution. An example is $\eps=n+\frac K\varsigma n^{1+\varsigma}$, $K>0$, $0<\varsigma\le1$.
+\end{lemma}
+
+\begin{proof}
+Let $\ell$ be the length of the static Killing field $\xi$ and $\bar u=\xi/\ell$. Then $\bar u^a\nabla_a\bar u_b=\partial_b\ln\ell$ and $\nabla_a\bar u^a=\bar u^a\partial_a\ell=0$. In the star $\partial p=-w\,\partial\ln\ell$, so $h\ell$ is a constant $\mathsf c$. Put $\bar h=\mathsf c/\ell$ everywhere. At the surface $\bar h=h_s$. Outside, $\ell^2$ is a constant multiple of $1-2m/r$ and increases with $r$, so $\bar h<h_s$. In \eqref{eq:un-R} $R^1=R^2=0$ everywhere. Points inside and outside are of kind (F) and (V). In the example $h=1+\frac{1+\varsigma}\varsigma Kn^\varsigma$, $b=(1+\varsigma)K$, and $c_s^2=(1+\varsigma)Kn^\varsigma/h\le\varsigma$.
+\end{proof}
+
+\emph{Uniqueness of isometries.} Let $\phi$ be an isometric map of class $C^2$ from an open set with the metric $g$ into a manifold with the metric $g'$. As in \cite[Lemma~2.17]{Paper2} it satisfies
+\begin{equation}\label{eq:un-isom}
+\partial_a\partial_b\phi^d=\Gamma^c_{ab}\,\partial_c\phi^d-\Gamma'^d_{ef}(\phi)\,\partial_a\phi^e\,\partial_b\phi^f .
+\end{equation}
+Along curves this is an ordinary differential equation for $(\phi,d\phi)$ with a Lipschitz right side. Hence:
+\begin{itemize}
+\item[(U)] \emph{Two isometric $C^2$ maps from a connected open set into the same manifold that agree at one point together with their differentials are equal.}
+\end{itemize}
+Moreover, an isometric map of class $C^{1,1}$ satisfies \eqref{eq:un-isom} almost everywhere, so it is of class $C^{2,1}$.
+
+\emph{Data.} Let data be given on a $3$-manifold $S_0$: the metric $\bar g$, the second fundamental form $k$, the fluid variables. We assume that they are induced by a weak solution $P$ in which $S_0$ is a spacelike Cauchy surface of class $C^{2,1}$, at almost every point of which the fluid variables are continuous, as in \cite[Definition~2.7]{Paper2}. The data are \emph{strong} if $P$ can be chosen strong. If the law is $C^\infty$, then \emph{$C^\infty$ data with $\eps>\eps_s$, and $C^\infty$ data for a gas, are strong}: the classical theorem on local existence \cite{FouresBruhat1958,ChoquetBruhatGeroch1969} gives a $C^\infty$ solution $P$ on both sides of $S_0$. We fix $P$, and let $P^-=J^-(S_0)$, formed in $P$.
+
+\begin{definition}[developments]\label{def:un-dev}
+A \emph{weak development} of the data is a weak solution $N$ in which $S_0$ is a Cauchy surface and $J^-(S_0)=P^-$, fluid included. It is a \emph{strong development} if it is a strong solution. An \emph{embedding} of a weak development in another one is an injective isometric $C^2$ map that carries fluid to fluid and is the identity on $P^-$. Then the first development is \emph{contained} in the second one. A weak development is \emph{maximal} if all its embeddings in weak developments are surjective.
+\end{definition}
+
+So only the future of $S_0$ is free, and the past $P^-$ is fixed for convenience. The next lemma says that $J^+(S_0)$ is just a future development in the wide sense of \cite[Definition~2.15]{Paper2}: a solution with the boundary $S_0$ that satisfies the entropy inequality up to and including $S_0$,
+\begin{equation}\label{eq:un-entS0}
+-\int_{N^+}nu^a\,\partial_a\varphi\,dV\ge\int_{S_0}\varphi\,n_0\,\big(-g(u_0,\mathsf n)\big)\,dS
+\end{equation}
+for all Lipschitz functions $\varphi\ge0$ with compact support in $N^+$. Here $\mathsf n$ is the future unit normal of $S_0$, and $n_0,u_0$ belong to the data. For a gas we require equality here, and the same inequality with $sn,s_0n_0$ in place of $n,n_0$.
+
+\begin{lemma}[the past side]\label{lem:un-past}
+\begin{enumerate}
+\item If $N^+$ is a future development in the wide sense, then $P^-\cup N^+$, joined along $S_0$, is a weak development. Conversely, in a weak development $J^+(S_0)$ is a future development in the wide sense.
+\item The embeddings of $P^-\cup N_1^+$ in $P^-\cup N_2^+$ are the injective isometric $C^2$ maps $N_1^+\to N_2^+$ that are the identity on $S_0$ and carry fluid to fluid, continued by the identity on $P^-$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\emph{The metric.} By Whitney's extension theorem \cite[Chapter~VI, Theorem~4]{Stein1970} there are charts $\Psi(x^0,x)$ of class $C^{2,1}$ of $N^+$ near a point of $S_0$ with
+\[
+\Psi(0,x)=x,\qquad\partial_0\Psi=\mathsf n,\qquad\partial_0^2\Psi^a=-\Gamma^a_{bc}\mathsf n^b\mathsf n^c\qquad\text{on }x^0=0,
+\]
+because these functions of $x$ are of class $C^{2,1}$, $C^{1,1}$ and $C^{0,1}$. In such a chart $\nabla_{\partial_0}\partial_0=0$ on $S_0$, hence $g_{00}=-1$, $g_{0i}=0$, $g_{ij}=\bar g_{ij}$, $\partial_0g_{00}=0$, $\partial_0g_{0i}=g(\partial_0,\nabla_{\partial_i}\partial_0)=\frac12\partial_ig_{00}=0$ and $\partial_0g_{ij}=-2k_{ij}$ on $S_0$. We take charts of the same kind for $P^-$. Then the metric and its first derivatives agree on $S_0$ from both sides, and the metric of $P^-\cup N^+$ is $C^{1,1}$. For the change between two such charts \eqref{eq:un-isom} gives the same second derivatives on $S_0$ from both sides, so it is of class $C^{2,1}$. Einstein's equations hold almost everywhere.
+
+\emph{The entropy.} We test $\nabla_a(nu^a)\ge0$ on $P$ with $\varphi\min(\mathsf t/\rho,1)$, where $\mathsf t\ge0$ is a Lipschitz function on $P^-$ that is equal to $-x^0$ near $S_0$, and with $0$ in the future of $S_0$. For $\rho\to0$ this gives $-\int_{P^-}nu^a\partial_a\varphi\,dV\ge-\int_{S_0}\varphi\,n_0(-g(u_0,\mathsf n))\,dS$, since $nu$ is bounded near the support of $\varphi$ and continuous at almost all points of $S_0$. The sum with \eqref{eq:un-entS0} is $\nabla_a(nu^a)\ge0$ on $P^-\cup N^+$. In the converse direction we test on $N$ with $\varphi$, continued to the past of $S_0$ and multiplied there by $(1-\mathsf t/\rho)_+$, and obtain \eqref{eq:un-entS0} in the same way. For gases one argues in the same way with $n$, where both signs are allowed, and with $sn$.
+
+\emph{The Cauchy surface.} Let $c$ be an inextendible causal curve of $P^-\cup N^+$. If it has a point in $N^+$, it reaches $S_0$ to the past, because $S_0$ is a Cauchy surface of $N^+$ in the sense of \cite[Remark~2.13]{Paper2}. Otherwise it lies in $P^-\setminus S_0$. An endpoint of $c$ in $P$ would lie in the closed set $P^-$; so $c$ is inextendible in $P$ and meets $S_0$, a contradiction. Near $S_0$ the function $x^0$ increases along $c$. Between two consecutive meetings with $S_0$ the curve would stay in the interior of $N^+$, and shortly before the second one it would be in $x^0<0$. So it meets $S_0$ only once. This proves (i).
+
+(ii) Let $\chi:N_1^+\to N_2^+$ be such a map. On $S_0$ $d\chi$ is the identity on $TS_0$ and maps $\mathsf n$ to $\mathsf n$. In the charts above $d\chi=1$ on $S_0$, the coefficients in \eqref{eq:un-isom} are the same for both metrics there, and so the second derivatives of $\chi$ vanish on $S_0$. So $\chi$, continued by the identity, is $C^2$. The converse is clear.
+\end{proof}
+
+So ``contained'' and ``maximal'' mean the same for weak developments and for future developments in the wide sense, with maps that are the identity on $S_0$, and the results do not depend on the choice of $P$. If the law is barotropic and in $N^+$, as in $P$, the fluid is locally Lipschitz up to $S_0$ with $\eps>\eps_s$, then $P^-\cup N^+$ is a strong development. For this we have to know that both fluids have the same values on $S_0$. Both tensors $T$ are continuous up to $S_0$, so by the constraint equations $\bar g$ and $k$ determine $\mathsf E=T(\mathsf n,\mathsf n)$ and $\mathsf J=-T(\mathsf n,\cdot)|_{TS_0}$ there. As $(\mathsf E+p)(\mathsf E-\eps)=|\mathsf J|^2$, and as the left side is strictly decreasing in $\eps$ because of $p'\le1$, they determine $\eps$, and then $u$.
+
+\subsection{Results}\label{sec:un-results}
+
+\begin{theorem}[uniqueness as long as the fluid is regular]\label{thm:un-max}
+Let strong data be given, for a law \eqref{eq:un-L} or for a gas \eqref{eq:un-G}.
+\begin{enumerate}
+\item Every weak development is contained in a maximal one. Every strong development is contained in every maximal weak development, and the embedding is unique.
+\item For a weak development $N$ let $\operatorname{Sing}(N)$ be the closed set of all points that have no neighbourhood in which $N$ is strong. If $N$ is maximal, then
+\[
+\mathfrak D(N):=N\setminus J^+(\operatorname{Sing}(N))
+\]
+is a strong development, and it contains every strong development. If $N'$ is another maximal weak development, there is exactly one isometry of $\mathfrak D(N)$ onto $\mathfrak D(N')$ that is the identity on $P^-$.
+\item If $\operatorname{Sing}(N)=\emptyset$ for one maximal weak development $N$, then every maximal weak development is isometric to $N$ relative to $P^-$.
+\item Let the law and the solution $P$ be $C^\infty$, and $\eps>\eps_s$ in $P$ if the law is barotropic. Then \textup{(ii)} holds also if ``strong'' is replaced by ``$C^\infty$ and, for a barotropic law, $\eps>\eps_s$''. In this case $\mathfrak D(N)\cap J^+(S_0)$ is the future of $S_0$ in the maximal globally hyperbolic development of Choquet-Bruhat and Geroch \cite{ChoquetBruhatGeroch1969}.
+\end{enumerate}
+\end{theorem}
+
+So all maximal weak developments contain the same largest strong development. A loss of uniqueness needs a singularity of the fluid: as long as the fluid stays Lipschitz, there is nothing else in the whole weak class. The next theorem says that at a shock uniqueness is really lost.
+
+\begin{theorem}[unique until the shock, and not longer]\label{thm:un-sharp}
+Let $M$ be a weak development of strong data, for a law \eqref{eq:un-L} or for a gas \eqref{eq:un-G}. Let $X\subset M\setminus P^-$ be a non-empty closed subset of $M$ with the following two properties.
+\begin{itemize}
+\item[\textup{(a)}] $M$ is strong near every point outside $J^+(X)$.
+\item[\textup{(b)}] In no neighbourhood of a point of $X$ is $T$, for a gas $(n,s,u)$, Lipschitz.
+\end{itemize}
+\begin{enumerate}
+\item Every maximal weak development of the data contains $M\setminus J^+(X)$. If $N$ is a maximal weak development that contains $M$, then $\mathfrak D(N)\cap M=M\setminus J^+(X)$.
+\end{enumerate}
+Now let the fluid be radiation, $p=\eps/3$, or a gas with a $C^\infty$ law, and suppose instead of \textup{(b)}:
+\begin{itemize}
+\item[\textup{(c)}] Every neighbourhood of every point of $X$ contains a shock point \cite[Definition~2.4]{Paper2}, for a gas one with the property \textup{(W)} of \cite[Definition~3.5]{Paper2}.
+\end{itemize}
+\begin{enumerate}[resume]
+\item Let $N$ be a maximal weak development that contains $M$, and let $W\subset N$ be open with $J^-(W)\subset W$ and $P^-\setminus S_0\subset W$. If $W$ meets $J^+(X)$, then there is a maximal weak development of the data that does not contain $W$: there is no injective isometric $C^2$ map from $W$ into it that carries fluid to fluid and is the identity on $W\cap P^-$.
+\item For every $A\subset\NN$ there is a maximal weak development $N_A$ of the data, such that for $A\ne A'$ no isometry of $N_A$ onto $N_{A'}$ is the identity on $P^-$.
+\end{enumerate}
+\end{theorem}
+
+By (i) and (ii) $M\setminus J^+(X)$ is the largest open past set of $M$ that is contained in \emph{all} maximal weak developments. Two of them can have more in common, for example if they differ only in one burst behind the shock.
+
+\begin{corollary}[the data of the first paper]\label{cor:un-A}
+Let $p=\eps/3$, and let $M$ be the development of data as in \cite[Theorem~A(i) or (iii)]{Paper2}, and $X$ the sphere on which its shock begins. Every maximal future development in the wide sense contains $M\setminus J^+(X)$. Let $N^+$ be a maximal one that contains $M$, and $D'\subset N^+$ a relatively open set that contains with each point its causal past and that meets $J^+(X)$. Then $D'$ is not contained in every maximal one. There is a continuum of maximal ones, and no two of them are isometric relative to the initial surface.
+
+For every $C^\infty$ law \eqref{eq:un-L} with $c_s<1$ and every $C^\infty$ background with $\eps>\eps_s$ the first of these statements holds for the solutions of \cite[Theorem~C]{Paper2}. It also holds for the solutions of \cite[Theorem~5.6]{Paper2} on the background of a static star in vacuum whose law is as in \textup{(B)}.
+\end{corollary}
+
+Thus the future of these smooth data is unique until the shock and a continuum after it, in one and the same class of solutions. ``Until the shock'' means: outside the causal future of the sphere on which it begins. This is not a statement about a time. The region that is determined contains points at late times whose past light cone does not meet this sphere, and it does not contain the sphere itself.
+
+There is no contradiction to the theorem of Choquet-Bruhat and Geroch. It is a statement on smooth developments, and by Theorem~\ref{thm:un-max}(iv) the largest smooth development keeps its meaning in the weak class: it is a part of every maximal weak development.
+
+Theorem~\ref{thm:un-sharp} assumes no symmetry, and it applies to every development with the properties (a) and (c), of a radiation fluid or of a gas. Its parts (ii) and (iii) use changes of $M$ that leave the metric as it is outside small sets, and this restricts the fluid. For the shocks of Sections~\ref{sec:gas} and~\ref{sec:density} the same statements hold without this restriction, for all $C^\infty$ laws \eqref{eq:un-L} with $c_s<1$ and for the gases of Theorem~\ref{thm:gasmain}, see Theorem~\ref{thm:gsharp} and Corollary~\ref{cor:dunique}. The entropy inequality cannot be omitted (Proposition~\ref{prop:un-entropy}). If the data are singular somewhere on $S_0$, for example at the surface of a star that is not regular in the sense of (B), a local version holds (Theorem~\ref{thm:un-weakdata}).
+
+The proofs of Theorem~\ref{thm:un-max} and of Theorem~\ref{thm:un-sharp}(i) use nothing from \cite{Paper2} except elementary facts. Theorem~\ref{thm:un-sharp}(ii), (iii) uses \cite[Theorem~3.7]{Paper2}, which rests on \cite{Paper1}.
+
+\subsection{The local theorem}\label{sec:un-local}
+
+\begin{theorem}[local uniqueness]\label{thm:un-local}
+Let $M$ be a strong and $N$ a weak solution for the same law, \eqref{eq:un-L} or \eqref{eq:un-G}. Let $z\in M$, and let $f$ be a function near $z$ that is smooth in some chart, with $f(z)=0$ and with $df$ timelike, increasing to the future. Let $\psi:\{f\le0\}\to N$, defined near $z$, be continuous, and on $\{f<0\}$ an injective isometric $C^2$ map that carries fluid to fluid, with $d\psi$ and $(d\psi)^{-1}$ bounded. Then there are a neighbourhood $\mathcal B$ of $z$ and an injective isometric $C^{2,1}$ map $\Psi:\mathcal B\to N$ that carries fluid to fluid and is equal to $\psi$ on $\mathcal B\cap\{f\le0\}$.
+\end{theorem}
+
+The proof takes Sections~\ref{sec:un-gauge} to~\ref{sec:un-surface}. We treat points of kind (F) first, and gases, vacuum and surfaces in Section~\ref{sec:un-surface}.
+
+\step{Preparation.} By \eqref{eq:un-isom} the second derivatives of $\psi$ are bounded and Lipschitz on $\{f<0\}$. So $\psi$ is $C^{2,1}$ up to $\{f=0\}$ and extends to a $C^{2,1}$ map near $z$, whose differential at $z$ is invertible. We replace $N$ near $\psi(z)$ by its pull-back under this map. This is a weak solution $(g',\eps',u')$ near $z$ with
+\[
+(g',\eps',u')=(g,\eps,u)\qquad\text{on }\{f\le0\}.
+\]
+Take coordinates with $x^0=\mathrm{const}\cdot f$ and $g_{ab}(z)=\eta_{ab}$, the Minkowski metric, and enlarge them by a factor $1/\ell$. With the unit of length $\ell$ the law becomes $\ell^2p(\eps/\ell^2)$, which has the same properties. For small $\ell$ we have in a fixed coordinate ball
+\begin{equation}\label{eq:un-small}
+|g-\eta|+|\partial g|+|\partial^2g|+|g'-\eta|+|\partial g'|+|\partial^2g'|\le\delta
+\end{equation}
+almost everywhere, and the ball lies in a neighbourhood of $z$ of one kind. The small number $\delta$ is fixed in Sections~\ref{sec:un-gauge} and~\ref{sec:un-metric}; it will not depend on the fluid. Now put $x^0=t-\delta|x|^2$ and use the coordinates $(t,x)$, $|x|\le\frac54$. Then \eqref{eq:un-small} still holds, with $C\delta$ in place of $\delta$. Let $t_0=\delta/8$. If $t\le2t_0$ and $x^0>0$, then $|x|^2<\frac14$. So for $|t|\le2t_0$
+\begin{equation}\label{eq:un-agree}
+(g',\eps',u')=(g,\eps,u)\qquad\text{where }t\le0\text{ or }|x|\ge\tfrac12 .
+\end{equation}
+Let $\mathsf B$ be the ball $|x|<1$. $\Gamma^a_{bc}$ and $\Gamma'^a_{bc}$ are the connection coefficients of $g$ and $g'$. The letter $C$ denotes constants. Until \eqref{eq:un-ellineq} they are independent of $\delta$ and of the fluid.
+
+\step{Notation.} For $g$ and the surfaces $t=\mathrm{const}$ let $\gamma_{ij}$ be the induced metric, $\mathsf n$ the future unit normal, $k_{ij}=-g(\nabla_{\partial_i}\mathsf n,\partial_j)$, $H=\tr_\gamma k$, and $\partial_t=\alpha\mathsf n+\beta^l\partial_l$ with the lapse $\alpha$ and the shift $\beta$. By \eqref{eq:un-small} $\gamma,\alpha,\beta$ have second derivatives, and $k,H$ and the connection coefficients $\Gamma[\gamma]$ have first derivatives in $(t,x)$ that are bounded by $C\delta$.
+
+\subsection{The gauge}\label{sec:un-gauge}
+We look for maps $\Psi_t(x)=(t,x)+Z_t(x)$, $x\in\overline{\mathsf B}$, with $Z=0$ on $|x|=1$. Let $\hat\gamma=\Psi_t^*g'$, let $\mathsf n'$ be the future unit normal of $\Psi_t(\mathsf B)$ in the metric $g'$ and $\hat k$ its second fundamental form. The equation is
+\begin{equation}\label{eq:un-gauge}
+\hat\gamma^{ij}\big(\partial_i\partial_j\Psi^a+\Gamma'^a_{bc}(\Psi)\,\partial_i\Psi^b\partial_j\Psi^c-\Gamma[\gamma]^l_{ij}\,\partial_l\Psi^a\big)=-H(t,x)\,\mathsf n'^a .
+\end{equation}
+By the formula of Gauss
+\begin{equation}\label{eq:un-gauss}
+\partial_i\partial_j\Psi^a+\Gamma'^a_{bc}(\Psi)\,\partial_i\Psi^b\partial_j\Psi^c=\Gamma[\hat\gamma]^l_{ij}\,\partial_l\Psi^a-\hat k_{ij}\,\mathsf n'^a ,
+\end{equation}
+so \eqref{eq:un-gauge} says
+\begin{equation}\label{eq:un-gauge2}
+\tr_{\hat\gamma}\hat k=H(t,x),\qquad V^l:=\hat\gamma^{ij}\big(\Gamma[\hat\gamma]-\Gamma[\gamma]\big)^l_{ij}=0 .
+\end{equation}
+The mean curvature is that of the strong solution, and the coordinates are harmonic relative to $\gamma$. As $\hat\gamma_{ij}=g'_{ab}(\Psi)\partial_i\Psi^a\partial_j\Psi^b$ and $\mathsf n'$ are functions of $(t,x,Z,\partial_xZ)$, we can write \eqref{eq:un-gauge} as
+\begin{equation}\label{eq:un-fix}
+\begin{gathered}
+\Delta Z^a=\mathcal F^a(t,x,Z,\partial_xZ)-(\hat\gamma^{ij}-\delta^{ij})\,\partial_i\partial_jZ^a,\\
+\mathcal F^a=-\hat\gamma^{ij}\big[\Gamma'^a_{bc}(\Psi)\,\partial_i\Psi^b\partial_j\Psi^c-\Gamma[\gamma]^l_{ij}\,\partial_l\Psi^a\big]-H\,\mathsf n'^a .
+\end{gathered}
+\end{equation}
+
+\begin{lemma}\label{lem:un-gauge}
+If $\delta$ is small, there is for every $t\in[-t_0,t_0]$ exactly one small solution $Z_t\in W^{2,4}(\mathsf B)$ of \eqref{eq:un-fix} with $Z_t=0$ on $\partial\mathsf B$. It has the following properties.
+\begin{enumerate}
+\item $\|Z_t\|_{W^{2,4}}\le C\delta\max(t,0)$ and $\|Z_t-Z_{t'}\|_{W^{2,4}}\le C\delta|t-t'|$. In particular $Z_t=0$ for $t\le0$.
+\item $Z_t\in C^{2,1/4}(\overline{\mathsf B})$, and $|Z|+|\partial_xZ|+|\partial_x^2Z|+|\partial_tZ|+|\partial_x\partial_tZ|\le C\delta$ almost everywhere.
+\item $\Psi$ is bi-Lipschitz on $[-t_0,t_0]\times\overline{\mathsf B}$, and $\partial_x\Psi$ and $\mathsf n'$ are Lipschitz in $(t,x)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The functions $\Gamma',\Gamma[\gamma],H$ and their Lipschitz constants in $(t,x)$ are $O(\delta)$. So for small $|Z|,|\partial_xZ|$ the function $\mathcal F$ is Lipschitz in $(t,Z,\partial_xZ)$ with constant $C\delta$. If $g'=g$, then $Z=0$ solves \eqref{eq:un-gauge}. Hence $\mathcal F(t,x,0,0)=0$ for $t\le0$ by \eqref{eq:un-agree}, and $|\mathcal F(t,x,0,0)|\le C\delta\max(t,0)$. Recall that $W^{2,4}(\mathsf B)\subset C^{1,1/4}(\overline{\mathsf B})$ and that $\Delta:W^{2,4}\cap W^{1,4}_0\to L^4$ is an isomorphism. On the set $\|Z\|_{W^{2,4}}\le C_1\delta\max(t,0)$ the right side of the first line of \eqref{eq:un-fix} is Lipschitz as a map from $W^{2,4}$ to $L^4$ with constant $C\delta$: indeed $|\hat\gamma-\id|\le C\delta$, and a difference $(\hat\gamma_1-\hat\gamma_2)\partial_x^2Z_2$ is bounded by $C\|Z_1-Z_2\|_{C^1}\|Z_2\|_{W^{2,4}}$. In this set $\Psi$ stays where $g'$ is given. The contraction principle gives existence, uniqueness and the first bound in (i). For the second one compare the equations at $t$ and $t'$.
+
+By (i) $\partial_xZ$ is in $C^{1/4}$, so \eqref{eq:un-fix} is a linear equation with coefficients and right side in $C^{1/4}(\overline{\mathsf B})$, and Schauder's estimate up to the boundary \cite[Chapter~6]{GilbargTrudinger2001} bounds $Z$ in $C^{2,1/4}$. By (i) $t\mapsto Z_t$ is Lipschitz with values in the reflexive space $W^{2,4}$. So for almost every $t$ it has a derivative $\partial_tZ_t$ in $W^{2,4}\subset C^{1,1/4}$ of norm at most $C\delta$. This proves (ii). By (ii) $\Psi$ is the identity plus a map with Lipschitz constant $C\delta$ on a convex set, and $\partial_x\Psi$ is Lipschitz; $\mathsf n'$ is a smooth function of $\partial_x\Psi$ and $g'(\Psi)$.
+\end{proof}
+
+Let $\hat g=\Psi^*g'$, with $\hat\gamma,\hat k$ and the lapse $\hat\alpha$ and shift $\hat\beta$ for the surfaces $t=\mathrm{const}$, that is, $\partial_t\Psi=\hat\alpha\mathsf n'+\hat\beta^l\partial_l\Psi$. By the lemma and \eqref{eq:un-gauss}
+\begin{equation}\label{eq:un-hats}
+|\partial_x\hat\gamma|+|\partial_t\hat\gamma|+|\hat k|+|\hat\alpha-1|+|\hat\beta|+|\partial_x\hat\alpha|+|\partial_x\hat\beta|\le C\delta .
+\end{equation}
+Nothing is known about $\partial_t\hat\alpha$ and $\partial_t\hat\beta$, and nothing will be needed. We write $\partial$ for $\partial_x$ and
+\begin{gather*}
+\mathsf q=\hat\gamma-\gamma,\qquad\kappa=\hat k-k,\qquad\nu=\hat\alpha-\alpha,\qquad\chi=\hat\beta-\beta,\\
+D=|\mathsf q|+|\partial\mathsf q|+|\kappa|+|\nu|+|\partial\nu|+|\chi|+|\partial\chi| .
+\end{gather*}
+Let $\mathsf E,\mathsf J_i=-T(\mathsf n,\partial_i),\mathsf S_{ij}$ be the energy density, the momentum and the stress of $T$ in the frame $(\mathsf n,\partial_i)$ at $(t,x)$, let $\hat{\mathsf E},\hat{\mathsf J},\hat{\mathsf S}$ be those of $T'$ in the frame $(\mathsf n',\partial_i\Psi)$ at $\Psi(t,x)$, and let $\tau$ be the difference of these components.
+
+\step{The outer region.} Let $A_0=\{\frac9{16}<|x|<1\}$ and $A=\{\frac58<|x|<1\}$. For $x\in A_0$ the point $\Psi(t,x)$ lies in the region $|x|>\frac12$, where $g'=g$.
+
+\begin{lemma}\label{lem:un-outer}
+On $A_0$
+\begin{gather*}
+|\mathsf q|\le C(|Z|+|\partial Z|),\qquad|\partial\mathsf q|+|\kappa|\le C(|Z|+|\partial Z|+|\partial^2Z|),\\
+|\partial^2Z|\le C(|Z|+|\partial Z|+|\mathsf q|+|\partial\mathsf q|+|\kappa|),\qquad|\partial_tZ|\le C(|\nu|+|\chi|+|Z|+|\partial Z|),
+\end{gather*}
+and $\|Z\|_{H^2(A)}\le C\|Z\|_{L^2(A_0)}$ for every $t$.
+\end{lemma}
+
+\begin{proof}
+$g$ and its connection coefficients are Lipschitz. The first two inequalities follow from $\hat\gamma_{ij}=g_{ab}(\Psi)\partial_i\Psi^a\partial_j\Psi^b$ and \eqref{eq:un-gauss}, and the third is the difference of \eqref{eq:un-gauss} and the same formula for $Z=0$. For the fourth subtract $\partial_t=\alpha\mathsf n+\beta^l\partial_l$ from $\partial_t\Psi=\hat\alpha\mathsf n'+\hat\beta^l\partial_l\Psi$:
+\[
+\partial_tZ=\nu\,\mathsf n'+\alpha(\mathsf n'-\mathsf n)+\chi^l\partial_l\Psi+\beta^l\partial_lZ .
+\]
+On $A_0$ the function $\mathcal F$ is formed with $g'=g$. So $\mathcal F(t,x,0,0)=0$, and \eqref{eq:un-fix} gives $|\hat\gamma^{ij}\partial_i\partial_jZ|\le C(|Z|+|\partial Z|)$. This is an elliptic inequality with Lipschitz coefficients, and $Z=0$ on $|x|=1$. The $L^2$ estimate up to this part of the boundary \cite[Chapter~8]{GilbargTrudinger2001}, with the interpolation of $\partial Z$ between $Z$ and $\partial^2Z$, gives the last statement.
+\end{proof}
+
+\step{Approximation.} In Section~\ref{sec:un-metric} we differentiate the curvature. To justify this we replace $g,g'$ by mollified metrics $g^\rho,g'^\rho$, and $T,T'$ by $G/8\pi$ of these. They satisfy \eqref{eq:un-small}, and they are equal for $t\le-\rho$ and for $|x|\ge\frac12+\rho$. Lemmas~\ref{lem:un-gauge} (with $\max(t+\rho,0)$) and~\ref{lem:un-outer} hold with the same constants, and by the implicit function theorem $Z^\rho$ is smooth in $(t,x)$ up to $|x|=1$. For $\rho\to0$ we have $\mathcal F^\rho\to\mathcal F$ uniformly, and so $Z^\rho\to Z$ in $W^{2,4}$, uniformly in $t$. Hence $\mathsf q^\rho\to\mathsf q$ in $H^1(\mathsf B)$ and $\kappa^\rho\to\kappa$ in $L^2(\mathsf B)$ uniformly in $t$, and $\nu^\rho,\chi^\rho$ and their first derivatives in $x$ converge weakly$^*$ in $L^\infty$. The curvatures are bounded and converge in $L^2$, and the maps $\Psi^\rho$ converge uniformly with uniform bi-Lipschitz bounds. So $\tau^\rho\to\tau$ in $L^2([-t_0,t_0]\times\mathsf B)$. In Section~\ref{sec:un-metric} we compute with the smooth metrics and omit $\rho$. The results are integrated inequalities, which pass to the limit.
+
+\subsection{The metric}\label{sec:un-metric}
+The following identities hold for every smooth metric with $T:=G/8\pi$. Covariant derivatives $\nabla$ and the curvature $R_{ij}$ are those of $\gamma$, and $\mathsf S=\tr_\gamma\mathsf S_{ij}$:
+\begin{align}
+\partial_t\gamma_{ij}&=-2\alpha k_{ij}+\mathcal L_\beta\gamma_{ij},\label{eq:un-dg}\\
+\partial_tk_{ij}&=-\nabla_i\nabla_j\alpha+\alpha\big(R_{ij}+Hk_{ij}-2k_{il}k^l{}_j-8\pi[\mathsf S_{ij}-\tfrac12\gamma_{ij}(\mathsf S-\mathsf E)]\big)+\mathcal L_\beta k_{ij},\label{eq:un-dk}\\
+\partial_tH-\beta^l\partial_lH&=-\Delta_\gamma\alpha+\alpha\big(|k|^2+4\pi(\mathsf E+\mathsf S)\big),\label{eq:un-lapse}\\
+\nabla^jk_{jl}-\partial_lH&=8\pi\mathsf J_l .\label{eq:un-momentum}
+\end{align}
+
+\step{The curvature.} With $W_j=\hat\gamma_{jl}V^l$ one has for two metrics $\hat\gamma,\gamma$ with $\mathsf q=\hat\gamma-\gamma$
+\[
+\hat R_{ij}-R_{ij}=-\tfrac12\hat\gamma^{lm}\nabla_l\nabla_m\mathsf q_{ij}+\tfrac12(\nabla_iW_j+\nabla_jW_i)+O\big(|\mathrm{Riem}[\gamma]||\mathsf q|+|\partial\mathsf q|^2+|\mathsf q|^2\big),
+\]
+and in our gauge $W=0$. As $\partial\mathsf q$ is bounded,
+\begin{equation}\label{eq:un-ricci}
+\hat R_{ij}-R_{ij}=-\tfrac12\hat\gamma^{lm}\partial_l\partial_m\mathsf q_{ij}+O(|\mathsf q|+|\partial\mathsf q|).
+\end{equation}
+
+\step{The shift.} Let $\hat\Gamma=\Gamma[\hat\gamma]$ and, in this step, $\Gamma=\Gamma[\gamma]$. We differentiate $V^l=0$ in $t$. By \eqref{eq:un-dg} $\partial_t\hat\gamma$ consists of $-2\hat\alpha\hat k$ and $\mathcal L_{\hat\beta}\hat\gamma$. By \eqref{eq:un-momentum} and $\tr_{\hat\gamma}\hat k=H$ the first term contributes
+\[
+-2\hat k^{lj}\partial_j\hat\alpha+H\partial^l\hat\alpha-\hat\alpha\partial^lH-16\pi\hat\alpha\hat{\mathsf J}^l
+\]
+to $\hat\gamma^{ij}\partial_t\hat\Gamma^l_{ij}$, and the second one contributes $\hat\gamma^{ij}(\mathcal L_{\hat\beta}\hat\Gamma)^l_{ij}$. Here derivatives of $\hat\Gamma$ occur only in $\hat\beta^m\hat\gamma^{ij}\partial_m\hat\Gamma^l_{ij}$, and since $\hat\beta^m\partial_mV^l=0$ this is $\hat\beta^m\hat\gamma^{ij}\partial_m\Gamma^l_{ij}-\hat\beta^m\partial_m\hat\gamma^{ij}(\hat\Gamma-\Gamma)^l_{ij}$. With $\pi^{ij}=\hat\gamma^{ia}\hat\gamma^{jb}\partial_t\hat\gamma_{ab}$ we obtain
+\begin{equation}\label{eq:un-shift}
+\begin{aligned}
+\hat\gamma^{ij}\partial_i\partial_j\hat\beta^l={}&\hat\gamma^{ij}\big(\hat\Gamma^m_{ij}\partial_m\hat\beta^l-2\hat\Gamma^l_{im}\partial_j\hat\beta^m-\hat\beta^m\partial_m\Gamma^l_{ij}+\partial_t\Gamma^l_{ij}\big)+\big(\hat\beta^m\partial_m\hat\gamma^{ij}+\pi^{ij}\big)(\hat\Gamma-\Gamma)^l_{ij}\\
+&+2\hat k^{lj}\partial_j\hat\alpha-H\partial^l\hat\alpha+\hat\alpha\partial^lH+16\pi\hat\alpha\hat{\mathsf J}^l .
+\end{aligned}
+\end{equation}
+For $\hat g=g$ this is the equation for $\beta$.
+
+\begin{lemma}\label{lem:un-elliptic}
+For small $\delta$
+\begin{equation}\label{eq:un-elliptic}
+\|(\nu,\chi)\|_{H^1(\mathsf B)}+\|\partial^2(\nu,\chi)\|_{L^2(|x|<7/8)}\le C\big(\|\mathsf q\|_{H^1(\mathsf B)}+\|\kappa\|_{L^2(\mathsf B)}+\|Z\|_{H^2(A)}+\|\tau\|_{L^2(\mathsf B)}\big).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We subtract \eqref{eq:un-lapse} for $\alpha$ from the same equation for $\hat\alpha$, and \eqref{eq:un-shift} for $\beta$ from that for $\hat\beta$. The function $H$ is the same in both. By \eqref{eq:un-hats} and because $T'$, the first derivatives of $\alpha,\beta,H,\Gamma[\gamma]$ and the second derivatives of $\alpha,\beta$ are $O(\delta)$, we get
+\begin{equation}\label{eq:un-ellineq}
+|\hat\gamma^{ij}\partial_i\partial_j\nu|+|\hat\gamma^{ij}\partial_i\partial_j\chi|\le C\delta\big(|\nu|+|\partial\nu|+|\chi|+|\partial\chi|\big)+C\big(|\mathsf q|+|\partial\mathsf q|+|\kappa|+|\tau|\big).
+\end{equation}
+\emph{Boundary values.} For $|x|=1$ we have $\Psi_t(x)=(t,x)$, so $\hat\alpha\mathsf n'+\hat\beta^l\partial_l\Psi=\partial_t$. Hence there $(\hat\alpha,\hat\beta)=\mathfrak b(t,x,\partial Z)$ with a function $\mathfrak b$ that is smooth in $\partial Z$ and Lipschitz in $x$, and $\mathfrak b(t,x,0)=(\alpha,\beta)$. Let $\zeta(x)$ be a cut-off function, $1$ near $|x|=1$ and $0$ for $|x|\le\frac34$. The function $\zeta\,(\mathfrak b(t,x,\partial Z)-\mathfrak b(t,x,0))$ has the boundary values of $(\nu,\chi)$, and its $H^1$ norm is at most $C\|Z\|_{H^2(A)}$. We write $\hat\gamma^{ij}\partial_i\partial_j\nu=\partial_i(\hat\gamma^{ij}\partial_j\nu)-(\partial_i\hat\gamma^{ij})\partial_j\nu$ with $|\partial\hat\gamma|\le C\delta$, test with the difference of $\nu$ and this function, use Poincar\'e's inequality, and do the same for $\chi$. If $\delta$ is small, the terms with the factor $C\delta$ are absorbed. This is the estimate in $H^1$. The interior estimate for second derivatives gives the rest.
+\end{proof}
+
+Now $\delta$ is fixed. From here on the constants $C$ may depend on everything except $t$ and $\rho$.
+
+\step{The energy.} Let $\phi(x)$ be smooth, $0\le\phi\le1$, $\phi=1$ for $|x|\le\frac34$ and $\phi=0$ for $|x|\ge\frac78$, and let
+\[
+F_1(t)=\int_{\mathsf B}\phi\,\Big(|\kappa|^2+\tfrac14\hat\gamma^{lm}\,\partial_l\mathsf q_{ij}\,\partial_m\mathsf q_{ij}+|\mathsf q|^2\Big)dx+\|Z\|^2_{L^2(A_0)}
+\]
+with sums over $i,j$. By Lemma~\ref{lem:un-outer} $\mathsf q,\partial\mathsf q,\kappa$ are controlled on $A$ by $\|Z\|_{L^2(A_0)}$, and on $\{|x|<\frac34\}$ by $F_1$. With the third inequality of this lemma and the interpolation of $\partial Z$ between $Z$ and $\partial^2Z$ on $A_0$ we get
+\begin{equation}\label{eq:un-F1}
+\|\mathsf q\|^2_{H^1(\mathsf B)}+\|\kappa\|^2_{L^2(\mathsf B)}+\|Z\|^2_{H^2(A_0)}\le CF_1 .
+\end{equation}
+
+\begin{proposition}\label{prop:un-metric}
+For $t\in[-t_0,t_0]$
+\[
+F_1(t)+\int_{-t_0}^t\int_{\mathsf B}D^2\,dx\,dt'\le C\int_{-t_0}^t\big(F_1+\|\tau\|^2_{L^2(\mathsf B)}\big)\,dt' .
+\]
+\end{proposition}
+
+\begin{proof}
+The bound for $D$ is \eqref{eq:un-elliptic} together with \eqref{eq:un-F1}. For $F_1$ we subtract \eqref{eq:un-dg} and \eqref{eq:un-dk} for the two metrics and use \eqref{eq:un-ricci}:
+\begin{equation}\label{eq:un-dq}
+\begin{aligned}
+\partial_t\mathsf q_{ij}&=-2\hat\alpha\kappa_{ij}+\hat\beta^l\partial_l\mathsf q_{ij}+\hat\gamma_{lj}\partial_i\chi^l+\hat\gamma_{il}\partial_j\chi^l+e^1_{ij},&|e^1|&\le CD,\\
+\partial_t\kappa_{ij}&=-\partial_i\partial_j\nu-\tfrac12\hat\alpha\hat\gamma^{lm}\partial_l\partial_m\mathsf q_{ij}+\hat\beta^l\partial_l\kappa_{ij}+e^2_{ij},&|e^2|&\le C(D+|\tau|).
+\end{aligned}
+\end{equation}
+The term $e^1_{ij}$ is $-2\nu k_{ij}+\chi^l\partial_l\gamma_{ij}+\mathsf q_{lj}\partial_i\beta^l+\mathsf q_{il}\partial_j\beta^l$. Its coefficients have bounded first derivatives, so also $|\partial e^1|\le CD$. In $\frac d{dt}\int\phi|\kappa|^2$ the second term of $\partial_t\kappa$ gives $-\int\phi\,\hat\alpha\,\kappa_{ij}\hat\gamma^{lm}\partial_l\partial_m\mathsf q_{ij}$. In the derivative of $\frac14\int\phi\,\hat\gamma^{lm}\partial_l\mathsf q_{ij}\partial_m\mathsf q_{ij}$ the first term of $\partial_t\mathsf q$ gives, after an integration by parts, the negative of this and terms that are bounded by $C\int|\kappa||\partial\mathsf q|$. So the terms with second derivatives of $\mathsf q$ cancel. The transport terms with $\hat\beta$ are bounded by $C\int(|\kappa|^2+|\partial\mathsf q|^2)$ after an integration by parts. All other terms are integrals over the support of $\phi$ of products of $\kappa$ or $\partial\mathsf q$ with $\partial^2\nu,\partial^2\chi$ or with terms bounded by $C(D+|\tau|)$. They are bounded by $C(F_1+\|\tau\|^2)$ because of \eqref{eq:un-elliptic} and \eqref{eq:un-F1}. The derivative of $\int\phi|\mathsf q|^2$ is of the same kind. By the fourth inequality of Lemma~\ref{lem:un-outer} $\frac d{dt}\|Z\|^2_{L^2(A_0)}\le C\int_{A_0}(|Z|^2+|\partial Z|^2+\nu^2+|\chi|^2)$. Altogether $\frac d{dt}F_1\le C(F_1+\|\tau\|^2)$, and $F_1(-t_0)=0$.
+\end{proof}
+
+\subsection{The fluid}\label{sec:un-fluid}
+Now $\Psi,Z,\hat\gamma,\dots$ are again those of $g'$ itself. Let $z$ be of kind (F). Bars denote the strong fluid at the point $(t,x)$: $\bar h,\bar n,\bar\eps,\bar p,\bar c_s$, with values in a compact subset of $\{\eps>\eps_s\}$. Primes denote the weak fluid at $\Psi(t,x)$.
+
+\step{The transplanted velocity.} Write the strong velocity as $u=\bar\varpi\,\mathsf n+\omega^i\partial_i$ and put
+\[
+v=\varpi\,\mathsf n'+\omega^i\partial_i\Psi,\qquad\varpi=(1+\hat\gamma_{ij}\omega^i\omega^j)^{1/2},
+\]
+a unit timelike field for $g'$. By Lemma~\ref{lem:un-gauge}(iii) $v$ and $\bar h$ are Lipschitz functions on the image of $\Psi$. Let $\hat T=\bar w\,vv+\bar p\,g'^{-1}$, $\bar w=\bar\eps+\bar p$. At a given point let
+\[
+\lambda=-g'(u',v)\ge1,\qquad u'=\lambda v+y,\quad y\perp v,\qquad|y|^2=\lambda^2-1 .
+\]
+The \emph{relative entropy current} is
+\begin{equation}\label{eq:un-Q}
+Q^a=-T'^{ab}v_b-\bar h\,n'u'^a+\bar p\,v^a .
+\end{equation}
+
+\begin{lemma}[coercivity]\label{lem:un-coercive}
+Let $\mathcal Q=-v_aQ^a$, and $r=\bar h/h'$ if $n'>0$. Then
+\begin{equation}\label{eq:un-Q0}
+\mathcal Q=\tfrac12w'\big[(\lambda-r)^2+\lambda^2-1\big]+B,\qquad B=\bar p-p'-\frac{n'}{2h'}(\bar h^2-h'^2)\ge0,
+\end{equation}
+the part of $Q$ orthogonal to $v$ is $w'(\lambda-r)\,y$, and $Q$ is future causal or $0$. \textup{(}If $n'=0$, then $Q=\bar p\,v$.\textup{)} If $T'(v,v)\le C_0$, then with a constant $c>0$ that depends on $C_0$ and on the compact set of the strong states
+\begin{equation}\label{eq:un-coercive}
+\mathcal Q\ge c\,\big[(n'-\bar n)^2+w'|y|^2\big],\qquad|T'-\hat T|^2\le C\mathcal Q .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We have $\mathcal Q=w'\lambda^2-p'-\bar h\,n'\lambda+\bar p$, $\bar h\,n'=w'r$ and $\frac12w'(r^2-1)=\frac{n'}{2h'}(\bar h^2-h'^2)$. This gives the formula for $\mathcal Q$. By \eqref{eq:un-thermo} $\frac{dp}{d(h^2)}=\frac n{2h}$ is nondecreasing, so $p$ is a convex function of $h^2$, and $B\ge0$. As $-T'^{ab}v_b=w'\lambda u'^a-p'v^a$, the orthogonal part of $Q$ is $w'\lambda y-\bar h\,n'y=w'(\lambda-r)y$. Its length is at most $\frac12w'[(\lambda-r)^2+|y|^2]\le\mathcal Q$, so $Q$ is causal.
+
+\emph{The first inequality in \eqref{eq:un-coercive}.} Clearly $\frac12w'|y|^2\le\mathcal Q$. Let $\bar n\in[n_-,n_+]$, and choose $n_1<n_-$ in the set of positive densities, $n_1>n(\eps_s)$. By Lemma~\ref{lem:un-bounds} $n'$ is bounded.
+\emph{(1) $n_1\le n'\le2n_+$.} Either $\lambda-1\ge\frac12|r-1|$ or $|\lambda-r|\ge\frac12|r-1|$, and $\lambda^2-1\ge\lambda-1$. So $\mathcal Q\ge c(r-1)^2\ge c(n'-\bar n)^2$, because $\frac{dh}{dn}=hc_s^2/n$ has a positive lower bound here.
+\emph{(2) $n'>2n_+$.} Then $r\le1-c$ and $\mathcal Q\ge\frac12w'(1-r)^2\ge c$.
+\emph{(3) $n'<n_1$.} If $n'=0$, then $\mathcal Q=\bar p\ge c$. Otherwise $r\ge h(n_-)/h(n_1)>1$. The minimum of $(\lambda-r)^2+\lambda^2-1$ over $\lambda\ge1$ is $(r-1)^2$ for $r\le2$ and $\frac12r^2-1\ge\frac14r^2$ for $r>2$, so this expression is at least $cr^2$, and $w'r^2=\frac{n'}{h'}\bar h^2$. Hence $\mathcal Q\ge c\,n'/h'$. If $n'/h'\le\delta_1$, then $B\ge\bar p-p(n_1)-\frac12\delta_1\bar h^2\ge c$ for a small constant $\delta_1$. So $\mathcal Q\ge c$ in all cases. In (2) and (3) $(n'-\bar n)^2$ is bounded.
+
+\emph{The second inequality.} In an orthonormal frame with the time axis $v$ the components of $T'-\hat T$ are $\eps'-\bar\eps+w'|y|^2$, $w'\lambda y_i$ and $(p'-\bar p)\delta_{ij}+w'y_iy_j$. In case (1) $\eps$ and $p$ are Lipschitz functions of $n$; in (2) and (3) the differences are bounded and $\mathcal Q\ge c$. Finally $w'\lambda^2$ is bounded by Lemma~\ref{lem:un-bounds}.
+\end{proof}
+
+\begin{lemma}[divergence]\label{lem:un-div}
+Let $a_b=v^a\nabla_av_b$ and $\vartheta=\nabla_av^a$ for the metric $g'$, and let $R^1,R^2$ be the expressions \eqref{eq:un-R} formed with $\bar h,v,g'$. In the sense of distributions $\nabla_aQ^a\le\mathcal R$ with
+\begin{equation}\label{eq:un-div}
+\begin{aligned}
+\mathcal R={}&-n'(h'\lambda-\bar h)\,y\cdot a-n'\,y\cdot R^1-w'y^ay^b\nabla_av_b-\big[p'-\bar p-\bar h\bar c_s^2(n'-\bar n)\big]\vartheta\\
+&+n'(\lambda-1)\,\bar h\bar c_s^2\,\vartheta-(n'\lambda-\bar n)R^2 .
+\end{aligned}
+\end{equation}
+Where $\nabla v,R^1,R^2$ are bounded, $\mathcal R\le C(\mathcal Q+|R^1|^2+|R^2|^2)$.
+\end{lemma}
+
+\begin{proof}
+As $\nabla_aT'^{ab}=0$, $\nabla_a(n'u'^a)\ge0$ and $\bar h>0$,
+\[
+\nabla_aQ^a\le-T'^{ab}\nabla_av_b-n'u'^a\partial_a\bar h+\nabla_a(\bar p\,v^a).
+\]
+We insert $T'^{ab}\nabla_av_b=w'(\lambda\,y\cdot a+y^ay^b\nabla_av_b)+p'\vartheta$, then $y\cdot\partial\bar h=y\cdot R^1-\bar h\,y\cdot a$ and $v\cdot\partial\bar h=R^2-\bar h\bar c_s^2\vartheta$, and $v\cdot\partial\bar p=\bar n\,v\cdot\partial\bar h$. The result is \eqref{eq:un-div}.
+
+\emph{The estimate.} First term: $n'(h'\lambda-\bar h)=w'(\lambda-r)$, and $w'|\lambda-r||y|\le\mathcal Q$. Second: it is at most $w'|y|^2+\frac{n'}{h'}|R^1|^2$. Third: at most $Cw'|y|^2$. Fourth: $\bar h\bar c_s^2=\frac{dp}{dn}(\bar n)$, and $p$ is of class $C^{1,1}$ as a function of $n$ on compact sets of densities $n>n(\eps_s)$. So in case (1) of the last proof the bracket is at most $C(n'-\bar n)^2$, and otherwise it is bounded and $\mathcal Q\ge c$. Fifth: in the cases (1) and (2) $n'(\lambda-1)\le Cw'|y|^2$, and in case (3) $n'\lambda\le C\le C\mathcal Q$. Last: $|n'\lambda-\bar n|\le|n'-\bar n|+n'(\lambda-1)$, and $|n'-\bar n||R^2|\le(n'-\bar n)^2+|R^2|^2$.
+\end{proof}
+
+There is no term that is linear in the difference of the fluids. This is where the equations of the strong solution enter.
+
+\begin{lemma}\label{lem:un-frame}
+For almost every $(t,x)$ the connection of $g'$ in the frame $e_i=\partial_i\Psi$, $\mathsf n'$ is
+\begin{gather*}
+\nabla_{e_i}\mathsf n'=-\hat k_i{}^le_l,\qquad\nabla_{e_i}e_j=\Gamma[\hat\gamma]^l_{ij}e_l-\hat k_{ij}\mathsf n',\qquad\nabla_{\mathsf n'}\mathsf n'=\frac{\partial^l\hat\alpha}{\hat\alpha}\,e_l,\\
+\nabla_{\mathsf n'}e_i=-\hat k_i{}^le_l+\frac{\partial_i\hat\alpha}{\hat\alpha}\,\mathsf n'+\frac{\partial_i\hat\beta^l}{\hat\alpha}\,e_l .
+\end{gather*}
+Moreover \eqref{eq:un-dg} for $\hat g$ and the first line of \eqref{eq:un-dq} are true for $g'$ itself, $\nabla v$ is bounded, and $|R^1|+|R^2|\le CD$ in \eqref{eq:un-div}.
+\end{lemma}
+
+\begin{proof}
+$\hat\alpha,\hat\beta$ are only bounded as functions of $t$, so an argument is needed. By the proof of Lemma~\ref{lem:un-gauge} $\partial_t\Psi$ is for almost every $t$ in $C^{1,1/4}$ as a function of $x$, and $\partial_t\partial_i\Psi=\partial_i\partial_t\Psi$ almost everywhere. The fields $e_i$ and $\mathsf n'$ are Lipschitz on the open set $\Psi((-t_0,t_0)\times\mathsf B)$, and $\Psi$ is bi-Lipschitz, so the chain rule holds almost everywhere. With the connection coefficients of $g'$ this gives $\nabla_{\partial_t\Psi}e_i=\nabla_{e_i}\partial_t\Psi$. The first two formulas are the definition of $\hat k$ and \eqref{eq:un-gauss}. Insert $\partial_t\Psi=\hat\alpha\mathsf n'+\hat\beta^le_l$:
+\[
+\hat\alpha\,\nabla_{\mathsf n'}e_i+\hat\beta^l\nabla_{e_l}e_i=(\partial_i\hat\alpha)\,\mathsf n'-\hat\alpha\,\hat k_i{}^le_l+(\partial_i\hat\beta^l)\,e_l+\hat\beta^l\nabla_{e_i}e_l .
+\]
+As $\nabla_{e_l}e_i=\nabla_{e_i}e_l$, this is the last formula, and the third one follows from it, because $g'(\mathsf n',\mathsf n')=-1$ and $g'(\mathsf n',e_i)=0$. Equation \eqref{eq:un-dg} is $\partial_t\hat\gamma_{ij}=g'(\nabla_{\partial_t\Psi}e_i,e_j)+g'(e_i,\nabla_{\partial_t\Psi}e_j)$. The first line of \eqref{eq:un-dq} is the difference of these equations for $\hat g$ and $g$. It shows $|\partial_t\mathsf q|\le CD$.
+
+For $g'=g$ we have $\Psi=\id$, $v=u$ and $R^1=0$, $R^2=0$. In general the coefficients of the connection in the frame are bounded and differ from those of $g$ by $O(D)$; the derivative in the direction of $\mathsf n'$ is $\hat\alpha^{-1}(\partial_t-\hat\beta^l\partial_l)$, and no derivative of $\hat\alpha,\hat\beta$ in $t$ occurs. The functions $\bar h$ and $\omega^i$ of $(t,x)$ are the same in both cases. Finally $\varpi-\bar\varpi=O(|\mathsf q|)$, and its first derivatives are $O(|\mathsf q|+|\partial\mathsf q|+|\partial_t\mathsf q|)=O(D)$. So $\nabla v$ is bounded, and the components of $R^1$ and $R^2$ are $O(D)$.
+\end{proof}
+
+\begin{proposition}\label{prop:un-fluid}
+Let $Y(t)=\int_{\mathsf B}\phi\,\mathcal Q\,dx$. For almost every $t\in[0,t_0]$
+\begin{equation}\label{eq:un-Y}
+Y(t)\le C\int_0^t\Big(Y+\int_{\mathsf B}D^2\,dx+\|Z\|^2_{H^1(A)}\Big)dt' .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+$Q$ is bounded and future causal, and the angle between $v$ and $\mathsf n'$ is bounded. So $c\,\mathcal Q\le-\mathsf n'_aQ^a\le C\mathcal Q$, and $|Q|\le C\mathcal Q$. For $t\le0$ the two solutions are equal, and $Q=0$. We test $\nabla_aQ^a\le\mathcal R$ on $N$ with $\phi(x)\beta_0(t)$, composed with $\Psi^{-1}$, where the Lipschitz functions $\beta_0$ approximate the characteristic function of $[-\rho,t]$. The volume element is $\hat\alpha\sqrt{\det\hat\gamma}\,dt\,dx$, and $Q^a\partial_at=-\mathsf n'_aQ^a/\hat\alpha$. So for almost every $t$
+\[
+\int\phi\,(-\mathsf n'_aQ^a)\sqrt{\det\hat\gamma}\,dx\,\Big|_t\le\int_0^t\!\int\big(\phi\,\mathcal R+Q^a\partial_a\phi\big)\,\hat\alpha\sqrt{\det\hat\gamma}\,dx\,dt' .
+\]
+The first term on the right is bounded by Lemmas~\ref{lem:un-div} and~\ref{lem:un-frame}. The second one is different from $0$ only for $\frac34\le|x|\le\frac78$. There $(\eps',u')$ is the strong fluid at the point $\Psi(t,x)$, so $|n'-\bar n|+|u'-v|\le C(|Z|+|\partial Z|)$. For states of the strong fluid $\mathcal Q\le C(|n'-\bar n|^2+|u'-v|^2)$ by \eqref{eq:un-Q0}. Hence $|Q|\le C\mathcal Q\le C(|Z|^2+|\partial Z|^2)$.
+\end{proof}
+
+\step{End of the proof of Theorem~\ref{thm:un-local}, kind \textup{(F)}.} For $|x|\le\frac34$ the difference $\tau$ consists of the components of $T'-\hat T$, which are at most $C\mathcal Q^{1/2}$ by \eqref{eq:un-coercive}, and of the difference of the components of $\hat T$ in $(\mathsf n',e_i)$ and of $T$ in $(\mathsf n,\partial_i)$. The latter are the same functions of $(\bar\eps,\omega,\hat\gamma)$ and of $(\bar\eps,\omega,\gamma)$, so this difference is $O(|\mathsf q|)$. On $A$ we have $T'=T$, and since $T$ is Lipschitz $|\tau|\le C(|Z|+|\partial Z|)$. With \eqref{eq:un-F1}
+\begin{equation}\label{eq:un-tau}
+\|\tau\|^2_{L^2(\mathsf B)}\le C(F_1+Y).
+\end{equation}
+Let $F=F_1+Y$. All quantities vanish for $t\le0$. So Proposition~\ref{prop:un-metric}, \eqref{eq:un-Y}, \eqref{eq:un-F1} and \eqref{eq:un-tau} give $F(t)\le C\int_0^tF\,dt'$ for almost every $t\in[0,t_0]$. As $F$ is bounded, $F=0$. By Proposition~\ref{prop:un-metric} then $D=0$, that is, $\Psi^*g'=g$; and $\mathcal Q=0$ for $|x|\le\frac34$, so there $\eps'=\bar\eps$ and $u'=v$, which is the image of $u$ since $\varpi=\bar\varpi$. The derivatives $\partial_x\Psi$ and $\partial_t\Psi=\alpha\mathsf n'+\beta^l\partial_l\Psi$ are Lipschitz, so $\Psi$ is $C^{1,1}$, hence $C^{2,1}$ by \eqref{eq:un-isom}. It is injective. So it is an isometric embedding of $\{|t|<t_0,|x|<\frac34\}$, a neighbourhood of $z$, and it is the identity for $t\le0$. Every point of this set with $x^0<0$ is joined to $\{t<0\}$ by a line $x=\mathrm{const}$ in $\{x^0<0\}$, where $g'=g$. By (U) $\Psi=\id$ for $x^0<0$, hence also for $x^0=0$. Composed with the extension of $\psi$, by which we have identified a part of $N$ with a neighbourhood of $z$, $\Psi$ is the map in the theorem. This proves the theorem for points of kind (F). \qed
+
+\subsection{Gases, vacuum and surfaces of stars}\label{sec:un-surface}
+
+For the remaining cases it suffices to find a current $Q$ and a unit timelike Lipschitz field $v$ with the following properties; then Proposition~\ref{prop:un-fluid} and the end of the proof remain true. (1) $Q$ is future causal or $0$, and $|T'-\hat T|^2\le C\mathcal Q$ with $\mathcal Q=-v_aQ^a$ and with $\hat T$ as before; (2) $\nabla_aQ^a\le C(\mathcal Q+D^2)$; (3) $\mathcal Q\le C(|Z|^2+|\partial Z|^2)$ for $\frac34\le|x|\le\frac78$, and $\mathcal Q=0$ only if the two fluids are equal.
+
+\step{Gases.} Let $v$ be as before, $\sigma=s'-\bar s$ and
+\[
+h^*=\bar h+\bar\Te\sigma,\qquad r=h^*/h',\qquad Q^a=-T'^{ab}v_b-h^*\,n'u'^a+\bar p\,v^a .
+\]
+Then the formulas for $\mathcal Q$ and $B$ in \eqref{eq:un-Q0} hold with $h^*$ in place of $\bar h$, and the orthogonal part of $Q$ is $w'(\lambda-r)y$. Where $B\ge0$, $Q$ is future causal or $0$, as in Lemma~\ref{lem:un-coercive}. But now $h^*$ can be negative, and the sign of $B$ has to be studied.
+
+\emph{(1).} As a function of $(p,s)$ the enthalpy satisfies $dh=\frac1ndp+\Te\,ds$, and by \eqref{eq:un-G} it is strictly convex in $s$ at fixed $p$. So $h^*\le h(\bar p,s')$. On the isentrope $s'$ the relations \eqref{eq:un-thermo} hold; let $h_0=\lim_{n\to0}h(n,s')\ge0$, where also $p\to0$.
+\begin{itemize}
+\item \emph{$h^*>h_0$.} Let $p^*$ be the pressure with $h(p^*,s')=h^*$; then $p^*\le\bar p$. In
+\[
+B=[\bar p-p^*]+\Big[p^*-p'-\frac{n'}{2h'}(h^{*2}-h'^2)\Big]
+\]
+both brackets are $\ge0$, the second one as in Lemma~\ref{lem:un-coercive}.
+\item \emph{$|h^*|\le h_0$.} As $n/h$ is nondecreasing on the isentrope, $p'=\int_{h_0}^{h'}\frac nh\,h\,dh\le\frac{n'}{2h'}(h'^2-h_0^2)$. So $B\ge\bar p>0$.
+\item \emph{$h^*<-h_0$.} Then $\mathcal Q\ge w'\lambda^2-p'+\bar p>0$. As $\lambda(\lambda-|y|)=\frac\lambda{\lambda+|y|}\ge\frac12$ and $p'\le\eps'$,
+\[
+\mathcal Q-|w'(\lambda-r)y|\ge w'\lambda(\lambda-|y|)-p'+\bar p\ge\tfrac12w'-p'+\bar p>0 .
+\]
+\end{itemize}
+So $Q$ is always future causal or $0$. If $\mathcal Q=0$, we are in the first case with $\lambda=1$, $h^*=h'$ and $p^*=\bar p$; by strict convexity $s'=\bar s$, and then $p'=\bar p$. By Lemma~\ref{lem:un-bounds} $\lambda$ is bounded, because $w'$ has a positive lower bound on the compact set of the states. So by compactness $\mathcal Q\ge c$ outside every neighbourhood of the diagonal. Near the diagonal $h^*=h(p^*,s')$ with $p^*$ near $\bar p$, so we are in the first case. There $n$ and $\frac1n$ are bounded and $\partial_s^2h|_p\ge c$, so $\bar p-p^*\ge c\sigma^2$; as in Lemma~\ref{lem:un-coercive} $\mathcal Q\ge c(r-1)^2\ge c(p'-p^*)^2$; and $(\bar p-p^*)^2\le C(\bar p-p^*)\le C\mathcal Q$. Together
+\begin{equation}\label{eq:un-gascoercive}
+\mathcal Q\ge c\,\big[(n'-\bar n)^2+(s'-\bar s)^2+|y|^2\big],
+\end{equation}
+and this implies $|T'-\hat T|^2\le C\mathcal Q$.
+
+\emph{(2).} Now $\bar\Te>0$, $\nabla_a(n'u'^a)=0$ and $\nabla_a(s'n'u'^a)\ge0$. With $\bar\mu=\bar h-\bar\Te\bar s$ we have $h^*=\bar\mu+\bar\Te s'$ and $d\bar\mu+s'd\bar\Te=\frac1{\bar n}d\bar p+\sigma\,d\bar\Te$. Let $\Te_n=\partial_n\Te$ at fixed $s$ and
+\[
+R^1_b=\bar h\,a_b+\tfrac1{\bar n}(\partial_b\bar p+v_b\,v\cdot\partial\bar p),\qquad R^2=\tfrac1{\bar n}v\cdot\partial\bar p+\bar h\bar c_s^2\vartheta,\qquad R^3=v\cdot\partial\bar\Te+\bar n\bar\Te_n\vartheta .
+\]
+For the strong solution itself these expressions are $0$ almost everywhere: this is Euler's equation, and $u\cdot\partial n=-n\nabla_au^a$ together with $u\cdot\partial s=0$. As in Lemma~\ref{lem:un-frame} $|R^1|+|R^2|+|R^3|\le CD$. As in the proof of Lemma~\ref{lem:un-div} one finds $\nabla_aQ^a\le\mathcal R$ with
+\begin{equation}\label{eq:un-gasdiv}
+\begin{aligned}
+\mathcal R={}&-n'(h'\lambda-\bar h)\,y\cdot a-n'\,y\cdot R^1-w'y^ay^b\nabla_av_b-\big[p'-\bar p-\bar h\bar c_s^2(n'-\bar n)-\bar n^2\bar\Te_n\sigma\big]\vartheta\\
+&+n'(\lambda-1)\,\bar h\bar c_s^2\,\vartheta-(n'\lambda-\bar n)R^2-n'\sigma\,y\cdot\partial\bar\Te-n'\sigma\lambda R^3+(n'\lambda-\bar n)\,\bar n\bar\Te_n\sigma\,\vartheta .
+\end{aligned}
+\end{equation}
+Since $p=n\partial_n\eps-\eps$, we have $\partial_sp|_n=n^2\Te_n$. So the square bracket is the remainder of second order of the $C^{1,1}$ function $p(n,s)$ at $(\bar n,\bar s)$. All terms are thus at most quadratic in $n'-\bar n,\sigma,y,R^1,R^2,R^3$, and by \eqref{eq:un-gascoercive} $\mathcal R\le C(\mathcal Q+D^2)$.
+
+\emph{(3).} For $\frac34\le|x|\le\frac78$ the weak state is that of the strong solution at $\Psi(t,x)$, so $|n'-\bar n|+|s'-\bar s|+|u'-v|\le C(|Z|+|\partial Z|)$. As a function of $(n',s',u')$ and $(\bar n,\bar s,v)$, $\mathcal Q$ is of class $C^{1,1}$, non-negative, and $0$ on the diagonal, so it is at most $C$ times the square of this.
+
+\step{Vacuum, kind \textup{(V)}.} The strong solution is vacuum near $z$. Take $v=\mathsf n'$, $\hat T=0$ and $Q^a=-T'^{ab}v_b$. Then $\mathcal Q=T'(v,v)$. By Lemma~\ref{lem:un-bounds} and its proof the components of $T'$ in the frame of $v$ are at most $C\mathcal Q$, and $Q$ is causal, because $w'\lambda^2-p'-w'\lambda|y|\ge\frac12w'-p'\ge0$. By Lemma~\ref{lem:un-frame} $\nabla v$ is bounded, so $\nabla_aQ^a=-T'^{ab}\nabla_av_b\le C\mathcal Q$. As $T'$ is bounded, $|T'|^2\le C\mathcal Q$. For $|x|\ge\frac58$ $T'=0$ and $\mathcal Q=0$.
+
+\step{Surfaces, kind \textup{(B)}.} Now $\bar h,\bar u$ are those of Definition~\ref{def:un-strong}, $\bar n=n(\bar h)$, $\bar p=p(\bar h)$, and both are $0$ where $\bar h\le h_s$. The field $v$ is formed with $\bar u$, and $Q$ is \eqref{eq:un-Q}. If $\bar h(z)>h_s$ or $\bar h(z)<h_s$, then $z$ is of kind (F) or (V). So we may assume $\bar h\le\frac32h_s$ near $z$. Let $m=(h_s-\bar h)_+$. Lemma~\ref{lem:un-div} holds up to \eqref{eq:un-div}, since $v\cdot\partial\bar p=\bar n\,v\cdot\partial\bar h$ also where $\bar h\le h_s$. In Lemma~\ref{lem:un-frame} we now get $|R^1|+|R^2|\le C(D+m)$.
+
+\emph{(1).} For $\bar h\ge h_s$ $Q$ is causal by Lemma~\ref{lem:un-coercive}, where only the convexity of $p$ as a function of $h^2$ was used. For $\bar h<h_s$ $Q$ is the current for $\bar h=h_s$ plus the future causal vector $m\,n'u'$. Next, since $\eps'=w'-p'$,
+\[
+\mathcal Q=[\eps'+\bar p-\bar h\,n']+n'(\lambda-1)\,[h'(\lambda+1)-\bar h].
+\]
+As $\bar h\le\frac32h_s\le\frac34h'(\lambda+1)$, the second term is at least $\frac14w'|y|^2$. As $\bar h=h(\bar n)-m$ and $\bar p=\bar n\,h(\bar n)-\bar\eps$, the first term is $\mathcal H(n',\bar n)+mn'$ with
+\[
+\mathcal H(n',\bar n)=\eps(n')-\eps(\bar n)-h(\bar n)(n'-\bar n)=\int_{\bar n}^{n'}(n'-t)\,\frac{dh}{dn}(t)\,dt .
+\]
+The density $n'$ is bounded. On $(0,C]$ $\frac{dh}{dn}(t)$ lies between two positive multiples of $t^{\varsigma-1}$, and this is at least $c$, because $\varsigma\le1$. So
+\begin{equation}\label{eq:un-surfcoercive}
+\mathcal Q\ge c\,\big[(n'-\bar n)^2+\mathcal H(n',\bar n)+mn'+w'|y|^2\big].
+\end{equation}
+$|T'-\hat T|^2\le C\mathcal Q$ follows as before, because $\eps$ and $p$ are Lipschitz functions of $n$ on $[0,C]$. We need two more consequences.
+\begin{itemize}
+\item[($\alpha$)] $n'(h'-h(\bar n))^2\le C\mathcal H(n',\bar n)$. Up to constants the left side is at most $n'(n'^\varsigma-\bar n^\varsigma)^2$, which is homogeneous of degree $1+2\varsigma$, and $\mathcal H$ is at least $\int_{\bar n}^{n'}(n'-t)t^{\varsigma-1}dt$, homogeneous of degree $1+\varsigma$. For $\max(n',\bar n)=1$ the quotient is bounded, since the denominator vanishes only for $n'=\bar n$, where both vanish of second order. So in general it is at most $C\max(n',\bar n)^\varsigma\le C$.
+\item[($\beta$)] $\big|p'-\bar p-\frac{dp}{dn}(\bar n)(n'-\bar n)\big|\le C\mathcal H(n',\bar n)$, because $\frac{d^2p}{dn^2}=\frac{dh}{dn}+n\frac{d^2h}{dn^2}$ is at most $C\frac{dh}{dn}$ in absolute value.
+\end{itemize}
+
+\emph{(2).} We estimate the terms of \eqref{eq:un-div}. In the first one $h'\lambda-\bar h=h'(\lambda-1)+(h'-h(\bar n))+m$. Here $w'(\lambda-1)|y|\le w'|y|^2$; $n'|h'-h(\bar n)||y|\le C\big(w'|y|^2+n'(h'-h(\bar n))^2\big)$, and we use ($\alpha$); $n'm|y|\le C(w'|y|^2+n'm)$. The second one is at most $Cn'|y|(D+m)\le C(w'|y|^2+D^2+n'm)$. The third is clear. The fourth is ($\beta$); note that $\bar n=\bar c_s=0$ where $\bar h\le h_s$. For the fifth, $n'(\lambda-1)\le Cw'|y|^2$, as $h'\ge h_s>0$. The last one is at most $C(|n'-\bar n|+n'(\lambda-1))(D+m)$, and $|n'-\bar n|m=n'm$. By \eqref{eq:un-surfcoercive} $\mathcal R\le C(\mathcal Q+D^2)$.
+
+\emph{(3).} For $\frac34\le|x|\le\frac78$ the weak fluid is given by $h''=\bar h(\Psi(t,x))$ and $\bar u(\Psi(t,x))$. The first bracket of $\mathcal Q$ is $p(\bar h)-p(h'')-n(h'')(\bar h-h'')$, also if $n'=0$. As a function of $\bar h\in(0,\infty)$, $p$ is $C^{1,1}$ with the derivative $n$. So this bracket is at most $C|Z|^2$, and the second term of $\mathcal Q$ is at most $C|\bar u(\Psi)-v|^2\le C(|Z|^2+|\partial Z|^2)$. If $\mathcal Q=0$, then $n'=\bar n$ and $w'|y|^2=0$, so the fluids are equal.
+
+This completes the proof of Theorem~\ref{thm:un-local}. \qed
+
+\subsection{From local to global}\label{sec:un-global}
+We follow Choquet-Bruhat and Geroch \cite{ChoquetBruhatGeroch1969} and Sbierski \cite{Sbierski2016}. The metrics are only $C^{1,1}$, so we list the facts on causality that we quote. Let $N$ be a manifold with a $C^{1,1}$ metric. By $x\ll y$ and $x\le y$ we mean $y\in I^+(x)$ and $y\in J^+(x)$.
+\begin{itemize}
+\item[(C1)] Every point has arbitrarily small convex neighbourhoods. In them the exponential maps $\exp_y$ are bi-Lipschitz homeomorphisms \cite[Theorem~4.1]{KunzingerSteinbauerStojkovic2014}, \cite[Theorem~4]{Minguzzi2015}.
+\item[(C2)] In a convex neighbourhood the function $x\mapsto g(\exp_q^{-1}x,\exp_q^{-1}x)$ is of class $C^{1,1}$, and its differential is $2g(\xi,\cdot)$ with the end velocity $\xi$ at $x$ of the geodesic from $q$ to $x$ with parameter in $[0,1]$. If there is a causal curve from $q$ to $x$ in this neighbourhood, this geodesic is causal, and up to the parametrisation it is the only longest causal curve from $q$ to $x$ in it \cite[Theorems~5 and~6]{Minguzzi2015}.
+\item[(C3)] $x\le y\ll z$ and $x\ll y\le z$ imply $x\ll z$; the relation $\ll$ is open; $J^\pm(A)\subset\overline{I^\pm(A)}$ \cite[Proposition~3.6, Corollaries~3.12 and~3.16]{KunzingerEtAl2014}.
+\item[(C4)] Let $N$ have a Cauchy surface. Then $N$ is strongly causal; the relation $\le$ is closed; $J^+(K_1)\cap J^-(K_2)$ is compact for compact sets $K_1,K_2$; an inextendible causal curve leaves every compact set; there is a smooth function with timelike differential that increases to the future, a \emph{time function}; two points $x\le y$ are joined by a longest causal curve \cite[Propositions~5.6, 3.3, Corollary~3.4, Proposition~3.5, Corollary~5.8, Proposition~6.4]{Saemann2016}.
+\item[(C5)] If $S_0$ is a Cauchy surface, then $J^-(x)\cap J^+(S_0)$ and $J^-(x)\cap S_0$ are compact.
+\end{itemize}
+For (C5) note that $J^+(S_0)$ is closed, as its complement $J^-(S_0)\setminus S_0$ is open \cite[Lemma~2.8]{Paper2}. Suppose that $y_j\in J^-(x)\cap J^+(S_0)$ has no convergent subsequence. Causal curves from $x$ to $y_j$ then leave every compact set, and by \cite[Lemma~2.9]{Paper2} they have a limit curve from $x$ to the past without endpoint. It stays in $J^+(S_0)$, but, continued to the future, it is inextendible and enters $J^-(S_0)\setminus S_0$, a contradiction.
+
+A subset $W$ is a \emph{past set} if $J^-(W)\subset W$. In a weak development $N$ let $N^-=P^-\setminus S_0=I^-(S_0)$. This is the same open set in all weak developments.
+
+Let $M$ be a strong and $N$ a weak development of the same strong data.
+
+\step{Step 1: common parts.} A \emph{common part} is a pair $(W,\psi)$ of an open past set $W\subset M$ with $M^-\subset W$ and an injective isometric $C^2$ map $\psi:W\to N$ that carries fluid to fluid and is the identity on $M^-$. One example is $W=M^-$.
+
+\emph{(a) $\psi(W)$ is a past set of $N$.} Let $c'$ be a causal curve from $\psi(x)$ to the past. As long as it runs in the open set $\psi(W)$, $c=\psi^{-1}\circ c'$ is a causal curve in $J^-(x)\subset W$. If $c$ enters $M^-$, then from there on $c'$ stays in $N^-\subset\psi(W)$. Suppose that $c'$ leaves $\psi(W)$ before that, first at the parameter $t_*$. For $t<t_*$ $c(t)$ lies in the compact set $J^-(x)\cap J^+(S_0)\subset W$. So there are $t_j\to t_*$ with $c(t_j)\to x_*\in W$, and $c'(t_*)=\psi(x_*)\in\psi(W)$, a contradiction.
+
+\emph{(b) Two common parts $(W_1,\psi_1)$, $(W_2,\psi_2)$ agree on $W_1\cap W_2$}, by (U) along a timelike curve to the past until $M^-$, which stays in $W_1\cap W_2$.
+
+\emph{(c) The union $(U,\psi)$ of all common parts is a common part.} We have to show that $\psi$ is injective. Let $\psi_1(x)=\psi_2(y)$. A timelike curve from this point to the past until $N^-$ lies in $\psi_1(W_1)\cap\psi_2(W_2)$ by (a), and along it $\psi_1^{-1}=\psi_2^{-1}$ by (U). So $x=y$.
+
+\step{Step 2: corresponding boundary points.} We say that $p\in\partial U$ and $p'\in N\setminus\psi(U)$ \emph{correspond} if there are $x_j\in U$ with $x_j\to p$ and $\psi(x_j)\to p'$. Suppose that there are such points. By (C3) $I^-(p)\subset U$ and $I^-(p')\subset\psi(U)$.
+
+\emph{(a) For $y\in U$, $y\ll p$ if and only if $\psi(y)\ll p'$.} Let $y\ll x\ll p$. Then $x\ll x_j$ for large $j$, and since $U$ is a past set, $\psi(x)\ll\psi(x_j)$. So $\psi(x)\le p'$ and $\psi(y)\ll p'$. The converse is proved in the same way.
+
+\emph{(b) If a timelike curve $c$ in $U$ ends at $p$, then $\psi\circ c$ ends at $p'$.} Let $\mathcal V'$ be a neighbourhood of $p'$. By (C4) there is $x'\ll p'$ with $J^+(x')\cap J^-(p')\subset\mathcal V'$, and $x=\psi^{-1}(x')\ll p$ by (a). So $c$ is finally in $I^+(x)\cap I^-(p)$, and $\psi\circ c$ in $\mathcal V'$.
+
+\emph{(c) There is a bi-Lipschitz homeomorphism $\hat\psi$ of a neighbourhood of $p$ onto a neighbourhood of $p'$ that is equal to $\psi$ in $U$, and every point of $\partial U$ near $p$ has a corresponding point.} Let $c$ be a timelike geodesic in $I^-(p)\subset U$ that ends at $p$, and $y$ a point of $c$ close to $p$. By (b) $\psi\circ c$ is a geodesic that ends at $p'$. In convex neighbourhoods of $p$ and $p'$ let $\hat\psi=\exp_{\psi(y)}\circ\,d\psi(y)\circ\exp_y^{-1}$. If $x\in U$ is near $p$, the geodesic from $y$ to $x$ is timelike, so it lies in $J^-(x)\subset U$, and $\hat\psi(x)=\psi(x)$. Now let $x_j\in U$ and $x_j\to x\in\partial U$. Then $\psi(x_j)\to\hat\psi(x)$. If this were a point $\psi(x')$ with $x'\in U$, then $x_j\to x'$, and $x=x'\in U$, a contradiction.
+
+\emph{(d) Every $x\in\partial U\cap J^-(p)$ has a corresponding point.} If $x\in S_0$, then $x$ itself is one, because $\psi=\id$ on $M^-$, and it is not in $\psi(U)$, as in (c). Otherwise $x$ lies in the future of $S_0$. Take $y_j\ll x$ on a timelike curve with $y_j\to x$. Then $y_j\ll p$, and by (a) the points $\psi(y_j)$ lie in $J^-(p')\cap J^+(S_0)$ for large $j$, which is compact. Limit points are not in $\psi(U)$, as in (c).
+
+\step{Step 3: a point at which $\partial U$ is not null.} The set $\partial U\cap J^-(p)$ is contained in $J^+(S_0)$, so it is compact. Let $\hat p$ be a point of it where a time function is smallest. Then
+\begin{equation}\label{eq:un-phat}
+J^-(\hat p)\setminus\{\hat p\}\subset U,
+\end{equation}
+because $J^-(\hat p)\subset\overline{I^-(\hat p)}\subset\overline U$, and a point $x\ne\hat p$ of $\partial U\cap J^-(\hat p)$ would have a smaller time. Let $\mathcal V$ be a convex neighbourhood of $\hat p$ in which all points of $\partial U$ have corresponding points, and $\mathcal V_1\subset\mathcal V$ a neighbourhood of $\hat p$ such that causal curves with endpoints in $\mathcal V_1$ stay in $\mathcal V$. There is a point $\bar q\gg\hat p$ in $\mathcal V_1$ with
+\[
+\mathcal A:=J^-(\bar q)\setminus U\subset\mathcal V_1 .
+\]
+Otherwise there are $\bar q_j\to\hat p$ and $x_j\in J^-(\bar q_j)\setminus(U\cup\mathcal V_1)$. As $M^-\subset U$, these $x_j$ lie in a compact set, and a limit point is in $J^-(\hat p)\setminus(U\cup\mathcal V_1)$, against \eqref{eq:un-phat}. The set $\mathcal A$ is compact and contains $\hat p$. For $x\in\mathcal A$ let $L(x)$ be the length of the longest causal curve from $x$ to $\bar q$. By (C2) $L(x)^2=-g(\exp_{\bar q}^{-1}x,\exp_{\bar q}^{-1}x)$, so $L$ is continuous. Let $\tilde p\in\mathcal A$ be a point where $L$ is largest. Then $L(\tilde p)\ge L(\hat p)>0$, and $\tilde p\in\partial U$, for otherwise there would be points $x\ll\tilde p$ in $\mathcal A$ with larger $L$. Near $\tilde p$ every point $x$ with $L(x)>L(\tilde p)$ belongs to $U$. By (C2) $L$ is there of class $C^{1,1}$, with a timelike differential, and it decreases to the future. In a chart let
+\[
+f(x)=-dL(\tilde p)(x-\tilde p)+C'|x-\tilde p|^2 .
+\]
+If $C'$ is large, $L(\tilde p)-L(x)<f(x)$ for $x\ne\tilde p$ near $\tilde p$. So $f$ is smooth, near $\tilde p$ $df$ is timelike and $f$ increases to the future, and
+\begin{equation}\label{eq:un-f}
+\{f\le0\}\setminus\{\tilde p\}\subset U\qquad\text{near }\tilde p .
+\end{equation}
+
+\step{Step 4: a larger common part.} By Step~2(c) at $\tilde p$ and by \eqref{eq:un-f}, $\psi$ satisfies on $\{f\le0\}$ the hypotheses of Theorem~\ref{thm:un-local}, with $\psi(\tilde p):=\hat\psi(\tilde p)$. So there is an injective isometric map $\Phi$ of a coordinate ball $B_\varrho(\tilde p)$ into $N$ that carries fluid to fluid and is equal to $\psi$ on $\{f\le0\}\setminus\{\tilde p\}$. Let $\mathcal N=\{x\in B_{\varrho/2}(\tilde p):f(x)<\varsigma_0\}$. If $\varsigma_0>0$ is small, then $\mathcal N\setminus U\subset B_{\varrho/4}(\tilde p)$, by \eqref{eq:un-f} and compactness.
+
+\emph{$U\cup\mathcal N$ is a past set.} Along a causal curve from a point of $\mathcal N$ to the past $f$ decreases. So before it enters $U$ it stays in $\mathcal N\setminus U\subset B_{\varrho/4}(\tilde p)$.
+
+\emph{$\Phi=\psi$ on $\mathcal N\cap U$.} If $\varsigma_0$ is small, the integral curve of the past directed gradient of $f$ that starts at such a point reaches $\{f<0\}$ within $B_\varrho(\tilde p)$, and it stays in $U$. Use (U).
+
+So $\psi$ and $\Phi$ together are an isometric map $\psi_1$ on $U\cup\mathcal N$. \emph{It is injective.} Let $\psi_1(x)=\psi_1(y)$. Let $c$ be a past directed timelike geodesic from $x$, and $c_1$ the geodesic from $y$ with $d\psi_1(\dot c_1(0))=d\psi_1(\dot c(0))$, both inextendible in $M$. They stay in $U\cup\mathcal N$ and enter $M^-$, and $\psi_1\circ c=\psi_1\circ c_1$ on the common interval of the parameter. We may assume that the interval of $c$ is not longer than that of $c_1$. Let $c(t)\in M^-$. Suppose that $c_1(t)\in J^+(S_0)$. Then $c_1$ meets $S_0$ at some $t_1\ge t$, and $\psi_1(c_1(t_1))=c_1(t_1)\in S_0$. But $\psi_1\circ c_1$ is in $N^-$ at the parameter $t$, since $\psi_1(c_1(t))=\psi_1(c(t))=c(t)$, and it stays there. This is a contradiction. So $c_1(t)\in M^-$ and $c_1(t)=c(t)$, with the same velocity. Hence $c=c_1$ and $x=y$.
+
+So $(U\cup\mathcal N,\psi_1)$ is a common part that contains $\tilde p\notin U$. This contradicts the definition of $U$. We have proved: \emph{there are no corresponding boundary points.}
+
+\step{Step 5: the union.} In particular $S_0\subset U$, since a point of $S_0\setminus U$ corresponds to itself. Let $\mathcal X$ be the disjoint union of $M$ and $N$ with $x$ and $\psi(x)$ identified for $x\in U$. By Step~4 it is Hausdorff. So it is a manifold with a $C^{1,1}$ metric, and it is a weak solution, because this is a local property. $M$ and $N$ are past sets of $\mathcal X$: a causal curve that leaves $N$ to the past would run in $U$ and then leave $\psi(U)$ inside $M$, but $U$ is a past set of $M$; in the same way for $M$ with Step~1(a).
+
+\emph{$S_0$ is a Cauchy surface of $\mathcal X$.} Let $c$ be an inextendible causal curve. If it has a point $x\in J^+(S_0)$, say in $M$, its part before $x$ lies in $M$ and is inextendible to the past there, so it meets $S_0$. If it has no such point, it is an inextendible curve of $M$ in $M^-$, which is impossible. If it met $S_0$ twice, its part before the second meeting would lie in the past set $N$, where $S_0$ is a Cauchy surface; this is impossible, too.
+
+So we have shown:
+\begin{equation}\label{eq:un-union}
+\text{$M$ and $N$ are contained in a common weak development.}
+\end{equation}
+If $N$ is maximal, then $N=\mathcal X$, and $M$ is contained in $N$. The embedding is unique by Step~1(b).
+
+\step{Step 6: maximal developments.} The following holds for arbitrary data. Embeddings of weak developments are unique, by (U) along timelike curves to the past, and their images are past sets, as in Step~1(a). Let a family of weak developments be given that is totally ordered by inclusion. Its union $\mathcal X$ is Hausdorff, since two points lie in one member. A causal curve of $\mathcal X$, followed to the past from a point of a member, stays in this member. So $S_0$ is a Cauchy surface of $\mathcal X$, as in Step~5. \emph{$\mathcal X$ has a countable basis.} Let $\mathcal T$ be the set of all vectors $\xi$ at points of $P^-\setminus S_0$ for which $\exp\xi$ is defined in $\mathcal X$. This is an open subset of the tangent bundle of $P^-\setminus S_0$, so it has a countable basis, and $\exp$ is continuous on it. Every $x\in\mathcal X$ lies in a member, and there it is the end of a longest causal curve that starts at a point $y\ll x$ of $P^-\setminus S_0$. By (C2) this curve is a geodesic. So $\mathcal X$ is a continuous image of $\mathcal T$. Hence every open covering of $\mathcal X$ has a countable subcovering, in particular one by charts. So $\mathcal X$ is a weak development. Manifolds with a countable basis have at most the cardinality of the continuum. So the isometry classes of weak developments form a set, and Zorn's lemma gives a maximal weak development that contains a given one. This and \eqref{eq:un-union} prove Theorem~\ref{thm:un-max}(i). \qed
+
+\subsection{What all maximal developments have in common}\label{sec:un-common}
+
+\step{Proof of Theorem~\ref{thm:un-max}(ii), (iii), (iv).}
+Let $N$ be a maximal weak development, and $\operatorname{Sing}=\operatorname{Sing}(N)$. As $P$ is strong, $\operatorname{Sing}\subset J^+(S_0)$. \emph{$J^+(\operatorname{Sing})$ is closed.} Let $x_j\to x$ with $x_j\ge y_j\in\operatorname{Sing}$, and $\hat x\gg x$. For large $j$ the points $y_j$ lie in the compact set $J^-(\hat x)\cap J^+(S_0)$, and a limit point $y$ of them is in $\operatorname{Sing}$ and satisfies $y\le x$. So $\mathfrak D(N)$ is open, and it is a past set. $P$ is a strong development. By (i) it is contained in $N$, so a neighbourhood of $S_0$ in $N$ is strong and $S_0\cap\operatorname{Sing}=\emptyset$. As $P$ is strong, all points of $P^-\setminus S_0$ are strong points, too. Hence $P^-\subset\mathfrak D(N)$. As in \cite[Proposition~2.11]{Paper2} $S_0$ is a Cauchy surface of $\mathfrak D(N)$, because causal curves in $\mathfrak D(N)$, followed to the past, stay there. So $\mathfrak D(N)$ is a strong development. Let $M$ be any strong development. By (i) it is contained in $N$. Its image is a past set in which $N$ is strong. So it does not meet $J^+(\operatorname{Sing})$, and $M$ is contained in $\mathfrak D(N)$. If $N'$ is another maximal weak development, $\mathfrak D(N)$ and $\mathfrak D(N')$ are thus contained in each other, and by (U) the compositions of the embeddings are the identity. This proves (ii).
+
+If $\operatorname{Sing}(N)=\emptyset$, then $N=\mathfrak D(N)$ is a strong development, so it is contained in every maximal weak development $N'$. As $N$ is maximal, $N'$ is isometric to it. This is (iii).
+
+(iv) A $C^\infty$ development with $\eps>\eps_s$, or for a gas, is strong. So the proof of (ii) applies if $\operatorname{Sing}(N)$ is replaced by the set of all points that have no neighbourhood in which metric and fluid are $C^\infty$ in suitable $C^{2,1}$ charts, with $\eps>\eps_s$. The changes between two such charts are $C^\infty$ by \eqref{eq:un-isom}, so $\mathfrak D(N)$ is a $C^\infty$ development, and it contains every other one. Let $\mathcal M$ be the maximal development of \cite{ChoquetBruhatGeroch1969}. It contains $P$ and $\mathfrak D(N)$, by maps that are the identity near $S_0$. Conversely $P^-\cup J^+_{\mathcal M}(S_0)$ is a $C^\infty$ development in our sense, so it is contained in $\mathfrak D(N)$. By (U) the futures of $S_0$ in both are isometric. \qed
+
+\step{Proof of Theorem~\ref{thm:un-sharp}(i).} Let $N$ be a maximal weak development that contains $M$; it exists by Theorem~\ref{thm:un-max}(i). $M$ is a past set of $N$. So $J^+(\operatorname{Sing}(N))\cap M$ is the causal future in $M$ of the set $\operatorname{Sing}(N)\cap M$. By (b) $X\subset\operatorname{Sing}(N)$, because near a point where $N$ is strong $T$, for a gas $(n,s,u)$, is Lipschitz. By (a) $\operatorname{Sing}(N)\cap M\subset J^+(X)$. Together $J^+(\operatorname{Sing}(N))\cap M=J^+(X)\cap M$, that is, $\mathfrak D(N)\cap M=M\setminus J^+(X)$. By Theorem~\ref{thm:un-max}(ii) $\mathfrak D(N)$ is contained in every maximal weak development. \qed
+
+\medskip
+Condition (c) implies (b): at a shock point of a radiation fluid $\eps$ jumps, and $-\eps$ is an eigenvalue of $T^a{}_b$; for a gas $s$ jumps.
+
+\subsection{Sharpness}\label{sec:un-sharp}
+
+\begin{lemma}[a changed cell is seen]\label{lem:un-cell}
+Let $\mathcal B$ be a manifold and $O\subset\mathcal B$ an open set such that every point of $\partial O$ is a limit of points of $\mathcal B\setminus\overline O$. Let $(g_1,p_1,\dots)$ and $(g_2,p_2,\dots)$ be two solutions of Einstein's equations on $\mathcal B$ with metrics of class $C^{1,1}$ and perfect fluids, equal outside $O$, such that $p_1$ and $p_2$ are continuous in $O$ and have different limits at a point $x_0\in\partial O$ from $O$. Let $\hat N$ be a manifold with a $C^{1,1}$ metric that contains $(\mathcal B,g_2)$ as an open part. Then there is no injective isometric $C^2$ map $\chi:(\mathcal B,g_1)\to\hat N$ that is the identity on $\mathcal B\setminus\overline O$.
+\end{lemma}
+
+\begin{proof}
+Suppose that there is one. By continuity $\chi=\id$ on $\partial O$. So for $x\in O$ near $x_0$ the point $\chi(x)$ is near $x_0$, hence in $\mathcal B$. As $\chi$ is injective, it is in $O$. The map $\chi$ carries $G[g_1]$ to $G[g_2]$ almost everywhere, and so the pressures, which are the threefold eigenvalues of $T^a{}_b$. By continuity $p_2(\chi(x))=p_1(x)$ for all $x\in O$ near $x_0$. For $x\to x_0$ also $\chi(x)\to x_0$, a contradiction.
+\end{proof}
+
+\step{Proof of Theorem~\ref{thm:un-sharp}(ii).} There are points $x\in W$ and $y\in X$ with $y\le x$. As $W$ is a past set, $y\in W$. As $M$ is a past set of $N$, $W\cap M$ is an open past set of $M$. By (c) there is a shock point $q\in W\cap M$ in the future of $S_0$, for a gas with (W). Let $\Uc$ be a neighbourhood of $q$ in $M$ with compact closure in $W\cap(M\setminus P^-)$. We apply \cite[Theorem~3.7]{Paper2}, which changes the solution only in $\Uc$, to $M$, $q$, $\Uc$, with one burst: there is a weak solution $(M,g_1)$ that is equal to $(M,g)$ outside an open cell $O$ with compact closure $\overline O\subset\Uc$ and for which $S_0$ is a Cauchy surface. \textup{(}There $S_0$ is smooth, but the proof, \cite[Lemma~2.10]{Paper2}, needs only that $S_0$ is of class $C^1$.\textup{)} So it is a weak development of the same data. In $O$ the pressures $p$ of $g$ and $p_1$ of $g_1$ are continuous up to $\partial O$, and $p_1<p$ on $\overline O$. In suitable coordinates $\overline O$ is a closed cylinder. Let $N_1$ be a maximal weak development that contains $(M,g_1)$. Suppose that there is an injective isometric $C^2$ map $\chi:W\to N_1$ that is the identity on $W\cap P^-$.
+
+Let $x_0\in\overline O$ be a point where a time function of $(M,g)$ is smallest. A timelike curve from $x_0$ to the past until $M^-$ lies in $W\cap M$ and meets $\overline O$ only in $x_0$. Let $\mathcal B\subset W\cap M$ be a small ball around $x_0$ in the coordinates mentioned. Then $\mathcal B\setminus\overline O$ is connected. Outside $\overline O$ the metrics $g$ and $g_1$ are the same. So by (U) $\chi$ is the identity along the curve and on $\mathcal B\setminus\overline O$. This contradicts Lemma~\ref{lem:un-cell} for $\mathcal B$, $O\cap\mathcal B$ and the solutions $g$ and $g_1$ in place of $g_1$ and $g_2$. So $N_1$ does not contain $W$. \qed
+
+\step{Proof of Theorem~\ref{thm:un-sharp}(iii).} Let $q\in M\setminus P^-$ be a shock point, for a gas with (W), $M_0$ the component of $M$ that contains it, and let $(M,g_A)$, $A\subset\NN$, be the solutions of \cite[Theorem~3.7]{Paper2} with the cells $O_1,O_2,\dots$ in a neighbourhood of $q$, for which $S_0$ is a Cauchy surface. Let $N_A$ be a maximal weak development that contains $(M,g_A)$. Let $A\ne A'$, and let $\xi$ be an isometry of $N_A$ onto $N_{A'}$ that is the identity on $P^-$. Exchanging $A$ and $A'$ if necessary, we find $j\in A\setminus A'$. The set $M_0\setminus\overline{\bigcup_iO_i}$ is connected \cite[Section~3.6]{Paper2} and meets $P^-$, and on it all $g_A$ are equal. So $\xi$ is the identity there by (U). Let $x_0\in\partial O_j$, and let $\mathcal B\subset M_0$ be a small ball around $x_0$ whose closure does not contain $q$ and meets no other $\overline{O_i}$. The restriction of $\xi$ to $\mathcal B$ contradicts Lemma~\ref{lem:un-cell} for $O_j\cap\mathcal B$, $g_A$ and $g_{A'}$, because $g_{A'}=g$ in $O_j$, and there the pressure is different. \qed
+
+\begin{remark}\label{rem:un-countable}
+Countably many maximal weak developments suffice in (ii). As $X$ has a countable dense subset, there are neighbourhoods $\Uc_1,\Uc_2,\dots$ of shock points as in (c), with compact closures, such that every neighbourhood of every point of $X$ contains one of these closures. The proof above gives for each $i$ a maximal weak development $N_i$, with a burst in $\Uc_i$, that does not contain $W$ if $\overline{\Uc_i}\subset W$. So for every $W$ as in (ii) one of the $N_i$ does not contain $W$.
+\end{remark}
+
+\step{Proof of Corollary~\ref{cor:un-A}.} The data are $C^\infty$ with $\eps>0$, so they are strong. In the case of \cite[Theorem~A(iii)]{Paper2} the initial surface is the smaller shell $S'$. By Lemma~\ref{lem:un-past} $P^-\cup M$ is a weak development, and maximal future developments in the wide sense correspond to maximal weak developments. The sphere $X$ is compact. By \cite[Theorem~A, Theorem~5.6(i), (ii) and Theorem~5.3(ii)]{Paper2} $M$ is $C^\infty$ with $\eps>0$ outside $J^+(X)$, the shock starts on $X$, and all its later points are shock points. This is (a) and (c). For the second statement let $W=D'\cup(P^-\setminus S_0)$. This is an open past set of $P^-\cup N^+$. An embedding of $D'$ in a maximal future development is continued by the identity on $P^-$, as in Lemma~\ref{lem:un-past}(ii). So Theorem~\ref{thm:un-sharp} gives all statements on radiation.
+
+For the solutions of \cite[Theorem~C]{Paper2} on a $C^\infty$ background the same references give (a), and (b) holds because $\eps$ jumps at the shock. Now let the background be a static star as in the corollary. By \cite[Theorem~5.6]{Paper2} $M$ is $C^\infty$ in the star outside $J^+(X)$, and it is unchanged near the surface and outside. So (a) holds by Lemma~\ref{lem:un-star}, and (b) as before. The data are strong: inside the star they are $C^\infty$ with $\eps>0$ and have a $C^\infty$ solution on both sides of $S_0$, and near the surface and outside they are those of the static solution. In a shell inside the star, near its surface, both are $C^\infty$ solutions with the same data. So they are isometric near $S_0$ there, and together they form a strong solution $P$ on a neighbourhood of $S_0$. If this neighbourhood is small enough, $S_0$ is a Cauchy surface of it, by the proof of \cite[Lemma~2.14]{Paper2} for both sides of $S_0$. \qed
+
+\subsection{The entropy inequality is needed}\label{sec:un-entropy}
+
+\begin{proposition}\label{prop:un-entropy}
+Let $p=\eps/3$, and let $(M,g)$ be a $C^\infty$ solution with $\eps>0$ and with a smooth spacelike Cauchy surface $S_0$. Let $\Uc$ be a non-empty open set in the future or in the past of $S_0$, and $0<y<1$. There are an open cell $O$ with compact closure in $\Uc$ and a metric $\tilde g$ of class $C^{1,1}$ on $M$ for which $S_0$ is a Cauchy surface, and which satisfies Einstein's equations almost everywhere for a radiation fluid with bounded velocity. Outside $O$ it is equal to $g$, fluid included, and in $O$ its pressure is $y^4p$. Moreover:
+\begin{enumerate}
+\item If $\Uc$ lies in the future of $S_0$, there is no manifold with a $C^{1,1}$ metric in which both $(M,g)$ and $(M,\tilde g)$ can be embedded by injective isometric $C^2$ maps that agree near $S_0$.
+\item If $\Uc$ lies in the past of $S_0$, there is an open set $M_1\subset M$ that contains $O$ and $J^+(S_0)$, such that $(M_1,\tilde g)$ is a weak solution, the entropy inequality included, with the Cauchy surface $S_0$. Again $(M,g)$ and $(M_1,\tilde g)$ have no common extension in the sense of \textup{(i)}.
+\end{enumerate}
+\end{proposition}
+
+So without the entropy inequality Theorem~\ref{thm:un-max} is false for \emph{every} $C^\infty$ solution for radiation with $\eps>0$, and with it there is no uniqueness to the past.
+
+\begin{proof}
+Let $\mathsf t$ be a time function of $(M,g)$ as in (C4), $q_0\in\Uc$ and $t_1=\mathsf t(q_0)$. We use the construction of \cite[Sections~3.4 and~3.5]{Paper2} for radiation with one cell and with the surface $\{\mathsf t=t_1\}$ in place of the shock. Let $\overline{B_0}\subset\{\mathsf t=t_1\}$ be a small closed ball around $q_0$, and let $O$ consist of the streamlines that start in $B_0$, for the proper times $0<\sv<\sv_1$. For small $\sv_1$ the closure of $O$ is in $\Uc$, and in the smooth coordinates $(\zeta,\sv)$, $\zeta\in\overline{B_0}$, the flux is $\sg\,nu=j(\zeta)\,\partial_{\sv}$ with $j>0$. Choose $\theta$ with \cite[(3.7)]{Paper2}, that is, $y^3<1-\theta<\frac12y(3+y^4)^{1/2}$; this is possible for every $y\in(0,1)$. Then $(g,(1-\theta)nu,y^4p)$ is a strict subsolution on $O$, and as in \cite[Section~3.5]{Paper2} one obtains $\tilde g$, arbitrarily close to $g$ in $C^1$. In that section the shock is used only for the entropy. Here nothing is produced at the start of the cell, and the entropy current of $\tilde g$ has the divergence
+\begin{equation}\label{eq:un-debt}
+\theta\,j(\zeta)\,1_{B_0}(\zeta)\,\big[\delta(\sv-\sv_1)-\delta(\sv)\big].
+\end{equation}
+If $\tilde g$ is close to $g$, $S_0$ is a Cauchy surface for $\tilde g$ by \cite[Lemma~2.10]{Paper2} or its time-reversed form, and $d\mathsf t$ is timelike for $\tilde g$.
+
+(i) Let $\iota,\iota_1$ be such embeddings of $(M,g)$ and $(M,\tilde g)$ in $\hat N$. Let $x_0\in\overline O$ be a point where $\mathsf t$ is smallest. As in the proof of Theorem~\ref{thm:un-sharp}(ii), with a timelike curve from $x_0$ to $S_0$, $\iota=\iota_1$ on $\mathcal B\setminus\overline O$ for a small ball $\mathcal B$ around $x_0$. We identify $\mathcal B$ with $\iota_1(\mathcal B)$. Then $\iota$ contradicts Lemma~\ref{lem:un-cell}.
+
+(ii) Let $M_1=M\setminus J^-(\overline{B_0})$, where $J^-$ is formed with $\tilde g$. The set that is removed is closed and lies in $\{\mathsf t\le t_1\}$ and in the past of $S_0$. So $M_1$ is open and contains $O$ and $J^+(S_0)$. By \eqref{eq:un-debt} entropy is not destroyed in $M_1$. $M_1$ contains with a point its causal future. Let $c$ be an inextendible causal curve of $M_1$. It has no future endpoint in $M$, since such a point would be in $M_1$. So if $c$ has a point in $J^-(S_0)$, it meets $S_0$. Otherwise it lies in $J^+(S_0)\setminus S_0$, a past endpoint in $M$ would lie in $J^+(S_0)\subset M_1$, so $c$ is inextendible in $M$ and meets $S_0$, a contradiction. It meets $S_0$ only once, as in $M$. The proof that there is no common extension is that of (i), with a point $x_0$ where $\mathsf t$ is largest and a timelike curve from it to the future until $S_0$.
+\end{proof}
+
+\subsection{Data that are singular somewhere on the initial surface}\label{sec:un-weakdata}
+The data may fail to be strong at some points of $S_0$. An example is a static star whose law does not satisfy the condition in (B), for instance a star that consists of a liquid, $\eps_s>0$. Then uniqueness holds away from the influence of these points. For arbitrary data and a weak development $N$ let
+\[
+\mathfrak D^+(N)=\{x\in J^+(S_0):J^-(x)\cap J^+(S_0)\cap\operatorname{Sing}(N)=\emptyset\}.
+\]
+For strong data and maximal $N$ this is $\mathfrak D(N)\cap J^+(S_0)$.
+
+\begin{theorem}\label{thm:un-weakdata}
+Let $N$ and $N'$ be maximal weak developments of the same data, for a law \eqref{eq:un-L} or a gas \eqref{eq:un-G}. Then $S_0\cap\operatorname{Sing}(N)=S_0\cap\operatorname{Sing}(N')$, and there is exactly one isometry of $\mathfrak D^+(N)$ onto $\mathfrak D^+(N')$ that carries fluid to fluid and is the identity on $S_0\setminus\operatorname{Sing}(N)$.
+\end{theorem}
+
+\begin{corollary}\label{cor:un-star}
+Let $M$ be a solution of \cite[Theorem~5.6]{Paper2} on the background of a static star in vacuum, for any law \eqref{eq:un-L} with $c_s<1$ that is $C^\infty$ for $\eps>\eps_s$, and let $X$ be the sphere on which its shock begins. Every maximal future development in the wide sense contains all points of $M$ whose causal past meets neither $X$ nor the surface of the star on $S_0$.
+\end{corollary}
+
+\begin{proof}[Proof of the corollary]
+As in the proof of Corollary~\ref{cor:un-A}, the data are induced by a weak solution $P$. Let $N$ be a maximal weak development that contains $P^-\cup M$. The solution $M$ is strong outside $J^+(X)$ and the surface of the star. This surface is static, so its points lie in the future of its points on $S_0$. Hence the points in question are in $\mathfrak D^+(N)$.
+\end{proof}
+
+Theorem~\ref{thm:un-weakdata} follows from a version of Theorem~\ref{thm:un-max}(i) for a part of the initial surface.
+
+\begin{proposition}\label{prop:un-part}
+Let data on $S_0$ be given, and $S_r\subset S_0$ open. Let $M$ be a strong solution with the Cauchy surface $S_r$, such that $P_r^-:=J^-_M(S_r)$ is a relatively open part of $P^-$, metric and fluid included. Let $N$ be a weak development of the data on $S_0$. There is a weak development $\mathcal X$ of these data that contains $N$ and into which $M$ is embedded by a map $\Phi$ that is the identity on $P_r^-$. For every $x\in J_M^+(S_r)$ one has $J^-(\Phi(x))\cap J^+(S_0)\subset\Phi(J_M^+(S_r))$. The map $\Phi$ is unique. If $N$ is maximal, $\mathcal X=N$.
+\end{proposition}
+
+\begin{proof}
+Let $D_r=\{x\in J^+_N(S_0):J^-(x)\cap S_0\subset S_r\}$. This set is relatively open in $J^+(S_0)$, because for $\hat x\gg x$, $\hat x\to x$, the compact sets $J^-(\hat x)\cap S_0$ shrink to $J^-(x)\cap S_0$. \emph{$N_r:=P_r^-\cup D_r$ is a weak development of the data on $S_r$, with the past $P_r^-$.} It is open in $N$. Let $c$ be an inextendible causal curve of $N_r$. If it has a point $x\in D_r$, then to the past it stays in the compact set $J^-(x)\cap J^+(S_0)\subset D_r$ until it meets $S_0$, in $S_r$. Otherwise it lies in $P_r^-\setminus S_r$ and is inextendible in $M$, because $P_r^-$ is closed in $M$; so it meets $S_r$, a contradiction. It meets $S_r$ only once, because $S_0$ is a Cauchy surface of $N$.
+
+The data on $S_r$ are strong, and $M$ is a strong development of them. By Steps 1 to 4 of Section~\ref{sec:un-global} there is a largest common part $(U,\psi)$ of $M$ and $N_r$, $S_r\subset U$, and there are no corresponding boundary points in $M$ and $N_r$. \emph{There are none in $M$ and $N$ either.} Let $x_j\in U$, $x_j\to p\in M\setminus U$ and $\psi(x_j)\to p'\in N$. As $P_r^-\subset U$, $p$ and, for large $j$, $x_j$ lie in the future of $S_r$, so $p'\in J^+(S_0)$. Fix $\hat p\gg p$ in $M$, and let $K$ be the compact set $J_M^-(\hat p)\cap S_r$. For large $j$ $J^-(\psi(x_j))\cap S_0\subset K$. Indeed, a causal curve in $N$ from $\psi(x_j)$ to the past until $S_0$ lies in $D_r$, hence in the past set $\psi(U)$ of $N_r$, and its image under $\psi^{-1}$ is a causal curve from $x_j\ll\hat p$ to the same point of $S_r$. Now let $x\in S_0$ with $x\le p'$. Take $y_i\ll x$ with $y_i\to x$. Then $y_i\ll p'$, so $y_i\ll\psi(x_j)$ for some large $j$, and a timelike curve between these points meets $S_0$ in a point $y_i'\in K$. A limit point $y'\in K$ of the $y_i'$ satisfies $x\le y'$. As $S_0$ is a Cauchy surface, $x=y'\in K$. So $J^-(p')\cap S_0\subset K\subset S_r$, that is, $p'\in D_r\subset N_r$. Then $p$ and $p'$ correspond in $M$ and $N_r$, a contradiction.
+
+So the union $\mathcal X$ of $N$ and $M$, glued along $\psi:U\to\psi(U)$, is Hausdorff and a weak solution. $N$ is a past set of $\mathcal X$, since a curve that leaves it to the past would leave the past set $U$ of $M$. A causal curve from a point of $J_M^+(S_r)$ to the past stays in $M$ until it meets $S_0$: a point of $\psi(U)$ in the future of $S_0$ lies in $D_r$, so the curve stays in $D_r$ until it meets $S_0$, and $\psi(U)$ is a past set of $N_r$ by Step~1(a). \emph{$S_0$ is a Cauchy surface of $\mathcal X$.} Let $c$ be an inextendible causal curve. If it has a point $x$ in $J_N^+(S_0)$ or in $J_M^+(S_r)$, then to the past it stays in the compact set $J_N^-(x)\cap J_N^+(S_0)$, or $J_M^-(x)\cap J_M^+(S_r)$, as long as it does not meet $S_0$. So it meets $S_0$. Otherwise it lies in $P^-\setminus S_0$ and is inextendible in $N$, a contradiction. It meets $S_0$ only once, because before a point of $S_0$ it runs in $N$. So $\mathcal X$ is a weak development, and the inclusion $\Phi$ of $M$ has the property stated for $J^-(\Phi(x))$. It is unique by (U) along timelike curves to $S_r$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:un-weakdata}]
+Let $S_r=S_0\setminus\operatorname{Sing}(N)$, let $\mathfrak D^-(N)$ be the set of all $x\in P^-$ for which $J^+(x)\cap P^-$ does not meet $\operatorname{Sing}(N)$, and $M=\mathfrak D^-(N)\cup\mathfrak D^+(N)$. As in Section~\ref{sec:un-common}, $\mathfrak D^\pm(N)$ are relatively open in $J^\pm(S_0)$, and they contain no points of $S_0$ except those of $S_r$. So $M$ is an open subset of $N$ in which $N$ is strong. An inextendible causal curve of $M$ through a point of $\mathfrak D^+(N)$, followed to the past, or through a point of $\mathfrak D^-(N)$, followed to the future, stays in $\mathfrak D^\pm(N)$ until it meets $S_0$. So $S_r$ is a Cauchy surface of $M$. By Proposition~\ref{prop:un-part} there is an embedding $\Phi$ of $M$ in $N'$ that is the identity on $\mathfrak D^-(N)$. The set $\Phi(\mathfrak D^+(N))$ consists of points where $N'$ is strong, and it contains with a point $x$ the set $J^-(x)\cap J^+(S_0)$. So it is contained in $\mathfrak D^+(N')$, and $S_r\subset S_0\setminus\operatorname{Sing}(N')$. Now exchange $N$ and $N'$. By (U), along timelike curves to $S_0$, the two compositions are the identity. An isometry as in the theorem preserves the direction of time, since it maps $J^+(S_0)$ to itself near $S_r$. So its differential is the identity on $S_r$, and it is unique, too.
+\end{proof}
+
+\subsection{Limits and earlier work}\label{sec:un-remarks}
+
+\step{What is not covered.} (1) \emph{Weak metrics that are less regular than $C^{1,1}$.} The proof uses bounded curvature in \eqref{eq:un-hats} and \eqref{eq:un-ricci}. (2) \emph{Dust}, $c_s=0$: \eqref{eq:un-coercive} fails. (3) \emph{Gases with vacuum}, and surfaces of stars that do not have the regularity (B), for instance for polytropes with an index above $2$. Such points are allowed in weak solutions for a law \eqref{eq:un-L}, but they count as singular. We claim nothing about their future; uniqueness may well hold there. (4) \emph{Stability.} We prove uniqueness and no estimate for the difference of solutions with different data. (5) \emph{Other barotropic laws at the shock.} Theorem~\ref{thm:un-max} and Theorem~\ref{thm:un-sharp}(i) hold for all laws \eqref{eq:un-L}. For (ii) and (iii) one needs solutions that are changed behind a shock. Without symmetry \cite[Theorem~3.7]{Paper2} gives them for radiation and for gases with (W); for other laws we have them only behind shocks as in Sections~\ref{sec:gas} and~\ref{sec:density}. (6) \emph{Points outside $M$.} By Theorem~\ref{thm:un-sharp}(ii) no part of a maximal $N\supset M$ that meets $J^+(X)$ is common to all maximal developments. We do not know whether $N$ can be chosen such that $N\setminus J^+(X)$ is common to all: the continuation $N$ of $M$ may have further singularities that are not in the future of $X$. (7) ``Maximal'' and ``globally hyperbolic'' refer to light cones. In the literature on shocks without gravity these words refer to the sound cones, and the shock lies inside the maximal classical development \cite{Christodoulou2019,AbbresciaBlueSbierskiSpeck2025}.
+
+\step{Earlier work.} Relative entropy goes back to Dafermos \cite{Dafermos1979} and DiPerna \cite{DiPerna1979}, see \cite{Dafermos2016}. For balance laws with a convex entropy on a \emph{given} curved spacetime, the Euler equations included, LeFloch \cite{LeFloch2013} proved weak--strong uniqueness and stability. By its abstract the strong solution need only be continuous there, and vacuum is allowed, so for a given metric this is in part stronger than what we use. See also \cite{BeigLeFloch2014}, and \cite{LeFloch2026} for elastic materials and fluids. For the Newtonian equations with a physical vacuum boundary Luo, Xin and Zeng \cite{LuoXinZeng2014} proved uniqueness of classical solutions. For Einstein's equations with matter Parlongue \cite{Parlongue2011} proved local geometric uniqueness without loss of derivatives for solutions of the same regularity. The maximal development of smooth data is due to Choquet-Bruhat and Geroch \cite{ChoquetBruhatGeroch1969}, see also \cite{Sbierski2016}. What we have not found in the literature is weak--strong uniqueness with an unknown metric and without a common gauge. Our search was short, and of \cite{LeFloch2013,LeFloch2026,Parlongue2011} we have read only the abstracts.

@@ -1,0 +1,26 @@
+law          largest defect of (5.3)   largest angle/sqrt(tau/w) in the later steps 1, 4, 7, 10, 13   last tau/w
+p = 0 eps       1.8e-58                   2.31  2.30  2.30  2.30  2.30           9e-16
+OK      0: 12 random strict subsolutions, 1 + 14 steps, (5.3) holds to 50 digits
+OK      0: (5.9), the angle is at most 6 sqrt(tau/w) in every later step   [largest 2.90]
+p = 0.1 eps     2.1e-59                   2.24  2.90  2.30  2.96  2.84           4e-16
+OK      0.1: 12 random strict subsolutions, 1 + 14 steps, (5.3) holds to 50 digits
+OK      0.1: (5.9), the angle is at most 6 sqrt(tau/w) in every later step   [largest 2.96]
+p = 0.25 eps    3.9e-59                   2.24  2.30  2.30  2.30  2.84           9e-16
+OK      0.25: 12 random strict subsolutions, 1 + 14 steps, (5.3) holds to 50 digits
+OK      0.25: (5.9), the angle is at most 6 sqrt(tau/w) in every later step   [largest 2.96]
+p = 0.6 eps     4.3e-59                   3.00  1.33  2.84  2.30  2.30           9e-16
+OK      0.6: 12 random strict subsolutions, 1 + 14 steps, (5.3) holds to 50 digits
+OK      0.6: (5.9), the angle is at most 6 sqrt(tau/w) in every later step   [largest 3.00]
+p = 1 eps       1.4e-59                   2.31  2.30  2.30  2.30  2.22           4e-16
+OK      1: 12 random strict subsolutions, 1 + 14 steps, (5.3) holds to 50 digits
+OK      1: (5.9), the angle is at most 6 sqrt(tau/w) in every later step   [largest 2.97]
+p = 2 eps       1.6e-59                   2.30  2.30  2.30  2.84  2.30           2e-16
+OK      2: 12 random strict subsolutions, 1 + 14 steps, (5.3) holds to 50 digits
+OK      2: (5.9), the angle is at most 6 sqrt(tau/w) in every later step   [largest 2.90]
+radiation       9.5e-59                   2.99  3.87  2.30  2.84  2.84           9e-16
+OK      radiation: 12 random strict subsolutions, 1 + 14 steps, (5.3) holds to 50 digits
+OK      radiation: (5.9), the angle is at most 6 sqrt(tau/w) in every later step   [largest 3.87]
+any p, w, n     2.9e-59                   2.31  2.30  2.30  2.22  2.30           9e-16
+OK      any p, w, n: 12 random strict subsolutions, 1 + 14 steps, (5.3) holds to 50 digits
+OK      any p, w, n: (5.9), the angle is at most 6 sqrt(tau/w) in every later step   [largest 2.96]
+RESULT: all checks passed

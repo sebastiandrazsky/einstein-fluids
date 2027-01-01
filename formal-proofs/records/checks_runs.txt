@@ -1,0 +1,27 @@
+Computer 1: Apple M2, 24 GB, macOS. The machine was very busy, so the elapsed time is much longer than the processor time.
+Python 3.12.15 numpy 2.6.0 scipy 1.18.1 sympy 1.14.0 mpmath 1.3.0 Darwin arm64
+check                           result      wall s   CPU s     MB
+01_algebra                      passed          27       4     95
+02_chain                        passed         218      34     38
+03_one_step                     passed          14       2     71
+04_scalar_curvature             passed          30       7     79
+08_mixtures                     passed           9       6     69
+
+Computer 2: Intel i7-8809G, 16 GB, Ubuntu 24.04, two threads shared with the check of the formal part. 09 is the second run, after a control was added.
+Python 3.12.3 numpy 2.6.0 scipy 1.18.1 sympy 1.14.0 mpmath 1.3.0 Linux x86_64
+check                           result      wall s   CPU s     MB
+05_operators_3d                 passed        2883    1880    525
+06_correction_one_variable      passed         343     286    969
+07_kernel_one_variable          passed         144     136    277
+09_kerr_body                    passed         182     178     33
+
+Computer 2, 1 January 2027, python run_all.py --quick, with the programs 10 and 11 that were added for paper 2. The machine was busy with the build of the formal part.
+Python 3.12.3 numpy 2.6.0 scipy 1.18.1 sympy 1.14.0 mpmath 1.3.0 Linux x86_64
+check                           result      wall s   CPU s     MB
+01_algebra                      passed           5       5     94
+02_chain                        passed          48      47     36
+03_one_step                     passed           3       3     61
+04_scalar_curvature             passed           9       9     71
+08_mixtures                     passed          12      10     73
+10_singular_sphere              passed         103     102    275
+11_shock_with_gravity           passed         104     103    280

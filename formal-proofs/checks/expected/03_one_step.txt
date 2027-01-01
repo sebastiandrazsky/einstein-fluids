@@ -1,0 +1,32 @@
+OK      Lemma 3.1(a): the mean of Gamma is J
+OK      Lemma 3.1(b): g(Gamma,Gamma) is constant
+OK      Lemma 3.1(c): the mean of Gamma Gamma tends to J J + sigma f f as delta -> 0   [errors 4.9e-03 2.4e-03 1.2e-03]
+OK      Lemma 3.1(e): the angle between Gamma and J is at most theta_+ - theta_-   [0.705 <= 1.234]
+mode   rho  lambda  delta   error of (4.3)  error of (4.4)  |R[g'] - R[g]|  |T[g'] - T[g]|
+  1  0e+00  1e+02  0.002        1.9e-03         3.4e-03          4.1e-02           0.72
+  1  0e+00  1e+03  0.002        8.8e-04         1.7e-03          5.1e-03           0.72
+  1  0e+00  1e+04  0.002        8.5e-04         1.5e-03          5.0e-04           0.72
+  1  0e+00  1e+06  0.004        1.7e-03         2.9e-03          4.7e-06           0.72
+  1  0e+00  1e+06  0.002        8.5e-04         1.5e-03          4.8e-06           0.72
+  1  1e-01  1e+06  0.002        1.2e-02         1.8e-02          5.0e-03           0.74
+  1  1e-02  1e+06  0.002        1.3e-03         3.0e-03          5.6e-05           0.72
+  1  1e-03  1e+06  0.002        8.9e-04         1.6e-03          5.6e-06           0.72
+  2  0e+00  1e+02  0.002        2.6e-03         4.2e-03          4.0e-02           0.72
+  2  0e+00  1e+03  0.002        8.9e-04         1.7e-03          4.4e-03           0.72
+  2  0e+00  1e+04  0.002        8.5e-04         1.5e-03          4.7e-04           0.72
+  2  0e+00  1e+06  0.004        1.7e-03         2.9e-03          4.5e-06           0.72
+  2  0e+00  1e+06  0.002        8.5e-04         1.5e-03          4.4e-06           0.72
+  2  1e-01  1e+06  0.002        1.2e-02         1.8e-02          5.7e-06           0.74
+  2  1e-02  1e+06  0.002        1.3e-03         3.0e-03          4.6e-06           0.72
+  2  1e-03  1e+06  0.002        8.9e-04         1.6e-03          4.6e-06           0.72
+OK      mode 1: |R[g'] - R[g]| falls like 1/lambda at rho = 0
+OK      mode 1: the part of the errors of (4.3), (4.4) that depends on lambda falls at least like 1/lambda from 10^2 to 10^3
+OK      mode 1: the rest is halved with delta and is below 0.01
+OK      mode 1: the error at rho = 0.1 is larger and falls with rho
+OK      mode 2: |R[g'] - R[g]| falls like 1/lambda at rho = 0
+OK      mode 2: the part of the errors of (4.3), (4.4) that depends on lambda falls at least like 1/lambda from 10^2 to 10^3
+OK      mode 2: the rest is halved with delta and is below 0.01
+OK      mode 2: the error at rho = 0.1 is larger and falls with rho
+OK      at rho = 0.1 and lambda = 10^6 the change of R in mode 2 is less than 1/100 of that in mode 1
+OK      control: with the wrong sign of H the error of (4.3) is of order one   [1.43]
+RESULT: all checks passed

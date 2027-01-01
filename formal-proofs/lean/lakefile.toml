@@ -1,0 +1,15 @@
+name = "perfectfluids"
+defaultTargets = ["Flex", "MainTheorems"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+# The proof: 156 modules in the directory Flex.
+[[lean_lib]]
+name = "Flex"
+
+# Prints the axioms of all main theorems.
+[[lean_lib]]
+name = "MainTheorems"

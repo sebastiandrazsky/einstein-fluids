@@ -1,0 +1,21 @@
+OK      (a) the error is never larger than its bound   [largest error/bound: mul 0.82, inv 0.68, exp 0.028, sqrt 0.35, log 0.027, const 0.36]
+floating point: cusp at a = -0.8299358421, b = 0.9381678722, r = 0.8532299363; 703 cells, polynomials of degree 17
+largest defects (A,R+,X,r,m,B,R-,Y): 1.6e-08 6.0e-10 6.8e-09 4.6e-10 1.0e-10 1.5e-08 8.6e-10 3.6e-09
+largest error bounds (A,R+,X,r,m,B,R-,Y): 1.1e-08 5.1e-10 6.4e-08 3.2e-10 1.1e-10 1.4e-08 5.8e-10 6.3e-08
+OK      the solution exists and is enclosed in all cells   [654 cells]
+OK      A < 0 at the point p1 = (-0.82994, 0.94217)   [A = -0.033674 +- 9.3e-11]
+OK      B > 0 and 2m < r in all cells   [B >= 0.4787, 1 - 2m/r >= 0.5132]
+OK      the slice t = const through p1 reaches a = -1 inside the region   [b in [1.122049, 1.134033] there]
+OK      and b = 0.8 inside the region   [before a = -0.690625]
+1133294 boxes below this slice. A > 0 in all of them except in boxes inside a in [-0.83606, -0.82475], b in [0.93797, 0.94250], r in [0.85318, 0.85427]
+OK      there X > 0, and these boxes lie in the zone of the second part   [X >= 19.559]
+floating point: A_b = -8.352815, A_aa = 2256.0843 at the cusp
+OK      V, V_a, V_aa and W are enclosed in all cells   [120 cells, error bounds for A, A_a, A_aa: 9.2e-11 6.6e-08 1.7e-03]
+OK      A_aa > 0 and A_b < 0 in the whole zone   [A_aa in [1269.05, 3487.62], A_b <= -7.6123]
+A = A_a = 0 is only possible for a in [-0.83003, -0.82984], b in [0.93797, 0.93828]
+OK      so the first singular sphere has r in [0.8531, 0.8533] and 2m/r in [0.464, 0.465]   [r in [0.85318, 0.85326], 2m/r in [0.4641, 0.4643]]
+OK      (d) the slice through p1 stays below b = 1.4 at a = -1.2 and below b = 0.8 at a = -0.62   [b <= 1.3464 and b <= 0.7238; static times 0.1487, 0.1452]
+OK      the two light rays from the cusp to the past reach t = 0 inside 0.62 < r < 1.2   [r >= 0.6526 and r <= 1.1852]
+OK      (e) at 4000 random points the difference to a finer solution is not larger than the error bounds   [largest ratios 0.65 0.40 0.82 0.01 0.01 0.57 0.32 0.83]
+OK      control: 1/sqrt3 replaced by 1.000001/sqrt3 gives a much larger defect of the equation for A   [8.9e-07 instead of 4.3e-11]
+RESULT: all checks passed

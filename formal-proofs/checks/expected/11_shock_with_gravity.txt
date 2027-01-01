@@ -1,0 +1,44 @@
+cusp: a = -0.8299358421, b = 0.9381678722, t_* = 0.137158510, r = 0.853229936, A_b = -8.352815, A_aa = 2256.0843, 2m/r = 0.464202
+        t          r       v_a   p_b/p_a    Lambda   y_min^4   lost %     2m/r
+ 0.139177   0.853569  0.618948   1.32267  1.000340  0.999093    0.091  0.46472
+ 0.145330   0.854626  0.658694   1.71040  1.002376  0.993687    0.631  0.46624
+ 0.155808   0.856513  0.692195   2.11968  1.006418  0.983049    1.695  0.46859
+ 0.171224   0.859536  0.717563   2.49710  1.011437  0.970018    2.998  0.47144
+ 0.193517   0.864651  0.734882   2.79776  1.016071  0.958158    4.184  0.47390
+ 0.227288   0.874231  0.745266   2.99818  1.019396  0.949750    5.025  0.47425
+ 0.249501   0.880797  0.748422   3.06247  1.020495  0.946989    5.301  0.47402
+ 0.281267   0.890189  0.750467   3.10502  1.021230  0.945146    5.485  0.47370
+ 0.316923   0.900764  0.750516   3.10604  1.021248  0.945101    5.490  0.47335
+ 0.356240   0.912497  0.748841   3.07113  1.020644  0.946615    5.339  0.47297
+ 0.399024   0.925373  0.745773   3.00841  1.019570  0.949313    5.069  0.47256
+ 0.445077   0.939382  0.741653   2.92657  1.018189  0.952792    4.721  0.47213
+ 0.494202   0.954508  0.736793   2.83342  1.016650  0.956687    4.331  0.47169
+ 0.546206   0.970739  0.731462   2.73522  1.015069  0.960708    3.929  0.47124
+ 0.600905   0.988061  0.725876   2.63654  1.013527  0.964649    3.535  0.47077
+ 0.658125   1.006458  0.720200   2.54041  1.012074  0.968378    3.162  0.47030
+ 0.717700   1.025915  0.714553   2.44869  1.010738  0.971822    2.818  0.46982
+ 0.779475   1.046416  0.709020   2.36238  1.009529  0.974949    2.505  0.46934
+ 0.843304   1.067945  0.703655   2.28190  1.008448  0.977756    2.224  0.46886
+ 0.909050   1.090485  0.698495   2.20727  1.007488  0.980255    1.975  0.46838
+ 0.976587   1.114021  0.693558   2.13831  1.006640  0.982468    1.753  0.46790
+ 1.045795   1.138536  0.688852   2.07469  1.005894  0.984421    1.558  0.46742
+ 1.116564   1.164017  0.684378   2.01605  1.005238  0.986142    1.386  0.46695
+ 1.188790   1.190447  0.680133   1.96198  1.004661  0.987657    1.234  0.46648
+ 1.262378   1.217813  0.676109   1.91210  1.004155  0.988990    1.101  0.46601
+OK      (a) t_* = 0.1372   [0.137159]
+OK      the shock is strongest at t = 0.32, r = 0.90 with Lambda = 1.021; there y_min^4 = 1 - 5.5 percent   [t = 0.317, r = 0.901, Lambda = 1.02125, 5.49 percent]
+OK      r and m are continuous at the shock, which is not imposed   [4.8e-07 1.9e-07]
+OK      (b) a finer resolution gives the same cusp and the same states at the shock   [difference of r and R_+ at four points 1.6e-12 8.4e-09 1.4e-07 4.0e-07]
+N = 2000, t = 0.16: fitted shock at r = 0.857303, the finite volume code has it +0.30 cells away; behind it the mean difference of ln eps is 5.3e-04
+N = 2000, t = 0.20: fitted shock at r = 0.866347, the finite volume code has it +0.35 cells away; behind it the mean difference of ln eps is 1.0e-03
+N = 2000, t = 0.30: fitted shock at r = 0.895739, the finite volume code has it +0.46 cells away; behind it the mean difference of ln eps is 2.5e-04
+N = 2000, t = 0.40: fitted shock at r = 0.925669, the finite volume code has it +0.40 cells away; behind it the mean difference of ln eps is 1.9e-04
+N = 2000, t = 0.50: fitted shock at r = 0.956307, the finite volume code has it +0.45 cells away; behind it the mean difference of ln eps is 1.1e-04
+N = 4000, t = 0.16: fitted shock at r = 0.857303, the finite volume code has it +0.23 cells away; behind it the mean difference of ln eps is 4.0e-04
+N = 4000, t = 0.20: fitted shock at r = 0.866347, the finite volume code has it +0.37 cells away; behind it the mean difference of ln eps is 2.9e-04
+N = 4000, t = 0.30: fitted shock at r = 0.895739, the finite volume code has it +0.40 cells away; behind it the mean difference of ln eps is 1.2e-04
+N = 4000, t = 0.40: fitted shock at r = 0.925669, the finite volume code has it +0.44 cells away; behind it the mean difference of ln eps is 8.1e-05
+N = 4000, t = 0.50: fitted shock at r = 0.956307, the finite volume code has it +0.43 cells away; behind it the mean difference of ln eps is 6.4e-05
+OK      (c) the finite volume code has the shock at the same place, within one cell
+OK      and the difference behind the shock falls with the size of the cells
+RESULT: all checks passed

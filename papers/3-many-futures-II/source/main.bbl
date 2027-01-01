@@ -1,0 +1,309 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{AbbresciaSpeck2022}
+Leo Abbrescia and Jared Speck, \emph{The emergence of the singular boundary
+  from the crease in {3D} compressible {E}uler flow}, 2022, Preprint,
+  arXiv:2207.07107.
+
+\bibitem{AbbresciaBlueSbierskiSpeck2025}
+Leonardo Abbrescia, Pieter Blue, Jan Sbierski, and Jared Speck, \emph{A
+  quasilinear wave with a supersonic shock in a weak solution interrupting the
+  classical development}, 2025, Preprint, arXiv:2511.07594.
+
+\bibitem{AnderssonMoncrief2003}
+Lars Andersson and Vincent Moncrief, \emph{Elliptic-hyperbolic systems and the
+  {E}instein equations}, Ann. Henri Poincar{\'e} \textbf{4} (2003), no.~1,
+  1--34.
+
+\bibitem{BeigLeFloch2014}
+Robert Beig and Philippe~G. LeFloch, \emph{Generalized relativistic
+  hydrodynamics with a convex extension}, Classical Quantum Gravity \textbf{31}
+  (2014), no.~12, 125005.
+
+\bibitem{BoutrosMarkfelder2026}
+Daniel~W. Boutros and Simon Markfelder, \emph{Non-uniqueness of global-in-time
+  admissible weak solutions to the isentropic compressible {E}uler equations
+  for a dense set of initial data}, 2026, Preprint, arXiv:2606.14308.
+
+\bibitem{BuckmasterDrivasShkollerVicol2022}
+Tristan Buckmaster, Theodore~D. Drivas, Steve Shkoller, and Vlad Vicol,
+  \emph{Simultaneous development of shocks and cusps for {2D} {E}uler with
+  azimuthal symmetry from smooth data}, Ann. PDE \textbf{8} (2022), no.~2,
+  Paper No. 26.
+
+\bibitem{BuckmasterShkollerVicol2023a}
+Tristan Buckmaster, Steve Shkoller, and Vlad Vicol, \emph{Formation of point
+  shocks for {3D} compressible {E}uler}, Comm. Pure Appl. Math. \textbf{76}
+  (2023), no.~9, 2073--2191.
+
+\bibitem{BuckmasterShkollerVicol2023b}
+\bysame, \emph{Shock formation and vorticity creation for {3d} {E}uler}, Comm.
+  Pure Appl. Math. \textbf{76} (2023), no.~9, 1965--2072.
+
+\bibitem{Calvo2013}
+Juan Calvo, \emph{On the hyperbolicity and causality of the relativistic
+  {E}uler system under the kinetic equation of state}, Commun. Pure Appl. Anal.
+  \textbf{12} (2013), no.~3, 1341--1347.
+
+\bibitem{ChenVasseurYu2021}
+Robin~Ming Chen, Alexis~F. Vasseur, and Cheng Yu, \emph{Global ill-posedness
+  for a dense set of initial data to the isentropic system of gas dynamics},
+  Adv. Math. \textbf{393} (2021), Paper No. 108057.
+
+\bibitem{Chen2026PC44}
+Tianyu Chen, \emph{{$C^{1,1}$} regularity of {L}ipschitz metrics with bounded
+  curvature: {2D} double-null theorem and spherically symmetric
+  {E}instein--{E}uler cases}, Partial result on Problem PC-44, Physics Commons,
+  2026, Public since 29 December, not refereed. Issue 12565,
+  \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/12565}.
+
+\bibitem{ChiodaroliFeireisl2024}
+Elisabetta Chiodaroli and Eduard Feireisl, \emph{Glimm's method and density of
+  wild data for the {E}uler system of gas dynamics}, Nonlinearity \textbf{37}
+  (2024), no.~3, Paper No. 035005.
+
+\bibitem{ChiodaroliFeireisl2024b}
+\bysame, \emph{On the density of ``wild'' initial data for the barotropic
+  {E}uler system}, Ann. Mat. Pura Appl. (4) \textbf{203} (2024), no.~4,
+  1809--1817.
+
+\bibitem{ChiodaroliKremlMachaSchwarzacher2021}
+Elisabetta Chiodaroli, Ond{\v{r}}ej Kreml, V{\'a}clav M{\'a}cha, and Sebastian
+  Schwarzacher, \emph{Non-uniqueness of admissible weak solutions to the
+  compressible {E}uler equations with smooth initial data}, Trans. Amer. Math.
+  Soc. \textbf{374} (2021), no.~4, 2269--2295.
+
+\bibitem{ChoquetBruhatGeroch1969}
+Yvonne Choquet-Bruhat and Robert Geroch, \emph{Global aspects of the {C}auchy
+  problem in general relativity}, Comm. Math. Phys. \textbf{14} (1969), no.~4,
+  329--335.
+
+\bibitem{Christodoulou2007}
+Demetrios Christodoulou, \emph{The formation of shocks in 3-dimensional
+  fluids}, EMS Monographs in Mathematics, European Mathematical Society,
+  Z{\"u}rich, 2007.
+
+\bibitem{Christodoulou2019}
+\bysame, \emph{The shock development problem}, EMS Monographs in Mathematics,
+  European Mathematical Society, Z{\"u}rich, 2019.
+
+\bibitem{ChristodoulouLisibach2016}
+Demetrios Christodoulou and Andr{\'e} Lisibach, \emph{Shock development in
+  spherical symmetry}, Ann. PDE \textbf{2} (2016), no.~1, Paper No. 3.
+
+\bibitem{ChruscielGrant2012}
+Piotr~T. Chru{\'s}ciel and James D.~E. Grant, \emph{On {L}orentzian causality
+  with continuous metrics}, Classical Quantum Gravity \textbf{29} (2012),
+  no.~14, 145001.
+
+\bibitem{Dafermos1979}
+Constantine~M. Dafermos, \emph{The second law of thermodynamics and stability},
+  Arch. Ration. Mech. Anal. \textbf{70} (1979), no.~2, 167--179.
+
+\bibitem{Dafermos2016}
+\bysame, \emph{Hyperbolic conservation laws in continuum physics}, 4th ed.,
+  Grundlehren der mathematischen Wissenschaften, vol. 325, Springer, Berlin,
+  2016.
+
+\bibitem{DiPerna1979}
+Ronald~J. DiPerna, \emph{Uniqueness of solutions to hyperbolic conservation
+  laws}, Indiana Univ. Math. J. \textbf{28} (1979), no.~1, 137--188.
+
+\bibitem{Disconzi2024}
+Marcelo~M. Disconzi, \emph{Recent developments in mathematical aspects of
+  relativistic fluids}, Living Rev. Relativ. \textbf{27} (2024), no.~1, Paper
+  No. 6.
+
+\bibitem{DisconziSpeck2019}
+Marcelo~M. Disconzi and Jared Speck, \emph{The relativistic {E}uler equations:
+  remarkable null structures and regularity properties}, Ann. Henri Poincar\'e
+  \textbf{20} (2019), no.~7, 2173--2270.
+
+\bibitem{Package}
+Sebastian Drazsky, \emph{Formal proofs and numerical checks for two papers on
+  perfect fluids in general relativity}, 2027, Version 1.0, Lean~4 and Python,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper1}
+\bysame, \emph{A {N}ash--{K}uiper theorem for perfect fluids in general
+  relativity}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper2}
+\bysame, \emph{Smooth data, many futures: non-uniqueness after shock formation
+  for the {E}instein--{E}uler equations}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{EperonReallSbierski2019}
+Felicity~C. Eperon, Harvey~S. Reall, and Jan~J. Sbierski, \emph{Predictability
+  of subluminal and superluminal wave equations}, Comm. Math. Phys.
+  \textbf{368} (2019), no.~2, 585--626.
+
+\bibitem{FeireislKlingenbergMarkfelder2020}
+Eduard Feireisl, Christian Klingenberg, and Simon Markfelder, \emph{On the
+  density of ``wild'' initial data for the compressible {E}uler system}, Calc.
+  Var. Partial Differential Equations \textbf{59} (2020), no.~5, Paper No. 152.
+
+\bibitem{FouresBruhat1958}
+Yvonne Four{\`e}s-Bruhat, \emph{Th{\'e}or{\`e}mes d'existence en m{\'e}canique
+  des fluides relativistes}, Bull. Soc. Math. France \textbf{86} (1958),
+  155--175.
+
+\bibitem{GilbargTrudinger2001}
+David Gilbarg and Neil~S. Trudinger, \emph{Elliptic partial differential
+  equations of second order}, Classics in Mathematics, Springer, Berlin, 2001,
+  Reprint of the 1998 edition.
+
+\bibitem{GrubicLeFloch2013}
+Nastasia Grubic and Philippe~G. LeFloch, \emph{Weakly regular
+  {E}instein--{E}uler spacetimes with {G}owdy symmetry: the global areal
+  foliation}, Arch. Ration. Mech. Anal. \textbf{208} (2013), no.~2, 391--428.
+
+\bibitem{IsenbergMaxwellPollack2005}
+James Isenberg, David Maxwell, and Daniel Pollack, \emph{A gluing construction
+  for non-vacuum solutions of the {E}instein-constraint equations}, Adv. Theor.
+  Math. Phys. \textbf{9} (2005), no.~1, 129--172.
+
+\bibitem{Juettner1911}
+Ferencz J{\"u}ttner, \emph{Das {M}axwellsche {G}esetz der
+  {G}eschwindigkeitsverteilung in der {R}elativtheorie}, Ann. Phys.
+  \textbf{339} (1911), no.~5, 856--882.
+
+\bibitem{KlainermanWangYangYu2026}
+Sergiu Klainerman, Qian Wang, Shiwu Yang, and Pin Yu, \emph{Inevitable shock
+  formation for {3-D} compressible {E}uler flows}, 2026, Preprint,
+  arXiv:2608.09843.
+
+\bibitem{KunzingerSteinbauerStojkovic2014}
+Michael Kunzinger, Roland Steinbauer, and Milena Stojkovi{\'c}, \emph{The
+  exponential map of a {$C^{1,1}$}-metric}, Differential Geom. Appl.
+  \textbf{34} (2014), 14--24.
+
+\bibitem{KunzingerEtAl2014}
+Michael Kunzinger, Roland Steinbauer, Milena Stojkovi{\'c}, and James~A.
+  Vickers, \emph{A regularisation approach to causality theory for
+  {$C^{1,1}$}-{L}orentzian metrics}, Gen. Relativity Gravitation \textbf{46}
+  (2014), no.~8, Paper No. 1738.
+
+\bibitem{LeFloch2013}
+Philippe~G. LeFloch, \emph{Hyperbolic balance laws with entropy on a curved
+  spacetime: the weak--strong uniqueness theory}, J. Hyperbolic Differ. Equ.
+  \textbf{10} (2013), no.~4, 773--798.
+
+\bibitem{LeFloch2026}
+\bysame, \emph{A theory of nonlinear relativistic elastodynamics with shocks,
+  cavitation, and rank loss}, 2026, Preprint, arXiv:2611.40066.
+
+\bibitem{LeFlochRendall2011}
+Philippe~G. LeFloch and Alan~D. Rendall, \emph{A global foliation of
+  {E}instein--{E}uler spacetimes with {G}owdy-symmetry on {$T^3$}}, Arch.
+  Ration. Mech. Anal. \textbf{201} (2011), no.~3, 841--870.
+
+\bibitem{LukSpeck2018}
+Jonathan Luk and Jared Speck, \emph{Shock formation in solutions to the {2D}
+  compressible {E}uler equations in the presence of non-zero vorticity},
+  Invent. Math. \textbf{214} (2018), no.~1, 1--169.
+
+\bibitem{LukSpeck2024}
+\bysame, \emph{The stability of simple plane-symmetric shock formation for
+  three-dimensional compressible {E}uler flow with vorticity and entropy},
+  Anal. PDE \textbf{17} (2024), no.~3, 831--941.
+
+\bibitem{LuoXinZeng2014}
+Tao Luo, Zhouping Xin, and Huihui Zeng, \emph{Well-posedness for the motion of
+  physical vacuum of the three-dimensional compressible {E}uler equations with
+  or without self-gravitation}, Arch. Ration. Mech. Anal. \textbf{213} (2014),
+  no.~3, 763--831.
+
+\bibitem{MaoOhTao2023}
+Yuchen Mao, Sung-Jin Oh, and Zhongkai Tao, \emph{Initial data gluing in the
+  asymptotically flat regime via solution operators with prescribed support
+  properties}, 2023, Preprint, arXiv:2308.13031.
+
+\bibitem{Minguzzi2015}
+Ettore Minguzzi, \emph{Convex neighborhoods for {L}ipschitz connections and
+  sprays}, Monatsh. Math. \textbf{177} (2015), no.~4, 569--625.
+
+\bibitem{Nolan2003}
+Brien~C. Nolan, \emph{Dynamical extensions for shell-crossing singularities},
+  Classical Quantum Gravity \textbf{20} (2003), no.~4, 575--585.
+
+\bibitem{Parlongue2011}
+David Parlongue, \emph{Geometric uniqueness for non-vacuum {E}instein equations
+  and applications}, 2011, Preprint, arXiv:1109.0644.
+
+\bibitem{Reintjes2017}
+Moritz Reintjes, \emph{Spacetime is locally inertial at points of general
+  relativistic shock wave interaction between shocks from different
+  characteristic families}, Adv. Theor. Math. Phys. \textbf{21} (2017), no.~6,
+  1525--1611.
+
+\bibitem{ReintjesTemple2015}
+Moritz Reintjes and Blake Temple, \emph{No regularity singularities exist at
+  points of general relativistic shock wave interaction between shocks from
+  different characteristic families}, Proc. R. Soc. A \textbf{471} (2015),
+  no.~2177, 20140834.
+
+\bibitem{RuggeriXiaoZhao2020}
+Tommaso Ruggeri, Qinghua Xiao, and Huijiang Zhao, \emph{The {R}iemann problem
+  of relativistic {E}uler system with {S}ynge energy}, 2020, Preprint,
+  arXiv:2001.04128.
+
+\bibitem{RuggeriXiaoZhao2021}
+\bysame, \emph{Nonlinear hyperbolic waves in relativistic gases of massive
+  particles with {S}ynge energy}, Arch. Ration. Mech. Anal. \textbf{239}
+  (2021), no.~2, 1061--1109.
+
+\bibitem{Saemann2016}
+Clemens S{\"a}mann, \emph{Global hyperbolicity for spacetimes with continuous
+  metrics}, Ann. Henri Poincar{\'e} \textbf{17} (2016), no.~6, 1429--1455.
+
+\bibitem{Sbierski2016}
+Jan Sbierski, \emph{On the existence of a maximal {C}auchy development for the
+  {E}instein equations: a dezornification}, Ann. Henri Poincar{\'e} \textbf{17}
+  (2016), no.~2, 301--329.
+
+\bibitem{Seeley1964}
+R.~T. Seeley, \emph{Extension of {$C^\infty$} functions defined in a half
+  space}, Proc. Amer. Math. Soc. \textbf{15} (1964), no.~4, 625--626.
+
+\bibitem{ShkollerVicol2024}
+Steve Shkoller and Vlad Vicol, \emph{The geometry of maximal development and
+  shock formation for the {E}uler equations in multiple space dimensions},
+  Invent. Math. \textbf{237} (2024), no.~3, 871--1252.
+
+\bibitem{Smith2026}
+Matt Smith, \emph{Shell crossing and the dynamical formation of thin shells in
+  the collapse of self-gravitating relativistic dust}, 2026, Preprint,
+  arXiv:2611.22970.
+
+\bibitem{Speck2016}
+Jared Speck, \emph{Shock formation in small-data solutions to {3D} quasilinear
+  wave equations}, Mathematical Surveys and Monographs, vol. 214, American
+  Mathematical Society, Providence, RI, 2016.
+
+\bibitem{Stein1970}
+Elias~M. Stein, \emph{Singular integrals and differentiability properties of
+  functions}, Princeton Mathematical Series, no.~30, Princeton University
+  Press, Princeton, 1970.
+
+\bibitem{Synge1957}
+J.~L. Synge, \emph{The relativistic gas}, North-Holland, Amsterdam;
+  Interscience, New York, 1957.
+
+\bibitem{Taub1948}
+A.~H. Taub, \emph{Relativistic {R}ankine--{H}ugoniot equations}, Phys. Rev.
+  \textbf{74} (1948), no.~3, 328--334.
+
+\bibitem{Yin2004}
+Huicheng Yin, \emph{Formation and construction of a shock wave for 3-{D}
+  compressible {E}uler equations with the spherical initial data}, Nagoya Math.
+  J. \textbf{175} (2004), 125--164.
+
+\end{thebibliography}

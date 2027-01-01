@@ -1,0 +1,409 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{Acena2009}
+Andr{\'e}s~E. Ace{\~n}a, \emph{Convergent null data expansions at space-like
+  infinity of stationary vacuum solutions}, Ann. Henri Poincar{\'e} \textbf{10}
+  (2009), no.~2, 275--337.
+
+\bibitem{Alexandre2026}
+Gilbert Alexandre, \emph{Vacuum transport without a prescribed wavelength},
+  2026, Preprint, hexagon:2612.03419, version 2,
+  \url{https://hexagonmath.org/abs/2612.03419}.
+
+\bibitem{AliouaneRiffordTheilliere2025}
+Fatine Aliouane, Ludovic Rifford, and M{\'e}lanie Theilli{\`e}re, \emph{Almost
+  prescribing scalar curvature by mixed convex integration}, 2025, Preprint,
+  arXiv:2505.08384.
+
+\bibitem{AndreassonRein2025}
+H{\aa}kan Andr{\'e}asson and Gerhard Rein, \emph{{O}ppenheimer--{S}nyder type
+  collapse for a collisionless gas}, Comm. Math. Phys. \textbf{406} (2025),
+  no.~11, Paper No. 284.
+
+\bibitem{BeigSimon1992}
+R.~Beig and W.~Simon, \emph{On the uniqueness of static perfect-fluid solutions
+  in general relativity}, Comm. Math. Phys. \textbf{144} (1992), no.~2,
+  373--390.
+
+\bibitem{BeigLeFloch2014}
+Robert Beig and Philippe~G. LeFloch, \emph{Generalized relativistic
+  hydrodynamics with a convex extension}, Classical Quantum Gravity \textbf{31}
+  (2014), no.~12, 125005.
+
+\bibitem{BeigSchmidt2000}
+Robert Beig and Bernd Schmidt, \emph{Time-independent gravitational fields},
+  Einstein's Field Equations and Their Physical Implications (Bernd~G. Schmidt,
+  ed.), Lecture Notes in Phys., vol. 540, Springer, Berlin, 2000, pp.~325--372.
+
+\bibitem{BeigSimon1981}
+Robert Beig and Walter Simon, \emph{On the multipole expansion for stationary
+  space-times}, Proc. Roy. Soc. London Ser. A \textbf{376} (1981), no.~1765,
+  333--341.
+
+\bibitem{BicakLedvinka1993}
+Ji{\v{r}}{\'i} Bi{\v{c}}{\'a}k and Tom{\'a}{\v{s}} Ledvinka, \emph{Relativistic
+  disks as sources of the {K}err metric}, Phys. Rev. Lett. \textbf{71} (1993),
+  no.~11, 1669--1672.
+
+\bibitem{BrenierMoyano2022}
+Yann Brenier and Iv{\'a}n Moyano, \emph{Relaxed solutions for incompressible
+  inviscid flows: a variational and gravitational approximation to the initial
+  value problem}, Philos. Trans. Roy. Soc. A \textbf{380} (2022), no.~2219,
+  Paper No. 20210078.
+
+\bibitem{BuckmasterDeLellisSzekelyhidiVicol2019}
+Tristan Buckmaster, Camillo De~Lellis, L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr., and
+  Vlad Vicol, \emph{Onsager's conjecture for admissible weak solutions}, Comm.
+  Pure Appl. Math. \textbf{72} (2019), no.~2, 229--274.
+
+\bibitem{Burnett1989}
+Gregory~A. Burnett, \emph{The high-frequency limit in general relativity}, J.
+  Math. Phys. \textbf{30} (1989), no.~1, 90--96.
+
+\bibitem{CaoHirschInauen2025}
+Wentao Cao, Jonas Hirsch, and Dominik Inauen, \emph{A {N}ash--{K}uiper theorem
+  for isometric immersions beyond {B}orisov's exponent}, 2025, Preprint,
+  arXiv:2503.13867.
+
+\bibitem{Caporali1978}
+Alessandro Caporali, \emph{Non-existence of stationary, axially symmetric,
+  asymptotically flat solutions of the {E}instein equations for dust}, Phys.
+  Lett. A \textbf{66} (1978), no.~1, 5--7.
+
+\bibitem{CarrilloFeireislGwiazdaSwierczewska2017}
+Jos{\'e}~A. Carrillo, Eduard Feireisl, Piotr Gwiazda, and Agnieszka
+  {\'S}wierczewska-Gwiazda, \emph{Weak solutions for {E}uler systems with
+  non-local interactions}, J. Lond. Math. Soc. (2) \textbf{95} (2017), no.~3,
+  705--724.
+
+\bibitem{Chiodaroli2014}
+Elisabetta Chiodaroli, \emph{A counterexample to well-posedness of entropy
+  solutions to the compressible {E}uler system}, J. Hyperbolic Differ. Equ.
+  \textbf{11} (2014), no.~3, 493--519.
+
+\bibitem{ChiodaroliDeLellisKreml2015}
+Elisabetta Chiodaroli, Camillo De~Lellis, and Ond{\v{r}}ej Kreml, \emph{Global
+  ill-posedness of the isentropic system of gas dynamics}, Comm. Pure Appl.
+  Math. \textbf{68} (2015), no.~7, 1157--1190.
+
+\bibitem{ChoquetBruhatGeroch1969}
+Yvonne Choquet-Bruhat and Robert Geroch, \emph{Global aspects of the {C}auchy
+  problem in general relativity}, Comm. Math. Phys. \textbf{14} (1969), no.~4,
+  329--335.
+
+\bibitem{ConstantinETiti1994}
+Peter Constantin, Weinan E, and Edriss~S. Titi, \emph{Onsager's conjecture on
+  the energy conservation for solutions of {E}uler's equation}, Comm. Math.
+  Phys. \textbf{165} (1994), no.~1, 207--209.
+
+\bibitem{Corvino2000}
+Justin Corvino, \emph{Scalar curvature deformation and a gluing construction
+  for the {E}instein constraint equations}, Comm. Math. Phys. \textbf{214}
+  (2000), no.~1, 137--189.
+
+\bibitem{CorvinoSchoen2006}
+Justin Corvino and Richard~M. Schoen, \emph{On the asymptotics for the vacuum
+  {E}instein constraint equations}, J. Differential Geom. \textbf{73} (2006),
+  no.~2, 185--217.
+
+\bibitem{DAmbrosio2026}
+Ian D'Ambrosio, \emph{Rotating dust stars do not exist in regular circular
+  spacetimes}, 2026, Preprint, hexagon:2612.05786, doi:10.5281/zenodo.25511576.
+
+\bibitem{DaneriSzekelyhidi2017}
+Sara Daneri and L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr., \emph{Non-uniqueness and
+  {$h$}-principle for {H}{\"o}lder-continuous weak solutions of the {E}uler
+  equations}, Arch. Ration. Mech. Anal. \textbf{224} (2017), no.~2, 471--514.
+
+\bibitem{DeLellisKwon2022}
+Camillo De~Lellis and Hyunju Kwon, \emph{On nonuniqueness of {H}{\"o}lder
+  continuous globally dissipative {E}uler flows}, Anal. PDE \textbf{15} (2022),
+  no.~8, 2003--2059.
+
+\bibitem{DeLellisSzekelyhidi2009}
+Camillo De~Lellis and L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr., \emph{The {E}uler
+  equations as a differential inclusion}, Ann. of Math. (2) \textbf{170}
+  (2009), no.~3, 1417--1436.
+
+\bibitem{DeLellisSzekelyhidi2010}
+\bysame, \emph{On admissibility criteria for weak solutions of the {E}uler
+  equations}, Arch. Ration. Mech. Anal. \textbf{195} (2010), no.~1, 225--260.
+
+\bibitem{DeLellisSzekelyhidi2013}
+\bysame, \emph{Dissipative continuous {E}uler flows}, Invent. Math.
+  \textbf{193} (2013), no.~2, 377--407.
+
+\bibitem{DeLellisSzekelyhidi2014}
+\bysame, \emph{Dissipative {E}uler flows and {O}nsager's conjecture}, J. Eur.
+  Math. Soc. (JEMS) \textbf{16} (2014), no.~7, 1467--1505.
+
+\bibitem{DebiecSkipperWiedemann2023}
+Tomasz D{\k{e}}biec, Jack W.~D. Skipper, and Emil Wiedemann, \emph{A general
+  convex integration scheme for the isentropic compressible {E}uler equations},
+  J. Hyperbolic Differ. Equ. \textbf{20} (2023), no.~1, 95--117.
+
+\bibitem{Drazsky2026Kerr}
+Sebastian Drazsky, \emph{Weakly gravitating stiff perfect-fluid bodies with
+  meridional circulation and an exact {K}err exterior}, Solution of Problem
+  PC-46, Physics Commons, 2026, Public since 29 December, not refereed. Issue
+  12711,
+  \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/12711};
+  proofs in
+  \url{https://github.com/sebastiandrazsky/physics-commons-solutions}, folder
+  PC-46, commit 409ecae71aca.
+
+\bibitem{Package}
+\bysame, \emph{Formal proofs and numerical checks for two papers on perfect
+  fluids in general relativity}, 2027, Version 1.0, Lean~4 and Python,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{EyinkDrivas2018}
+Gregory~L. Eyink and Theodore~D. Drivas, \emph{Cascades and dissipative
+  anomalies in relativistic fluid turbulence}, Phys. Rev. X \textbf{8} (2018),
+  no.~1, 011023.
+
+\bibitem{FeireislGwiazdaSwierczewskaWiedemann2017}
+Eduard Feireisl, Piotr Gwiazda, Agnieszka {\'S}wierczewska-Gwiazda, and Emil
+  Wiedemann, \emph{Regularity and energy conservation for the compressible
+  {E}uler equations}, Arch. Ration. Mech. Anal. \textbf{223} (2017), no.~3,
+  1375--1395.
+
+\bibitem{FouresBruhat1958}
+Yvonne Four{\`e}s-Bruhat, \emph{Th{\'e}or{\`e}mes d'existence en m{\'e}canique
+  des fluides relativistes}, Bull. Soc. Math. France \textbf{86} (1958),
+  155--175.
+
+\bibitem{Friedrich2007}
+Helmut Friedrich, \emph{Static vacuum solutions from convergent null data
+  expansions at space-like infinity}, Ann. Henri Poincar{\'e} \textbf{8}
+  (2007), no.~5, 817--884.
+
+\bibitem{GiriKwon2022}
+Vikram Giri and Hyunju Kwon, \emph{On non-uniqueness of continuous entropy
+  solutions to the isentropic compressible {E}uler equations}, Arch. Ration.
+  Mech. Anal. \textbf{245} (2022), no.~2, 1213--1283.
+
+\bibitem{GreenWald2011}
+Stephen~R. Green and Robert~M. Wald, \emph{New framework for analyzing the
+  effects of small scale inhomogeneities in cosmology}, Phys. Rev. D
+  \textbf{83} (2011), no.~8, 084020.
+
+\bibitem{GreenWald2013}
+\bysame, \emph{Examples of backreaction of small-scale inhomogeneities in
+  cosmology}, Phys. Rev. D \textbf{87} (2013), no.~12, 124037.
+
+\bibitem{Gromov1986}
+Mikhael Gromov, \emph{Partial differential relations}, Ergebnisse der
+  Mathematik und ihrer Grenzgebiete (3), vol.~9, Springer, Berlin, 1986.
+
+\bibitem{GuerraTeixeira2025}
+Andr{\'e} Guerra and Rita Teixeira~da Costa, \emph{Oscillations in wave map
+  systems and homogenization of the {E}instein equations in symmetry}, Arch.
+  Ration. Mech. Anal. \textbf{249} (2025), no.~1, Paper No. 9.
+
+\bibitem{Guerlebeck2009}
+Norman G{\"u}rlebeck, \emph{The interior solution of axially symmetric,
+  stationary and rigidly rotating dust configurations}, Gen. Relativity
+  Gravitation \textbf{41} (2009), no.~11, 2687--2696.
+
+\bibitem{HernandezPastoraHerrera2017}
+J.~L. Hernandez-Pastora and L.~Herrera, \emph{Interior solution for the {K}err
+  metric}, Phys. Rev. D \textbf{95} (2017), no.~2, 024003.
+
+\bibitem{HuneauLuk2018}
+C{\'e}cile Huneau and Jonathan Luk, \emph{High-frequency backreaction for the
+  {E}instein equations under polarized {$\mathbb{U}(1)$}-symmetry}, Duke Math.
+  J. \textbf{167} (2018), no.~18, 3315--3402.
+
+\bibitem{HuneauLuk2024survey}
+\bysame, \emph{High-frequency solutions to the {E}instein equations}, Classical
+  Quantum Gravity \textbf{41} (2024), no.~14, 143002.
+
+\bibitem{HuneauLuk2024trilinear}
+\bysame, \emph{Trilinear compensated compactness and {B}urnett's conjecture in
+  general relativity}, Ann. Sci. {\'E}c. Norm. Sup{\'e}r. (4) \textbf{57}
+  (2024), no.~2, 385--472.
+
+\bibitem{HuneauLuk2025}
+\bysame, \emph{High-frequency backreaction for the {E}instein equations under
+  {$\mathbb{U}(1)$} symmetry: from {E}instein-dust to {E}instein-{V}lasov},
+  2025, Preprint, arXiv:2506.21779.
+
+\bibitem{Isett2018}
+Philip Isett, \emph{A proof of {O}nsager's conjecture}, Ann. of Math. (2)
+  \textbf{188} (2018), no.~3, 871--963.
+
+\bibitem{IsettMaoOhTao2025}
+Philip Isett, Yuchen Mao, Sung-Jin Oh, and Zhongkai Tao, \emph{Integral
+  formulas for under/overdetermined differential operators via recovery on
+  curves and the finite-dimensional cokernel condition {I}: {G}eneral theory},
+  2025, Preprint, arXiv:2509.04617.
+
+\bibitem{Israel1970}
+Werner Israel, \emph{Source of the {K}err metric}, Phys. Rev. D (3) \textbf{2}
+  (1970), no.~4, 641--646.
+
+\bibitem{Krasinski1978}
+Andrzej Krasi{\'n}ski, \emph{Ellipsoidal space-times, sources for the {K}err
+  metric}, Ann. Physics \textbf{112} (1978), no.~1, 22--40.
+
+\bibitem{PC8853}
+Nikki Kuang, \emph{Partial result: slowly, rigidly rotating perfect-fluid stars
+  ({H}artle's ${O}({\Omega}^2)$ expansion, $0\le p\le\rho$, nonincreasing
+  density) have $-{MQ}/{J}^2>51/50$, so none has a {K}err exterior at small
+  spin}, Partial result on Problem PC-46, Physics Commons, 2026, Public since
+  26 December, not refereed. Issue 8853,
+  \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/8853}, with
+  a public work log.
+
+\bibitem{Kuiper1955a}
+Nicolaas~H. Kuiper, \emph{On {$C^1$}-isometric imbeddings. {I}}, Nederl. Akad.
+  Wetensch. Proc. Ser. A \textbf{58} (1955), 545--556.
+
+\bibitem{Kuiper1955b}
+\bysame, \emph{On {$C^1$}-isometric imbeddings. {II}}, Nederl. Akad. Wetensch.
+  Proc. Ser. A \textbf{58} (1955), 683--689.
+
+\bibitem{Kundu1981a}
+Prasun~K. Kundu, \emph{Multipole expansion of stationary asymptotically flat
+  vacuum metrics in general relativity}, J. Math. Phys. \textbf{22} (1981),
+  no.~6, 1236--1242.
+
+\bibitem{LeFlochLeFloch2026}
+Bruno Le~Floch and Philippe~G. LeFloch, \emph{An infinite family of
+  conservation laws for perfect compressible fluids}, 2026, Preprint,
+  arXiv:2610.40836.
+
+\bibitem{LeFloch2013}
+Philippe~G. LeFloch, \emph{Hyperbolic balance laws with entropy on a curved
+  spacetime: the weak-strong uniqueness theory}, J. Hyperbolic Differ. Equ.
+  \textbf{10} (2013), no.~4, 773--798.
+
+\bibitem{Lindblom1976}
+Lee Lindblom, \emph{Stationary stars are axisymmetric}, Astrophys. J.
+  \textbf{208} (1976), 873--880.
+
+\bibitem{LindblomMasoodulAlam1994}
+Lee Lindblom and A.~K.~M. Masood-ul Alam, \emph{On the spherical symmetry of
+  static stellar models}, Comm. Math. Phys. \textbf{162} (1994), no.~1,
+  123--145.
+
+\bibitem{Lohkamp1994}
+Joachim Lohkamp, \emph{Metrics of negative {R}icci curvature}, Ann. of Math.
+  (2) \textbf{140} (1994), no.~3, 655--683.
+
+\bibitem{Lohkamp1995}
+\bysame, \emph{Curvature {$h$}-principles}, Ann. of Math. (2) \textbf{142}
+  (1995), no.~3, 457--498.
+
+\bibitem{Makino2019}
+Tetu Makino, \emph{A remark on the matter-vacuum matching problem for
+  axisymmetric metrics governed by the {E}instein--{E}uler equations}, 2019,
+  Preprint, arXiv:1907.09056.
+
+\bibitem{MaoQu2024}
+Shunkai Mao and Peng Qu, \emph{Non-uniqueness for the compressible
+  {E}uler--{M}axwell equations}, Calc. Var. Partial Differential Equations
+  \textbf{63} (2024), no.~7, Paper No. 186.
+
+\bibitem{MaoQu2026}
+\bysame, \emph{An {O}nsager-type theorem for the compressible {E}uler
+  equations}, 2026, Preprint, arXiv:2610.41499.
+
+\bibitem{MaoOhTao2023}
+Yuchen Mao, Sung-Jin Oh, and Zhongkai Tao, \emph{Initial data gluing in the
+  asymptotically flat regime via solution operators with prescribed support
+  properties}, 2023, Preprint, arXiv:2308.13031.
+
+\bibitem{Markfelder2021}
+Simon Markfelder, \emph{Convex integration applied to the multi-dimensional
+  compressible {E}uler equations}, Lecture Notes in Mathematics, vol. 2294,
+  Springer, Cham, 2021.
+
+\bibitem{MasoodulAlam2007}
+A.~K.~M. Masood-ul Alam, \emph{Proof that static stellar models are spherical},
+  Gen. Relativity Gravitation \textbf{39} (2007), no.~1, 55--85.
+
+\bibitem{Nardmann2004}
+Marc Nardmann, \emph{Pseudo-{R}iemannian metrics with prescribed scalar
+  curvature}, 2004, Preprint, arXiv:\allowbreak math/0409435.
+
+\bibitem{Nash1954}
+John Nash, \emph{{$C^1$} isometric imbeddings}, Ann. of Math. (2) \textbf{60}
+  (1954), no.~3, 383--396.
+
+\bibitem{Ostrand1965}
+Phillip~A. Ostrand, \emph{Dimension of metric spaces and {H}ilbert's problem
+  13}, Bull. Amer. Math. Soc. \textbf{71} (1965), no.~4, 619--622.
+
+\bibitem{Pfister2010}
+Herbert Pfister, \emph{Do rotating dust stars exist in general relativity?},
+  Classical Quantum Gravity \textbf{27} (2010), no.~10, 105016.
+
+\bibitem{Rendall1997}
+Alan~D. Rendall, \emph{An introduction to the {E}instein--{V}lasov system},
+  Mathematics of Gravitation, Part {I} ({W}arsaw, 1996) (Piotr~T.
+  Chru{\'s}ciel, ed.), Banach Center Publ., vol.~41, Polish Acad. Sci. Inst.
+  Math., Warsaw, 1997, pp.~35--68.
+
+\bibitem{Reula1989}
+Oscar Reula, \emph{On existence and behaviour of asymptotically flat solutions
+  to the stationary {E}instein equations}, Comm. Math. Phys. \textbf{122}
+  (1989), no.~4, 615--624.
+
+\bibitem{RiffordMahamat2026}
+Ludovic Rifford and Abakar~A. Mahamat, \emph{Exactly prescribing scalar
+  curvature by {$C^0$}-small metric perturbations}, 2026, Preprint,
+  arXiv:2612.43989.
+
+\bibitem{Roos1976}
+W.~Roos, \emph{On the existence of interior solutions in general relativity},
+  Gen. Relativity Gravitation \textbf{7} (1976), no.~5, 431--444.
+
+\bibitem{Roos1977}
+Wolfgang Roos, \emph{The matter-vacuum matching problem in general relativity},
+  Gen. Relativity Gravitation \textbf{8} (1977), no.~9, 753--760.
+
+\bibitem{SchaudtPfister2001}
+Urs~M. Schaudt and Herbert Pfister, \emph{Isolated {N}ewtonian dust stars are
+  unstable but can be stabilized by exterior matter}, Gen. Relativity
+  Gravitation \textbf{33} (2001), no.~5, 719--737.
+
+\bibitem{Smith2026}
+Matt Smith, \emph{Shell crossing and the dynamical formation of thin shells in
+  the collapse of self-gravitating relativistic dust}, 2026, Preprint,
+  arXiv:2611.22970.
+
+\bibitem{Spring1998}
+David Spring, \emph{Convex integration theory. {S}olutions to the $h$-principle
+  in geometry and topology}, Monographs in Mathematics, vol.~92,
+  Birkh{\"a}user, Basel, 1998.
+
+\bibitem{SzekelyhidiWiedemann2012}
+L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr. and Emil Wiedemann, \emph{Young measures
+  generated by ideal incompressible fluid flows}, Arch. Ration. Mech. Anal.
+  \textbf{206} (2012), no.~1, 333--366.
+
+\bibitem{Touati2025}
+Arthur Touati, \emph{The reverse {B}urnett conjecture for null dusts}, Ann. PDE
+  \textbf{11} (2025), no.~2, Paper No. 22.
+
+\bibitem{TouatiWan2026}
+Arthur Touati and Jingbo Wan, \emph{Local flexibility of scalar curvature and
+  applications}, 2026, Preprint, arXiv:2612.39359.
+
+\bibitem{Wan2026}
+Jingbo Wan, \emph{Scalar curvature flexibility in the {R}iemannian {B}urnett
+  compactness class}, 2026, Preprint, arXiv:2608.08707.
+
+\bibitem{Zou2026}
+Hanjun Zou, \emph{A perfect-fluid metric need not determine velocity isotropy
+  in static {E}instein--{V}lasov spheres}, 2026, Preprint, arXiv:2612.46186.
+
+\end{thebibliography}

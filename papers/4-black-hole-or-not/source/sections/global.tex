@@ -1,0 +1,79 @@
+\section{Completeness, signals, and the black hole}\label{sec:global}
+
+\subsection{Rest and dispersal: completeness}
+\begin{proposition}\label{prop:complete}
+For small $\eta_1$ every future causal geodesic of $\Ac$ and of $\Cc_T$ is complete to the future.
+\end{proposition}
+\begin{proof}
+Let $\mathsf w$ be a smooth future timelike field, $p$ the tangent of a causal geodesic with the affine parameter $\sigma$, $\omega=-g(\mathsf w,p)$ and $\mathsf s$ the length in a smooth Riemannian metric. On a compact set $d\mathsf s/d\sigma$ lies between positive multiples of $\omega$, and $|d\omega/d\sigma|=|p^ap^b\nabla_a\mathsf w_b|\le C\omega^2$. So $|d\ln\omega/d\mathsf s|\le C$. On a part of finite length in a compact set the velocity is therefore bounded, and the geodesic can be continued, because its equation has locally Lipschitz continuous coefficients. Hence an inextendible geodesic has no end point, and Proposition~\ref{prop:gh} and its proof apply to it. In the same way a geodesic that stays in a compact set with bounded velocity can be continued as long as $\sigma$ is bounded.
+
+So let $\mathfrak c$ be a future inextendible causal geodesic with an affine parameter $\sigma$, and $p=\dot{\mathfrak c}$. We show that late on $\mathfrak c$ the energies of $p$ relative to suitable fields are bounded. Then the rates $d\tau/d\sigma$, $dt_F/d\sigma$ and $dt_S/d\sigma$ are bounded, where $t_F$ is the time of the flat ball and $t_S$ the static time outside, and so is $|dr/d\sigma|$. If $\sigma$ were bounded, $\mathfrak c$ would stay in a compact set with bounded velocity, a contradiction. By the remark at the end of Section~\ref{sec:exact} the curve $\mathfrak c$ is late outside any given compact set. So late on it $\mathfrak c$ is only in the vacuum outside, and in the body and the ball after any given time.
+
+\step{Rest.} In $\Ac$ the metric $g_0$ is static there. Its Killing field $\xi$ is $\partial_\tau$ in the body, $\partial_{t_F}$ in the ball and a constant multiple of $\partial_{t_S}$ outside; $-g_0(\xi,\xi)$ is bounded above and below by positive constants, because $r\ge r_0>2$ outside. Let $\mathsf E=-g(\xi,p)>0$. It is constant outside $\Omega$. In the body $\frac{d\mathsf E}{d\sigma}=-\frac12(\mathcal L_\xi g)(p,p)=-\frac12(\mathcal L_\xi(g-g_0))(p,p)$, which by \eqref{eq:etadecay} is at most $C\eta e^{-\tau}\mathsf E^2$ in absolute value, and $\frac{d\tau}{d\sigma}\ge c\,\mathsf E$. So $|\frac{d\ln\mathsf E}{d\tau}|\le C\eta e^{-\tau}$, and $\mathsf E$ is bounded.
+
+\step{Dispersal.} In $\Cc_T$ we have $\int z^2d\tau<\infty$ by Proposition~\ref{prop:motions}\ref{mot:disp}. In the closed body let $\omega=-g_0(e_0,p)$.
+
+(a) \emph{In the body.} By Lemma~\ref{lem:body}\ref{body:kin} $-p^ap^b\nabla_ae_{0b}\le|We^{-\Phi}\varphi|\,\omega^2$ for $g_0$ and causal $p$, since the expansions of $e_0$ are $0$ and $U/r>0$. Here $\varphi=\chi z-\partial_mY=O(z^2)$. For $g$ there is a further error $C\eta e^{-\tau}\omega^2$, and $\frac{d\tau}{d\sigma}\ge c\,\omega$. So $\frac{d\ln\omega}{d\tau}\le C(z^2+\eta e^{-\tau})$, which is integrable.
+
+(b) \emph{Through the ball.} Let $\mathfrak c$ enter the ball at the time $\tau'$ of the inner surface and leave it at $\tau''$. In the ball $p=(p^0,\vec p)$ is constant, and on the surface $e_0=(W_-,U\hat x)$ with $W_-=\sqrt{1+U^2}$ and the unit vector $\hat x$. At $\tau'$ the geodesic is not faster outwards than the surface, $\hat x\cdot\vec p\le\frac U{W_-}p^0$, so $\omega'\ge p^0/W_-'$. At $\tau''$ it is not slower, so $\omega''\le p^0/W_-''$. Hence
+\[
+\frac{\omega''}{\omega'}\le\frac{W_-'}{W_-''}\le\exp\Big(C\int_{\tau'}^{\tau''}z^2d\tau\Big),
+\]
+because $|dW_-/d\tau|=|U\alpha|/W_-\le Cz^2$.
+
+(c) \emph{Through the vacuum outside.} Let $\mathfrak c$ leave through the outer surface at $\tau'$ and come back at $\tau''$. Let $f=1-\frac2r$, let $\mathsf E=f\frac{dt_S}{d\sigma}$ be its constant energy, $p^r=\frac{dr}{d\sigma}$, $\mathsf m$ its rest mass and $\mathsf L$ its angular momentum. On the surface $\omega=(W_+\mathsf E-Up^r)/f$ with $W_+^2-U^2=f$. As $|p^r|\le\mathsf E$, $\omega'\ge c\,\mathsf E$. From $(p^r)^2=\mathsf E^2-f(\mathsf m^2+\mathsf L^2/r^2)$
+\[
+\frac{dp^r}{d\sigma}=-\frac{\mathsf m^2}{r^2}+\frac{\mathsf L^2}{r^3}\Big(1-\frac3r\Big)\ge-\frac{C\mathsf E^2}{r^2},
+\]
+as $r\ge r_0>3$. At every static time $r$ is larger on $\mathfrak c$ than on the surface, so the total decrease of $p^r$ is at most $C\mathsf E\int_{\tau'}^{\tau''}z^2d\tau$. On the surface $W_+$, $U$ and $f$ change by at most $C\int_{\tau'}^{\tau''}z^2d\tau$. So $\omega''\le\omega'\big(1+C\int_{\tau'}^{\tau''}z^2d\tau\big)$.
+
+The time intervals in (a), (b) and (c) are disjoint. So all factors together are bounded, and $\omega$ is bounded in the body. By (b) and (c) $p^0\le C\omega'$ in the ball and $\mathsf E\le C\omega'$ outside are bounded, too; if $\mathfrak c$ does not return to the body, they are constant.
+\end{proof}
+
+\begin{proposition}\label{prop:signals}
+For small $\eta_1$, a signal can be sent to infinity from every point of $\Ac$ and of $\Cc_T$. $\Ac$ and $\Cc_T$ contain no smooth achronal closed trapped surface.
+\end{proposition}
+\begin{proof}
+From a given point follow the radial curve into the future and outwards that is a light ray outside $\Omega$ and has the speed $0.99$ relative to $e_0$ in $\Omega$. There it is timelike for $g$. It passes the regions from the inside to the outside. It leaves the streams, the gap and the part of $\Omega$ before $\tau=0$ in finite time, because they are relatively compact. In the ball it meets the inner surface, whose speed $U/W_-$ is $0$ or at most a constant $<1$. In the body $dm/d\tau$ is bounded below, so it arrives at the outer surface. There $r>r_0>2$, and from there the outgoing light ray of the Schwarzschild metric stays in the vacuum and reaches $\scri$.
+
+For null vectors $k$ we have $\Ric(k,k)=8\pi\rho\,g(u,k)^2\ge0$ almost everywhere, and $\Sigma\cong\RR^3$ is a Cauchy surface that is not compact. By Penrose's theorem \cite{Penrose1965}, which holds for $C^{1,1}$ metrics \cite[Theorem~1.1]{KunzingerSteinbauerVickers2015}, a spacetime with these properties and a smooth achronal closed trapped surface is not future null complete. This contradicts Proposition~\ref{prop:complete}.
+\end{proof}
+
+\subsection{No trapped surface at the start}
+\begin{lemma}\label{lem:notrapped}
+$\Sigma$ contains no closed surface that is trapped to the future or to the past, whether spherical or not.
+\end{lemma}
+\begin{proof}
+Let $\mathsf n$ be the future unit normal of $\Sigma$ and $N$ as in Section~\ref{sec:data}. We have $N(r)>0$ and $N(r)^2-\mathsf n(r)^2=1-\frac{2m}r>0$, so $N(r)\pm\mathsf n(r)>0$. Let $\mathcal S\subset\Sigma$ be a closed $C^2$ surface and $q$ a point of $\mathcal S$ with the largest $r$. There $\mathcal S$ touches the sphere through $q$ from inside. So its mean curvature with respect to $N$ is at least that of the sphere, while the trace of the second fundamental form of $\Sigma$ over the common tangent plane is the same. Hence the expansions of $\mathcal S$ at $q$ along $N\pm\mathsf n$ are at least those of the sphere, $\frac2r(N(r)\pm\mathsf n(r))>0$. For a surface that is trapped to the future (to the past) the expansion along $N+\mathsf n$ (along $N-\mathsf n$) would be negative.
+\end{proof}
+
+\subsection{Collapse: the black hole}
+\begin{proposition}\label{prop:bh}
+For small $\delta,\vartheta_1,\ell$ and $\eta_1$, and all $T\ge0$, the following holds in $\Bc_T$.
+\begin{enumerate}
+\item\label{bh:visible} From every point outside the causal future of the slice $\{\tau=T\}$ a signal can be sent to infinity.
+\item\label{bh:region} In the outer region the black hole region is exactly $\{r\le2\}$. The spheres $r=\mathrm{const}<2$ there are trapped. The body lies in the black hole region from the time on at which its outer surface has the radius $2$.
+\item\label{bh:ext} Let $\mathcal N\supset\Bc_T$ be a globally hyperbolic spacetime with the Cauchy surface $\Sigma$ and a $C^{1,1}$ metric. From the points of $\mathcal N\setminus\Bc_T$ after $\Sigma$ no signal reaches $\scri$, and for the points of $\Bc_T$ nothing changes. If $\Ric(k,k)\ge0$ for null $k$, $\mathcal N$ is not future null complete.
+\item\label{bh:scri} $\scri$ is complete, a neighbourhood of it is exactly a part of the Schwarzschild metric of mass $1$, and the parts $r>r_0+\ell$ of $\Ac$ and $\Bc_T$ outside the matter are isometric.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+\ref{bh:visible} \emph{In the outer region} we have $r>2$ at such points: the outgoing light ray through a point with $r\le2$, followed backwards, meets the surface of the matter where its radius is at most $2$, hence after $\tau=T$. The outgoing light ray reaches $\scri$. \emph{In the streams, the gap and $\Omega$ up to the time $\tau=T$} follow the curve in the proof of Proposition~\ref{prop:signals}. It crosses the thin body within a time $O(\ell)$ and leaves it at a radius close to $r_0$.
+
+\emph{In the flat ball} let $t_F=0$ be its time at the inner surface at $\tau=T$. The point lies outside the causal future of the slice, so $t_F<r_0-r$. The outgoing light ray satisfies $t_F-r=\mathrm{const}<r_0$ and meets the inner surface at a time $t_F\le r_0+R$, where $R$ is the radius of the surface then. If the ray meets the surface at $t_F\le0$, the collapse has not begun, and we are in the case before. Let it meet the surface at a time $t_F>0$. As long as $R\ge2$ we have $W_-\le1.1182$ in the limit of Lemma~\ref{lem:thinmotions}\ref{thin:coll}, and the speed of the surface in the ball is
+\[
+\frac{|U|}{W_-}=\big(1-W_-^{-2}\big)^{1/2}<0.448 .
+\]
+By Proposition~\ref{prop:motions}\ref{mot:close} the last inequality also holds for the actual motion. If $R\ge2$ up to the meeting, then $R\ge r_0-0.448\,(r_0+R)$, so $R\ge\frac{0.552}{1.448}\,r_0>2.1$. Otherwise the surface has reached $R=2$ before, at a time $t_F$ with $\frac{r_0-2}{0.448}\le t_F\le r_0+2$, which is impossible for $r_0\ge\frac{50}9$. So the ray enters the body where $R>2.1$, and it leaves the body, after a time $O(\ell)$, at a radius $r>2$. From there light reaches $\scri$. The same estimate shows that all these points of the ball belong to $\Bc_T$, because the surface needs a longer time than $r_0$ to reach $R=2$.
+
+\ref{bh:region} From a point with $r>2$ in the outer region the outgoing light ray reaches $\scri$. Let $r\le2$. In the outer region $r$ does not increase along causal curves from there. If such a curve enters the body, it does so where the outer surface has a radius $\le2$, and if it comes out again, it does so later and at a smaller radius. So it never reaches $r>2$ outside the body. The same holds for curves that start in the body when its surface has a radius $\le2$. For $r<2$ both families of light rays that are orthogonal to the sphere have decreasing $r$.
+
+\ref{bh:ext} Let $q\in\Bc_T$. A causal curve of $\mathcal N$ that goes from $q$ into the past stays in $\Bc_T$ until it meets $\Sigma$; otherwise its part in $\Bc_T$ would be inextendible to the past in $\Bc_T$ and would not meet $\Sigma$. We apply this to points $q\in\Bc_T$ near $\scri$. Every causal curve in $\mathcal N$ that arrives at $q$ from a point after $\Sigma$ can be continued into the past to $\Sigma$, so it lies in $\Bc_T$. This is the first statement. A sphere $r=\mathrm{const}<2$ in the outer region is a closed trapped surface. It is achronal in $\mathcal N$, because a timelike curve between two of its points would lie in $\Bc_T$, and $\That$ has the same value at both. The second statement is again Penrose's theorem.
+
+\ref{bh:scri} The outer region contains the Schwarzschild metric for $r>r_0+\ell$ at all later static times, together with the outer stream. In $\Ac$ and $\Bc_T$ these are the same.
+\end{proof}
+
+In the limit of Lemma~\ref{lem:thinmotions}, for $r_0=\frac{50}9$ and $\vartheta_1\to0$, the horizon starts at the centre $40.9M$ after the end of the rest, in the time of the ball, and the surface passes $r=2M$ after $42.6M$ of its proper time (numerical integration of \eqref{eq:motion} with $\ell=0$). For $\vartheta_1=0.05$ the second time is $49.4M$.
+
+\subsection{Proof of the main theorems}
+Theorem~\ref{thm:A} is the case $r_0=\frac{50}9$ of Theorem~\ref{thm:B}, with integer $T$. The data were constructed in Section~\ref{sec:data}. They depend on $r_0$, $\ell$, $b$ and $\tau'$ and not on what happens after the sweep, so they are the same for all futures. Lemma~\ref{lem:notrapped} says that they contain no trapped surface. Every layer of a stream meets the matter at rest with the speed $v$, by \eqref{eq:LTB}; at $\Kc$ this is the speed relative to an observer at constant $r$. Propositions~\ref{prop:solution} and~\ref{prop:gh} give the developments, the equations and the common parts. Item \ref{B:rest} is the construction, together with Propositions~\ref{prop:complete} and~\ref{prop:signals}. Item \ref{B:coll} follows from Propositions~\ref{prop:motions}\ref{mot:coll} and~\ref{prop:bh}, item \ref{B:disp} from Propositions~\ref{prop:motions}\ref{mot:disp}, \ref{prop:complete} and~\ref{prop:signals}, since $\mu_\ell\to\mu$ by \eqref{eq:mul} and \eqref{eq:Wpm}, and since the matter is slower than light, so that a neighbourhood of $\scri$ is a part of the Schwarzschild metric. Item \ref{B:out} is Proposition~\ref{prop:bh}\ref{bh:scri} and the construction. In $\Bc_T$ the density is bounded, because the radius of the body stays above $1.4$. Item \ref{B:iso} is Proposition~\ref{prop:iso} below. \qed

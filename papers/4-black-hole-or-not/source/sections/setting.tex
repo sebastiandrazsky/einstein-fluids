@@ -1,0 +1,81 @@
+\section{Setting and tools}\label{sec:setting}
+
+\subsection{Conventions and solutions}\label{sec:solutions}
+The signature is $(-,+,+,+)$, $G=c=1$, and from now on $M=1$. This is no restriction, since $(g,\rho,u)\mapsto(L^2g,L^{-2}\rho,L^{-1}u)$ maps solutions with dust to solutions with dust. For a metric $g$ we write $T^{ab}[g]=G^{ab}[g]/8\pi$ and $\tr T=g_{ab}T^{ab}$. For a timelike vector $J$ let $|J|=(-g(J,J))^{1/2}$. A symmetric tensor $A^{ab}$ is positive definite if $A^{ab}\xi_a\xi_b>0$ for all covectors $\xi\ne0$. Smooth means $C^\infty$. A function or tensor is $C^{1,1}$ if it is $C^1$ and its first derivatives are locally Lipschitz continuous.
+
+\begin{definition}\label{def:sol}
+A \emph{solution} is a time-oriented manifold, possibly with a spacelike boundary, with a $C^{1,1}$ metric $g$, a bounded measurable function $\rho\ge0$ and a measurable, locally bounded, future unit timelike vector field $u$, such that $G^{ab}[g]=8\pi\rho u^au^b$ almost everywhere and $\nabla_a(\rho u^a)=0$ in the sense of distributions.
+\end{definition}
+
+The second derivatives of a $C^{1,1}$ metric are locally bounded functions, and they are also its distributional derivatives. So the first equation holds in the sense of distributions, and no part of the curvature sits on a hypersurface. It follows that $\nabla_a(\rho u^au^b)=0$ as a distribution: mollified metrics $g_i$ converge to $g$ in $C^1$, their second derivatives are bounded and converge almost everywhere, so $G[g_i]\to G[g]$ in $L^1_{loc}$, and $\nabla_aG^{ab}=0$ passes to the limit.
+
+Causality theory for $C^{1,1}$ metrics is the same as for smooth ones in all respects that we need \cite{ChruscielGrant2012,KunzingerEtAl2014}. The geodesic equation has Lipschitz continuous coefficients, so its solutions exist and are unique.
+
+\begin{definition}\label{def:dev}
+Let data on $\Sigma$ be given. A \emph{development} is a solution $(\mathcal M,g,\rho,u)$ on a manifold with boundary $\partial\mathcal M=\Sigma$ to the past, that is smooth near $\Sigma$ and induces the data there, such that every past inextendible causal curve ends on $\Sigma$ and the causal past of every point is compact.
+\end{definition}
+
+If a thin collar before $\Sigma$ is added, on which the smooth solution exists as well, $\Sigma$ is a Cauchy surface in the usual sense. The spacetimes below equal a Schwarzschild metric near infinity, so null infinity $\scri$ is the usual one. A point \emph{can send a signal to infinity} if a future causal curve from it reaches the Schwarzschild region and ends there as an outgoing radial light ray with $r\to\infty$; this means that it lies in $J^-(\scri)$. The complement of $J^-(\scri)$ is the black hole region. Null infinity is complete if the Schwarzschild region contains $r>R$ for some $R$ and all later static times.
+
+\subsection{From averages to exact solutions}
+The following is the main theorem of \cite{Paper1} for dust, together with its supplement on the behaviour at the boundary. If $J$ is a timelike vector field, $|\cdot|_J$ denotes the norm of tensors that is the Euclidean norm of the components in an orthonormal frame with first vector $J/|J|$, and $\ang(J,J')$ is the hyperbolic angle between two future timelike vectors.
+
+\begin{definition}\label{def:strict}
+A \emph{strict subsolution} for dust on an open set $\Omega\subset\RR^4$ is a smooth Lorentzian metric $g_0$ with a smooth timelike vector field $J_0$ such that $\nabla_aJ_0^a=0$, and with $n:=-\tr T[g_0]$
+\[
+n>0,\qquad |J_0|>n,\qquad A_0:=T[g_0]-\tfrac1n\,J_0J_0\ \text{ positive definite.}
+\]
+\end{definition}
+
+\begin{theorem}[{\cite[Theorem B and Lemma 5.4]{Paper1}}]\label{thm:flex}
+Let $(g_0,J_0)$ be a strict subsolution for dust on $\Omega$ and $\eta_0:\Omega\to(0,1)$ continuous. There are a Lorentzian metric $g\in C^2(\Omega)$ and a continuous unit timelike vector field $u$ with
+\begin{enumerate}
+\item $G^{ab}[g]=8\pi n\,u^au^b$ at every point of $\Omega$;
+\item $\nabla_a(nu^a)=0$ in the sense of distributions;
+\item $|g-g_0|+|\partial g-\partial g_0|\le\eta_0$, and $\sg\,nu^a=\sgo\,J_0^a+\partial_b\beta^{ab}$ with a continuous antisymmetric $\beta$, $|\beta|\le\eta_0$; moreover $J_0$ is timelike for $g$ and $g(u,J_0)<0$.
+\end{enumerate}
+Suppose in addition that every point of $\partial\Omega$ has a neighbourhood in which, with some constant $K_0$,
+\begin{equation}\label{eq:bdcond}
+\tr A_0\ge\frac{|A_0|}{K_0},\qquad|A_0|\le K_0n,\qquad|J_0|\le K_0n
+\end{equation}
+in the norm $|\cdot|_{J_0}$. Then $g$ and $u$ can be chosen such that every point of $\partial\Omega$ has a neighbourhood in which $|\partial^2(g-g_0)|_{J_0}\le Kn$, $\ang(J_0,u)\le K$ and $|u|_{J_0}\le K$ with some constant $K$.
+\end{theorem}
+
+The density of the exact solution is thus the given smooth function $n$; only the velocity is not smooth. One and the same metric satisfies the bounds near all points of $\partial\Omega$; the constant $K$ depends only on $K_0$, and $K_0$ may depend on the point.
+
+We shall extend solutions from $\Omega$ by the background $g_0$. Two elementary facts make this possible for every open set, whatever its boundary looks like. Let $d(x)=\dist(x,\RR^4\setminus\Omega)$.
+
+\begin{lemma}[extension by zero]\label{lem:ext}
+Let $\phi\in C^2(\Omega)$ with $|\phi|+|\partial\phi|\le Kd^2$ and $|\partial^2\phi|\le K$ near a point $p\in\partial\Omega$. Then $\phi$, extended by $0$, is $C^{1,1}$ near $p$.
+\end{lemma}
+\begin{proof}
+The extended function has the derivative $0$ at the points of $\partial\Omega$. Let $x,x'$ be near $p$. If the segment between them lies in $\Omega$, then $|\partial\phi(x)-\partial\phi(x')|\le K|x-x'|$. If not, it contains a point outside $\Omega$, so $d(x),d(x')\le|x-x'|$ and the difference is at most $2K|x-x'|^2$.
+\end{proof}
+
+\begin{lemma}[no layer]\label{lem:nolayer}
+Let $\beta^{ab}$ be continuous and antisymmetric on $\Omega$, $|\beta|\le Kd^2$, and let the distribution $f^a=\partial_b\beta^{ab}$ on $\Omega$ be a locally bounded function up to the boundary. Then $\partial_b(1_\Omega\beta^{ab})=1_\Omega f^a$ on $\RR^4$ as distributions; in particular $\partial_a(1_\Omega f^a)=0$.
+\end{lemma}
+\begin{proof}
+Let $\chi_s$ be smooth, $0\le\chi_s\le1$, $\chi_s=0$ where $d\le s$, $\chi_s=1$ where $d\ge2s$, $|\partial\chi_s|\le K'/s$. For a test function $\varphi$
+\[
+\int_\Omega f^a\varphi\,dx=\lim_{s\to0}\int\chi_s\varphi\,\partial_b\beta^{ab}dx=-\lim_{s\to0}\int\big(\varphi\,\partial_b\chi_s+\chi_s\,\partial_b\varphi\big)\beta^{ab}dx=-\int_\Omega\beta^{ab}\partial_b\varphi\,dx,
+\]
+because $|\beta^{ab}\partial_b\chi_s|\le K'Ks^{-1}(2s)^2$. The last claim holds because $\beta$ is antisymmetric.
+\end{proof}
+
+\subsection{Spherical symmetry}
+Let $g=\qg+r^2d\Omega^2$ with a Lorentzian metric $\qg$ on a surface, and $d\Omega^2$ the metric of the unit sphere. The mass function $m$ is defined by $|\nabla r|^2=1-2m/r$. Let $T=T[g]$; its angular part is $Q$ times the metric of the sphere. Einstein's equations are equivalent to
+\begin{equation}\label{eq:hess}
+\nabla_a\nabla_br=\frac m{r^2}\,\qg_{ab}-4\pi r\big(T_{ab}-\qg_{ab}\tr_{\qg}T\big)
+\end{equation}
+on the surface, together with the conservation law $D_a(r^2T^a{}_b)=2rQ\,\partial_br$, $D$ the derivative of $\qg$. Let $\sigma$ be the proper time on a timelike curve in the surface, $\mathfrak t$ its unit tangent, $\nu$ a unit normal and $k=\qg(\nu,\nabla_{\mathfrak t}\mathfrak t)$ its acceleration. Then \eqref{eq:hess} gives
+\begin{equation}\label{eq:curve}
+\frac{d^2r}{d\sigma^2}=-\frac m{r^2}-4\pi r\,T(\nu,\nu)+k\,\nu(r),\qquad\nu(r)^2=1-\frac{2m}r+\Big(\frac{dr}{d\sigma}\Big)^2 .
+\end{equation}
+
+\begin{lemma}[matching]\label{lem:match}
+Let two smooth spherically symmetric spacetimes be bounded by timelike hypersurfaces $S$, $S'$ that consist of spheres. Let the normals $\nu$, $\nu'$ point out of the first and into the second one, and let $r$, $m$ and $T(\nu,\nu)$ agree on $S$ and $S'$ as functions of proper time $\sigma$, with $\nu(r)>0$ and $\nu'(r)>0$. If $S$ and $S'$ are identified, the metric is $C^{1,1}$ in Gaussian coordinates $(\sigma,\zeta)$, where $\zeta$ is the signed distance from $S$.
+\end{lemma}
+\begin{proof}
+The first fundamental forms $-d\sigma^2+r^2d\Omega^2$ agree. By \eqref{eq:curve} the functions $\nu(r)$ and $k$ agree, and these two functions determine the second fundamental form. So the components of the metric in Gaussian coordinates and their first derivatives agree on $\zeta=0$, and the metric is smooth on each side.
+\end{proof}

@@ -1,0 +1,98 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{booktabs,array}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\hypersetup{pdftitle={The same smooth initial data with and without a black hole},pdfauthor={Sebastian Drazsky}}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\ang}{\operatorname{ang}}
+\newcommand{\ginv}{g^{-1}}
+\newcommand{\sg}{\sqrt{|g|}}
+\newcommand{\sgo}{\sqrt{|g_0|}}
+\newcommand{\Ac}{\mathcal{A}}
+\newcommand{\Bc}{\mathcal{B}}
+\newcommand{\Cc}{\mathcal{C}}
+\newcommand{\Kc}{\mathcal{K}}
+\newcommand{\Fc}{\mathcal{F}}
+\newcommand{\Uc}{\mathcal{U}}
+\newcommand{\scri}{\mathscr{I}^+}
+\newcommand{\sst}{s_*}
+\newcommand{\Yh}{\hat Y}
+\newcommand{\ah}{\hat\alpha}
+\newcommand{\ch}{\hat\chi}
+\newcommand{\qg}{\mathsf{g}}
+\newcommand{\That}{\hat T}
+\newcommand{\step}[1]{\par\addvspace{4pt plus 1.5pt}\noindent\emph{#1}\ }
+\usepackage{mathrsfs}
+\newcommand{\responsibility}[1]{#1}
+
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em,itemsep=2pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[1]
+\emergencystretch=1.2em
+\raggedbottom
+\predisplaypenalty=800
+
+\begin{document}
+\abovedisplayshortskip=4pt plus 2pt
+\setbox0\hbox{\normalfont\tiny$a_{a_a}$\scriptsize$a_{a_a}$\footnotesize$a_{a_a}$\small$a_{a_a}$}
+
+\title[The same data with and without a black hole]{The same smooth initial data\\ with and without a black hole}
+\author{Sebastian Drazsky}
+\address{Independent researcher}
+\urladdr{https://sebastiandrazsky.com}
+\date{1 January 2027}
+\subjclass[2020]{Primary 83C57; Secondary 83C05, 35Q76, 35A02, 83C75}
+\keywords{Einstein's equations, dust, black holes, gravitational collapse, non-uniqueness, shell crossing, convex integration}
+
+\begin{abstract}
+Initial data for Einstein's equations with matter do not always decide whether a black hole forms. We construct smooth, complete, asymptotically flat data for dust, without trapped surfaces, in which an outgoing shell of matter meets an ingoing one. Up to their contact the solution is classical. Afterwards Einstein's equations and the exact conservation of energy, momentum and rest mass allow several futures: the matter comes to rest on average, as a hollow body, and no black hole ever forms; or this body rests for as long as we like and then collapses to a black hole of the whole mass; or it rests and then disperses completely. In all of them the metric around the matter is exactly the Schwarzschild metric of the same mass. All futures are globally hyperbolic, the metrics are $C^{1,1}$, and there are no surface layers. After the contact the dust is not in free fall, part of it is very fast, and the spherical symmetry is lost. We know of no earlier example of this kind with locally bounded curvature and exact conservation laws. The proof combines averaged solutions with convex integration and depends on the main theorem of a separate preprint.
+\end{abstract}
+
+\maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\input{sections/intro}
+\input{sections/setting}
+\input{sections/body}
+\input{sections/sweep}
+\input{sections/futures}
+\input{sections/exact}
+\input{sections/global}
+\input{sections/lost}
+\input{sections/discussion}
+\input{sections/ai}
+
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

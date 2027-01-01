@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it together with the papers named under references."
+title: "Formal proofs and numerical checks for two papers on perfect fluids in general relativity"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/sebastiandrazsky/einstein-fluids"
+version: "1.0"
+authors:
+  - family-names: Drazsky
+    given-names: Sebastian
+abstract: "Lean 4 proofs of a part of the theorems of two papers, and Python programs that check formulas, constructions and one example in them."
+keywords:
+  - general relativity
+  - perfect fluid
+  - convex integration
+  - Lean 4
+  - shock waves
+references:
+  - type: unpublished
+    title: "A Nash-Kuiper theorem for perfect fluids in general relativity"
+    authors:
+      - family-names: Drazsky
+        given-names: Sebastian
+  - type: unpublished
+    title: "Smooth data, many futures: non-uniqueness after shock formation for the Einstein-Euler equations"
+    authors:
+      - family-names: Drazsky
+        given-names: Sebastian

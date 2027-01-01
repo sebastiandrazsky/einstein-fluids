@@ -1,0 +1,16 @@
+OK      Kerr metric with a = 3M: a vacuum metric
+OK      (2.10): r^3 times the even part and r^2 times the odd part of its difference to the Schwarzschild metric are bounded   [2.158 2.068 2.060 3.563 3.596 3.600]
+a/M   R/M      least eigenvalue/p_*  at |x|   largest   n/eps_*
+ .9  1e+03           -11.038       0.695     1.500   0.9987 to 1.0000
+ .9  1e+05             0.879       0.695     1.500   1.0000 to 1.0000
+ .9  1e+06             0.988       0.695     1.500   1.0000 to 1.0000
+  3  1e+03          -140.893       0.695     1.501   0.9984 to 1.0002
+  3  1e+05            -0.340       0.695     1.500   1.0000 to 1.0000
+  3  1e+06             0.866       0.695     1.500   1.0000 to 1.0000
+  3  1e+06          -907.797       0.695   910.297   1.0000 to 1.0000   (current without the momentum term)
+OK      Lemma 9.1: the iteration for the ball has converged
+OK      a = 0.9M: A_0 > 0 at all points for R = 10^5 M and 10^6 M, not for 10^3 M
+OK      a = 3M: A_0 > 0 at all points for R = 10^6 M, not for 10^3 M and 10^5 M
+OK      the largest eigenvalue is close to 3/2
+OK      control: without the momentum term in the current A_0 > 0 fails, also for R = 10^6 M
+RESULT: all checks passed

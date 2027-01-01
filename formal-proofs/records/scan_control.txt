@@ -1,0 +1,5 @@
+lean/verify/out/work/ScanControl.lean:11:16: warning: declaration uses `sorry`
+AXIOM Flex.ThisFile plantedAxiom
+OPEN Flex.ThisFile _private.verify.out.work.ScanControl.0.plantedGap
+OTHER AXIOM Flex.ThisFile plantedUse uses plantedAxiom
+SCANNED 5880 declarations, 10 of them private, in 152 modules

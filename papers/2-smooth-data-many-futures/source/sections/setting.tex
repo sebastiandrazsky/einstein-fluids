@@ -1,0 +1,224 @@
+\section{Solutions, shocks and developments}\label{sec:setting}
+
+\subsection{Conventions}\label{sec:conv}
+The signature is $(-,+,+,+)$ and $G=c=1$. $M$ is a connected smooth manifold of dimension $4$, Hausdorff and with a countable basis. All metrics are Lorentzian and time-oriented. A metric is of class $C^{1,1}$ if in the charts of $M$ its components are $C^1$ with locally Lipschitz derivatives. Such a metric is twice differentiable almost everywhere, and its curvature, computed there by the usual formula, is a locally bounded function. This function is also the curvature in the sense of distributions, because the connection coefficients are Lipschitz. We put
+\[
+T^{ab}[g]:=\frac1{8\pi}G^{ab}[g].
+\]
+For vectors $v,w$ we write $vw$ for the tensor $v^aw^b$; $\ginv$ is the inverse metric and $|g|=-\det g$. The equation $\nabla_aV^a=0$, or $\ge0$, means $\partial_a(\sg\,V^a)=0$, or $\ge0$, in the sense of distributions. For tensors $|\cdot|$ is the Euclidean norm of the components in the chart under consideration. Smooth means $C^\infty$.
+
+\subsection{The fluids}\label{sec:fluids}
+We consider two kinds of perfect fluids. The energy density is $\eps$, the pressure $p$, the velocity $u$, and $w=\eps+p$. The energy tensor is $T=w\,uu+p\,\ginv$.
+
+\emph{Barotropic fluids.} The pressure is a smooth function $p=p(\eps)$, where $\eps$ runs through $(0,\infty)$ or through an open interval of positive densities, and $w>0$. The sound speed is $c_s$, $c_s^2=p'(\eps)$. The function $n(\eps)>0$ is defined up to a constant factor by
+\begin{equation}\label{eq:n}
+\frac{dn}n=\frac{d\eps}{\eps+p}.
+\end{equation}
+The most important case is the \emph{radiation fluid}: $p=\eps/3$, $c_s^2=\frac13$, $n=c\,p^{3/4}$ with a constant $c>0$. Here $n$ is, up to the constant, the density of the thermodynamic entropy.
+
+\emph{Gases.} The density $n>0$ of the particles is a second independent variable; $p=p(\eps,n)$ and the entropy per particle $s=s(\eps,n)$ are smooth functions on an open set of states, $w>0$, and there is a positive smooth function $\Te$, the temperature, with
+\begin{equation}\label{eq:gibbs}
+n\,\Te\,ds=d\eps-\frac wn\,dn .
+\end{equation}
+The sound speed is given by $c_s^2=\frac{\partial p}{\partial\eps}\big|_n+\frac nw\,\frac{\partial p}{\partial n}\big|_\eps$. An example is the \emph{ideal gas} $p=(\Gamma-1)(\eps-n)$, $1<\Gamma\le2$, with particles of mass $1$; then $c_s^2=\Gamma p/w$.
+
+\begin{definition}[solution]\label{def:solution}
+Let one of these laws be given. A \emph{solution} consists of a manifold $M$ as above, a metric $g$ of class $C^{1,1}$ on $M$, locally bounded measurable functions $\eps$, and $n$ for a gas, with values in the domain of the law, and a locally bounded measurable field $u$ of future directed unit timelike vectors, for a gas with $sn$ locally integrable, such that
+\begin{equation}\label{eq:einstein}
+G^{ab}[g]=8\pi\big[(\eps+p)u^au^b+p\,g^{ab}\big]\quad\text{almost everywhere on }M,
+\end{equation}
+and such that on $M$ in the sense of distributions
+\begin{align}
+&\text{for a barotropic fluid:}&&\nabla_a(nu^a)\ge0;\label{eq:entB}\\
+&\text{for a gas:}&&\nabla_a(nu^a)=0,\qquad\nabla_a(s\,nu^a)\ge0.\label{eq:entG}
+\end{align}
+We allow that there is no fluid in a part of $M$. There $T=0$, and $n$ is put equal to $0$.
+\end{definition}
+
+By Section~\ref{sec:conv} equation \eqref{eq:einstein} holds almost everywhere if and only if it holds in the sense of distributions. No gravitational surface layers are possible in this class. It is the class in which shock waves are usually considered: across a shock the metric is $C^1$ in suitable coordinates, and its second derivatives jump together with the fluid variables.
+
+\begin{lemma}[conservation laws]\label{lem:conservation}
+Let $g$ be a metric of class $C^{1,1}$. Then $\nabla_aG^{ab}[g]=0$ in the sense of distributions. So every solution satisfies $\nabla_aT^{ab}=0$. In an open set in which a solution is smooth, $\nabla_a(nu^a)=0$, and for a gas also $u^a\partial_as=0$.
+\end{lemma}
+
+\begin{proof}
+In a chart let $g_\rho$ be the convolution of $g$ with a mollifier of radius $\rho$. For $\rho\to0$ the metrics $g_\rho$ and their first derivatives converge locally uniformly to those of $g$; the second derivatives are locally bounded uniformly in $\rho$ and converge in $L^1_{loc}$. So the connection coefficients converge locally uniformly and $G[g_\rho]\to G[g]$ in $L^1_{loc}$. We can therefore pass to the limit in
+\[
+\partial_a\big(\sqrt{|g_\rho|}\,G^{ab}[g_\rho]\big)+\sqrt{|g_\rho|}\,\Gamma^b_{ac}[g_\rho]\,G^{ac}[g_\rho]=0 .
+\]
+For a smooth fluid $0=-u_b\nabla_aT^{ab}=w\nabla_au^a+u^a\partial_a\eps$. For a barotropic law the right side is $\frac wn\nabla_a(nu^a)$ by \eqref{eq:n}. For a gas $\nabla_au^a=-\frac1nu^a\partial_an$ by \eqref{eq:entG}, and the right side is $n\Te\,u^a\partial_as$ by \eqref{eq:gibbs}.
+\end{proof}
+
+\subsection{The entropy inequality}\label{sec:entropy}
+For a gas \eqref{eq:entG} is the conservation of particles together with the second law of thermodynamics. For the radiation fluid \eqref{eq:entB} is the second law. For a general barotropic fluid \eqref{eq:entB} is the entropy condition of the theory of conservation laws, as the following lemma shows; it is known in greater generality, see \cite{FriedrichsLax1971,RuggeriStrumia1981}.
+
+\begin{lemma}[concavity]\label{lem:concave}
+Let the law be barotropic with $0<c_s^2<1$. In an orthonormal frame at a point consider $U^b=T^{0b}$ and $S=nu^0$ as functions of $(\eps,u)$. Then $(\eps,u)\mapsto U$ is a local diffeomorphism, and $S$ is a function of $U$ with $dS=-\frac nw\,u_b\,dU^b$ and with negative definite second derivative.
+\end{lemma}
+
+\begin{proof}
+Let $\lambda_b=-\frac nwu_b$. As $u_bu^b=-1$ and $u_bdu^b=0$, differentiation of $T^{ab}=wu^au^b+pg^{ab}$ gives
+\[
+u_b\,dT^{ab}=-(d\eps\,u^a+w\,du^a),\qquad\text{hence}\qquad\lambda_b\,dT^{ab}=\frac nwd\eps\,u^a+n\,du^a=d(nu^a).
+\]
+By \eqref{eq:n} $d\frac nw=\frac n{w^2}(d\eps-dw)=-\frac n{w^2}dp$, so $d\lambda_b=-\frac nw\big(du_b-\frac{dp}wu_b\big)$. With $|du|^2=du_bdu^b\ge0$ it follows that
+\[
+d\lambda_b\,dT^{ab}=-\frac nw\Big[u^a\Big(w|du|^2+\frac{dp\,d\eps}w\Big)+2\,dp\,du^a\Big].
+\]
+Let $a=0$, $u^0=\gamma$, and note $dp=c_s^2d\eps$. As $du$ is orthogonal to $u$, $|du^0|\le(\gamma^2-1)^{1/2}|du|$. So
+\[
+2|dp\,du^0|\le2c_s^2(\gamma^2-1)^{1/2}|d\eps||du|\le c_s(\gamma^2-1)^{1/2}\Big(w|du|^2+\frac{c_s^2d\eps^2}w\Big),
+\]
+and $d\lambda_b\,dU^b\le-\frac nw\big(\gamma-c_s(\gamma^2-1)^{1/2}\big)\big(w|du|^2+\frac1wc_s^2d\eps^2\big)<0$ for $(d\eps,du)\ne0$. In particular $dU\ne0$ then, so $(\eps,u)\mapsto U$ is a local diffeomorphism, and $d\lambda_bdU^b$ is the second derivative of $S$ in the direction $dU$.
+\end{proof}
+
+\subsection{Shock points}\label{sec:shockpoints}
+
+\begin{definition}[shock point]\label{def:shock}
+Let a solution be given, $\Sigma\subset M$ a smooth embedded timelike hypersurface and $q\in\Sigma$. Suppose that there is fluid on both sides of $\Sigma$ near $q$, and that near $q$ the metric and the fluid variables are smooth on each side of $\Sigma$ up to $\Sigma$. Let $\nu$ be the unit conormal of $\Sigma$ for which the flux $j=nu^a\nu_a$ is positive; we assume that $j$ is not zero, and by Lemma~\ref{lem:sides} it then has the same sign on both sides. The fluid leaves the side \emph{ahead} of $\Sigma$, index $a$, and enters the side \emph{behind} $\Sigma$, index $b$. The point $q$ is a \emph{shock point} if entropy is produced strictly at $q$:
+\begin{itemize}
+\item for a barotropic fluid, $\Lambda:=j_b/j_a>1$;
+\item for a gas, $s_b>s_a$. (Here $j_a=j_b$, since $\nabla_a(nu^a)=0$.)
+\end{itemize}
+\end{definition}
+
+\emph{Behind} is thus the side on which the fluid is after it has passed the shock. The points of $\Sigma$ near a shock point are shock points, too. The definition contains the requirement that $g$ is $C^1$ in the charts in which it is smooth on both sides up to $\Sigma$. This is no restriction for ordinary shocks. If metric and fluid are smooth on each side, and the first and second fundamental forms of $\Sigma$ from both sides agree, then Gaussian coordinates based on $\Sigma$ are smooth on each side, and in them $g$ is $C^1$.
+
+By Lemma~\ref{lem:conservation} the jumps satisfy $[T^{ab}]\nu_b=0$.
+
+\begin{lemma}\label{lem:sides}
+Let metric and fluid be smooth on both sides of a smooth timelike hypersurface $\Sigma$ up to $\Sigma$, with $g\in C^1$, fluid on both sides and $[T^{ab}]\nu_b=0$. Then at each point of $\Sigma$ the number $u^a\nu_a$ is positive on both sides, negative on both sides, or zero on both sides. If it is not zero, there is a rest frame of $\Sigma$ in which the fluid moves in the direction normal to $\Sigma$ on both sides.
+\end{lemma}
+
+\begin{proof}
+Let $u\cdot\nu=u^a\nu_a$ and $u_{\tan}=u-(u\cdot\nu)\nu$. The part of $T^{ab}\nu_b$ that is tangential to $\Sigma$ is $V=w\,(u\cdot\nu)\,u_{\tan}$. It is the same from both sides. As $g(u_{\tan},u_{\tan})=-1-(u\cdot\nu)^2<0$ and $u_{\tan}$ is future directed, $V$ is future timelike, past timelike or $0$ according to the sign of $u\cdot\nu$. If $V\neq0$, take its direction as the time axis. In this frame $u_{\tan}$ has no spatial part on either side.
+\end{proof}
+
+For radiation the jump conditions lead to a simple formula.
+
+\begin{lemma}[shocks in a radiation fluid]\label{lem:radshock}
+Let $p=\eps/3$, and let the states on the two sides of $\Sigma$ be different. In the rest frame of $\Sigma$ of Lemma~\ref{lem:sides}, in which there is no tangential velocity on either side, let the fluid enter with the speed $v=v_a$ and leave with the speed $v_b$. Then
+\begin{equation}\label{eq:radshock}
+v_av_b=\frac13,\qquad\frac{p_b}{p_a}=\frac{9v^2-1}{3(1-v^2)},\qquad\Lambda^4=\frac{9v^2-1}{27v^4(1-v^2)}=1+\frac{(3v^2-1)^3}{27v^4(1-v^2)} .
+\end{equation}
+So $\Lambda>1$ if and only if $p_b>p_a$: every compressive shock consists of shock points, however weak it is.
+\end{lemma}
+
+\begin{proof}
+The jump conditions say that $m=4p\gamma^2v$ and $mv+p$ are the same on both sides, $\gamma=(1-v^2)^{-1/2}$. The first gives $p=m(1-v^2)/4v$, so the second is that $\frac34v+\frac1{4v}$ is the same on both sides. As $v_a\ne v_b$, this is $v_av_b=\frac13$, and the quotient of the pressures follows. As $n\propto p^{3/4}$ and $j=n\gamma v$,
+\[
+\Lambda^4=\Big(\frac{p_b}{p_a}\Big)^3\frac{(\gamma_bv_b)^4}{(\gamma_av_a)^4}=\Big(\frac{9v^2-1}{3(1-v^2)}\Big)^3\frac{(1-v^2)^2}{(9v^2-1)^2v^4}.
+\]
+The last equation in \eqref{eq:radshock} holds because $27v^6-27v^4+9v^2-1=(3v^2-1)^3$. Both $\Lambda>1$ and $p_b>p_a$ say $v^2>\frac13$.
+\end{proof}
+
+\subsection{Causality and developments}\label{sec:causality}
+A causal curve is a locally Lipschitz curve whose derivative is almost everywhere a non-zero causal vector, future directed or past directed throughout. $J^+(X)$ is the union of $X$ and of all future directed causal curves that start in $X$; $J^-(X)$ is defined in the same way. A hypersurface $S_0$ is a \emph{Cauchy surface} if every inextendible causal curve meets it for exactly one value of its parameter. These notions depend only on the light cones, and so on the metric and not on the sound speed; for metrics of low regularity see \cite{ChruscielGrant2012,KunzingerEtAl2014}. The few facts that we need are proved here.
+
+\begin{definition}[development]\label{def:development}
+Let $S_0$ be a $3$-manifold with initial data, that is, with a Riemannian metric $\bar g$, a symmetric tensor $k$ and fluid variables. A \emph{development} of these data is a solution $(M,g,\dots)$ with an embedding of $S_0$ as a smooth spacelike Cauchy surface, such that $g$ induces $\bar g$ and $k$ on $S_0$, and such that at almost every point of $S_0$ the fluid variables are continuous (after a change on a set of measure zero in $M$) and have the given values there. The data are \emph{smooth} if $\bar g,k$ and the fluid variables are.
+\end{definition}
+
+Let $S_0$ be a smooth spacelike Cauchy surface and $M^\pm:=J^\pm(S_0)\setminus S_0$, the \emph{future} and the \emph{past} of $S_0$.
+
+\begin{lemma}\label{lem:Mpm}
+$M$ is the disjoint union of $M^-$, $S_0$ and $M^+$, and $M^\pm$ are open. A future directed causal curve that starts in $S_0\cup M^+$ stays in $M^+$ after its start.
+\end{lemma}
+
+\begin{proof}
+Every point outside $S_0$ lies on an inextendible causal curve, which meets $S_0$, and so belongs to $M^+$ or $M^-$. It does not belong to both, for otherwise there is an inextendible causal curve that meets $S_0$ twice. The last statement follows in the same way. Let $Y$ be a smooth future directed timelike vector field. Every integral curve of $Y$ meets $S_0$ exactly once and transversally. So the flow of $Y$, starting on $S_0$, is a diffeomorphism of an open subset of $\RR\times S_0$ onto $M$, and $M^\pm$ are the images of the points with positive and with negative first coordinate.
+\end{proof}
+
+\begin{lemma}[limit curves]\label{lem:limit}
+Let $h$ be a complete Riemannian metric on $M$, and let continuous Lorentzian metrics $g_k$ converge locally uniformly to $g$, with converging time orientations. Let $\gamma_k:[0,\infty)\to M$ be past directed $g_k$-causal curves, parametrised by $h$-length, with $\gamma_k(0)\to x$. A subsequence converges locally uniformly to a past directed $g$-causal curve $\gamma:[0,\infty)\to M$ that has no past endpoint.
+\end{lemma}
+
+\begin{proof}
+The curves are Lipschitz with constant $1$, and closed $h$-balls are compact. By the theorem of Arzel\`a and Ascoli a subsequence converges locally uniformly to a curve $\gamma$ with Lipschitz constant $1$. Let $z\in M$. In a chart around $z$ in which $g$ is the Minkowski metric at $z$ there are a neighbourhood $V$ of $z$ and a constant $C$ such that for large $k$ every past directed $g_k$-causal vector $\xi$ over $V$ has $-\xi^0\ge|\xi|_h/C$. So if $\gamma([\sigma,\sigma'])\subset V$, then for large $k$ also $\gamma_k([\sigma,\sigma'])\subset V$, and in the limit
+\begin{equation}\label{eq:decrease}
+x^0(\gamma(\sigma))-x^0(\gamma(\sigma'))\ge(\sigma'-\sigma)/C .
+\end{equation}
+Hence $\gamma'\ne0$ almost everywhere. The derivatives of $\gamma_k$ converge weakly$^*$ in $L^\infty$ to $\gamma'$, and the past causal vectors form a closed convex cone that depends continuously on point and metric, so $\gamma'$ is past causal almost everywhere. If $\gamma(\sigma)\to z$ for $\sigma\to\infty$, then \eqref{eq:decrease} holds for some $\sigma$ and all $\sigma'>\sigma$. This is impossible, as $x^0$ is bounded on $V$.
+\end{proof}
+
+A causal curve without past endpoint has infinite $h$-length to the past, because $h$ is complete. So it can be parametrised as in the lemma.
+
+\begin{lemma}[changes in a compact set]\label{lem:stable}
+Let $S_0$ be a smooth spacelike Cauchy surface for $g$, and let $\mathcal K\subset M^+$ be compact. If $g'$ is a continuous Lorentzian metric with $g'=g$ outside $\mathcal K$ that is sufficiently close to $g$ on $\mathcal K$ in $C^0$, then $S_0$ is a Cauchy surface for $g'$.
+\end{lemma}
+
+\begin{proof}
+If $g'$ is close to $g$, the field $Y$ of Lemma~\ref{lem:Mpm} is timelike for $g'$ and defines its time orientation. We show first that a future directed $g'$-causal curve $\gamma$ meets $S_0$ at most once. Let $\gamma(t_0)\in S_0$. Near $S_0$ the two metrics coincide, so $\gamma(t)\in M^+$ for $t>t_0$ close to $t_0$ by Lemma~\ref{lem:Mpm}. If $\gamma$ returns to $S_0$, let $t_1>t_0$ be the first time. Then $\gamma\big((t_0,t_1)\big)\subset M^+$, and shortly before $t_1$ the curve is $g$-causal and goes from $M^+$ to $S_0$. This contradicts Lemma~\ref{lem:Mpm}.
+
+Suppose that the lemma is false. Then there are metrics $g_k$ that converge uniformly to $g$, $g_k=g$ outside $\mathcal K$, and inextendible $g_k$-causal curves $\gamma_k$ that do not meet $S_0$. Each lies in $M^+$ or in $M^-$ and meets $\mathcal K$, for otherwise it is $g$-causal and meets $S_0$. So $\gamma_k\subset M^+$, and there are points $x_k\in\mathcal K$ on $\gamma_k$. We may assume $x_k\to x\in\mathcal K$. Apply Lemma~\ref{lem:limit} to the parts of $\gamma_k$ to the past of $x_k$. The limit $\gamma$ is $g$-causal, starts at $x\in M^+$ and has no past endpoint. Continued from $x$ to the future by an integral curve of $Y$, which stays in $M^+$, it is inextendible, so it meets $S_0$, say at $\gamma(\sigma)$, and $\gamma(\sigma+1)\in M^-$. As $M^-$ is open, $\gamma_k(\sigma+1)\in M^-$ for large $k$, a contradiction.
+\end{proof}
+
+\begin{proposition}[the common smooth part]\label{prop:common}
+Let $S_0$ be a smooth spacelike Cauchy surface of a solution $M$, let $X\subset M^+$ be compact, and $D:=M\setminus J^+(X)$. Then $D$ is open and connected, and $S_0$ is a Cauchy surface of $D$. If $M$ is smooth on $D$, then $D$ is a smooth globally hyperbolic development of the data on $S_0$, and $D$ is contained in every development that is equal to $M$ outside $J^+(X)$.
+\end{proposition}
+
+\begin{proof}
+\emph{$J^+(X)$ is closed.} Let $x_k\in J^+(X)$, $x_k\to x$. Let $\gamma_k$ be past directed causal curves from $x_k$ to a point $\gamma_k(\sigma_k)\in X$, continued to the past without endpoint and parametrised by $h$-length. Let $\gamma$ be a limit curve by Lemma~\ref{lem:limit}, with $g_k=g$. As in the last proof there is a $\sigma$ with $\gamma(\sigma)\in M^-$ (if $x\in M^-\cup S_0$ this is clear). So $\gamma_k(\sigma)\in M^-$ for large $k$, and $\sigma_k<\sigma$ since $X\subset M^+$. For a subsequence $\sigma_k\to\sigma_\infty$, and $\gamma(\sigma_\infty)\in X$. So $x\in J^+(X)$.
+
+So $D$ is open. With a point it contains the past $J^-$ of the point, and it contains $S_0\cup M^-$. Hence every point of $D$ is joined to $S_0$ within $D$, and $S_0$ is connected because $M$ is, by the proof of Lemma~\ref{lem:Mpm}.
+
+\emph{$S_0$ is a Cauchy surface of $D$.} Let $\gamma$ be an inextendible causal curve of $D$. If it is inextendible in $M$, it meets $S_0$ exactly once. Otherwise it has an endpoint $z\in M\setminus D=J^+(X)$. This is not a past endpoint, for then $\gamma\subset J^+(z)\subset J^+(X)$. So $z$ is a future endpoint. Continue $\gamma$ beyond $z$ to an inextendible curve of $M$. The new part lies in $J^+(X)\subset M^+$, so the point where the whole curve meets $S_0$ lies on $\gamma$. The last sentence of the proposition is clear.
+\end{proof}
+
+\begin{remark}[the maximal development]\label{rem:max}
+In Theorem~\ref{thm:A} let $X$ be the sphere on which the shock begins. All futures constructed there are equal to $M$ outside $J^+(X)$, so they all contain the same smooth globally hyperbolic development $D$. For smooth solutions with positive density there is a unique maximal globally hyperbolic development \cite{FouresBruhat1958,ChoquetBruhatGeroch1969}. It contains $D$, and there is no contradiction to its uniqueness: the futures differ where they are no longer smooth. Theorem~\ref{thm:D}, a result of the companion paper, says more: $D$ is contained in \emph{every} maximal development in the wide sense of Definition~\ref{def:wide}, whether or not it was constructed here. Here ``globally hyperbolic'' refers to the light cones. In the literature on fluids without gravity it refers to the sound cones, and then the shock lies \emph{inside} the maximal classical development, see \cite{Christodoulou2019,AbbresciaBlueSbierskiSpeck2025}.
+\end{remark}
+
+\begin{remark}[future developments]\label{rem:boundary}
+In Theorems~\ref{thm:A} and~\ref{thm:C} only the future of $S_0$ is given, and $M$ has $S_0$ as its boundary. Then we call $S_0$ a Cauchy surface of $M$ if $S_0$ is spacelike and every causal curve of $M$, followed to the past as far as this is possible in $M$, ends on $S_0$. The statements of this section remain true, with $M^-=\emptyset$: by the following lemma a thin collar can be attached to $M$ in the past of $S_0$ so that $S_0$ is a Cauchy surface of the larger manifold $\hat M$ in the usual sense. We apply the statements to $\hat M$, and in Lemma~\ref{lem:stable} to the metric that is $g'$ on $M$ and unchanged in the collar. The proofs above do not use Einstein's equations.
+\end{remark}
+
+\begin{lemma}[a collar]\label{lem:collar}
+Let $M$ have the spacelike boundary $S_0$, let $g$ be of class $C^{1,1}$ up to $S_0$, and let $S_0$ be a Cauchy surface of $M$ in the sense of Remark~\textup{\ref{rem:boundary}}. Then $M$ is contained in a manifold $\hat M=M\cup\{\text{collar of }S_0\}$ with a metric of class $C^{1,1}$ that extends $g$, in which every inextendible causal curve meets $S_0$ for exactly one value of its parameter.
+\end{lemma}
+
+\begin{proof}
+Attach $(-1,0]\times S_0$ to $M$ along $\{0\}\times S_0$ and extend $g$ to it: extend the components in charts, use a partition of unity, and restrict to a neighbourhood of $S_0$ in which the result is Lorentzian. Let $t$ be the first coordinate, continued to a neighbourhood of $S_0$ in $M$ as a smooth function that is positive in the interior. As $S_0$ is spacelike, $dt$ is timelike near $S_0$. Let $\pi$ be the projection of the collar to $S_0$ and $h$ a complete Riemannian metric on $S_0$. There are continuous functions $\rho>0$ and $C\ge1$ on $S_0$ with $dt(v)>0$ and $|d\pi(v)|_h\le C\,dt(v)$ for every future causal vector $v$ over $\{-\rho<t\le0\}$. Let $\delta$ be a smooth function on $S_0$ with
+\[
+0<\delta\le\min(\rho,1),\qquad\delta\,C\le\tfrac12,\qquad|d\delta|_h\,C\le\tfrac12 .
+\]
+(Take $\delta=\sum_ic_i\varkappa_i$ with a locally finite partition of unity $\varkappa_i$ with compact supports and sufficiently small constants $c_i>0$.) The collar is $\{-\delta<t\le0\}$. On it let $\varsigma=t/(\delta\circ\pi)\in(-1,0]$. For a future causal vector $v$, as $|t|<\delta$,
+\[
+d\varsigma(v)=\frac{dt(v)}\delta-\frac{t\,d\delta(v)}{\delta^2}\ge\frac{dt(v)}\delta\big(1-|d\delta|_hC\big)\ge\frac{dt(v)}{2\delta},\qquad|d\pi(v)|_h\le2C\delta\,d\varsigma(v)\le d\varsigma(v).
+\]
+Let $\gamma$ be an inextendible causal curve of $\hat M$. \emph{It meets $S_0$.} If it has a point in $M$, follow it from there to the past; it reaches $S_0$ by hypothesis. If it has a point in the collar, follow it to the future. If it did not reach $S_0$, it would stay in the collar, $\varsigma$ would increase to a limit in $(-1,0]$, the curve $\pi\circ\gamma$ would have $h$-length at most $1$ and converge in $S_0$, and $\gamma$ would have a future endpoint in $\hat M$. \emph{It meets $S_0$ only once.} Near $S_0$ the function $t$ increases along $\gamma$. So just before each meeting $\gamma$ is in $\{t<0\}$, and just after it in the interior of $M$. Between two consecutive meetings it would stay in the interior of $M$, and just before the second one it would be in $\{t<0\}$, a contradiction.
+\end{proof}
+
+The following class is used only in Section~\ref{sec:further}, in Theorem~\ref{thm:D}.
+
+\begin{definition}[developments in the wide sense]\label{def:wide}
+Let data on $S_0$ be given for a barotropic law with $0<p'\le1$, with the density $\eps_0$, the velocity $u_0$ and $n_0=n(\eps_0)$. A \emph{future development in the wide sense} is a manifold $M$ with the boundary $S_0$, a metric $g$ of class $C^{1,1}$ up to $S_0$ that induces $\bar g$ and $k$ on $S_0$ and for which $S_0$ is a Cauchy surface of $M$, a locally bounded measurable function $\eps\ge0$ and, where $\eps>0$, a measurable field $u$ of future directed unit timelike vectors, such that Einstein's equations \eqref{eq:einstein} hold almost everywhere, with $T=0$ and $nu=0$ where $\eps=0$, and
+\begin{equation}\label{eq:entS0}
+-\int_M nu^a\,\partial_a\varphi\,dV\ \ge\ \int_{S_0}\varphi\,n_0\,\big(-g(u_0,\mathsf n)\big)\,dS
+\end{equation}
+for all Lipschitz functions $\varphi\ge0$ with compact support in $M$. Here $\mathsf n$ is the future unit normal of $S_0$, which points into $M$.
+\end{definition}
+
+For such a development $T$ and $nu$ are locally bounded: $T$ because the curvature is, and then $nu$, because $p'\le1$. The inequality \eqref{eq:entS0} is \eqref{eq:entB} together with the statement that no entropy disappears on $S_0$. The future developments in the sense of Definition~\ref{def:development} and Remark~\ref{rem:boundary} satisfy it. To see this, apply \eqref{eq:entB} to $\varphi\min(t/\delta,1)$ with a time function $t$ that vanishes on $S_0$, let $\delta\to0$, and use that the fluid variables are bounded near the support of $\varphi$ and continuous at almost every point of $S_0$.
+
+\subsection{Isometry relative to the initial surface}\label{sec:isometry}
+
+\begin{definition}\label{def:isometric}
+Two developments $(M,g)$, $(M',g')$ of the same data on $S_0$ are \emph{isometric relative to $S_0$} if there is a $C^2$ diffeomorphism $\psi:M\to M'$ with $\psi^*g'=g$ that preserves the time orientation and maps the points of $S_0$ to the same points of $S_0$.
+\end{definition}
+
+This is the usual notion of equality for solutions of the initial value problem in general relativity.
+
+\begin{lemma}[isometries near a common part]\label{lem:rigid}
+Let $g,g'$ be metrics of class $C^{1,1}$ on $M$ and $\psi$ a $C^2$ diffeomorphism of $M$ with $\psi^*g'=g$. Let $N\subset M$ be open and connected with $g=g'$ on $N$. If $\psi(x)=x$ and $d\psi_x=1$ for one $x\in N$, then $\psi=\id$ on $N$. More generally, let $R$ be another $C^2$ diffeomorphism with $R^*g'=g$ on $N$. If $\psi(x)=R(x)$ and $d\psi_x=dR_x$ for one $x\in N$, then $\psi=R$ on $N$.
+\end{lemma}
+
+\begin{proof}
+The first statement is the second one with $R=\id$. Let $F$ be the set of all $x\in N$ with $\psi(x)=R(x)$ and $d\psi_x=dR_x$. It is closed in $N$ and not empty. On $N$ both $\phi=\psi$ and $\phi=R$ satisfy
+\begin{equation}\label{eq:isom}
+\partial_a\partial_b\phi^d=\Gamma^c_{ab}\,\partial_c\phi^d-\Gamma'^d_{ef}(\phi)\,\partial_a\phi^e\,\partial_b\phi^f
+\end{equation}
+with the connection coefficients $\Gamma$ of $g$ and $\Gamma'$ of $g'$. Let $x\in F$. Along a short curve that starts at $x$, \eqref{eq:isom} is a system of ordinary differential equations for $(\phi,d\phi)$ whose right side is Lipschitz in $(\phi,d\phi)$, because $\Gamma'$ is locally Lipschitz. The two solutions have the same initial values. So they agree, and $F$ is open.
+\end{proof}
+
+If $\psi$ is an isometry relative to $S_0$ of two metrics $g,g'$ on $M$ that coincide near $S_0$, then $d\psi_x=1$ for $x\in S_0$, since $d\psi_x$ is the identity on $T_xS_0$ and maps the future unit normal to itself. So Lemma~\ref{lem:rigid} applies to every connected open set $N$ that meets $S_0$ and on which $g=g'$.

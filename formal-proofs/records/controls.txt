@@ -1,0 +1,28 @@
+== PlantedTruth, leanchecker: exit 0
+
+== PlantedTruth, nanoda: exit 0
+Checked 4 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+== PlantedError, leanchecker: exit 1
+leanchecker found a problem in Control.PlantedError
+uncaught exception: while replaying declaration 'plantedError':
+(kernel) declaration type mismatch, 'plantedError' has type
+  True
+but it is expected to have type
+  False
+== PlantedError, nanoda: exit 101
+
+thread 'thread_0' (517250) panicked at src/tc.rs:955:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'main' (517249) panicked at src/tc.rs:173:26:
+A thread in `check_all_declars` panicked while being joined: Any { .. }
+Control/PlantedSorry.lean:1:8: warning: declaration uses `sorry`
+== PlantedSorry, leanchecker: exit 0
+
+== PlantedSorry, nanoda: exit 1
+Error: export file declares unpermitted axiom "sorryAx"
+
+run with `-h` or `--help` for help

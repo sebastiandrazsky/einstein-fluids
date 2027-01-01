@@ -1,0 +1,87 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{booktabs,array}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\hypersetup{pdftitle={Smooth data, many futures II: uniqueness up to the shock, ordinary gases, and data without symmetry},pdfauthor={Sebastian Drazsky}}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Roman{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\intr}{\operatorname{int}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\ang}{\operatorname{ang}}
+\newcommand{\ginv}{g^{-1}}
+\newcommand{\sg}{\sqrt{|g|}}
+\newcommand{\Dc}{\mathcal{D}}
+\newcommand{\Oc}{\mathcal{O}}
+\newcommand{\Uc}{\mathcal{U}}
+\newcommand{\Cc}{\mathcal{C}}
+\newcommand{\Jc}{\mathcal{J}}
+\newcommand{\Pc}{\mathcal{P}}
+\newcommand{\sv}{\mathsf{s}}
+\newcommand{\sst}{s_*}
+\newcommand{\Te}{\Theta}
+\newcommand{\responsibility}[1]{#1}
+\newcommand{\step}[1]{\par\addvspace{4pt plus 1.5pt}\noindent\emph{#1}\ }
+
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em,itemsep=2pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[1]
+\emergencystretch=1.2em
+
+\begin{document}
+\setbox0\hbox{\normalfont\tiny$a_{a_a}$\scriptsize$a_{a_a}$\footnotesize$a_{a_a}$\small$a_{a_a}$}
+
+\title[Smooth data, many futures II]{Smooth data, many futures II:\\ uniqueness up to the shock, ordinary gases,\\ and data without symmetry}
+\author{Sebastian Drazsky}
+\address{Independent researcher}
+\urladdr{https://sebastiandrazsky.com}
+\date{1 January 2027}
+\subjclass[2020]{Primary 35Q76; Secondary 83C05, 35L67, 35A02, 76L05}
+\keywords{Einstein--Euler equations, shock waves, weak--strong uniqueness, relative entropy, maximal development, non-uniqueness, shock development, constraint equations}
+
+\begin{abstract}
+We determine where the future of smooth data for Einstein's equations with a perfect fluid ceases to be unique, and how common this is. Solutions have a $C^{1,1}$ metric and a bounded measurable fluid, and entropy does not decrease. First, every solution with a Lipschitz fluid is contained in every maximal solution with the same data; no symmetry and no common gauge is assumed. Second, uniqueness ends at a shock: the largest part of the shock solution that contains its own past and is common to all maximal solutions is the part which the start of the shock cannot influence, and the maximal solutions form a continuum. This holds for radiation, all ideal gases of index $1<\Gamma<2$ and the monatomic gas of kinetic theory, for open sets of spherically symmetric data. Third, without symmetry such data are dense: any smooth data with positive density can be changed in any given ball, by arbitrarily little in $W^{2,q}\times W^{1,q}$ for every $q<\infty$, so that this happens. For such data there is a continuum of developments with the same Cauchy surface, each of which properly contains the maximal smooth one. The non-uniqueness rests on convex integration from a separate preprint.
+\end{abstract}
+
+\maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\input{sections/intro}
+\input{sections/uniqueness}
+\input{sections/gas}
+\input{sections/density}
+\input{sections/ai}
+
+\raggedbottom
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

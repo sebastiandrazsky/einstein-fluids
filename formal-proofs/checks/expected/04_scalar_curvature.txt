@@ -1,0 +1,13 @@
+OK      L_g h is the derivative of the scalar curvature in the direction h   [1.880950, difference 4e-09]
+OK      phi L_g h - <L_g^* phi, h> is a divergence   [1e-15]
+OK      (6.3): the Hessian of phi from q = L_g^* phi and phi   [9e-16]
+OK      (6.1): P_g(k, Theta) = 1
+OK      the symbol of L_g^* is not zero at a covector with k^2 = 1.050
+OK      the symbol of L_g^* is not zero at a covector with k^2 = -0.870
+OK      the symbol of L_g^* is not zero at a covector with k^2 = 0.000
+OK      (6.4): phi and its gradient at y from their values at x_0 and L_g^* phi on the segment (Runge-Kutta, 40 steps)   [1e-12]
+OK      Lemma 6.4: the mean of Q(h,h) for h = S cos(k x), S = uu+ee, is -(1/8) k^2 S_ab S^ab   [-0.422501, -0.422500]
+OK      Lemma 6.4: the mean of Q(h,h) for h = S cos(k x), S = ue+eu, is -(1/8) k^2 S_ab S^ab   [0.422499, 0.422500]
+OK      Lemma 6.4: the mean of Q(h,h) for h = S cos(k x), S = ee-e'e', is -(1/8) k^2 S_ab S^ab   [-0.422501, -0.422500]
+OK      flat radiation universe -dt^2 + t|dx|^2: L_g^* t^(-1/2) = 0
+RESULT: all checks passed

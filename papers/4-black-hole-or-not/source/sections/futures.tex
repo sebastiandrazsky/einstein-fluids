@@ -1,0 +1,80 @@
+\section{Three averaged futures}\label{sec:futures}
+
+After the sweep we use the time $\tau=t-t_1$. At $\tau=0$ the body is at rest with $(R,U,y)=(r_0,0,y_0)$ and $\chi=\chi_A(\ell)$. From now on the stress is given by a function $\vartheta(\tau)\in(0,1)$,
+\begin{equation}\label{eq:theta}
+\chi=(1-y)(1+\vartheta y),\qquad\text{so that}\quad\chi-(1-y)=(1-y)y\,\vartheta,\quad(1-y^2)-\chi=(1-y)y\,(1-\vartheta).
+\end{equation}
+Thus $\vartheta=0$ and $\vartheta=1$ are the two ends of the interval \eqref{eq:window}. By \eqref{eq:XAwindow} the body at rest has $\vartheta=\vartheta_A(\ell)$ with $0<\vartheta_A(\ell)<1$ for small $\ell$. The motion is the solution of the ordinary differential equation
+\begin{equation}\label{eq:motion}
+R'=U,\qquad U'=\alpha=z^2\,\ah(z,U^2,\chi/z,h),\qquad y'=\frac{U\chi y}R,\qquad z=\frac1R,\quad h=\frac{\ell y}{y_0},
+\end{equation}
+with the function $\ah$ of Lemma~\ref{lem:bvp}. By the uniqueness there, $\alpha=0$ in the state of rest with $\vartheta=\vartheta_A(\ell)$. So for $\vartheta\equiv\vartheta_A(\ell)$ the body stays at rest, and this is the average of $\Ac$. Where $U\ne0$ we can use $z$ instead of $\tau$; then $y$ solves an equation that does not contain $\ell$, and $U$ is given by the rest mass:
+\begin{equation}\label{eq:yz}
+\frac{dy}{dz}=-\frac{\chi y}z=-\frac{y(1-y)(1+\vartheta y)}z,\qquad U^2=\Uc_\ell(z,y),\qquad\frac{d(U^2)}{dz}=-\frac{2\alpha}{z^2}.
+\end{equation}
+
+\subsection{The limit of a thin body}
+Let $\ell=0$. We consider the solutions with constant $\vartheta=0$ and $\vartheta=1$ that start from $z=\kappa$, $y=y_0$. We have $\mu_0=\mu$ and $N=\mu/y$. At the start $N=1/\sst$ and $W_-=1$, and by \eqref{eq:thin} and \eqref{eq:XA} we have $\alpha=\kappa(1-2\epsilon)(\chi-X_A)$ there.
+
+\begin{lemma}\label{lem:thinmotions}
+\begin{enumerate}
+\item\label{thin:coll} \emph{Collapse.} For $\vartheta=0$, $W_->1$ for $\kappa<z\le\frac1{1.4}$, $W_-$ has positive slope at $z=\kappa$, and $zN^2<1.6$ in this interval. Moreover $W_-\le1.1182$ for $\kappa\le z\le\frac12$.
+\item\label{thin:disp} \emph{Dispersal.} For $\vartheta=1$, $W_->1$ for $0\le z<\kappa$, and $W_-$ has negative slope at $z=\kappa$. At $z=0$ it is $1/\mu>1$. In this interval $zN^2\le\kappa/\sst^2<0.23$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\ref{thin:coll} For $\vartheta=0$ \eqref{eq:yz} gives $y=(1+\beta z)^{-1}$ with $\beta=\frac{1-y_0}{\kappa y_0}=\frac{1+\epsilon}{2y_0\sst}\in[\frac12,0.6867)$. So $N=\mu(1+\beta z)$, and by \eqref{eq:Wpm}
+\[
+W_-=\frac1{\mu(1+\beta z)}+\frac\mu2(z+\beta z^2)
+\]
+is strictly convex. At $z=\kappa$ we have $\alpha<0$, since $\chi=1-y_0<X_A$. So $W_-^2=1+U^2$ increases there by \eqref{eq:yz}, and by convexity $W_->1$ for $z>\kappa$. As $\mu\le1$, $zN^2\le\frac1{1.4}(1+\frac{0.6867}{1.4})^2<1.6$. By convexity $W_-\le\max(1,W_-(\frac12))$ on $[\kappa,\frac12]$, and $W_-(\frac12)=\frac1N+\frac N4$ with $N=\mu(1+\frac\beta2)\ge0.9888\cdot1.25=1.236$ and $N<1.35$. This expression decreases for $N<2$, so it is at most $1.1182$.
+
+\ref{thin:disp} For $\vartheta=1$ \eqref{eq:yz} gives $y^{-2}-1=c_0^2z^2$ with $c_0^2=\frac{v^2}{\kappa^2y_0^2}=\frac{(1+\epsilon)(2+\epsilon)}{4\epsilon\,\sst\,y_0^2}\ge5$. At $z=\kappa$ we have $\alpha>0$, since $\chi=1-y_0^2>X_A$; so $W_-$ has negative slope. $N$ increases with $z$ from $\mu$ to $1/\sst$. If $N\le1$, $W_->1$ is clear for $N<1$, and for $N=1$ as $z>0$. Let $N>1$. By \eqref{eq:Wpm} the inequality $W_->1$ means $zN^2>2(N-1)$. As $c_0^2z^2=N^2/\mu^2-1$, this is $H(N)>0$ for
+\[
+H(q)=q^4\Big(\frac{q^2}{\mu^2}-1\Big)-4c_0^2(q-1)^2 .
+\]
+Here $H(1)>0$, and $H(1/\sst)=0$, because $W_-=1$ at $z=\kappa$. For $1\le q\le1/\sst\le\frac{10}9$ and $\mu\ge0.9888$ we have $H''=30q^4\mu^{-2}-12q^2-8c_0^2\le46.8-12-40<0$. So $H>0$ on $[1,1/\sst)$. The last claim holds as $zN^2$ increases with $z$.
+\end{proof}
+
+\subsection{The motions for small thickness}
+For $\delta>0$ and numbers $0<\vartheta_1<\vartheta_2<1$ we choose $\vartheta=\vartheta_A(\ell)$ for $\tau\le T$ and constant for $\tau\ge T+\delta$, with the value $\vartheta_1$ for the average of $\Bc_T$ and $\vartheta_2$ for that of $\Cc_T$, smooth and strictly monotone between. It depends on $T$ only by a shift in $\tau$.
+
+\begin{proposition}\label{prop:motions}
+One can choose $\delta$, $\vartheta_1$ close to $0$ and $\vartheta_2$ close to $1$, and then $\ell_0>0$, such that for all $\ell\in(0,\ell_0)$ and $T\ge0$ the following holds.
+\begin{enumerate}
+\item\label{mot:coll} For $\Bc_T$ the solution of \eqref{eq:motion} satisfies $U<0$ for $\tau>T$ until the outer surface has the radius $\frac32$, at a finite time $\tau_E$.
+\item\label{mot:disp} For $\Cc_T$ the solution exists for all $\tau$. $U>0$ for $\tau>T$, and $U\ge c$ for $\tau\ge T+1$. As $\tau\to\infty$, $U\to U_\infty:=(\mu_\ell^{-2}-1)^{1/2}>0$, and $|\alpha|+|Y|+\chi^2\le Cz^2$.
+\item\label{mot:strict} In both cases, and for the body at rest, \eqref{eq:strict} holds for $0<m<1$, and on compact sets of times $X-(1-y)$ and $1-y^2-X$ are bounded below by a positive constant on $0\le m\le1$.
+\item\label{mot:close} For small $\delta,\vartheta_1,1-\vartheta_2$ and $\ell$ the functions $y$ and $U^2$ of $z$ are uniformly close to those of Lemma~\textup{\ref{lem:thinmotions}}.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+We may take $T=0$. Constants $c,C>0$ do not depend on $\delta$ and $\ell$.
+
+\step{The start.} Near the state of rest $\alpha$ is a smooth function of $(R,U^2,y,\vartheta,\ell)$ that vanishes at $(r_0,0,y_0,\vartheta_A(\ell),\ell)$. For $\ell=0$ we have $\partial\alpha/\partial\vartheta=\kappa(1-2\epsilon)(1-y_0)y_0>0$ by \eqref{eq:thin}, so $\partial\alpha/\partial\vartheta\ge2c$ for small $\ell$. Let $\xi(\tau)=|\vartheta(\tau)-\vartheta_A(\ell)|$, which does not decrease, and $D=|R-r_0|+|y-y_0|+U^2$. For $\tau\le\delta$ we have $|\alpha|\le C(\xi+D)$, $|U|\le\delta\sup|\alpha|$ and $D\le C\delta\sup|U|$, with the suprema up to the time $\tau$. For small $\delta$ this gives $D(\tau)\le C\delta^2\xi(\tau)$. So $\alpha$ has the sign of $\vartheta-\vartheta_A(\ell)$ and $|\alpha|\ge(2c-C\delta^2)\xi\ge c\,\xi$. Hence $U<0$ for $\Bc$, and $U>0$ for $\Cc$, on $(0,\delta]$.
+
+\step{Later times.} At $\tau=\delta$ the solution is at a point $(z_1,y_1)$ within $C\delta^2$ of $(\kappa,y_0)$. From there we use \eqref{eq:yz} with the constant $\vartheta=\vartheta_1$ or $\vartheta_2$. For $\Bc$ the solution $y(z)$ tends in $C^1$ on $z_1\le z\le\frac1{1.4}$ to that of Lemma~\ref{lem:thinmotions}\ref{thin:coll} as $\delta,\vartheta_1\to0$. For $\Cc$ it tends to that of Lemma~\ref{lem:thinmotions}\ref{thin:disp} as $\delta\to0$, $\vartheta_2\to1$, uniformly on $0<z\le z_1$ and in $C^1$ for $z\ge\frac\kappa2$. Indeed, in the variable $\ln(1/z)$ the equation is autonomous, both solutions increase to $1$, so they are close to $1$ from some point on, and before this point the interval is compact. By \eqref{eq:Uell} and \eqref{eq:Wpm} the function $U^2=\Uc_\ell(z,y(z))$ tends in the same sense to $W_-^2-1$. By Lemma~\ref{lem:thinmotions} the limit is at least $c|z-\kappa|$, with slope of the right sign at $\kappa$. So near $\kappa$ the function $U^2$ is monotone and grows from its value at $z_1$, and away from $\kappa$ it is at least $c$. Therefore $U$ keeps its sign. This proves \ref{mot:close}.
+
+In the case of $\Bc$ the variable $z$ reaches $\frac1{1.4}$ in finite time, and before that the outer surface has the radius $\frac32$. In the case of $\Cc$ we have $R\ge c\tau$ for large $\tau$, $y\to1$ and $U^2\to\Uc_\ell(0,1)=\mu_\ell^{-2}-1$. All this is a solution of \eqref{eq:motion} as long as $(z,U^2,\chi/z)$ stays in a compact set as in Lemma~\ref{lem:bvp}. $W_+$ is bounded below, because $zN^2<2$ holds with a margin by Lemma~\ref{lem:thinmotions}. It remains to bound $\chi/z$ for $\Cc$. By \eqref{eq:yz}
+\[
+\frac{d\ln(1-y)}{d\ln z}=y\,(1+\vartheta_2y).
+\]
+The right side is at most $1+\vartheta_2$, which gives the first inequality below. It is larger than $1$, since $y\ge y_1$ and $y_1(1+\vartheta_2y_1)>1$. So $1-y\le Cz$, and as the right side differs from $1+\vartheta_2$ by at most $3(1-y)$, integration gives the second inequality:
+\begin{equation}\label{eq:decay}
+c\,z^{1+\vartheta_2}\le1-y\le Cz^{1+\vartheta_2}\qquad(0<z\le z_1).
+\end{equation}
+Hence $\chi/z\le Cz^{\vartheta_2}$ is bounded. Lemma~\ref{lem:bvp} gives $|\alpha|+|Y|\le Cz^2$, and $\chi^2\le Cz^2$.
+
+\step{Strictness.} By Lemma~\ref{lem:bvp} we have $Y>0$ for $0<m<1$, so $P>0$; $Q>0$ is clear. As $Y\ge0$, Lemma~\ref{lem:body}\ref{body:X} gives $X\ge\chi$, so $X-(1-y)\ge(1-y)y\vartheta>0$. The same formula and the bounds for $Y$ and $\chi$ give $X-\chi\le C\ell z^2$. For the body at rest and for $\Bc$ the number $(1-y^2)-\chi=(1-y)y(1-\vartheta)$ is bounded below, and $\ell$ is small. For $\Cc$ it is at least $c\,z^{1+\vartheta_2}\ge c'z^2$ by \eqref{eq:decay}, with $c'$ independent of $\ell$, and this is more than $2C\ell z^2$ for small $\ell$. This proves \ref{mot:strict}.
+\end{proof}
+
+The constants $\ell_0$ and $\delta$ do not depend on $T$, because the body at rest solves \eqref{eq:motion} for every $\ell$. The data on $\Sigma$ contain $\ell$, but neither $T$ nor any choice that is made after the sweep. So one set of data serves all futures. From now on $\delta,\vartheta_1,\vartheta_2$ and $\ell$ are fixed as in the proposition. We may take $\delta,\vartheta_1,1-\vartheta_2$ and $\ell$ as small as we like.
+
+\subsection{The averaged spacetimes}\label{sec:avspaces}
+The body is attached to flat space at $m=0$ and to the Schwarzschild metric of mass $1$ at $m=1$. By Lemma~\ref{lem:match} this is possible with a $C^{1,1}$ metric: the surfaces are orbits of $e_0$, so $\nu=e_1$ and $\nu(r)=W>0$, $T(\nu,\nu)=P=0$ on both sides, and the mass agrees. The orbit of a surface is determined in the vacuum by $r$ as a function of its proper time. For $\Bc_T$ this remains true for $r\le2$, where the outer surface enters the region $r<2$ of the extended Schwarzschild metric. The current $J_0$ is tangent to the surfaces.
+
+So each averaged spacetime consists of an \emph{inner region}, which contains the inner stream and later the flat ball, of the \emph{middle region} $\Omega$, which is the open set between the walls for $0<t\le t_1$ and the interior of the body later, times the sphere, and of an \emph{outer region} with the outer stream and the Schwarzschild metric. Before the contact the two outer parts fit together smoothly at $r=r_*$. The metric is called $g_0$ everywhere.
+
+Near a point of $\Kc$ this is to be read as follows. Let $\mathcal O$ be a neighbourhood of $\Kc$ in the spacetime of Lemma~\ref{lem:sweep}, extended a little beyond the walls and to $t<0$. The two walls $S_\pm=\{m=x_\pm(t)\}$ are smooth in $\mathcal O$; they coincide for $t\le0$. In Gaussian coordinates of $S_+$ the metric $g_+$ of the outer region, transported to the outer side of $S_+$, agrees with $g_0$ to first order. So we add there the difference, which is $C^{1,1}$ when extended by $0$, and do the same at $S_-$. The two changes have disjoint supports. The result is $C^{1,1}$ in $\mathcal O$. For $t<0$ it is the Schwarzschild metric of mass $x_*$ in Gaussian coordinates of the sphere at rest $r=r_*$, and smooth. Hence outside $\overline\Omega$ the averaged spacetimes are the classical $C^\infty$ solution.
+
+Finally let $\Bc_T$ contain, of the outer region, only $r>\frac32$, of the body only $\tau<\tau_E$, and of the flat ball only the points from which the light ray into the past and outwards does not meet the inner surface at a time $\tau\ge\tau_E$. All spacetimes start at $\Sigma$.
