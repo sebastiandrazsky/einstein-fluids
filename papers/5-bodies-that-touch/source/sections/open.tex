@@ -1,0 +1,63 @@
+\section{Open sets, examples, absence of symmetry}\label{sec:open}
+
+This section proves Theorem~\ref{thm:A}\ref{A:open} and \ref{A:sym}. It uses Theorem~\ref{thm:W} and standard elliptic theory, but not Theorem~\ref{thm:flex}.
+
+\subsection{Openness}\label{sec:openness}
+Let $D_0\in\Uc_N$, with an $N$-stream development $M_*$ and a regular first contact $p$ of the bodies $1$ and $2$. Let $\mathfrak B$ be a small ball around $p$ that meets no other body and in which (C1) and (C2) hold for $ds_i$, $u_i$, $g_*$ at every point. Take $q\in I^+(p)$ close to $p$ and $q'\in I^+(q)$ close to $q$. Then $J^-(q')\cap\Xc$ is contained in the interior of $\mathfrak B$, because these compact sets shrink to $J^-(p)\cap\Xc=\{p\}$. By Theorem~\ref{thm:W}\ref{W:global} every $D$ close to $D_0$ in $\Tc$ has an $N$-stream development $M_D$ that contains a neighbourhood of $J^-(q')\cap J^+(\Sigma)$, as a manifold, such that there the metric is close to $g_*$ in $C^2$, the sets $\overline{W_a}$ of $D$ lie in small neighbourhoods of those of $D_0$, and in these neighbourhoods $u_a$ and $s_a$ are close to those of $D_0$ in $C^1$. So for $D$ close to $D_0$ the bodies of $D$ can meet in $J^-(q)$ only inside $\mathfrak B$, and only the bodies $1$ and $2$. The vector $u_1+u_2$ at $p$ satisfies $(u_1+u_2)(s_i)=\nu_i>0$. So there is a point $z\ll q$ near $p$ with $s_1(z)>0$ and $s_2(z)>0$ for $D_0$, and the same is true for $D$. Hence the set $\Xc_D$ of $D$ meets $J^-(q)$ in $M_D$. Let $p_D$ be a point of the compact set $\Xc_D\cap J^-(q)$ where a time function is smallest. Then $J^-(p_D)\cap\Xc_D=\{p_D\}$ and $p_D\in\mathfrak B$. (C1) and (C2) are strict inequalities for $ds_i$, $u_i$ and $g$, so they hold at $p_D$. So $D\in\Uc_N$, and $\Uc_N$ is open. This is Theorem~\ref{thm:A}\ref{A:open}.
+
+\subsection{Examples}\label{sec:examples}
+Let $V_1,\dots,V_N$ be smooth vector fields on $\RR^3$ with $|V_a|<1$, and let $E_a\ge0$ be smooth functions with compact support, $\{E_a>0\}=\{\sigma_a>0\}$ with disjoint closures, $\sigma_a$ smooth, $d\sigma_a\ne0$ on $\{\sigma_a=0\}$. For $\kappa>0$ let $\tilde e=\kappa\sum_aE_a$ and $\tilde\jmath=\kappa\sum_aE_aV_a$. We look for data of the form
+\[
+h=\varphi^4\delta,\qquad k_{ij}=\varphi^{-2}(LX)_{ij},\qquad(LX)_{ij}=\partial_iX_j+\partial_jX_i-\tfrac23\delta_{ij}\,\partial\cdot X,
+\]
+where the body $a$ has the energy density $\varphi^{-8}\kappa E_a$ and the momentum density $\varphi^{-10}\kappa E_aV_a$. Then $v_a=\varphi^{-2}V_a$, $|v_a|_h=|V_a|$, and $\rho_a=\varphi^{-8}\kappa E_a(1-|V_a|^2)$ is smooth and positive exactly where $E_a$ is. The constraints are
+\begin{equation}\label{eq:constraints}
+\partial^j(LX)_{ij}=8\pi\tilde\jmath_i,\qquad\Delta\varphi=-\tfrac18|LX|^2\varphi^{-7}-2\pi\tilde e\,\varphi^{-3}.
+\end{equation}
+The first equation is linear and elliptic with constant coefficients. It has a unique smooth solution $X=O(1/r)$, $LX=O(r^{-2})$, which is proportional to $\kappa$. For the second one $1$ is a subsolution. Let $\Delta\phi=-\frac18|LX|^2-2\pi\tilde e$ with $\phi=O(1/r)$; then $\phi\ge0$, and $1+\phi$ is a supersolution. So there is a smooth solution with $1\le\varphi\le1+\phi$. The data are $C^\infty$, complete and asymptotically flat. For $\kappa\to0$ we have $h\to\delta$, $k\to0$, $\rho_a\to0$ and $v_a\to V_a$ in $C^k$ on compact sets, for every $k$.
+
+\emph{Contact.} For $\kappa=0$ the solution is Minkowski space with the free motion of bodies without mass. Let $\sigma_1=\frac12(1-|x|^2)$ and $\sigma_2=\frac12(1-|x-3e_1|^2)$, so that $B_1$ and $B_2$ are unit balls, $V_2=-\frac12e_1$, and $V_1=\epsilon\chi_1M$ with a smooth vector field $M$ and a cut-off function $\chi_1$ that is $1$ near $B_1$. For $\epsilon=0$ this is Figure~\ref{fig:bodies}. The bodies touch first at the time $2$ in the single point $x=e_1$. There $u_1(s_2)=\frac12$ and $u_2(s_1)=\frac12(1-\frac14)^{-1/2}=\frac1{\sqrt3}$, and $V$ is spanned by $e_2$ and $e_3$. So (C1) and (C2) hold. By Theorem~\ref{thm:W}\ref{W:global}, applied near the solution with $g=\eta$ and $\rho_a=0$, and by the argument of Section~\ref{sec:openness}, the data with small $\epsilon$ and $\kappa$ are in $\Uc_2$. Further bodies can be added far away. 
+
+The same works for two strictly convex smooth bodies with constant velocities, if the half-line $\RR_+(V_1-V_2)$ enters the interior of $\mathsf Z:=\{x_2-x_1:x_i\in B_i\}$. This set is convex and compact, and $0\notin\mathsf Z$. In flat space the bodies have a common point at the time $\tau$ if and only if $\tau(V_1-V_2)\in\mathsf Z$. Let $\tau'>0$ be the first such time, and $\mathsf m$ an outer normal of $\mathsf Z$ at $\tau'(V_1-V_2)$. Later the half-line meets the interior of $\mathsf Z$, so $\mathsf m\cdot(V_1-V_2)<0$. If $x_i\in B_i$ and $x_2-x_1=\tau'(V_1-V_2)$, then $x_2$ is the point of $B_2$ where $\mathsf m\cdot x$ is largest, and $x_1$ the point of $B_1$ where it is smallest. By strict convexity there is only one such pair. So the bodies touch first in a single point, and there $ds_1=c_1\,\mathsf m\cdot(dx-V_1dt)$ and $ds_2=-c_2\,\mathsf m\cdot(dx-V_2dt)$ with $c_1,c_2>0$. Hence $V=\{dt=0,\ \mathsf m\cdot dx=0\}$ is spacelike, and $\nu_1=u_2(s_1)$ and $\nu_2=u_1(s_2)$ are positive multiples of $-\mathsf m\cdot(V_1-V_2)>0$. So (C1) and (C2) hold, and the data with small $\kappa$ are in $\Uc_2$ as above.
+
+\subsection{Absence of symmetry}\label{sec:symmetry}
+For a datum let $\rho=\sum_a\rho_a$, and where $\rho>0$ let $\mathsf B^a{}_b=\nabla_bu^a$ and $\tau_k=\tr(\mathsf B^k)$, $k=1,2,3$. These functions on $\Sigma$ are determined by the datum, because $u^b\nabla_bu=0$ gives the derivative in the direction of $u$. Consider the conditions
+\begin{itemize}[leftmargin=2.9em]
+\item[(N1)] $\rho$ has its maximum over $\Sigma$ at exactly one point $z$, and the Hessian of $\rho$ at $z$ is non-degenerate;
+\item[(N2)] $d\tau_1,d\tau_2,d\tau_3$ are linearly independent on $T_z\Sigma$, and $\tau_1(z)\ne0$.
+\end{itemize}
+
+\begin{proposition}\label{prop:nosym}
+Let \textup{(N1)} and \textup{(N2)} hold for $D\in\Dc_N$.
+\begin{enumerate}
+\item\label{sym:data} No isometry of $(\Sigma,h)$ except the identity preserves $k$, $\rho$ and $u$.
+\item\label{sym:near} Let $M$ be a connected globally hyperbolic development of $D$ with a $C^{1,1}$ metric that is smooth near $\Sigma$. Then $z$ has a neighbourhood $\Oc\subset M$ such that no isometry of $M$ except the identity maps $z$ into $\Oc$. $M$ has no non-zero Killing field, and no isometry of $M$ except the identity maps $\Sigma$ to itself.
+\item\label{sym:futures} Let $D\in\Uc_N$. No two of the maximal futures in Proposition~\textup{\ref{prop:continuum}} are related by an isometry that maps $\Sigma$ to itself, whether it is the identity on $P^-$ or not.
+\end{enumerate}
+\end{proposition}
+Here a development may be any spacetime with Cauchy surface $\Sigma$ that induces the data and satisfies Einstein's equations near $\Sigma$, in particular one of the futures above. A Killing field is a locally Lipschitz vector field whose local flow consists of isometric maps.
+\begin{proof}
+(i) Such an isometry $\phi$ fixes $z$, and $d\phi_z$ preserves three independent covectors. So $d\phi_z=1$ and $\phi=\id$.
+
+(ii) The differential of $\rho$ vanishes on $T_z\Sigma$, and $u(\rho)=-\rho\tau_1\ne0$ at $z$. So $d\rho,d\tau_1,d\tau_2,d\tau_3$ are independent at $z$, and $(\rho,\tau_1,\tau_2,\tau_3)$ are coordinates in a neighbourhood $\Oc$ of $z$ in $M$ in which $\rho>0$ and $\tau_1\ne0$. Let $\Phi$ be an isometry of $M$ with $\Phi(z)\in\Oc$. Near $z$ it preserves $G=8\pi\rho uu$. So it preserves $\rho$ and maps $u$ to $u$ or to $-u$. In the second case it would map $\tau_1$ to $-\tau_1$, but $\tau_1$ has one sign in $\Oc$. So $\rho$ and all $\tau_k$ have the same values at $z$ and at $\Phi(z)$. Hence $\Phi(z)=z$, $d\Phi_z$ preserves four independent covectors, and $\Phi=\id$ by Lemma~\ref{lem:UI}. This argument needs $\Phi$ only near $z$. So the local flow of a Killing field is the identity near $z$ for small times, and by Lemma~\ref{lem:UI}, applied to neighbourhoods of curves that start at $z$, the field vanishes everywhere. An isometry that maps $\Sigma$ to itself preserves $\rho$ on $\Sigma$, because near $\Sigma$ there is at most one stream at each point. By (N1) it fixes $z\in\Oc$, so it is the identity.
+
+(iii) Let $\Phi:M\to M'$ be such an isometry. Both futures contain $M_0\supset P^-$, which is connected. As in (ii) $\Phi$ preserves $\rho$ on $\Sigma$, fixes $z$, maps $u$ to $u$, since $\tau_1(z)\ne0$, and has $d\Phi_z=1$. By Lemma~\ref{lem:UI} it is equal to the inclusion on $M_0$. So it is the identity on $P^-$, and such isometries do not exist.
+\end{proof}
+
+\emph{\textup{(N1)} and \textup{(N2)} are open conditions in $\Tc$,} since they contain at most two derivatives of $\rho$, $u$ and $h$ and one of $k$, and $\rho=0$ outside the bodies. \emph{They hold for some of the examples.} Let $E_1$ have a non-degenerate maximum at $z=0$ that is larger than all other values of $E_1$ and than those of the other $E_a$, and let $M^i(x)=m_ix^i+\frac12(x^i)^2$ with $(m_1,m_2,m_3)=(1,2,3)$. For $\kappa\to0$ the datum tends to flat space with $\rho/\kappa\to E_1(1-\epsilon^2|M|^2)$ near $B_1$. There $\mathsf B^i{}_j=\epsilon\,\partial_jM^i+O(\epsilon^2)$, and all components of $\mathsf B$ with an index $0$ are $O(\epsilon^2)$, in $C^1$. So $\epsilon^{-k}\tau_k=\sum_i(m_i+x^i)^k+O(\epsilon)$ with the differential $k\sum_im_i^{k-1}dx^i+O(\epsilon)$ at $0$. For $k=1,2,3$ the leading terms are linearly independent (Vandermonde), and $\tau_1(0)=6\epsilon+O(\epsilon^2)$. So for small $\epsilon$ and for $\kappa$ small depending on $\epsilon$ (N1) and (N2) hold, with a maximum close to $0$. Hence $\Uc_N'=\{D\in\Uc_N:\text{(N1), (N2) hold}\}$ is open and not empty for $\Sigma=\RR^3$, and it contains complete, asymptotically flat data. With Proposition~\ref{prop:nosym} this proves Theorem~\ref{thm:A}\ref{A:sym}. \qed
+
+\medskip
+Not excluded is an isometry of a development that moves $\Sigma$ to another surface and $z$ far away. It is not claimed that $\Uc_N$ is dense in $\Dc_N$: bodies may miss each other.
+
+\subsection{Matter in the gap, and what the topology sees}
+\begin{remark}[matter in the gap]\label{rem:gap}
+\emph{Every datum of Section~\textup{\ref{sec:examples}} is a limit, in $C^k$ on compact sets for every $k$, of complete, asymptotically flat $C^\infty$ data with dust of one smooth velocity for which $\{\rho>0\}$ is a ball that contains all the bodies.} So the class of data with separate bodies contains no neighbourhood of such a datum in the set of all smooth data with dust.
+
+\emph{Proof.} Let $\mathsf G$ be an open ball that contains the bodies, $E'$ smooth with $\{E'>0\}=\mathsf G$, and $V$ a smooth convex combination of the $V_a$ with $V=V_a$ near $B_a$, so that $|V|<1$. For $\kappa'>0$ replace $\tilde e$ by $\tilde e+\kappa'E'$ and $\tilde\jmath$ by $(\tilde e+\kappa'E')V$ in \eqref{eq:constraints}. Then $X$ is an affine function of $\kappa'$. The right side of the second equation is nondecreasing in $\varphi$. So the difference $w$ of the solutions for $\kappa'$ and for $0$ satisfies $\Delta w-\mathsf c\,w=\mathsf f$ with $\mathsf c\ge0$ and $|\mathsf f|\le C\kappa'(1+|x|)^{-4}$. By the maximum principle $|w|\le C'\kappa'$, and the derivatives converge by elliptic regularity. \qed
+
+One expects that in such data the thin dust is compressed before the bodies meet. What happens then is not studied here.
+\end{remark}
+
+\begin{remark}[what the topology sees]\label{rem:topology}
+The physical part $\pi(D)$ of a datum $D$ consists of $h$, $k$, the bodies $B_a$, the densities $\rho_a$ and the velocities $v_a$ on $B_a$. \emph{$\Uc_N$ and $\Uc_N'$ are unions of fibres of $\pi$.} So it does not matter how $v_a$ is continued outside $B_a$ and which function $s_a$ is used: if one representative of a physical datum is close to a representative of an element of $\pi(\Uc_N)$, it belongs to $\Uc_N$ with all its representatives. \emph{Proof.} An $N$-stream development of $D$ is one for all data with the same physical part. For the geodesics that start in $B_a$ are the same, with all derivatives, so near them the second velocity field is smooth, too, and nothing else is asked of it. Two functions $s_a$ for the same body differ near $\partial B_a$ by a smooth positive factor. So $ds_i$, $\nu_i$ change at a first contact by positive factors, and (C1), (C2) do not change. (N1) and (N2) contain only $h$, $k$, $\rho$ and $u$ near $z$. \qed
+\end{remark}

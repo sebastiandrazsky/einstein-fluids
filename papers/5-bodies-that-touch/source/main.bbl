@@ -1,0 +1,131 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{Andreasson2011}
+H{\aa}kan Andr{\'e}asson, \emph{The {E}instein--{V}lasov system/kinetic
+  theory}, Living Rev. Relativ. \textbf{14} (2011), no.~1, Paper No. 4.
+
+\bibitem{BernalSanchez2006}
+Antonio~N. Bernal and Miguel S{\'a}nchez, \emph{Further results on the
+  smoothability of {C}auchy hypersurfaces and {C}auchy time functions}, Lett.
+  Math. Phys. \textbf{77} (2006), no.~2, 183--197.
+
+\bibitem{ChenVasseurYu2021}
+Robin~Ming Chen, Alexis~F. Vasseur, and Cheng Yu, \emph{Global ill-posedness
+  for a dense set of initial data to the isentropic system of gas dynamics},
+  Adv. Math. \textbf{393} (2021), Paper No. 108057.
+
+\bibitem{ChiodaroliEtAl2021}
+Elisabetta Chiodaroli, Ond{\v{r}}ej Kreml, V{\'a}clav M{\'a}cha, and Sebastian
+  Schwarzacher, \emph{Non-uniqueness of admissible weak solutions to the
+  compressible {E}uler equations with smooth initial data}, Trans. Amer. Math.
+  Soc. \textbf{374} (2021), no.~4, 2269--2295.
+
+\bibitem{ChoquetBruhatFriedrich2006}
+Yvonne Choquet-Bruhat and Helmut Friedrich, \emph{Motion of isolated bodies},
+  Classical Quantum Gravity \textbf{23} (2006), no.~20, 5941--5949.
+
+\bibitem{ChoquetBruhatGeroch1969}
+Yvonne Choquet-Bruhat and Robert Geroch, \emph{Global aspects of the {C}auchy
+  problem in general relativity}, Comm. Math. Phys. \textbf{14} (1969), no.~4,
+  329--335.
+
+\bibitem{ClarkeODonnell1992}
+C.~J.~S. Clarke and N.~O'Donnell, \emph{Dynamical extension through a
+  space-time singularity}, Rend. Sem. Mat. Univ. Politec. Torino \textbf{50}
+  (1992), no.~1, 39--60.
+
+\bibitem{DeLellisSzekelyhidi2009}
+Camillo De~Lellis and L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr., \emph{The {E}uler
+  equations as a differential inclusion}, Ann. of Math. (2) \textbf{170}
+  (2009), no.~3, 1417--1436.
+
+\bibitem{DeLellisSzekelyhidi2010}
+\bysame, \emph{On admissibility criteria for weak solutions of the {E}uler
+  equations}, Arch. Ration. Mech. Anal. \textbf{195} (2010), no.~1, 225--260.
+
+\bibitem{Package}
+Sebastian Drazsky, \emph{Formal proofs and numerical checks for two papers on
+  perfect fluids in general relativity}, 2027, Version 1.0, Lean~4 and Python,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper1}
+\bysame, \emph{A {N}ash--{K}uiper theorem for perfect fluids in general
+  relativity}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper3}
+\bysame, \emph{The same smooth initial data with and without a black hole},
+  2027, Preprint, \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Companion}
+\bysame, \emph{Smooth data, many futures {II}: uniqueness up to the shock,
+  ordinary gases, and data without symmetry}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper2}
+\bysame, \emph{Smooth data, many futures: non-uniqueness after shock formation
+  for the {E}instein--{E}uler equations}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{FazziniMehmood2025}
+Francesco Fazzini and Hassan Mehmood, \emph{Weak solutions in {E}instein theory
+  and beyond}, Phys. Rev. D \textbf{112} (2025), no.~6, Paper No. 064064.
+
+\bibitem{FouresBruhat1958}
+Yvonne Four{\`e}s-Bruhat, \emph{Th{\'e}or{\`e}mes d'existence en m{\'e}canique
+  des fluides relativistes}, Bull. Soc. Math. France \textbf{86} (1958),
+  155--175.
+
+\bibitem{FrauendienerKlein1995}
+J{\"o}rg Frauendiener and Christian Klein, \emph{On crossing dust shells}, J.
+  Math. Phys. \textbf{36} (1995), no.~7, 3632--3643.
+
+\bibitem{Geroch1968}
+Robert Geroch, \emph{Spinor structure of space-times in general relativity.
+  {I}}, J. Math. Phys. \textbf{9} (1968), no.~11, 1739--1744.
+
+\bibitem{Kuiper1955a}
+Nicolaas~H. Kuiper, \emph{On {$C^1$}-isometric imbeddings. {I}}, Nederl. Akad.
+  Wetensch. Proc. Ser. A \textbf{58} (1955), 545--556.
+
+\bibitem{KunzingerEtAl2014}
+Michael Kunzinger, Roland Steinbauer, Milena Stojkovi{\'c}, and James~A.
+  Vickers, \emph{A regularisation approach to causality theory for
+  {$C^{1,1}$}-{L}orentzian metrics}, Gen. Relativity Gravitation \textbf{46}
+  (2014), no.~8, Paper No. 1738.
+
+\bibitem{Nash1954}
+John Nash, \emph{{$C^1$} isometric imbeddings}, Ann. of Math. (2) \textbf{60}
+  (1954), no.~3, 383--396.
+
+\bibitem{Nolan2003}
+Brien~C. Nolan, \emph{Dynamical extensions for shell-crossing singularities},
+  Classical Quantum Gravity \textbf{20} (2003), no.~4, 575--585.
+
+\bibitem{PapapetrouHamoui1967}
+A.~Papapetrou and A.~Hamoui, \emph{Surfaces caustiques
+  d{\'e}g{\'e}n{\'e}r{\'e}es dans la solution de {T}olman. {L}a singularit{\'e}
+  physique en relativit{\'e} g{\'e}n{\'e}rale}, Ann. Inst. H. Poincar{\'e}
+  Sect. A \textbf{6} (1967), no.~4, 343--364.
+
+\bibitem{Rendall1992}
+Alan~D. Rendall, \emph{The initial value problem for a class of general
+  relativistic fluid bodies}, J. Math. Phys. \textbf{33} (1992), no.~3,
+  1047--1053.
+
+\bibitem{Saemann2016}
+Clemens S{\"a}mann, \emph{Global hyperbolicity for spacetimes with continuous
+  metrics}, Ann. Henri Poincar{\'e} \textbf{17} (2016), no.~6, 1429--1455.
+
+\bibitem{Smith2026}
+Matt Smith, \emph{Shell crossing and the dynamical formation of thin shells in
+  the collapse of self-gravitating relativistic dust}, 2026, Preprint,
+  arXiv:2611.22970.
+
+\end{thebibliography}

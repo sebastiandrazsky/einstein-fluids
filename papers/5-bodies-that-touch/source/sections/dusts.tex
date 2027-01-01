@@ -1,0 +1,120 @@
+\section{Several dusts that exchange matter}\label{sec:dusts}
+
+For one dust local existence without symmetry is known \cite{ChoquetBruhatFriedrich2006}. The difficulty is that the metric should have two derivatives more than the density, while the wave equation gives only one. For one dust one can differentiate the equation for $g$ along $u$. For several dusts we split the metric into one part for each dust, and use for each part the energy current in the direction of its own dust.
+
+\subsection{Setting and statement}
+Let $\TT$ be a flat torus of dimension $3$, $(t,x)\in[0,\delta]\times\TT$, and $\hat g$ a smooth background metric. The unknowns are $g$ and $(\vv_a,\mu_a)$, $a\le m_0$. With $\Hg^c=g^{ab}(\Gamma^c_{ab}-\hat\Gamma^c_{ab})$ consider
+\begin{equation}\label{eq:W}
+\begin{aligned}
+g^{cd}\partial_c\partial_dg_{ab}&=\Qg_{ab}(t,x,g,\partial g)-16\pi\textstyle\sum_a\mu_a\big(\vv_a\vv_a+\frac12g\big)_{ab},\\
+\vv_a^c\partial_c\vv_a^b&=-\Gamma^b_{cd}\vv_a^c\vv_a^d,\qquad\partial_c\big(\sg\,\mu_a\vv_a^c\big)=\sg\,\sigma_a(t,x,\mu,\vv;\lambda).
+\end{aligned}
+\end{equation}
+Here $\sigma_a$ is smooth, $\lambda$ lies in a compact set of parameters, and the smooth function $\Qg$ is such that the first line is $\Ric-\nabla_{(a}\Hg_{b)}=8\pi(T-\frac12g\,\tr T)$ for $T=\sum_a\mu_a\vv_a\vv_a$.
+
+\begin{theorem}\label{thm:W}
+Let the data at $t=0$ be $C^\infty$, $g$ close to a constant Lorentz metric for which $t$ is a time function, and $\vv_a$ unit, future directed and close to constants.
+\begin{enumerate}
+\item\label{W:local} There are $\delta>0$ and a unique $C^\infty$ solution of \eqref{eq:W} on $[0,\delta]\times\TT$. $\delta$ depends only on bounds for $(g,\partial_tg)$ in $H^5\times H^4$, $\vv_a$ in $H^4$ and $\mu_a$ in $H^3$.
+\item\label{W:cont} The solution depends continuously in $C^\infty$ on the data and on $\lambda$. If data stay bounded in $H^{s+2}\times H^{s+1}$, $H^{s+1}$, $H^s$ with an integer $s\ge3$ and converge in $L^2$, the solutions converge in the same spaces with $s$ replaced by any $s'<s$.
+\item\label{W:speed} Two $C^\infty$ solutions, defined near a point $x_0$ of $\{t=0\}$ for $t\ge0$, with the same data near $x_0$ are equal near $x_0$. So on a manifold solutions with the same data on a spacelike hypersurface agree on the common domain of dependence.
+\item\label{W:gauge} If $\sum_a\sigma_a\vv_a=0$ for the solution, and the data satisfy the constraints and $\Hg=0$, then $\Hg=0$ and Einstein's equations hold on the domain of dependence.
+\item\label{W:global} Every $D\in\Dc_N$ has an $N$-stream development. Let $M_*$ be one for $D_0$, with $O_a$ as in Section~\textup{\ref{sec:data}}, and $\Kc=J^-(q')\cap J^+(\Sigma)\subset M_*$ with $q'\in I^+(\Sigma)$; here $\rho_a=0$ is allowed for $D_0$, and then $\overline{W_a}$ denotes the union of the geodesics that start in $B_a$. Let $O'_a\subset O_a$ be neighbourhoods of $\overline{W_a}\cap\Kc$, and $\epsilon>0$. There are neighbourhoods $\Kc'$ of $\Kc$ and $O''_a\subset O'_a$ of $\overline{W_a}\cap\Kc$ such that every $D\in\Dc_N$ that is close enough to $D_0$ in $\Tc$ has an $N$-stream development that contains $\Kc'$, as a manifold, with these properties: $g$ is $\epsilon$-close to $g_*$ in $C^2$ on $\Kc'$; the sets $\overline{W_a}\cap\Kc'$ of $D$ lie in $O''_a$; on $O''_a$ the fields $\vv_a$ and $s_a$ of $D$ are defined and $\epsilon$-close in $C^1$ to those of $D_0$.
+\end{enumerate}
+\end{theorem}
+
+Nothing is said in (v) about $\vv_a$ away from the bodies, where its geodesics may focus.
+
+\subsection{The estimate}\label{sec:estimate}
+Let $y_a^i=\vv_a^i/\vv_a^0$, $Y_a=\partial_t+y_a^i\partial_i$ and $\varrho_a=\sg\,\vv_a^0\mu_a$. Then $\partial_t\varrho_a+\partial_i(y_a^i\varrho_a)=\sg\,\sigma_a$, and $-16\pi\mu_a(\vv_a\vv_a+\frac12g)=\varrho_a\Lambda_a$ with a smooth function $\Lambda_a$ of $(g,\vv_a)$. Write $g=h^{(0)}+\sum_{a\ge1}h^{(a)}$ with
+\[
+g^{cd}\partial_c\partial_dh^{(0)}=\Qg(t,x,g,\partial g),\qquad g^{cd}\partial_c\partial_dh^{(a)}=\varrho_a\Lambda_a,\qquad h^{(a)}=\partial_th^{(a)}=0\ \text{ at }t=0\quad(a\ge1).
+\]
+Let $s\ge3$ be an integer and
+\[
+\Nn_s=\sum_{a\ge0}\big(\|h^{(a)}\|_{H^{s+2}}+\|\partial_th^{(a)}\|_{H^{s+1}}\big)+\sum_{a\ge1}\big(\|\vv_a\|_{H^{s+1}}+\|\varrho_a\|_{H^s}\big).
+\]
+Suppose that $\Nn_s\le R$ on $[0,\delta]$. We estimate $\Nn_s(t)$ by the data and $C(R)t$.
+
+\emph{Velocities and densities.} The right side of the equation for $\vv_a$ is bounded in $H^{s+1}$, as $\Gamma$ is. For $|\beta|\le s$
+\begin{equation}\label{eq:rhoeq}
+\partial_t\partial^\beta\varrho+\partial_k(y^k\partial^\beta\varrho)=\partial^\beta(\sg\,\sigma)-\partial_k\big([\partial^\beta,y^k]\varrho\big),
+\end{equation}
+and the last term contains at most $s+1$ derivatives of $y$ and $s$ of $\varrho$. So both norms at the time $t$ are at most their initial values plus $C(R)t$. The same holds for $h^{(0)}$ by the usual energy estimate, since $\Qg(t,x,g,\partial g)$ is bounded in $H^{s+1}$.
+
+\emph{The parts $h=h^{(a)}$, $a\ge1$.} We omit the index $a$. Let $\psi=\partial^\alpha h$ with a spatial multi-index $|\alpha|\le s+1$. Then
+\[
+g^{cd}\partial_c\partial_d\psi=\Lambda\,\partial^\alpha\varrho+F_\alpha,\qquad\|F_\alpha\|_{L^2}\le C(R),
+\]
+because $[\partial^\alpha,\Lambda]\varrho$ contains at most $s$ derivatives of $\varrho$ and $s+1$ of $\Lambda$, and $[\partial^\alpha,g^{cd}]\partial_c\partial_dh$ at most $s+1$ of $g$ and $s$ of $\partial^2h$, where $\partial_t^2h$ is taken from the equation. For $|\alpha|=s+1$ the term $\Lambda\,\partial^\alpha\varrho$ is not in $L^2$. Multiply the equation by $Y\psi$. Since $Y$ and $dt$ are timelike, there is an energy $\Ec(t)\ge c_0\|\partial\psi\|^2_{L^2}$ with
+\[
+\Big|\Ec(t)-\Ec(0)+\int_0^t\!\!\int\big(\Lambda\,\partial^\alpha\varrho+F_\alpha\big)\,Y\psi\,dx\,dt'\Big|\le C(R)\int_0^t\Ec .
+\]
+We integrate by parts along $Y$ and use \eqref{eq:rhoeq} with $\beta=\alpha$:
+\begin{equation}\label{eq:parts}
+\begin{aligned}
+\int_0^t\!\!\int\Lambda\,\partial^\alpha\varrho\;Y\psi={}&\Big[\int\Lambda\,\partial^\alpha\varrho\;\psi\Big]_0^t\\
+&-\int_0^t\!\!\int\psi\Big\{(Y\Lambda)\,\partial^\alpha\varrho+\Lambda\,\partial^\alpha(\sg\,\sigma)-\Lambda\,\partial_k\big([\partial^\alpha,y^k]\varrho\big)\Big\}.
+\end{aligned}
+\end{equation}
+In each term one spatial derivative can be moved to $\psi$ and to the coefficient. What remains contains at most $s$ derivatives of $\varrho$ and $s+1$ of $y$; in particular $\|[\partial^\alpha,y^k]\varrho\|_{L^2}\le C(\|\partial y\|_{L^\infty}\|\varrho\|_{H^s}+\|y\|_{H^{s+1}}\|\varrho\|_{L^\infty})$. The coefficient $Y\Lambda$ is bounded in $W^{1,\infty}$, since $\partial\vv$ and $\partial g$ are bounded in $H^s$ and $s-1>\frac32$. So the integral over time is at most $C(R)t$. The boundary term vanishes at $t=0$, and at the time $t$ it is at most $C_0\|\varrho(t)\|_{H^s}(\|\partial\psi\|_{L^2}+C(R)\|\psi\|_{L^2})$, where $C_0$ depends only on $\sup|\Lambda|$. Moreover $\psi=0$ at $t=0$, so $\|\psi(t)\|_{L^2}\le\int_0^t\|\partial_t\psi\|_{L^2}$. Together
+\[
+\Ec(t)\le C_0'\,\|\varrho(0)\|_{H^s}^2+C(R)\,t .
+\]
+So if $R$ is large compared with the data and $t\le\delta(R)$, the bound $\Nn_s\le R$ is reproduced.
+
+\subsection{Proof of Theorem~\ref{thm:W}\ref{W:local} and~\ref{W:cont}}
+\emph{Iteration.} Given $(h,\vv,\varrho)^{(\nu)}$ with $\Nn_s\le R$, solve the linear equations
+\begin{gather*}
+Y^{(\nu)}\vv^{(\nu+1)}=-\big(\Gamma\vv\vv/\vv^0\big)^{(\nu)},\qquad\partial_t\varrho^{(\nu+1)}+\partial_i\big(y^{i(\nu)}\varrho^{(\nu+1)}\big)=(\sg\,\sigma)^{(\nu)},\\
+g^{cd(\nu)}\partial_c\partial_dh^{(a)(\nu+1)}=\varrho_a^{(\nu+1)}\Lambda_a^{(\nu)},\qquad g^{cd(\nu)}\partial_c\partial_dh^{(0)(\nu+1)}=\Qg^{(\nu)}
+\end{gather*}
+with the given data. In \eqref{eq:parts} only the transport of $\varrho^{(\nu+1)}$ along $Y^{(\nu)}$ and bounds for $Y^{(\nu)}\Lambda^{(\nu)}$ are used, and $\partial_t\vv^{(\nu)}$ is bounded in $H^s$ by its equation. So the estimate holds for each step.
+
+\emph{Contraction.} Let $\mathfrak d^{(\nu)}$ be the norm of the difference of two successive iterates at the level $s=0$: $h\in H^2$, $\partial_th\in H^1$, $\vv\in H^1$, $\varrho\in L^2$. The differences satisfy equations of the same form with the additional sources $(\delta y)\partial\vv$ and $\delta(\Gamma\vv\vv/\vv^0)$ in $H^1$, $\partial_i(\delta y^i\varrho)$ and $\delta(\sg\,\sigma)$ in $L^2$, $\varrho\,\delta\Lambda$ and $\delta g^{cd}\partial_c\partial_dh$ in $H^1$. They are bounded by $C(R)$ times the differences, since $\partial\vv$, $\partial^2h$ and $\varrho$ are bounded in $W^{1,\infty}$ for $s\ge3$. For $|\alpha|=1$ \eqref{eq:parts} is used for $\delta\varrho$. The source $\partial_i(\delta y^i\varrho)$ of its transport gives $\int\partial_j(\psi\Lambda)\,\partial_i(\delta y^i\varrho)$, which is bounded in the same way. All differences vanish at $t=0$. So $\sup\mathfrak d^{(\nu+1)}\le C(R)\,\delta^{1/2}\sup(\mathfrak d^{(\nu)}+\mathfrak d^{(\nu-1)})$, and for small $\delta$ the iteration converges, by interpolation in all norms with $s'<s$. The same estimate for two solutions with different data or parameters gives uniqueness on $\TT$ and \ref{W:cont} for a fixed $s$.
+
+\emph{Smoothness.} For integers $s'>3$ the estimates hold in the form
+\[
+\Nn_{s'}(t)^2\le C_{s'}\Big(1+\Nn_{s'}(0)^2+\int_0^t\Nn_{s'}^2\Big)
+\]
+with constants that depend on $\Nn_3$ and, by induction, on $\Nn_{s'-1}$, because in every product at most one factor carries the highest number of derivatives (Moser's inequalities). For the iterates this gives bounds that are uniform in $\nu$, with the previous iterate under the integral. So $\Nn_{s'}$ stays finite on the interval $[0,\delta]$ that belongs to $s=3$. Derivatives with respect to $t$ follow from the equations. This proves \ref{W:local} and \ref{W:cont}. \qed
+
+\subsection{Proof of Theorem~\ref{thm:W}\ref{W:speed} and~\ref{W:gauge}}
+\ref{W:speed} In each linear step of the iteration signals have finite speed: for small $\delta$ the lines of $Y^{(\nu)}$ and the cones of $g^{(\nu)}$ lie in one fixed cone. So if two sets of data, and two systems \eqref{eq:W} with additional smooth forcing terms, agree in a ball, the constructed solutions agree in the cone over it. Let now an arbitrary $C^\infty$ solution be given near $x_0$. Extend its fields smoothly to $[0,\delta]\times\TT$, as functions. They solve \eqref{eq:W} with smooth forcing terms that vanish near $x_0$. By uniqueness on $\TT$ the iteration for this system gives these fields. So near $x_0$ they are equal to the solution that is constructed from the data. The global statement follows in the usual way: the set of points $x$ for which the two solutions agree on the part of $J^-(x)$ after the hypersurface is open and closed.
+
+\ref{W:gauge} $\vv_a$ remains a unit vector by the geodesic equation. By \eqref{eq:W} $\nabla_cT^{cb}=\sum_a\sigma_a\vv_a^b=0$. So the Bianchi identity gives a linear homogeneous wave equation for $\Hg$, and its data vanish because of the constraints. \qed
+
+\subsection{Proof of Theorem~\ref{thm:W}\ref{W:global}}
+\emph{Existence.} Near each point of $\Sigma=\{0\}\times\Sigma\subset\RR\times\Sigma$ solve \eqref{eq:W} with $\sigma_a=0$, a smooth background $\hat g$ on $\RR\times\Sigma$, $g_{00}=-1$ and $g_{0i}=0$ on $\Sigma$, and $\partial_tg_{0c}$ chosen such that $\Hg=0$; cut the data off outside a small ball and use \ref{W:speed}. The local solutions agree where they overlap, since the gauge is the same. Their union contains a globally hyperbolic neighbourhood of $\Sigma$, in which we keep only the part of each velocity field near its body.
+
+\emph{Stability: choices for $D_0$.} Take $\hat g=g_*$ as background. Let $\tau$ be a smooth function on $M_*$ with timelike gradient and $\Sigma=\{\tau=0\}$ whose levels are Cauchy surfaces \cite{BernalSanchez2006}. We describe the points of $M_*$ by $(\tau,x)$, where $x\in\Sigma$ is the point in which the line of the gradient of $\tau$ through the given point meets $\Sigma$. These lines are timelike and orthogonal to the levels of $\tau$, so in these coordinates $g_{*00}<0$ and $g_{*0i}=0$. Let $q''\in I^+(q')$ and $\Kc_0=J^-(q'')\cap J^+(\Sigma)$, with $q''$ so close to $q'$ that $\overline{W_a}\cap\Kc_0\subset O'_a$. All slices $\{\tau=\text{const}\}$ below are taken inside $\Kc_0$, and so are neighbourhoods in them. A causal curve to the past from a point of $\Kc_0$ stays in $\Kc_0$ until it meets $\Sigma$.
+
+\step{Velocities without focusing.} Let $\mathsf c$ be a smooth future unit field on $M_*$, and let $\chi_a\in C^\infty(M_*,[0,1])$ have its support in $O_a$ and be $1$ on a neighbourhood $\mathsf P_a$ of $\overline{W_a}\cap\Kc_0$. Let $\hat u_a$ be $\chi_au_a+(1-\chi_a)\mathsf c$, normalised. This field is smooth and equal to $u_a$ on $\mathsf P_a$. Take coordinate balls of one small radius in the slices, around all points of $\Kc_0$, so small that $g_*$ and $\hat u_a$ are close to constants in them; they may reach out of $\Kc_0$. In these balls, after cutting off, $(g_*,\partial g_*,\hat u_a,\rho_a)$ is bounded in the norms of \ref{W:cont} with $s=4$ by one constant $R_1$. Let $\delta$ be a time that \ref{W:local} gives for the bound $R_1+1$ in the norms with $s=3$, not larger than the height of the cones over the balls of half the radius. Choose $0=\tau_0<\dots<\tau_J$ with steps shorter than $\delta$ such that $\tau\le\tau_J$ on $\Kc_0$. From now on $J$ is fixed.
+
+On the step from $\tau_j$ to $\tau_{j+1}$ let $\hat u_a^{(j)}$ be the geodesic field of $g_*$ that is equal to $\hat u_a$ on $\{\tau=\tau_j\}$. \emph{It is smooth on the whole step in $\Kc_0$, and $(g_*,\hat u_a^{(j)},\rho_a)$ solves \eqref{eq:W} there.} For as long as $\hat u_a^{(j)}$ is smooth, $\rho_a\hat u_a^{(j)}=\rho_au_a$: lines that start where $\rho_a>0$ start in $\mathsf P_a$ and are lines of $u_a$, and on the other lines $\rho_a=0$. So these fields solve \eqref{eq:W}, and by \ref{W:speed} they are in $\Kc_0$ equal to the solution of \ref{W:local}, which is smooth on the whole step.
+
+\step{Nested domains.} The solution for $D$ will be known on a domain that becomes smaller with each step, and the balls above need not lie in it. Therefore choose now, after $J$, points $q''=q_0\gg q_1\gg\dots\gg q_J\gg q'$ and, for $j<J$, cut-off functions $\xi_j$ in $\{\tau=\tau_j\}$ with $\xi_j=1$ near $J^-(q_{j+1})$ and support in $I^-(q_j)$, where the pasts refer to $g_*$. If at $\tau_j$ the data of $D$ are known in $J^-(q_j)$, we start the next step with
+\[
+\xi_j\cdot(\text{data of }D)+(1-\xi_j)\cdot(g_*,\partial g_*,\hat u_a,\rho_a),
+\]
+velocities normalised. As $\xi_j$ does not depend on $D$, these data are as close to those of $D_0$ as the data of $D$ are, up to a constant factor. For $D$ close to $D_0$ the metric of the step is close to $g_*$, and its causal curves to the past from points of $J^-(q_{j+1})$ meet $\{\tau=\tau_j\}$ where $\xi_j=1$. So in $J^-(q_{j+1})$ the solution is the one for $D$ by \ref{W:speed}, and $\Hg=0$ there by \ref{W:gauge}.
+
+\step{Nested neighbourhoods.} Omit the index $a$. Choose for $j=0,\dots,J$ compact neighbourhoods $\mathsf N_j^-\subset\intr\mathsf N_j\subset\mathsf N_j\subset\mathsf P$ of $\overline W\cap\{\tau=\tau_j\}$ in the slice such that $\mathsf N_{j+1}$ lies in the interior of the image of $\mathsf N_j^-$ under the flow of $\hat u^{(j)}$. This is possible, because $\overline W\cap\{\tau=\tau_{j+1}\}$ is contained in the image of $\overline W\cap\{\tau=\tau_j\}$ under this flow, which is a diffeomorphism onto its image. If these sets are small, the lines from $\mathsf N^-_j$ stay in $O'$ during the step. The union of these tubes over all $j$, continued a little to the past of $\Sigma$ along $u$, is a neighbourhood of $\overline W\cap\Kc$. Let $O''$ be an open set that contains $\overline W\cap\Kc$ and whose closure lies in the interior of these tubes.
+
+\step{One step for $D$.} \emph{Claim: let $0\le j\le J$. If $D$ is close to $D_0$, it has a solution in $J^-(q_j)\cap\{0\le\tau\le\tau_j\}$ such that on $J^-(q_j)\cap\{\tau=\tau_j\}$
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item $(g,\partial g)$ and $\rho_a$, and $\vv_a$ on $\mathsf N_j$, are bounded in the norms of \textup{\ref{W:cont}} with $s=4$ and close to those of $D_0$ in the norms with any $s'<4$;
+\item $s_a$ is defined on $\mathsf N_j$ and $C^2$-close to that of $D_0$, and $\{\rho_a>0\}=\{s_a>0\}\cap\mathsf N_j\subset\mathsf N_j^-$.
+\end{enumerate}}
+For $j=0$ this is closeness in $\Tc$, with a compact set $K$ that is a neighbourhood of $\Kc_0\cap\Sigma$ and of the bodies. For $D_0$ the function $s_a$ is less than a negative constant on $(\Kc_0\cap\Sigma)\setminus\mathsf N_0^-$, so this set contains no point of the body $a$ of $D$. The components $g_{0c}$ on $\Sigma$ are taken from $g_*$, and $\partial_tg_{0c}$ from $\Hg=0$. Since $g_{*00}<0$ and $g_{*0i}=0$, this gives a Lorentzian metric for every Riemannian metric $h$ on $\Sigma$.
+
+Let the claim hold for $j$. Let $\zeta$ be a cut-off function in the slice, $\zeta=1$ near $\mathsf N_j^-$, with support in $\intr\mathsf N_j$. Replace $\vv_a$ by $\hat u_a+\zeta(\vv_a-\hat u_a)$, normalised with the metric of $D$. As $\hat u_a=u_a$ on $\mathsf N_j$, the new velocity is close to $\hat u_a$ on the whole slice. As $\rho_a=0$ where $\zeta\ne1$, $\rho_a\vv_a$ has not changed. Continue the data with $\xi_j$ as above. If $D$ is close enough to $D_0$, they are bounded by $R_1+1$ in the norms with $s=3$. So \ref{W:local} gives a solution on the step, in the balls, and solutions in different balls agree where they overlap by \ref{W:speed}. By \ref{W:cont} the solution is close to $(g_*,\hat u_a^{(j)},\rho_a)$, $g$ in $C^3$ and $\vv_a$ in $C^2$, and it stays bounded for $s=4$ by the last part of the proof of \ref{W:local}. The function $s_a$ is transported from $\mathsf N_j$. The lines of $D$ that end in $\mathsf N_{j+1}$ start in $\mathsf N_j^-$, so $s_a$ is defined on $\mathsf N_{j+1}$ and $C^2$-close. No line with $\rho_a>0$ starts outside $\mathsf N_j^-$, and for $D_0$ $s_a$ is less than a negative constant on the image of $\mathsf N_j^-$ outside $\mathsf N_{j+1}^-$. So $\{\rho_a>0\}$ for $D$ at $\tau_{j+1}$ is contained in $\mathsf N_{j+1}^-$. This is the claim for $j+1$.
+
+After $J$ steps, that is, after finitely many conditions on $D$, we have a solution in $J^-(q_J)\cap J^+(\Sigma)$. This is a neighbourhood of $\Kc$ in $J^+(\Sigma)$, and the solution has the properties in \ref{W:global}. At the slices $\tau_j$ it is $C^\infty$, because $\rho_a\vv_a$ is not changed there, so that all derivatives of $g$ fit.
+
+\step{The development} of $D$ is the union of $I^-(\hat q)\cap J^+(\Sigma)$ for the new metric, with $\hat q$ slightly after $q'$, and a thin development of $\Sigma$. The latter is constructed as under \emph{Existence}, now with the background $g_*$ and with $g_{0c}=g_{*0c}$ on $\Sigma$. These data are Lorentzian also far from $\Kc$, where the metric of $D$ need not be close to that of $D_0$, and near $\Kc\cap\Sigma$ they are the data of the first part. By \ref{W:local}, used in both directions of time, the latter contains near $\Kc\cap\Sigma$ a neighbourhood that is the same for all $D$ close to $D_0$, with the same closeness. The two parts agree on the overlap. The union is globally hyperbolic with Cauchy surface $\Sigma$: a causal curve followed to the past from a point of the first part stays in it until it meets $\Sigma$, and one that starts in the second part meets $\Sigma$ there or enters the first part. \qed
+
+\subsection{Use in Section~\ref{sec:average}}\label{sec:use}
+The choices are made in the following order. \emph{First} take a small number $r_1>0$. We change the fields at $t=0$, that is, $g_*$ and $\partial_tg_*$, $\rho_i$, $u_i$, $s_i$ and the prescribed $w_j$, only where $|y|\ge r_1$, and the background $\hat g=g_*$ only there and for times outside an interval around $0$, and obtain smooth fields on a torus with $g$ and all velocities close to constants. For small $r_1$ this is possible. The functions $c_j$ are continued in any smooth way to velocities that are not close to those at $p$. Where $|y|<r_1$, the data satisfy the constraints and $\Hg=0$. Nothing so far depends on $\delta$ or on $\lambda$. So \ref{W:local} gives one time $t_1>0$ such that \eqref{eq:W} has a $C^\infty$ solution on $[0,t_1]\times\TT$ for every $\lambda\in[0,1]$, and by \ref{W:cont} it depends continuously on $\lambda$ in $C^\infty$. Transport $s_i$ with the velocity $u_i$ of this solution. Then all fields and each of their derivatives are uniformly continuous in $(\lambda,t,x)\in[0,1]\times[0,t_1]\times\TT$.
+
+\emph{Only now} choose $\delta_1<t_1$ with $4C_0\delta_1<r_1$ so small that for $\delta=\delta_1$ and for all $\lambda\in[0,1]$ the metric is $\eps_0$-close to $g_*(p)$ on $\Nc\cap\{t\ge0\}$ and the velocities are there as close to their values at $p$ as \eqref{eq:mean} requires. The same is then true for every $\delta\le\delta_1$, because $\Nc$ becomes smaller with $\delta$. By the choice of $C_0$ a causal curve that is followed to the past from a point of $\Nc\cap\{t\ge0\}$ stays in $\Nc$ until it reaches $\{t=0,\ |y|<4C_0\delta\}$. By \eqref{eq:mean} $\sum_a\sigma_a\vv_a=0$ on $\Nc\cap\{t\ge0\}$. So by \ref{W:gauge} $\Hg=0$ and Einstein's equations hold there. This is the solution that is used in Section~\ref{sec:average}.

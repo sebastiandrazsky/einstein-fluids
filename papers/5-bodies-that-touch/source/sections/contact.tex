@@ -1,0 +1,44 @@
+\section{The geometry of a first contact}\label{sec:contact}
+
+In Sections~\ref{sec:contact} to~\ref{sec:averaged} $D\in\Uc_N$ is a datum with the $N$-stream development $(M_*,g_*)$ and the regular first contact $p$ of the bodies $1$ and $2$. We use the notation of Definition~\ref{def:contact}.
+
+\begin{lemma}\label{lem:contact}
+\begin{enumerate}
+\item $s_1(p)=s_2(p)=0$.
+\item There are $\alpha_1,\alpha_2>0$ such that for $\theta:=\alpha_1s_1+\alpha_2s_2$ the covector $d\theta$ is timelike at $p$ and positive on future vectors.
+\item Let $y$ be smooth coordinates with $y(p)=0$ and $t:=\theta+|y|^2$. In every sufficiently small ball $B=\{|y|<r_0\}$ $t$ is a time function, $\Xc\cap B=\{s_1\ge0,\,s_2\ge0\}\cap B$, and $t\ge|y|^2$ on $\Xc\cap B$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) Suppose that $s_1(p)>0$. Follow the geodesic of $u_2$ from $p$ to the past. $s_2$ is constant on it and $s_1$ is positive for a short time, so it stays in $\overline{W_1}\cap\overline{W_2}$. This contradicts $J^-(p)\cap\Xc=\{p\}$.
+
+(ii) Let $\bar u_i$ be the orthogonal projection of $u_i$ to the plane $V^\perp$. It is future timelike, since $V$ is spacelike. Hence $\omega:=-g(\bar u_1+\bar u_2,\cdot)$ is timelike and positive on future vectors. It vanishes on $V$, so $\omega=\alpha_1ds_1+\alpha_2ds_2$ at $p$. As $u_i(s_i)=0$, inserting $u_2$ and $u_1$ gives $\alpha_1\nu_1=\omega(u_2)>0$ and $\alpha_2\nu_2=\omega(u_1)>0$.
+
+(iii) $dt=d\theta$ at $p$. The other bodies stay away from $p$, and $\theta\ge0$ where $s_1,s_2\ge0$.
+\end{proof}
+
+\step{The region $\Mh$.} In $B$ we use $t$ as a coordinate together with the coordinates $y$ for lengths. Let $\eps_0>0$ be small, and let $C_0$ be a number with $|dy(X)|<C_0\,dt(X)$ for all future causal vectors $X$ at points of $B$, for all metrics that are $\eps_0$-close to $g_*(p)$ on $B$ in $C^0$; for small $r_0$ these include $g_*$. For small $\delta>0$ let
+\begin{equation}\label{eq:region}
+\begin{gathered}
+\Nc=\{-\delta<t<\delta,\ |y|<4C_0\delta-C_0t\}\subset B,\qquad E=\overline{\Nc\cap\{t\ge-\tfrac\delta2\}},\\
+M_-=M_*\setminus J^+(\Xc\cup E),\qquad\Mh=M_-\cup\Nc .
+\end{gathered}
+\end{equation}
+
+\begin{lemma}\label{lem:region}
+For small $\delta$ the following holds.
+\begin{enumerate}
+\item\label{region:past} $M_-$ is open, $J^-(M_-)\subset M_-$, $J^-(\Sigma)\subset M_-$, and $M_-\cap\Nc=\Nc\cap\{t<-\frac\delta2\}$.
+\item\label{region:cauchy} Let $\hat g$ be a $C^{1,1}$ metric on $\Mh$ that is equal to $g_*$ on $M_-$ and $\eps_0$-close to $g_*(p)$ on $\Nc$. Then $(\Mh,\hat g)$ is globally hyperbolic with Cauchy surface $\Sigma$, and $M_-$ is a past set in it.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) $\Xc\cup E$ is closed and contained in $I^+(\Sigma)$. So its future is closed, and $M_-$ is an open past set that contains $J^-(\Sigma)$. Points of $\Nc$ with $t\ge-\frac\delta2$ are in $E$. Let $x\in\Nc$, $t(x)<-\frac\delta2$, and suppose that $x\in J^+(z)$ with $z\in E\cup\Xc$. By strong causality causal curves between points near $p$ stay in $B$. If $z\in E$ and $\delta$ is small, this gives $t(z)\le t(x)<-\frac\delta2$, a contradiction. If $z\in\Xc$, then $z$ lies in $J^-(\overline\Nc)\cap\Xc$. These compact sets shrink to $J^-(p)\cap\Xc=\{p\}$ for $\delta\to0$. So for small $\delta$ the point $z$ is close to $p$, the curve stays in $B$, and $0\le t(z)\le t(x)$, a contradiction.
+
+(ii) Let a causal curve of $\hat g$ start in $\Nc$ and be followed to the past. Along it $t$ decreases and $|y|+C_0t$ does not increase. So it stays in $\{|y|<4C_0\delta-C_0t\}$, and if $t$ stayed above $-\frac\delta2$, it would have an end point in $\Nc$. Hence an inextendible curve reaches $\Nc\cap\{t<-\frac\delta2\}\subset M_-$. There $\hat g=g_*$ and $M_-$ is a past set of $M_*$, so the curve stays in $M_-$ and meets $\Sigma$. To the future, a curve that starts in $I^-(\Sigma)$ meets $\Sigma$, because until then it is in $M_-$. A curve cannot meet $\Sigma$ twice: $\Sigma$ is acausal in $M_-$, and a curve that has entered $\Mh\setminus M_-=\Nc\cap\{t\ge-\frac\delta2\}$ does not return to $M_-$, because $t$ increases along it.
+\end{proof}
+
+In $M_-$ no two bodies meet. So $(M_-,g_*)$ is a smooth solution of \eqref{eq:dust} with one velocity. Everything that follows happens in $\Nc\cap\{t\ge0\}$, a domain with one chart. Only the bodies $1$ and $2$ are present there, and by Lemma~\ref{lem:contact}
+\begin{equation}\label{eq:onlyp}
+\{s_1\ge0,\,s_2\ge0\}\cap\{t\le0\}\cap\Nc=\{p\},\qquad\text{in particular}\quad\rho_1\rho_2=0\ \text{ for }t\le0 .
+\end{equation}

@@ -1,0 +1,138 @@
+\section{Definitions and tools}\label{sec:setting}
+
+\subsection{Conventions}
+The signature is $(-,+,+,+)$ and $G=c=1$. For a metric $g$ let $T^{ab}[g]=G^{ab}[g]/8\pi$ and $\tr T=g_{ab}T^{ab}$. For a vector $v$ and a function $s$ we write $v(s)=v^a\partial_as$. For a timelike vector $J$ let $|J|=(-g(J,J))^{1/2}$. A symmetric tensor $A^{ab}$ is a quadratic form on covectors, and $A\ge0$ and $A>0$ refer to this form. Smooth means $C^\infty$. Manifolds are Hausdorff and have a countable base. A metric is $C^{1,1}$ if its first derivatives are locally Lipschitz continuous. Then its second derivatives are locally bounded functions, and they are also its distributional derivatives. Changes of charts are at least of class $C^{2,1}$; such a manifold has a $C^\infty$ atlas inside its $C^{2,1}$ structure. An \emph{isometric map} is a $C^2$ map between manifolds of equal dimension that preserves the metrics, and an \emph{isometry} is a bijective one.
+
+\begin{definition}\label{def:sol}
+Let $M$ be a time-oriented manifold with a $C^{1,1}$ metric $g$.
+\begin{itemize}[leftmargin=2.7em]
+\item[(W)] A \emph{weak solution} consists of $g$, a measurable $\rho\ge0$ and, where $\rho>0$, a measurable future unit timelike $u$, such that $G^{ab}[g]=8\pi\rho u^au^b$ almost everywhere and $\nabla_a(\rho u^a)\ge0$ as a distribution.
+\item[(R)] It \emph{conserves rest mass} if $\nabla_a(\rho u^a)=0$.
+\item[(A)] An \emph{averaged solution} consists of $g$ and a measurable vector field $J$ such that, with $n:=-\tr T[g]$,
+\begin{equation}\label{eq:averaged}
+n\ge0,\quad T[g]\ge0,\quad n\,T[g]-JJ\ge0\ \ \text{almost everywhere,}\quad\nabla_aJ^a\ge0\ \ \text{as a distribution.}
+\end{equation}
+\end{itemize}
+\end{definition}
+
+A weak solution is an averaged one with $J=\rho u$ and $n=\rho$. We use the letter $J$ for $\rho u$ in all three classes. $T$ is locally bounded, and $J(\xi)^2\le n\,T(\xi,\xi)$ for covectors $\xi$, so $J$ is locally bounded. $\nabla_aT^{ab}=0$ as a distribution: mollified metrics converge in $C^1$, their second derivatives are bounded and converge almost everywhere, and the Bianchi identity passes to the limit. Finally, \emph{to be a solution in one of the three classes is a local property, and it is preserved by isometries that carry $J$ to $J$ and preserve the direction of time.}
+
+Averaged solutions contain every mixture of streams. For $T=\sum_a\mu_a\vv_a\vv_a$ and $J=\sum_a\mu_a\vv_a$ with $\mu_a\ge0$ and future unit vectors $\vv_a$ we have $n=\sum_a\mu_a$ and
+\begin{equation}\label{eq:mixture}
+n\,T-JJ=\tfrac12\sum_{a,b}\mu_a\mu_b\,(\vv_a-\vv_b)(\vv_a-\vv_b)\ \ge0 .
+\end{equation}
+The definition allows several streams that exchange matter at any rate. So nobody will expect that averaged solutions are unique.
+
+\subsection{Data, several streams, first contact}\label{sec:data}
+Let $\Sigma$ be a connected $3$-manifold. A \emph{datum with $N$ separate bodies} is a collection $D=(h,k;(s_a,\rho_a,v_a)_{a\le N})$ of smooth fields on $\Sigma$: a Riemannian metric $h$; a symmetric tensor $k$; functions $s_a$ with $ds_a\ne0$ on $\{s_a=0\}$ for which the \emph{bodies} $B_a=\{s_a\ge0\}$ are non-empty, compact and pairwise disjoint; densities $\rho_a\ge0$ with $\{\rho_a>0\}=\{s_a>0\}$; and vector fields $v_a$ with $|v_a|_h<1$. The velocity of the body is $u_a=(1-|v_a|_h^2)^{-1/2}(\nn+v_a)$ with the future unit normal $\nn$ of $\Sigma$. The constraints are required for $T=\sum_a\rho_au_au_a$, with the convention $k(X,Y)=-g(\nabla_X\nn,Y)$. A body may have several components. The values of $v_a$ outside $B_a$, and the choice of $s_a$ among the functions that define $B_a$, have no physical meaning; they make the topology simple, and Remark~\ref{rem:topology} says that they do not matter.
+
+$\Dc_N$ is the set of these data, with the following topology $\Tc$. Let $K\subset\Sigma$ be a compact set that contains the bodies of $D$ in its interior, and $\epsilon>0$. A datum $D'$ is close to $D$ if its bodies lie in $K$ and if on $K$ the fields of $D'$ are $\epsilon$-close to those of $D$, $h$ in $C^6$, $k,v_a,s_a$ in $C^5$ and $\rho_a$ in $C^4$. Nothing is required outside $K$.
+
+An \emph{$N$-stream development} of $D$ is a smooth globally hyperbolic spacetime $(M_*,g_*)$ with Cauchy surface $\Sigma$, with smooth functions $\rho_a\ge0$ and smooth future unit fields $u_a$ on open sets $O_a$, such that the data on $\Sigma$ are the given ones and
+\begin{equation}\label{eq:streams}
+G=8\pi\sum_a\rho_au_au_a,\qquad u_a^c\nabla_cu_a=0,\qquad\nabla_c(\rho_au_a^c)=0 .
+\end{equation}
+Here $W_a=\{\rho_a>0\}$, and $\overline{W_a}$ is the union of the geodesics that start in $B_a$ with the velocity $u_a$. This set is closed, because $B_a$ is compact and proper times are bounded in the compact sets $J^-(x)\cap J^+(\Sigma)$ and $J^+(x)\cap J^-(\Sigma)$. $O_a$ is a neighbourhood of $\overline{W_a}$ made of geodesics that start on $\Sigma$ near $B_a$; there $s_a$ is extended by $u_a(s_a)=0$, so that $W_a=\{s_a>0\}$. Far from the body the geodesics of $v_a$ may focus, and nothing is asked of them. In such a development the bodies pass through each other without interaction except gravity. By Theorem~\ref{thm:W}\ref{W:global} one exists for every $D\in\Dc_N$. If bodies meet before $\Sigma$, we remove the causal past of these points from $M_*$. What remains is again an $N$-stream development, since the removed set is closed and does not meet $\Sigma$. So \emph{we always assume that no two bodies meet in $J^-(\Sigma)$.} Let
+\[
+\Xc=\bigcup_{a<b}\overline{W_a}\cap\overline{W_b}\ \subset I^+(\Sigma),
+\]
+a closed set. Outside $\Xc$ at most one stream is present near each point; there $(M_*,g_*)$ is a smooth solution of \eqref{eq:dust} with one velocity.
+
+\begin{definition}\label{def:contact}
+A point $p\in\Xc$ is a \emph{first contact} if $J^-(p)\cap\Xc=\{p\}$. It is \emph{regular} if exactly two bodies meet at $p$, say $p\in\overline{W_1}\cap\overline{W_2}$, and at $p$
+\begin{itemize}[leftmargin=2.7em]
+\item[(C1)] $ds_1$ and $ds_2$ are linearly independent, and the plane $V:=\ker ds_1\cap\ker ds_2$ is spacelike;
+\item[(C2)] $\nu_1:=u_2(s_1)>0$ and $\nu_2:=u_1(s_2)>0$.
+\end{itemize}
+$\Uc_N\subset\Dc_N$ is the set of all data that have an $N$-stream development with a regular first contact.
+\end{definition}
+
+If $\Xc$ is not empty, there are first contacts: a time function has a minimum on the compact set $J^-(x)\cap\Xc$ for $x\in\Xc$. Condition (C2) says that the surfaces meet with a normal relative velocity.
+
+\subsection{Futures}\label{sec:futuresdef}
+Let $D\in\Dc_N$ have the $N$-stream development $M_*$. We keep the past side $P^-:=J^-(\Sigma)\subset M_*$ fixed. A \emph{future} of $D$ is a weak solution $M$ that is globally hyperbolic with Cauchy surface $\Sigma$ and has $J^-(\Sigma)=P^-$, metric and matter included. Replacing ``weak solution'' by ``weak solution that conserves rest mass'' or by ``averaged solution'' we obtain futures in the classes (R) and (A); in all definitions below one of the three classes is fixed. Since $\Sigma$ is connected, futures are connected. An open part $W$ of a future $M$ \emph{embeds} in a future $M'$ if there is an injective isometric map $W\to M'$ that preserves the direction of time, carries $J$ to $J$ and is the identity on $W\cap P^-$. We say that $M'$ \emph{contains} $M$ if $M$ embeds in $M'$. A future is \emph{maximal} in its class if each embedding of it into another future of the class is surjective. An open $W\subset M$ \emph{contains its own past} if $J^-(W)\cap J^+(\Sigma)\subset W$.
+
+We quote causality theory for $C^{1,1}$ metrics. By $x\ll y$ and $x\le y$ we mean $y\in I^+(x)$ and $y\in J^+(x)$.
+\begin{enumerate}[label=\textup{(K\arabic*)},leftmargin=2.9em]
+\item\label{K1} $x\le y\ll z$ and $x\ll y\le z$ imply $x\ll z$; the relation $\ll$ is open; $J^\pm(A)\subset\overline{I^\pm(A)}$ \cite[Proposition~3.6, Corollaries~3.12 and~3.16]{KunzingerEtAl2014}.
+\item\label{K2} A spacetime with a Cauchy surface is globally hyperbolic and strongly causal; the relation $\le$ is closed; $J^+(K_1)\cap J^-(K_2)$ is compact for compact $K_1,K_2$; an inextendible causal curve leaves every compact set; there is a smooth time function \cite[Theorem~5.7, Propositions~5.6, 3.3 and~3.5, Corollaries~3.4 and~5.8]{Saemann2016}.
+\item\label{K3} If $\Sigma$ is a spacelike Cauchy surface of $M$, then $M$ is the disjoint union of $I^-(\Sigma)$, $\Sigma$ and $I^+(\Sigma)$ \cite[Lemmas~5.4 and~5.5]{Saemann2016}, and $J^-(x)\cap J^+(\Sigma)$ is compact for every $x$.
+\end{enumerate}
+The last statement holds because the set is closed, and if it contained points $y_j$ without a limit point, causal curves from $x$ to $y_j$ would have a limit curve from $x$ that is inextendible to the past and stays in $J^+(\Sigma)$ \cite[Theorem~1.5]{Saemann2016}; but such a curve has to enter $I^-(\Sigma)$. A consequence of \ref{K1}--\ref{K3}: \emph{if $F\subset J^+(\Sigma)$ is closed, $J^+(F)$ is closed.} For let $x_j\to x$, $x_j\ge y_j\in F$ and $\hat x\gg x$. For large $j$ the points $y_j$ lie in the compact set $J^-(\hat x)\cap J^+(\Sigma)$; a limit point $y$ is in $F$, and $y\le x$.
+
+\begin{lemma}[uniqueness of isometric maps]\label{lem:UI}
+Two isometric maps from a connected manifold with a $C^{1,1}$ metric into another one are equal if they agree at one point together with their differentials.
+\end{lemma}
+\begin{proof}
+An isometric map $\psi$ satisfies $\partial_a\partial_b\psi^c=\Gamma^d_{ab}\partial_d\psi^c-\Gamma'^c_{de}(\psi)\,\partial_a\psi^d\partial_b\psi^e$. Along curves this is an ordinary differential equation for $(\psi,\partial\psi)$ with a Lipschitz continuous right side.
+\end{proof}
+
+The same equation shows that isometric maps with bounded differential are $C^{2,1}$.
+
+\begin{lemma}[images are past sets]\label{lem:pastset}
+Let $\chi:M\to M'$ be an embedding of one future into another. Then $J^-(\chi(M))\subset\chi(M)$. Moreover the embedding is unique.
+\end{lemma}
+\begin{proof}
+Let $c'$ be a causal curve to the past from $\chi(x)$. If it meets $P^-$, it stays in $P^-=\chi(P^-)$ from then on. Suppose that it leaves $\chi(M)$ before that, and let $r_*$ be the first parameter at which it is not in $\chi(M)$. For $r<r_*$ the curve $c=\chi^{-1}\circ c'$ is causal and stays in $J^-(x)\cap J^+(\Sigma)$, which is compact by \ref{K3}. So $c(r_j)\to x_*\in M$ for some $r_j\to r_*$, and $c'(r_*)=\chi(x_*)\in\chi(M)$, a contradiction. The embedding is unique by Lemma~\ref{lem:UI}, because it is the identity on $I^-(\Sigma)\ne\emptyset$ and $M$ is connected.
+\end{proof}
+
+\begin{lemma}[maximal futures]\label{lem:zorn}
+In each of the three classes every future is contained in a maximal one.
+\end{lemma}
+\begin{proof}
+Manifolds have at most the cardinality of the continuum, so the futures of $D$, up to isometries that are the identity on $P^-$ and carry $J$ to $J$, form a set. It is ordered by ``$M'$ contains $M$'': if two futures contain each other, the compositions of the embeddings are the identity by Lemma~\ref{lem:pastset}. Let a totally ordered family be given. As embeddings are unique, they are compatible, and the members can be regarded as open parts of their union $X$. Two points of $X$ lie in one member, so $X$ is Hausdorff. By the remark after Definition~\ref{def:sol} $X$ is a solution in the class.
+
+\emph{$\Sigma$ is a Cauchy surface of $X$.} Let $c$ be an inextendible causal curve in $X$. Followed to the past from a point of a member, it stays in this member by Lemma~\ref{lem:pastset}. If $c$ has a point in $J^+(\Sigma)$, its past part is a curve in one member that is inextendible to the past there, so it meets $\Sigma$. If it has no such point, it is contained in $I^-(\Sigma)$ and inextendible in every member, which is impossible. It meets $\Sigma$ only once, because the part before a second meeting lies in one member.
+
+\emph{$X$ has a countable base.} This is Geroch's theorem \cite{Geroch1968}; its proof needs only a continuous connection. The canonical form and the connection form are a continuous parallelisation of the bundle of frames over $X$. They define a continuous Riemannian metric on it. So each component of the bundle is metrizable, connected and locally compact, and therefore it has a countable base. The projection to $X$ is continuous, open and, on a component, surjective.
+
+So $X$ is a future that contains all members, and Zorn's lemma applies.
+\end{proof}
+
+\subsection{From averages to exact solutions}\label{sec:flex}
+For a timelike vector field $J$ let $|\cdot|_J$ be the norm of tensors that is the Euclidean norm of the components in an orthonormal frame with first vector $J/|J|$, and let $\ang(J,J')$ be the hyperbolic angle between two future timelike vectors.
+
+\begin{definition}\label{def:strict}
+A \emph{strict subsolution} for dust on an open set $\Omega\subset\RR^4$ is a smooth Lorentzian metric $g_0$ with a smooth timelike vector field $J_0$ such that $\nabla_aJ_0^a=0$ and, with $n:=-\tr T[g_0]$,
+\[
+n>0,\qquad|J_0|>n,\qquad A_0:=T[g_0]-\tfrac1n\,J_0J_0>0 .
+\]
+\end{definition}
+
+This is \cite[Definition~2.2]{Paper1} for the law of dust, $p=0$ and $\eps=n=s$, see \cite[Example~2.3]{Paper1}.
+
+\begin{theorem}[{\cite[Theorem~B and Lemma~5.4]{Paper1}}]\label{thm:flex}
+Let $(g_0,J_0)$ be a strict subsolution for dust on $\Omega$, and $\eta_0:\Omega\to(0,1)$ continuous. There are a Lorentzian metric $g\in C^2(\Omega)$ and a continuous unit timelike vector field $u$ with
+\begin{enumerate}
+\item\label{flex:eq} $G^{ab}[g]=8\pi n\,u^au^b$ at every point of $\Omega$;
+\item\label{flex:cons} $\nabla_a(nu^a)=0$ in the sense of distributions;
+\item\label{flex:close} $|g-g_0|+|\partial g-\partial g_0|\le\eta_0$, and $\sg\,nu^a=\sgo\,J_0^a+\partial_b\beta^{ab}$ with a continuous antisymmetric $\beta$, $|\beta|\le\eta_0$; moreover $J_0$ is timelike for $g$ and $g(u,J_0)<0$.
+\end{enumerate}
+Suppose in addition that on all of $\Omega$, with one constant $K_0$,
+\begin{equation}\label{eq:bdcond}
+\tr A_0\ge\frac{|A_0|}{K_0},\qquad|A_0|\le K_0n,\qquad|J_0|\le K_0n
+\end{equation}
+in the norm $|\cdot|_{J_0}$. Then $g$ and $u$ can be chosen such that $|\partial^2(g-g_0)|_{J_0}\le Kn$, $\ang(J_0,u)\le K$ and $|u|_{J_0}\le K$ on $\Omega$, with a constant $K$ that depends only on $K_0$.
+\end{theorem}
+
+The density of the exact solution is the given smooth function $n$; only the velocity is not smooth. Condition \eqref{eq:bdcond} is (5.15) in \cite{Paper1}, in the case $w_0=n_0=n$ of dust. We shall extend solutions from $\Omega$ by $g_0$, and we need this for open sets whose boundary is not a hypersurface. Let $d(x)=\dist(x,\RR^4\setminus\Omega)$.
+
+\begin{lemma}[extension by zero]\label{lem:ext}
+Let $\phi\in C^2(\Omega)$ with $|\phi|+|\partial\phi|\le Kd^2$ and $|\partial^2\phi|\le K$ near a point of $\partial\Omega$. Then $\phi$, extended by $0$, is $C^{1,1}$ near this point.
+\end{lemma}
+\begin{proof}
+The extended function has the derivative $0$ on $\partial\Omega$. If the segment from $x$ to $x'$ lies in $\Omega$, then $|\partial\phi(x)-\partial\phi(x')|\le K|x-x'|$. If not, it contains a point outside $\Omega$, so $d(x),d(x')\le|x-x'|$, and the difference is at most $2K|x-x'|^2$.
+\end{proof}
+
+\begin{lemma}[no layer]\label{lem:nolayer}
+Let $\beta^{ab}$ be continuous and antisymmetric on $\Omega$, $|\beta|\le Kd^2$, and let $f^a=\partial_b\beta^{ab}$ on $\Omega$ be a function that is locally bounded up to $\partial\Omega$. Then $\partial_b(1_\Omega\beta^{ab})=1_\Omega f^a$ as distributions, and $\partial_a(1_\Omega f^a)=0$.
+\end{lemma}
+\begin{proof}
+Let $\chi_\ell$ be smooth, $0\le\chi_\ell\le1$, $\chi_\ell=0$ where $d\le\ell$, $\chi_\ell=1$ where $d\ge2\ell$, $|\partial\chi_\ell|\le K'/\ell$. For a test function $\varphi$
+\[
+\int_\Omega f^a\varphi\,dx=\lim_{\ell\to0}\int\chi_\ell\varphi\,\partial_b\beta^{ab}dx=-\lim_{\ell\to0}\int\big(\varphi\,\partial_b\chi_\ell+\chi_\ell\,\partial_b\varphi\big)\beta^{ab}dx=-\int_\Omega\beta^{ab}\partial_b\varphi\,dx,
+\]
+because $|\beta^{ab}\partial_b\chi_\ell|\le4KK'\ell$. The last claim holds because $\beta$ is antisymmetric.
+\end{proof}
+
+\cite[Lemma~5.5]{Paper1} is a statement of the same kind for currents that vanish outside $\Omega$. Ours do not.

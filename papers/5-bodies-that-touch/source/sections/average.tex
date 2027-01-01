@@ -1,0 +1,69 @@
+\section{Averaged solutions: two bodies that scatter}\label{sec:average}
+
+\subsection{Velocities}
+The new streams have to run away from both surfaces, and their velocities have to surround the mean velocity of the two bodies.
+
+\begin{lemma}\label{lem:hull}
+Let $H_+$ be the set of all future unit timelike $w\in T_pM_*$ with $w(s_1)>0$ and $w(s_2)>0$. Then $P:=\frac12(u_1+u_2)$ is an interior point of the convex hull of $H_+$ in $T_pM_*$.
+\end{lemma}
+\begin{proof}
+If not, there is an affine function $\ell=L+c\not\equiv0$, $L$ linear, with $\ell\ge0$ on $H_+$ and $\ell(P)\le0$. By (C2) and $u_i(s_i)=0$ the vectors $u_1$ and $u_2$ are in the closure of $H_+$. So $\ell(u_1)=\ell(u_2)=0$, that is, $L(u_1)=L(u_2)=-c$. Near $u_1$ the closure of $H_+$ is $\{w(s_1)\ge0\}$ in the hyperboloid, and $\ell$ has its minimum at $u_1$. Hence $L=\mu_1ds_1$ on $u_1^\perp$ with $\mu_1\ge0$, and with $u^\flat=g(u,\cdot)$
+\[
+L=\mu_1\,ds_1+c\,u_1^\flat,\qquad\text{and in the same way}\qquad L=\mu_2\,ds_2+c\,u_2^\flat,\quad\mu_2\ge0 .
+\]
+Let $\gamma=-g(u_1,u_2)>1$. The second expression at $u_1$ gives $-c=\mu_2\nu_2-c\gamma$, so $c(\gamma-1)=\mu_2\nu_2\ge0$. If $c=0$, then $\mu_2=0$, $L=0$ and $\ell=0$, a contradiction. Let $c>0$. Take $0\ne z\in V$ with $L(z)\le0$. Since $V$ is spacelike, there is a smallest $\tau>0$ for which $q=u_1+u_2+\tau z$ is null, and $q$ is future directed. We have $L(q)\le-2c$. For $\epsilon>0$ let $w_\epsilon$ be the unit vector in the direction of the timelike vector $q+\epsilon u_1$. It is in $H_+$, because $w_\epsilon(s_1)$ and $w_\epsilon(s_2)$ are positive multiples of $\nu_1$ and $(1+\epsilon)\nu_2$. For $\epsilon\to0$ the length of $q+\epsilon u_1$ tends to $0$, so $L(w_\epsilon)\to-\infty$. This contradicts $\ell\ge0$ on $H_+$.
+\end{proof}
+
+So there are finitely many $w_1^0,\dots,w_m^0\in H_+$ that are not contained in an affine hyperplane, and numbers $c_j^0>0$ with $\sum_jc_j^0=1$ and $\sum_jc_j^0w_j^0=P$. For velocities $v=(u_1,u_2,w_1,\dots,w_m)$ at points near $p$, close to $(u_1(p),u_2(p),w_1^0,\dots,w_m^0)$, let $\mathsf M(v)$ be the $5\times m$ matrix with the columns $(1,w_j)$, $\mathsf b(v)=(1,\frac12(u_1+u_2))$, and
+\[
+c(v)=c^0+\mathsf M^T(\mathsf M\mathsf M^T)^{-1}(\mathsf b-\mathsf Mc^0).
+\]
+$\mathsf M$ has rank $5$. So $c_j(v)$ is a smooth function of the components, it is positive near the base point, and identically
+\begin{equation}\label{eq:mean}
+\sum_jc_j(v)=1,\qquad\sum_jc_j(v)\,w_j=\tfrac12(u_1+u_2).
+\end{equation}
+
+\subsection{The system}
+The unknowns are $g$, the two bodies $(\rho_i,u_i)$, $i=1,2$, and the new streams $(r_j,w_j)$, $j\le m$. Let $\lambda\in[0,1]$ be a constant. On $\Nc\cap\{t\ge0\}$ we consider
+\begin{equation}\label{eq:scatter}
+\begin{gathered}
+G=8\pi T,\qquad T=\sum_i\rho_iu_iu_i+\sum_jr_jw_jw_j,\qquad\text{all velocities geodesic,}\\
+\nabla_a(\rho_iu_i^a)=-\tfrac12\Sc,\qquad\nabla_a(r_jw_j^a)=c_j\,\Sc,\qquad\Sc=\lambda\rho_1\rho_2 .
+\end{gathered}
+\end{equation}
+By \eqref{eq:mean} $\nabla_aT^{ab}=\Sc\,\big({-\frac12}(u_1+u_2)+\sum_jc_jw_j\big)^b=0$, and $\nabla_aJ^a=0$ for
+\begin{equation}\label{eq:J}
+J=\sum_i\rho_iu_i+\sum_jr_jw_j .
+\end{equation}
+On $\{t=0\}$ we prescribe for $g$, $\rho_i$, $u_i$ the values of the $N$-stream development, $r_j=0$, and for $w_j$ smooth unit fields close to $w_j^0$. In Section~\ref{sec:use} we derive from Theorem~\ref{thm:W} that for every $\lambda\in[0,1]$ there is a $C^\infty$ solution near $p$ in $\{t\ge0\}$, in a region that depends neither on $\lambda$ nor on $\delta$, and that it depends continuously on $\lambda$ in $C^\infty$. So for small $\delta$ it is defined on $\Nc\cap\{t\ge0\}$ for all $\lambda$, and there it is as close as we like to the data at $p$, so that \eqref{eq:mean} applies. We denote its metric by $g_\lambda$ and its current by $J_\lambda$. For $t\le0$ we have $\rho_1\rho_2=0$. So there $g_*$, $\rho_i$, $u_i$ with $r_j=0$, and $w_j$ continued by geodesics, satisfy \eqref{eq:scatter} as well, and all derivatives at $t=0$ agree, since they are determined by the data and the equations. Hence, with $g_\lambda:=g_*$ and $J_\lambda:=\sum_a\rho_au_a$ on $M_-$ and for $t\le0$, $g_\lambda$ and $J_\lambda$ are $C^\infty$ on $\Mh$. For small $\delta$ $g_\lambda$ is $\eps_0$-close to $g_*(p)$ on $\Nc$. The function $s_i$ is now transported by the velocity $u_i$ of this solution. For $\lambda=0$ the bodies pass freely through each other.
+
+\begin{proposition}\label{prop:average}
+For small $\delta$ and every $\lambda\in(0,1]$ the following holds. Let
+\[
+\Omega=\{s_1>0,\,s_2>0\}\cap\Nc,\qquad\Cc=\{s_1=s_2=0\}\cap\Nc .
+\]
+\begin{enumerate}
+\item\label{av:support} $\{\rho_i>0\}=\{s_i>0\}$ for $i=1,2$; $r_j>0$ in $\Omega$ and $r_j=0$ elsewhere. So outside $\Omega$ $(g_\lambda,J_\lambda)$ is a smooth solution with at most one stream.
+\item\label{av:edge} $\Cc$ is a smooth spacelike surface through $p$, closed in $\Mh$ and acausal, and $\Cc\subset\overline\Omega\cap\Mh=\{s_1\ge0,\,s_2\ge0\}\cap\Nc\subset J^+(\Cc)$.
+\item\label{av:strict} $(g_\lambda,J_\lambda)$ is a strict subsolution on $\Omega$ with $n=\sum_i\rho_i+\sum_jr_j$, and \eqref{eq:bdcond} holds on all of $\Omega$ with one constant $K_0$, which does not depend on $\lambda$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+If $\delta$ is small, the fields $ds_i$, $u_i$, $w_j$ on $\Nc$ are as close as we like to their values at $p$, uniformly in $\lambda$, because they are uniformly continuous in $\lambda$ and the point (Section~\ref{sec:use}). So $u_2(s_1)$, $u_1(s_2)$ and $w_j(s_i)$ are bounded below by a positive constant, the $w_j$ are not contained in an affine hyperplane, $c_j>0$, and $d\theta$, $\theta=\alpha_1s_1+\alpha_2s_2$, is timelike.
+
+(i) The equation $\nabla_a(\rho_1u_1^a)=-\frac12\lambda\rho_2\,\rho_1$ is linear in $\rho_1$. So the sign of $\rho_1$ is constant on the lines of $u_1$, and so is the sign of $s_1$; the same holds for $\rho_2$. On a line of $w_j$ the function $r_j$ satisfies $w_j(r_j)=-r_j\nabla_aw_j^a+c_j\Sc$, and $r_j=0$ at $t=0$. Let $x\in\Omega$. Just before $x$ the line of $w_j$ through $x$ is in $\Omega$, where $\Sc>0$. So $r_j(x)>0$. Conversely, if $r_j(x)>0$, the line has met $\Omega$ before $x$. As $s_1$ and $s_2$ increase along it, $x\in\Omega$.
+
+(ii) $ds_1$ and $ds_2$ are independent, so $\Cc$ is a smooth surface and $\overline\Omega\cap\Nc=\{s_1,s_2\ge0\}\cap\Nc$. By \eqref{eq:onlyp} these sets lie in $\{t\ge0\}$. Since $\overline{\Nc\cap\{t\ge0\}}\subset E$ does not meet $M_-$, they are closed in $\Mh$. The tangent planes of $\Cc$ are spacelike, because $V$ is. Let a future causal curve start on $\Cc$. It does not enter the past set $M_-$, so it stays in $\Nc$. There $\theta$ increases strictly along it, and $\theta=0$ on $\Cc$. So $\Cc$ is acausal. Let $x\in\overline\Omega\cap\Mh$. Follow the line of $u_1$ to the past. $s_1$ is constant on it, and $s_2$ decreases at a rate that is bounded below. By \eqref{eq:onlyp} the line cannot reach $t=0$ while $s_2>0$. So it reaches a point with $s_2=0$ and $s_1=s_1(x)\ge0$. From there follow the line of $u_2$: $s_2=0$ on it, and $s_1$ decreases to $0$. The curve ends on $\Cc$.
+
+(iii) Denote all densities in $\Omega$ by $\mu_a$ and all velocities by $\vv_a$. By \eqref{eq:mixture} $n=\sum_a\mu_a$ and
+\begin{equation}\label{eq:stress}
+A_0=T-\tfrac1n\,J_\lambda J_\lambda=\frac1{2n}\sum_{a,b}\mu_a\mu_b\,(\vv_a-\vv_b)(\vv_a-\vv_b),\qquad\tr A_0=\tfrac1n\big(|J_\lambda|^2-n^2\big).
+\end{equation}
+In $\Omega$ all $\mu_a$ are positive. If $A_0(\xi,\xi)=0$, then $\xi$ has the same value on all $w_j$, which are not contained in an affine hyperplane, so $\xi=0$. Hence $A_0>0$. The difference of two different future unit vectors is spacelike, and on a compact set of such vectors $g(\vv-\vv',\vv-\vv')\ge c\,|\vv-\vv'|^2$ with a constant $c>0$. So $\tr A_0\ge c\,|A_0|$, and in particular $\tr A_0>0$, that is, $|J_\lambda|>n$. The bounds $|A_0|\le Cn$ and $|J_\lambda|\le Cn$ are clear from the formulas. All velocities and metrics lie in compact sets that do not depend on $\lambda$, so the constants are uniform in $\Omega$ and in $\lambda$. Here the norm was a Euclidean norm in the chart. Since $J_\lambda/n$ is a convex combination of the $\vv_a$, the direction of $J_\lambda$ stays in a compact set of timelike directions, and the norm $|\cdot|_{J_\lambda}$ is equivalent to it. The fields are smooth, and $\nabla_aJ_\lambda^a=0$.
+\end{proof}
+
+The estimates use nothing about the densities, since only their ratios enter in \eqref{eq:stress}. $\rho_1$ and $\rho_2$ may vanish at the surfaces in any way, also with infinitely many smaller and smaller oscillations. For two streams alone \eqref{eq:stress} is \eqref{eq:rankone}, and $A_0$ has rank one. This is why the further streams are needed.
+
+\begin{remark}\label{rem:select}
+Integrating the equation for $r_j$ along the line of $w_j$ through a point $x$ we obtain $r_j(x)\le C\lambda\sup\rho_1\rho_2$, where the supremum is taken over the part of this line between $t=0$ and $x$. So for small $\lambda$, and near $p$ for every $\lambda$, only little matter is scattered. The proofs are the same if $\lambda$ is a positive smooth function on $\Nc$. Nothing in the equations for dust says at which rate the two bodies scatter.
+\end{remark}

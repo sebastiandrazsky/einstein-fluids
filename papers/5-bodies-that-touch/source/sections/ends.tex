@@ -1,0 +1,41 @@
+\section{The classical solution ends at the contact}\label{sec:ends}
+
+We prove Theorem~\ref{thm:A}\ref{A:ends}. Dust carries information only with its particles. If the energy tensor is continuous, each body goes on as if the other one were not there, and then the two bodies overlap, with two velocities at one point.
+
+\begin{proposition}\label{prop:ends}
+Let $p$ be a regular first contact, and $t$ as in Lemma~\textup{\ref{lem:contact}}. Let $g$ be a $C^{1,1}$ metric near $p$ with $g=g_*$ for $t<0$. Then there are no $\rho\ge0$ and $u$ with $G^{ab}[g]=8\pi\rho u^au^b$ almost everywhere and $\nabla_a(\rho u^a)\ge0$ for which $\rho u^au^b$ has a continuous representative.
+\end{proposition}
+\begin{proof}
+Suppose that there are. We write $T$ for the continuous representative of $T[g]$. Constants $C$ refer to compact sets, and the neighbourhood of $p$ is made smaller when needed.
+
+\step{Preparation.} The function $\eps=-\tr T$ is continuous, and $\eps=\rho$ almost everywhere. Where $\eps>0$, $T/\eps=uu$ is continuous, and so is the future vector $u$. Let $J=\eps u$, and $J=0$ where $\eps=0$. In a Euclidean norm $|J|^2=\eps\sum_aT^{aa}$, so $J$ is continuous everywhere. At $t=0$ the metrics $g$ and $g_*$ agree with their first derivatives, and $T=\sum_i\rho_iu_iu_i$. By \eqref{eq:onlyp} $T=\rho_1u_1u_1$ and $J=\rho_1u_1$ where $t=0$ and $\rho_1>0$. Take coordinates $(t,x)$ with $p=(0,x_p)$. Points of $\{t=0\}$ are denoted by $y$, and $s_1(y)$, $\rho_1(y)$ are the values at $(0,y)$.
+
+\step{Step 1: each body stays intact.} Let $\Psi(y,t)$ be the point at time $t$ of the geodesic of $g$ that starts at $(0,y)$ with the velocity $u_1(y)$, $U$ the field of its unit tangent vectors, and
+\[
+\Bc_1=\{\Psi(y,t):s_1(y)>0,\ |y-x_p|<r,\ 0\le t<\delta_1\} .
+\]
+\emph{If $r$ and $\delta_1$ are small, then $\eps>0$ and $u=U$ on $\Bc_1$.}
+
+The Christoffel symbols of $g$ are Lipschitz continuous. So the positions at time $t$ of two of the geodesics differ by $(y-y')(1+O(t))$. Hence $\Psi$ is a bi-Lipschitz map onto a neighbourhood of $p$ in $\{t\ge0\}$, $\det\partial_y\Psi=1+O(t)$, $U$ is Lipschitz, and almost everywhere $U^a\nabla_aU_b=0=U^b\nabla_aU_b$. The function $b(\Psi(y,t)):=s_1(y)(r^2-|y-x_p|^2)$ is Lipschitz and positive on $\Bc_1$, $U(b)=0$, and for $\eta>0$ and fixed $t$ the set $\{b\ge\eta\}\cap\Bc_1$ is compact. Let
+\[
+S^a:=-(T^{ab}U_b+J^a).
+\]
+$S$ is continuous. Almost everywhere $S=\eps\,(-g(u,U)-1)\,u$, so $S$ is future causal or $0$, and $S=0$ on $\Bc_1$ at $t=0$. Moreover $T^{ab}\nabla_aU_b=\eps\,(u-U)^a(u-U)^b\nabla_aU_b$. In a rest frame of $U$ we have $|u-U|^2=2u^0(u^0-1)$ and $S^0=\eps(u^0-1)u^0$. Since $\nabla_aT^{ab}=0$ and $\nabla_aJ^a\ge0$,
+\begin{equation}\label{eq:S}
+\nabla_aS^a=-T^{ab}\nabla_aU_b-\nabla_aJ^a\ \le\ C\,S^t\qquad\text{as distributions.}
+\end{equation}
+
+\emph{Comparison.} Let $\eta>0$, $\kappa\ge0$ and $t_1<t_2$. Let $S=0$ at the time $t_1$ where $b>\eta$, and $|S(b)|\le\kappa S^t$ almost everywhere on $\{b>\eta,\ t_1<t<t_2\}$. \emph{Then $S=0$ on $\{b>\eta+\kappa(t-t_1),\ t_1\le t\le t_2\}$.} To see this let $\chi\ge0$ be smooth and nondecreasing, $\chi=0$ on $(-\infty,0]$, $\chi>0$ on $(0,\infty)$, and $f=\chi(b-\eta-\kappa(t-t_1))$. Then $S(f)\le0$. We test \eqref{eq:S} with $f$ times functions of $t$ and find that $E(t)=\int fS^t\sg\,dx$ satisfies $E(t)\le C\int_{t_1}^tE$. So $E=0$.
+
+Let $\varphi(t)$ be the infimum of all $\eta>0$ such that $S=0$ on $\Bc_1\cap\{b>\eta\}$ up to the time $t$. Then $\varphi$ is nondecreasing and $\varphi(0)=0$. Since $S$ is causal, the hypothesis of the comparison always holds with some constant $\kappa=C_b$, so $\varphi$ is Lipschitz. Let $\varphi(t_1)=\eta_1>0$. On $\{b>\eta_1,\ t\le t_1\}$ we have $S=0$, hence $u=U$ where $\eps>0$, $T=\eps UU$, and
+\begin{equation}\label{eq:massS}
+0=U_b\nabla_aT^{ab}=-\nabla_a(\eps U^a).
+\end{equation}
+In the coordinates $(y,t)$ this says that $\eps\,U^t\sg\,\det\partial_y\Psi$ does not depend on $t$. So $\eps\ge c_1\rho_1(y)$ with a constant $c_1>0$, and $\rho_1(y)\ge m$ for some $m>0$ where $b>\eta_1$. By uniform continuity there is $\zeta>0$ such that $\eps\ge\frac12c_1m$ also on $\{b>\eta_1,\ t_1\le t\le t_1+\zeta\}$. There $u$ is uniformly continuous, and $u=U$ at $t_1$. So $|u-U|\le\omega(\zeta)$ with $\omega(\zeta)\to0$ for $\zeta\to0$, and $|S(b)|\le C\omega(\zeta)S^t$, because $U(b)=0$. The comparison gives $\varphi(t_1+\zeta)\le\eta_1+C\omega(\zeta)\zeta$. So the right derivative of $\varphi$ is $0$ wherever $\varphi>0$. The Lipschitz function $\varphi^2$ has the derivative $0$ almost everywhere, and $\varphi\equiv0$. Hence $S=0$ on $\Bc_1$. Now \eqref{eq:massS} holds on all of $\Bc_1$, so $\eps\ge c_1\rho_1(y)>0$ and $u=U$ there.
+
+\step{Step 2: the two bodies overlap.} The same holds for the second body, with $U_2$ and $\Bc_2$; write $U_1=U$. At $p$ we have $dt=\alpha_1ds_1+\alpha_2ds_2$. So there is a vector $Y$ at $p$ with $ds_1(Y)=\frac1{2\alpha_1}$, $ds_2(Y)=\frac1{2\alpha_2}$ and $dt(Y)=1$. Let $z_\tau=p+\tau Y$ in the coordinates. The geodesic of the family $i$ through $z_\tau$ starts at a point $y_i$ of $\{t=0\}$, and $y_i=p+\tau(Y-u_i/u_i^t)+o(\tau)$. As $u_i(s_i)=0$, $s_i(y_i)=\tau\,ds_i(Y)+o(\tau)>0$ for small $\tau>0$. So $z_\tau\in\Bc_1\cap\Bc_2$, and there $U_1=u=U_2$. But $U_i(z_\tau)\to u_i(p)$ for $\tau\to0$, and $u_1(p)\ne u_2(p)$. This is a contradiction.
+\end{proof}
+
+That rest mass is transported along the geodesics before the bodies overlap is a result of this proof and not an assumption. If rest mass could be destroyed, the term $-\nabla_aJ^a$ in \eqref{eq:S} would be a source of $S$, and the argument would fail.
+
+Proposition~\ref{prop:ends} excludes only futures with a continuous energy tensor. Whether these data have a distinguished future with a piecewise continuous one is not treated in this paper. We only note where the energy tensor of a weak solution can jump. Let $T=\rho uu$ have continuous limits $T_\pm=\rho_\pm u_\pm u_\pm$ from the two sides of a hypersurface of class $C^1$ with the conormal $\xi$. Since $T$ is bounded and $\nabla_aT^{ab}=0$ as a distribution, $T_+^{ab}\xi_a=T_-^{ab}\xi_a$, that is, $\rho_+u_+(\xi)\,u_+=\rho_-u_-(\xi)\,u_-$. If this vector is not zero, then $u_+=u_-$, because both are future unit vectors, and $\rho_+=\rho_-$. So the energy tensor can jump only where no matter crosses the hypersurface.

@@ -1,0 +1,74 @@
+\section{Exact solutions and maximal futures}\label{sec:futures}
+
+Fix $\lambda\in(0,1]$ and write $g_0=g_\lambda$, $J_0=J_\lambda$ for the averaged solution of Proposition~\ref{prop:average}, with the sets $\Omega$ and $\Cc$ and the density $n$ there. Distances are taken in the chart of $\Nc$.
+
+\subsection{Fillings}
+Let $\Omega'$ be $\Omega$, or $\Omega$ without the boundary spheres of a family of balls with disjoint closures in $\Omega$ that is locally finite in $\Omega$. By \eqref{eq:bdcond} on $\Omega$ the same condition holds on $\Omega'$ with the same constant $K_0$, also near the spheres. Let $\eta_0:\Omega'\to(0,1)$ be continuous with
+\begin{equation}\label{eq:eta}
+\eta_0\le\eta\,\min\big(1,\dist(\cdot,\partial\Omega')^2\big),
+\end{equation}
+where $\eta>0$ is a small constant. Theorem~\ref{thm:flex} with all its bounds gives solutions $(g,u)$ on $\Omega'$; on each component of $\Omega'$ the solution may be chosen separately. Outside $\Omega'$ we put $g=g_0$ and $\rho u=J_0$; on the spheres, a null set, the value of $u$ does not matter. The result is called a \emph{filling}.
+
+\begin{proposition}\label{prop:fillings}
+For small $\eta$ every filling has the following properties.
+\begin{enumerate}
+\item\label{fill:future} It is a future of $D$ on $\Mh$ in all three classes. The metric is $C^{1,1}$, $\rho=n\in C^\infty(\Mh)$, and $\nabla_a(\rho u^a)=0$.
+\item\label{fill:cone} $\Cc$ is acausal, $\Cc\subset\overline\Omega\cap\Mh\subset J^+(\Cc)$, and $J^-(p)\setminus\{p\}$ does not meet $J^+(\Cc)$.
+\item\label{fill:same} The set $J^+(\Cc)$, and hence $M_0=\Mh\setminus J^+(\Cc)$, is the same for all fillings. On $M_0$ every filling is equal to $(g_0,J_0)$, and each point of $M_0$ has a neighbourhood with vacuum or with one stream with a smooth velocity.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) Let $\phi=g-g_0$ on $\Omega'$. By \eqref{eq:eta} $|\phi|+|\partial\phi|\le\dist(\cdot,\partial\Omega')^2$, and $\partial^2\phi$ is bounded. By Lemma~\ref{lem:ext} $\phi$, extended by $0$, is $C^{1,1}$ on $\Mh$. Its second derivatives vanish almost everywhere where $\phi=0$. So Einstein's equations hold almost everywhere: on $\Omega'$ by Theorem~\ref{thm:flex}, and outside $\Omega$ because $(g_0,J_0)$ is a solution with at most one stream there. The density is $n$ on $\Omega'$ and $n=-\tr T[g_0]$ elsewhere, which is one smooth function. The function $f^a=\partial_b\beta^{ab}=\sg\,nu^a-\sgo J_0^a$ is bounded near points of $\partial\Omega'\cap\Mh$, because $|u|_{J_0}\le K$. By Lemma~\ref{lem:nolayer} $\sg\,\rho u^a=\sgo\,J_0^a+\partial_b(1_{\Omega'}\beta^{ab})$ on $\Nc$, so the divergence of $\rho u$ is that of $J_0$, which is $0$. $u$ is future directed since $g(u,J_0)<0$. Finally $g=g_*$ on $M_-$, and $g$ is $\eps_0$-close to $g_*(p)$ on $\Nc$ for small $\delta$ and $\eta$. So $\Sigma$ is a Cauchy surface by Lemma~\ref{lem:region}\ref{region:cauchy}, and $J^-(\Sigma)=P^-$ because $J^-(\Sigma)\subset M_-$.
+
+(ii) For small $\eta$ the covector $d\theta$ is timelike for $g$ as well. So $\Cc$ is acausal for $g$ by the argument in the proof of Proposition~\ref{prop:average}\ref{av:edge}, and the curves constructed there from points of $\overline\Omega$ to $\Cc$ are timelike for $g$. If $y\ne p$ were a point of $J^-(p)\cap J^+(\Cc)$, there would be a causal curve from a point $c\in\Cc$ through $y$ to $p$. As $\Cc$ is acausal, $c=p$, and the curve would be closed.
+
+(iii) Let $g$ and $\tilde g$ be the metrics of two fillings, and $x\in J_g^+(\Cc)$. If $x\in\overline\Omega$, then $x\in J^+_{\tilde g}(\Cc)$ by (ii). If not, take a causal curve of $g$ from $\Cc\subset\overline\Omega$ to $x$ and its last point $y$ in $\overline\Omega$. Then $y\in J^+_{\tilde g}(\Cc)$, and after $y$ the metrics are equal, so $x\in J^+_{\tilde g}(\Cc)$. Since $\overline\Omega\cap\Mh\subset J^+(\Cc)$, fillings are equal to $(g_0,J_0)$ on $M_0$. By Proposition~\ref{prop:average}\ref{av:support} and \ref{av:edge} at most one of $s_1\ge0$, $s_2\ge0$ holds at each point of $M_0\cap\Nc$, and $r_j=0$ there; in $M_-$ no two bodies meet.
+\end{proof}
+
+At points of $\Cc$ the last statement fails. If $x\in\Cc$, then on the lines of $u_1$ and $u_2$ through $x$, slightly before $x$, only one body is present, and its matter is arbitrarily close to these lines. So near $x$ there are open sets with matter of velocity close to $u_1(x)$, and others with matter of velocity close to $u_2(x)\ne u_1(x)$.
+
+$J^+(\Cc)$ is closed in $\Mh$, as $\Cc$ is closed and contained in $I^+(\Sigma)$. So $M_0$ is open, and it is a past set. Every point $x$ of $M_0$ after $\Sigma$ is joined to $\Sigma$ by a timelike curve in $J^-(x)\subset M_0$. So $M_0$ is connected.
+
+\begin{lemma}[two fillings of a ball]\label{lem:ball}
+There is $R_0>0$ such that the following holds for every ball $\bb$ with $\overline\bb\subset\Omega$ and radius less than $R_0$. Let $g^{(i)}$, $i\in\NN$, be metrics on $\bb$ from Theorem~\textup{\ref{thm:flex}} with its bounds and with $\eta_0\le2^{-i}\min(1,\dist(\cdot,\partial\bb)^2)$, extended by $g_0$. For every $i$ there is $i'>i$ such that no bijective $C^2$ map $\xi$ of $\overline\bb$ with $\xi=\id$ and $d\xi=1$ on $\partial\bb$ satisfies $\xi^*g^{(i')}=g^{(i)}$.
+\end{lemma}
+\begin{proof}
+Suppose that there are such maps $\xi_k$ with $\xi_k^*g^{(k)}=g^{(i)}$ for all $k>i$. Then $\partial\partial\xi_k=\Gamma^{(i)}\partial\xi_k-\Gamma^{(k)}(\xi_k)\,\partial\xi_k\partial\xi_k$, and the Christoffel symbols are bounded by one constant that does not depend on the ball. Integrate from $\partial\bb$, where $\partial\xi_k=1$. If the radius is small, $|\partial\xi_k|\le2$, and the same holds for the inverse maps. So the second derivatives are bounded, and for a subsequence $\xi_k\to\xi_0$ in $C^1$. $\xi_0$ is bijective and $\xi_0^*g_0=g^{(i)}$. By the equation for $\partial\partial\xi_0$, in which $g^{(i)}$ is $C^2$ and $g_0$ is smooth, $\xi_0\in C^3(\bb)$. So $T[g^{(i)}]=\xi_0^*T[g_0]$ in $\bb$. But $T[g^{(i)}]=nuu$ has rank $1$, and $T[g_0]>\frac1nJ_0J_0\ge0$ is positive definite.
+\end{proof}
+
+\subsection{Maximal futures}
+The following two propositions hold in each of the three classes of futures, with the same proof. By Lemma~\ref{lem:zorn} every filling is contained in a maximal future of the class.
+
+\begin{proposition}[nothing after the contact is common to all]\label{prop:common}
+Let $M$ be a maximal future that contains a filling $(\Mh,g)$. No open $W\subset M$ that contains its own past and meets $J^+(\Cc)$ embeds in all maximal futures of $D$.
+\end{proposition}
+\begin{proof}
+Suppose that $W$ is such a set and embeds in all maximal futures. With a point of $J^+(\Cc)$ it contains a point $y\in\Cc$. By Lemma~\ref{lem:pastset} $\Mh$ is a past set in $M$. So $W\cap\Mh$ has the same properties, and we may assume $W\subset\Mh$.
+
+\step{A neighbourhood of $y$ that is always covered.} Let $B_y\subset\Nc$ be a small coordinate ball around $y$. Let $a\ll y$ be a point close to $y$ on a timelike geodesic of $g$ that ends at $y$. As $\Cc$ is acausal, this geodesic lies in $M_0$ before $y$, by \ref{K1}. There $g=g_0$, so it is a geodesic of $g_0$, too. Let $v\in T_a\Mh$ with $\exp_a(v)=y$, for both metrics. Let $\mathsf K\subset T_a\Mh$ be a closed ball around $v$ so small that for $v'\in\mathsf K$ the geodesics $\exp_a(rv')$, $0\le r\le1$, lie in $W$ for $g$ and in $B_y$ for $g_0$, and that $\exp^{g_0}_a$ is a homeomorphism of $\mathsf K$ onto a neighbourhood of $y$. If $\tilde g$ is a $C^{1,1}$ metric on $B_y$ with $\tilde g=g_0$ near $a$ and $|\tilde g-g_0|+|\partial(\tilde g-g_0)|\le\eta$, then for small $\eta$ $|\exp_a^{\tilde g}-\exp_a^{g_0}|\le C\eta$ on $\mathsf K$. By the degree of maps there are $\eta_1>0$ and a coordinate ball $Q\subset W$ around $y$ such that $Q\subset\exp_a^{\tilde g}(\mathsf K)$ for all such $\tilde g$ with $\eta\le\eta_1$.
+
+\step{Two futures.} As $y\in\overline\Omega$, there is a ball $\bb$ with $\overline\bb\subset\Omega\cap Q$ and radius less than $R_0$. Take fillings $(\Mh,g_1)$ and $(\Mh,g_2)$ with $\Omega'=\Omega\setminus\partial\bb$ and $\eta\le\eta_1$ that are equal on $\Omega\setminus\overline\bb$ and that are on $\bb$ two of the metrics in Lemma~\ref{lem:ball} for which there is no map $\xi$ as in this lemma. Let $M_1$ and $M_2$ be maximal futures that contain them.
+
+\step{The contradiction.} Let $\chi_i:W\to M_i$ be embeddings. Every point of $W\cap M_0$ after $\Sigma$ is joined to $\Sigma$ by a timelike curve in $W\cap M_0$, and $\chi_i$ is the identity on $W\cap P^-$. So by Lemma~\ref{lem:UI} $\chi_i=\id$ on $W\cap M_0$, where $M_0\subset\Mh\subset M_i$. This set contains $a$. Hence $\chi_i(\exp_a^g(v'))=\exp_a^{g_i}(v')$ for $v'\in\mathsf K$, and $Q\subset\chi_i(W)$. Let $\xi=\chi_2\circ\chi_1^{-1}$ on $\chi_1(W)\supset Q$. Then $\xi=\id$ on the non-empty open set $Q\cap M_0$. On the connected set $Q\setminus\overline\bb$ the two metrics are the same. So $\xi=\id$ there by Lemma~\ref{lem:UI}, and $\xi=\id$, $d\xi=1$ on $\partial\bb$.
+
+\emph{We have $\xi(\bb)=\bb$.} The set $\xi(\bb)$ is open and connected. Its closure in $M_2$ is $\xi(\bb)\cup\partial\bb$, and $\xi(\bb)$ does not meet $\partial\bb$, since $\xi$ is injective. So $\xi(\bb)$ is a component of $M_2\setminus\partial\bb$. Every component other than $\bb$ has boundary points on $\partial\bb$, because $M_2$ is connected. So it contains points of $Q\setminus\overline\bb=\xi(Q\setminus\overline\bb)$, and these are not in $\xi(\bb)$.
+
+Hence $\xi$ is a bijective $C^2$ map of $\overline\bb$ with $\xi^*g_2=g_1$, $\xi=\id$ and $d\xi=1$ on $\partial\bb$. There is no such map.
+\end{proof}
+
+The hypothesis that $W$ contains its own past is needed in this proof. Fillings are equal outside $\overline\Omega$, and a part of $J^+(\Cc)$ lies outside $\overline\Omega$. Nothing is proved here about regions that do not contain their own past.
+
+\begin{proposition}[a continuum]\label{prop:continuum}
+There is a family of maximal futures $M_\sigma$, $\sigma\in\{0,1\}^\NN$, each of which contains a filling, such that for $\sigma\ne\sigma'$ no isometry $M_\sigma\to M_{\sigma'}$ is the identity on $P^-$.
+\end{proposition}
+\begin{proof}
+Let $\bb_j$, $j\in\NN$, be balls of radius less than $R_0$ with disjoint closures in $\Omega$ that are locally finite in $\Omega$ and converge to one point $x_\infty\in\Cc$. Let $\Omega'=\Omega\setminus\bigcup_j\partial\bb_j$. For $\sigma\in\{0,1\}^\NN$ let $(\Mh,g_\sigma)$ be the filling that is one fixed solution on $\Omega\setminus\bigcup_j\overline{\bb_j}$ and in $\bb_j$ one of two solutions as in Lemma~\ref{lem:ball}, chosen by $\sigma_j$. Let $M_\sigma\supset(\Mh,g_\sigma)$ be maximal, and $\xi:M_\sigma\to M_{\sigma'}$ an isometry that is the identity on $P^-$. The set $\Mh\setminus(\{x_\infty\}\cup\bigcup_j\overline{\bb_j})$ is open and connected, and the two metrics are the same on it. So $\xi=\id$ on it by Lemma~\ref{lem:UI}. As in the last proof $\xi(\bb_j)=\bb_j$ for all $j$. By Lemma~\ref{lem:ball} $\sigma_j=\sigma'_j$ for all $j$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:A}\ref{A:futures}}]
+Fix $\lambda$, for instance $\lambda=1$; the futures on $\Mh$ are the fillings. (a) is Proposition~\ref{prop:fillings}\ref{fill:cone} and \ref{fill:same}, (b) is Proposition~\ref{prop:ends}, (c) is Proposition~\ref{prop:fillings}\ref{fill:future} and Proposition~\ref{prop:continuum}, and (d) is Proposition~\ref{prop:common}. Everything outside $\overline\Omega$ is smooth by Proposition~\ref{prop:average}\ref{av:support}. All statements on maximal futures hold in each of the three classes. This uses only that the classes are defined by local conditions which isometries preserve (Lemma~\ref{lem:zorn}), and that fillings belong to all of them.
+\end{proof}
+
+\begin{remark}\label{rem:local}
+The proof uses of the past only that $(M_-,g_*)$ is a smooth solution with one velocity, and of the two bodies only that near $p$ there are two streams, smooth for $t\le0$, with a contact as in Definition~\ref{def:contact}. So it also applies to one body of which two parts collide, for instance a horseshoe that closes. If several pairs of bodies touch for the first time at different points, it applies at each of them.
+\end{remark}

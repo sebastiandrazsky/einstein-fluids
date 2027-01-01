@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the paper you use. For the formal proofs and programs cite this repository. The licence field refers to the code; the papers have their own terms, see papers/LICENSE.md."
 title: "Smooth data, many futures: Einstein's equations with a perfect fluid. Papers, formal proofs and numerical checks"
 type: software
-version: "1.0"
+version: "1.1"
 date-released: 2027-01-01
 license: Apache-2.0
 url: "https://github.com/sebastiandrazsky/einstein-fluids"
@@ -23,4 +23,7 @@ references:
     authors: [{family-names: Drazsky, given-names: Sebastian}]
   - type: unpublished
     title: "The same smooth initial data with and without a black hole"
+    authors: [{family-names: Drazsky, given-names: Sebastian}]
+  - type: unpublished
+    title: "Bodies of dust that touch: non-unique futures for an open set among data that consist of separate bodies"
     authors: [{family-names: Drazsky, given-names: Sebastian}]
