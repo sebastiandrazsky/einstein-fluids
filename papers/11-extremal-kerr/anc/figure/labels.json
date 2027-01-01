@@ -1,0 +1,21 @@
+[
+[0.24, 0.22, "star", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[1.83, 1.235, "rotating", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[1.83, 1.135, "shell", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[1.17, 0.53, "Schwarz-", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[1.17, 0.43, "schild", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[2.55, 1.12, "extremal Kerr", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[3.56, 1.28, "$\\mathscr I^+$", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[4.47, 0.2, "$i^0$", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[2.46, 2.26, "$i^+$", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[-0.05, -0.48, "$\\mathcal S_0$", {"fontsize": 8.5, "ha": "right", "va": "center"}],
+[-0.05, 0.56, "$\\mathcal S_b$", {"fontsize": 8.5, "ha": "right", "va": "center"}],
+[-0.05, 0.79, "$\\mathcal S_f$", {"fontsize": 8.5, "ha": "right", "va": "center"}],
+[0.5, 1.56, "apparent horizon", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[0.5, 1.45, "$r=2m$", {"fontsize": 8.5, "ha": "center", "va": "center"}, [0.66, 1.37, 1.0, 0.97]],
+[1.5, 2.2, "event horizon and", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[1.5, 2.09, "apparent horizon $r=M$", {"fontsize": 8.5, "ha": "center", "va": "center"}, [2.0, 2.05, 2.2, 1.94]],
+[1.12, -0.13, "event horizon", {"fontsize": 8.5, "ha": "center", "va": "center"}, [1.02, -0.07, 0.84, 0.5]],
+[1.6, 0.38, "$\\Sigma_i$", {"fontsize": 8.5, "ha": "center", "va": "center"}],
+[2.27, 0.71, "$\\Sigma_o$", {"fontsize": 8.5, "ha": "center", "va": "center"}]
+]

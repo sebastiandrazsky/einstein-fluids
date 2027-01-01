@@ -1,0 +1,159 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{BardeenCarterHawking1973}
+James~M. Bardeen, Brandon Carter, and Stephen~W. Hawking, \emph{The four laws
+  of black hole mechanics}, Comm. Math. Phys. \textbf{31} (1973), no.~2,
+  161--170.
+
+\bibitem{Bondi1947}
+Hermann Bondi, \emph{Spherically symmetrical models in general relativity},
+  Mon. Not. R. Astron. Soc. \textbf{107} (1947), 410--425.
+
+\bibitem{BoothEtAl2005}
+Ivan Booth, Lionel Brits, Jos{\'e}~A. Gonz{\'a}lez, and Chris Van Den~Broeck,
+  \emph{Marginally trapped tubes and dynamical horizons}, Classical Quantum
+  Gravity \textbf{23} (2006), 413--440.
+
+\bibitem{BoothFairhurst2008}
+Ivan Booth and Stephen Fairhurst, \emph{Extremality conditions for isolated and
+  dynamical horizons}, Phys. Rev. D \textbf{77} (2008), 084005.
+
+\bibitem{ChoquetBruhatGeroch1969}
+Yvonne Choquet-Bruhat and Robert Geroch, \emph{Global aspects of the {C}auchy
+  problem in general relativity}, Comm. Math. Phys. \textbf{14} (1969), no.~4,
+  329--335.
+
+\bibitem{ChruscielGrant2012}
+Piotr~T. Chru{\'s}ciel and James D.~E. Grant, \emph{On {L}orentzian causality
+  with continuous metrics}, Classical Quantum Gravity \textbf{29} (2012),
+  no.~14, 145001.
+
+\bibitem{CrumpGadiouxReallSantos2026}
+John R.~V. Crump, Maxime Gadioux, Harvey~S. Reall, and Jorge~E. Santos,
+  \emph{Violation of the third law of black hole mechanics in vacuum gravity},
+  Phys. Rev. Lett. \textbf{136} (2026), no.~17, 171405.
+
+\bibitem{Czimek2026}
+Stefan Czimek, \emph{Characteristic gluing to extremal {K}err horizons and the
+  third law of black hole thermodynamics in vacuum}, 2026, Preprint,
+  \href{https://arxiv.org/abs/2610.35836}{arXiv:2610.35836}.
+
+\bibitem{DeLellisSzekelyhidi2009}
+Camillo De~Lellis and L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr., \emph{The {E}uler
+  equations as a differential inclusion}, Ann. of Math. (2) \textbf{170}
+  (2009), no.~3, 1417--1436.
+
+\bibitem{PackageE}
+Sebastian Drazsky, \emph{Data files and two interval programs for ``{F}rom
+  {S}chwarzschild to extremal {K}err by infalling dust''}, 2027, Version 1.0,
+  C++ and Python, \url{https://github.com/sebastiandrazsky/einstein-fluids},
+  folder \path{papers/11-extremal-kerr/anc}.
+
+\bibitem{Package}
+\bysame, \emph{Formal proofs and numerical checks for two papers on perfect
+  fluids in general relativity}, 2027, Version 1.0, Lean~4 and Python,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper1}
+\bysame, \emph{A {N}ash--{K}uiper theorem for perfect fluids in general
+  relativity}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{East2026}
+William~E. East, \emph{Gravitational collapse in the vicinity of the extremal
+  black hole critical point}, Phys. Rev. Lett. \textbf{136} (2026), 151401.
+
+\bibitem{FarrugiaHajicek1979}
+C.~J. Farrugia and P.~Hajicek, \emph{The third law of black hole mechanics: a
+  counterexample}, Comm. Math. Phys. \textbf{68} (1979), no.~3, 291--299.
+
+\bibitem{FouresBruhat1958}
+Yvonne Four{\`e}s-Bruhat, \emph{Th{\'e}or{\`e}mes d'existence en m{\'e}canique
+  des fluides relativistes}, Bull. Soc. Math. France \textbf{86} (1958),
+  155--175.
+
+\bibitem{HawkingEllis1973}
+Stephen~W. Hawking and George F.~R. Ellis, \emph{The large scale structure of
+  space-time}, Cambridge University Press, 1973.
+
+\bibitem{Hod2026}
+Shahar Hod, \emph{On the thermodynamic third law in dynamical formation of
+  extremal {S}chwarzschild-de {S}itter black holes}, 2026, Preprint,
+  \href{https://arxiv.org/abs/2612.01518}{arXiv:2612.01518}.
+
+\bibitem{Israel1966}
+Werner Israel, \emph{Singular hypersurfaces and thin shells in general
+  relativity}, Nuovo Cimento B (10) \textbf{44} (1966), no.~1, 1--14.
+
+\bibitem{Israel1986}
+\bysame, \emph{Third law of black-hole dynamics: a formulation and proof},
+  Phys. Rev. Lett. \textbf{57} (1986), no.~4, 397--399.
+
+\bibitem{JaramilloReirisDain2011}
+Jos{\'e}~Luis Jaramillo, Mart{\'i}n Reiris, and Sergio Dain, \emph{Black hole
+  area--angular-momentum inequality in nonvacuum spacetimes}, Phys. Rev. D
+  \textbf{84} (2011), no.~12, 121503.
+
+\bibitem{KehleOliveira2026}
+Christoph Kehle and Lucas Melo~de Oliveira, \emph{Sharpness of the local
+  mass-charge inequality for extremal black hole formation}, 2026, Preprint,
+  \href{https://arxiv.org/abs/2612.47328}{arXiv:2612.47328}.
+
+\bibitem{KehleUnger2023}
+Christoph Kehle and Ryan Unger, \emph{Event horizon gluing and black hole
+  formation in vacuum: the very slowly rotating case}, 2023, Preprint,
+  \href{https://arxiv.org/abs/2304.08455}{arXiv:2304.08455}.
+
+\bibitem{KehleUnger2024}
+\bysame, \emph{Extremal black hole formation as a critical phenomenon}, 2024,
+  Preprint, \href{https://arxiv.org/abs/2402.10190}{arXiv:2402.10190}.
+
+\bibitem{KehleUnger2025}
+\bysame, \emph{Gravitational collapse to extremal black holes and the third law
+  of black hole thermodynamics}, 2025, J. Eur. Math. Soc., published online,
+  \href{https://doi.org/10.4171/JEMS/1591}{doi:10.4171/JEMS/1591},
+  \href{https://arxiv.org/abs/2211.15742}{arXiv:2211.15742}.
+
+\bibitem{Kuiper1955a}
+Nicolaas~H. Kuiper, \emph{On {$C^1$}-isometric imbeddings. {I}}, Nederl. Akad.
+  Wetensch. Proc. Ser. A \textbf{58} (1955), 545--556.
+
+\bibitem{Marin2024}
+Ryan Marin, \emph{{$C^k$}-regular extremal black holes in maximally-symmetric
+  spacetime and the third law of black hole thermodynamics}, 2024, Preprint,
+  \href{https://arxiv.org/abs/2411.17938}{arXiv:2411.17938}.
+
+\bibitem{Nash1954}
+John Nash, \emph{{$C^1$} isometric imbeddings}, Ann. of Math. (2) \textbf{60}
+  (1954), no.~3, 383--396.
+
+\bibitem{Reall2024}
+Harvey~S. Reall, \emph{A third law of black hole mechanics for supersymmetric
+  black holes and a quasi-local mass-charge inequality}, 2024, Preprint,
+  \href{https://arxiv.org/abs/2410.11956}{arXiv:2410.11956}.
+
+\bibitem{TapiaDelMoral2026}
+M{\'o}nica Tapia~del Moral, \emph{Gravitational collapse to extremal black
+  holes with {$\Lambda>0$}: counterexamples to the third law without charge},
+  2026, Preprint, \href{https://arxiv.org/abs/2611.34542}{arXiv:2611.34542}.
+
+\bibitem{Tolman1934}
+Richard~C. Tolman, \emph{Effect of inhomogeneity on cosmological models}, Proc.
+  Natl. Acad. Sci. USA \textbf{20} (1934), 169--176.
+
+\bibitem{Tucker2011}
+Warwick Tucker, \emph{Validated numerics: a short introduction to rigorous
+  computations}, Princeton University Press, 2011.
+
+\bibitem{TuriaciWu2026}
+Gustavo~J. Turiaci and Chih-Hung Wu, \emph{Collapse to extremality: the third
+  law of black hole thermodynamics in quantum gravity}, 2026, Preprint,
+  \href{https://arxiv.org/abs/2609.26875}{arXiv:2609.26875}.
+
+\end{thebibliography}

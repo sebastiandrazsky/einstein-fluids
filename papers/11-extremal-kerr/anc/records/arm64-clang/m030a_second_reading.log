@@ -1,0 +1,77 @@
+M1 T_00 in the frame                                       largest relative difference 2.8e-12  points 400  values 0.0347 .. 0.857
+M1 T_01 in the frame                                       largest relative difference 4.7e-12  points 400  values -0.0368 .. 0.023
+M1 T_02 in the frame                                       largest relative difference 6.0e-12  points 400  values -0.057 .. 0.0212
+M1 T_03 in the frame                                       largest relative difference 9.6e-13  points 400  values -0.0526 .. 0.0246
+M1 J_0                                                     largest relative difference 2.4e-13  points 400  values -0.358 .. -0.0131
+M1 T_11 in the frame                                       largest relative difference 1.7e-11  points 400  values 0.00487 .. 0.208
+M1 T_12 in the frame                                       largest relative difference 2.2e-12  points 400  values -0.0268 .. 0.0289
+M1 T_13 in the frame                                       largest relative difference 8.5e-13  points 400  values -0.0464 .. 0.0487
+M1 J_1                                                     largest relative difference 6.3e-14  points 400  values -0.00219 .. 0.00047
+M1 T_22 in the frame                                       largest relative difference 1.4e-11  points 400  values 0.00493 .. 0.21
+M1 T_23 in the frame                                       largest relative difference 4.2e-13  points 400  values -0.039 .. 0.04
+M1 J_2                                                     largest relative difference 1.1e-13  points 400  values -0.00619 .. 0.0118
+M1 T_33 in the frame                                       largest relative difference 2.1e-12  points 400  values 0.0101 .. 0.211
+M1 J_3                                                     largest relative difference 2.1e-14  points 400  values -1.22e-17 .. 2.68e-17
+M1 trace n                                                 largest relative difference 1.3e-10  points 400  values 0.00911 .. 0.254
+M1 |J|^2-n^2                                               largest relative difference 1.1e-10  points 400  values 8.73e-05 .. 0.0637
+M5 -g_tautau                                               largest relative difference 2.4e-13  points 400  values 0.0657 .. 29.1
+M5 -det g                                                  largest relative difference 1.7e-13  points 400  values 1 .. 1
+M2 S_00 in the chart                                       largest relative difference 1.2e-12  points 400  values 0.37 .. 2.63
+M2 S_01 in the chart                                       largest relative difference 6.4e-14  points 400  values -0.632 .. 0.127
+M2 S_02 in the chart                                       largest relative difference 1.2e-12  points 400  values -2.2 .. -0.0398
+M2 j_0                                                     largest relative difference 2.2e-13  points 400  values -8.41 .. -0.377
+M2 S_11 in the chart                                       largest relative difference 1.5e-12  points 400  values 0.156 .. 0.844
+M2 S_12 in the chart                                       largest relative difference 3.4e-14  points 400  values -0.451 .. 0.638
+M2 j_1                                                     largest relative difference 8.0e-15  points 400  values -0.202 .. 3.66
+M2 S_22 in the chart                                       largest relative difference 1.3e-12  points 400  values 0.158 .. 3.48
+M2 j_2                                                     largest relative difference 1.6e-14  points 400  values 0.123 .. 7.79
+M2 trace                                                   largest relative difference 3.0e-11  points 400  values 0.00984 .. 0.118
+M2 |j|^2-n^2                                               largest relative difference 2.5e-11  points 400  values 0.102 .. 1.72
+M2 -S.K+                                                   largest relative difference 5.4e-12  points 400  values 0.00619 .. 0.462
+M3 S_00 in the chart                                       largest relative difference 5.6e-14  points 400  values 0.0215 .. 1.56
+M3 S_01 in the chart                                       largest relative difference 3.6e-14  points 400  values -0.031 .. 0.0743
+M3 S_02 in the chart                                       largest relative difference 2.1e-13  points 400  values -0.112 .. 0.0103
+M3 j_0                                                     largest relative difference 3.5e-15  points 400  values -3.1 .. -0.00109
+M3 S_11 in the chart                                       largest relative difference 7.5e-13  points 400  values 0.0363 .. 0.416
+M3 S_12 in the chart                                       largest relative difference 4.4e-14  points 400  values -0.00809 .. 0.0679
+M3 j_1                                                     largest relative difference 2.1e-15  points 400  values -0.0139 .. 0.0186
+M3 S_22 in the chart                                       largest relative difference 8.0e-13  points 400  values 0.00919 .. 0.258
+M3 j_2                                                     largest relative difference 1.9e-15  points 400  values -0.000122 .. 0.138
+M3 trace                                                   largest relative difference 1.4e-11  points 400  values 0.0129 .. 0.63
+M3 |j|^2-n^2                                               largest relative difference 1.2e-11  points 400  values 1.86e-05 .. 0.189
+M3 -S.K+                                                   largest relative difference 4.8e-12  points 400  values 0.0245 .. 7.14
+M6-M10 o Z                                                 largest relative difference 3.3e-16  points 400  values 0.81 .. 1.08
+M6-M10 o Y                                                 largest relative difference 2.2e-16  points 400  values 0.807 .. 1.08
+M6-M10 o R                                                 largest relative difference 4.5e-16  points 400  values 0.972 .. 2.01
+M6-M10 o V                                                 largest relative difference 1.1e-15  points 400  values -4 .. 6.47
+M6-M10 o D V                                               largest relative difference 1.1e-15  points 400  values 3.97 .. 17.9
+M6-M10 o D w                                               largest relative difference 1.0e-15  points 400  values 6.75 .. 17.9
+M6-M10 o D w^                                              largest relative difference 1.0e-15  points 400  values 7.44 .. 18
+M6-M10 o M8 right minus left                               largest relative difference 6.5e-16  points 400  values 5.21 .. 9.21
+M6-M10 o -D R                                              largest relative difference 1.3e-15  points 400  values 0.0651 .. 4.27
+M6-M10 o w^                                                largest relative difference 1.5e-15  points 400  values -5.4 .. 6.53
+M6-M10 i Z                                                 largest relative difference 1.7e-15  points 400  values 0.354 .. 1.38
+M6-M10 i Y                                                 largest relative difference 1.1e-15  points 400  values 0.351 .. 1
+M6-M10 i R                                                 largest relative difference 4.2e-16  points 400  values 0.359 .. 1.17
+M6-M10 i V                                                 largest relative difference 1.7e-15  points 400  values -0.195 .. 0.936
+M6-M10 i D V                                               largest relative difference 9.4e-16  points 400  values 0.0563 .. 3.93
+M6-M10 i D w                                               largest relative difference 9.6e-16  points 400  values 0.154 .. 5.77
+M6-M10 i D w^                                              largest relative difference 4.5e-15  points 400  values 0.595 .. 5.88
+M6-M10 i M9 right minus left                               largest relative difference 2.3e-15  points 400  values 0.0113 .. 0.172
+M6-M10 i -D R                                              largest relative difference 1.8e-15  points 400  values 0.0975 .. 1.95
+M6-M10 i w^                                                largest relative difference 2.9e-15  points 400  values -1.31 .. 1.32
+M11 V_i-v_star(R_i)                                        largest relative difference 4.5e-16  points 400  values 2.46 .. 3.12
+M12(s) rho theta_+                                         largest relative difference 5.3e-12  points 400  values -0.247 .. 0.494
+M5 -g^tautau                                               largest relative difference 1.7e-13  points 400  values 0.0295 .. 13.6
+M13 signal speed                                           largest relative difference 7.0e-14  points 400  values 0.0745 .. 6.43
+M12(o) expansion, kind 2, all times                        largest relative difference 4.5e-13  points 400  values -0.204 .. 12.6
+   undefined (slice not spacelike): this program 0, the other 0, different 0
+M12(o) expansion, kind 2, tau=0                            largest relative difference 1.1e-14  points 400  values 0.629 .. 12.3
+   undefined (slice not spacelike): this program 0, the other 0, different 0
+M12(o) expansion, kind 2, tau_b                            largest relative difference 3.0e-14  points 400  values 0.116 .. 12.5
+   undefined (slice not spacelike): this program 0, the other 0, different 0
+M12(i) expansion, kind 3, tau=0                            largest relative difference 3.0e-14  points 400  values 0.192 .. 59.3
+   undefined (slice not spacelike): this program 0, the other 0, different 0
+M12(i) expansion, kind 4, tau_b                            largest relative difference 1.3e-14  points 400  values 0.13 .. 1.07
+   undefined (slice not spacelike): this program 0, the other 0, different 0
+data/m030a.json quantities 71 largest relative difference 1.3e-10 above 1e-5: []

@@ -1,0 +1,7 @@
+m030a: shell (a) (b) 0.2352 0.2306   outer layer (a) (b) (c) 0.2694 0.2708 0.5166   inner layer (a) (b) (c) 0.1718 0.2042 0.3961   smallest of (a) and (b) 0.1718
+m030b: shell (a) (b) 0.2150 0.2114   outer layer (a) (b) (c) 0.2061 0.2304 0.3425   inner layer (a) (b) (c) 0.2226 0.2530 0.4920   smallest of (a) and (b) 0.2061
+m010: shell (a) (b) 0.2104 0.2588   outer layer (a) (b) (c) 0.1414 0.1452 0.1538   inner layer (a) (b) (c) 0.1687 0.2580 0.5676   smallest of (a) and (b) 0.1414
+m490: shell (a) (b) 0.1463 0.0930   outer layer (a) (b) (c) 0.2248 0.2957 0.4500   inner layer (a) (b) (c) 0.4049 0.3916 2.0315   smallest of (a) and (b) 0.0930
+m501: shell (a) (b) 0.2609 0.3099   outer layer (a) (b) (c) 0.3610 0.3242 0.4567   inner layer (a) (b) (c) 0.1688 0.3570 3.2235   smallest of (a) and (b) 0.1688
+m547: shell (a) (b) 0.0796 0.0627   outer layer (a) (b) (c) 0.1536 0.1814 0.5391   inner layer (a) (b) (c) 0.1690 0.2074 2.8060   smallest of (a) and (b) 0.0627
+m583: shell (a) (b) 0.1283 0.1210   outer layer (a) (b) (c) 0.2773 0.3097 0.5495   inner layer (a) (b) (c) 0.2309 0.3794 3.1381   smallest of (a) and (b) 0.1210

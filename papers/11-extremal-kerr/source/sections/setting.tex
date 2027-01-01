@@ -1,0 +1,64 @@
+\section{Setting and tools}\label{sec:setting}
+
+\subsection{Conventions and solutions}\label{sec:conv}
+The signature is $(-,+,+,+)$ and $G=c=1$. In the proofs $M=1$; this is no restriction, since $(g,\eps,u)\mapsto(L^2g,L^{-2}\eps,L^{-1}u)$ maps solutions with dust to solutions with dust. For a metric $g$ of class $C^2$ we write $T^{ab}[g]=G^{ab}[g]/8\pi$ and $\tr T=g_{ab}T^{ab}$. For a timelike vector $J$ let $|J|=(-g(J,J))^{1/2}$. A symmetric tensor $A^{ab}$ is positive definite if $A^{ab}\xi_a\xi_b>0$ for all covectors $\xi\ne0$. Smooth means $C^\infty$. The \emph{norm} of a covector $\xi$ is the number $g^{ab}\xi_a\xi_b$; a hypersurface $\{f=0\}$ is spacelike if and only if the norm of $df$ is negative.
+
+\begin{definition}\label{def:sol}
+A \emph{solution} is a time-oriented four-dimensional manifold, possibly with boundary, with a $C^2$ metric $g$, a continuous function $\eps\ge0$ and, on the open set $\{\eps>0\}$, a continuous future unit timelike vector field $u$, such that $G^{ab}[g]=8\pi\eps u^au^b$ at every point and $\nabla_a(\eps u^a)=0$ in the sense of distributions, where $\eps u$ is $0$ outside $\{\eps>0\}$.
+\end{definition}
+
+The first equation implies $\nabla_a(\eps u^au^b)=0$ in the sense of distributions, by approximation of $g$ in $C^2$. So energy, momentum and rest mass are conserved exactly. If $u$ is differentiable, the particles of the dust move on geodesics. Where $u$ is only continuous, as in the shell below, this cannot be concluded.
+
+The causality theory for $C^2$ metrics is the usual one \cite{HawkingEllis1973,ChruscielGrant2012}. The geodesic flow is of class $C^1$, and its derivative satisfies the Jacobi equation. $D^+(\mathcal S)$ is the set of points $q$ such that every past inextendible causal curve from $q$ meets $\mathcal S$. A \emph{time function} is a continuous function that increases strictly along every future causal curve. We use the following standard fact.
+
+\begin{lemma}\label{lem:trap}
+Let $\Kc$ be a compact subset of a spacetime with a $C^2$ metric on a neighbourhood of which a time function $t$ is defined. Then no inextendible causal curve stays in $\Kc$, neither to the future nor to the past.
+\end{lemma}
+\begin{proof}
+Suppose that $\gamma:[0,\infty)\to\Kc$ is a future causal curve without an end point. Then $t(\gamma(s))$ increases to a limit $t_\infty$, and $\gamma$ has an accumulation point $p\in\Kc$, $t(p)=t_\infty$. As $p$ is not an end point, $\gamma$ leaves a fixed neighbourhood of $p$ infinitely often after having been as close to $p$ as we like. The pieces of $\gamma$ in between have a limit curve, a causal curve that starts in $p$ and is not constant \cite[Section~6.2]{HawkingEllis1973}. On it $t=t_\infty$, a contradiction. For the past the proof is the same.
+\end{proof}
+
+\subsection{Trapped surfaces and signals}\label{sec:mots}
+Let $\mathcal S\cong\RR^3$ be a spacelike hypersurface, asymptotically flat at infinity, and $\Tc\subset\mathcal S$ a \emph{closed surface}, that is, compact, without boundary, and of class $C^2$. It has two future null normals $l_\pm$, where $l_+$ points to the outside if $\Tc$ bounds a region. The \emph{null expansions} are $\theta_\pm=\sigma^{AB}g(\nabla_Al_\pm,\partial_B)$, where $\sigma$ is the metric on $\Tc$. Only their signs matter, and these do not depend on the length of $l_\pm$. $\Tc$ is \emph{trapped} if both expansions are negative, and \emph{marginally trapped} if one vanishes and the other one is negative. If $\Tc$ bounds a region, it is \emph{weakly outer trapped} if $\theta_+\le0$, and \emph{marginally outer trapped} if $\theta_+=0$. The \emph{outermost} marginally outer trapped surface of $\mathcal S$, if it exists, is a marginally outer trapped surface such that every weakly outer trapped closed surface in $\mathcal S$ is contained in the closed region that it bounds. This is the apparent horizon of $\mathcal S$.
+
+A \emph{leaf function} on a part of $\mathcal S$ is a function whose level sets, the \emph{leaves}, are spheres around the same centre, growing to the outside.
+
+\begin{lemma}[maximum principle]\label{lem:max}
+Let the part of $\mathcal S$ outside a compact set $\Kc_0$, or all of $\mathcal S$ except for one point $p_0$, be filled by leaves of class $C^2$ with $\theta_+>0$. Then every closed surface in $\mathcal S$ that is not contained in $\Kc_0$, or every closed surface, has a point at which one of its null expansions is positive. If it bounds a region, its expansion $\theta_+$ is positive there.
+\end{lemma}
+\begin{proof}
+Let $p$ be a point of the surface $\Tc$ on the outermost leaf $\Lc$ that $\Tc$ meets. Then $\Tc$ touches $\Lc$ at $p$ from the inside. With respect to the outer unit normal of $\Lc$ in $\mathcal S$ the mean curvatures satisfy $H_\Tc(p)\ge H_\Lc(p)$, and the traces of the second fundamental form of $\mathcal S$ on the common tangent plane are equal. The sum of both is the expansion in the direction of the future null normal that points out of $\Lc$, if this normal is scaled suitably. So the expansion of $\Tc$ at $p$ in this direction is at least that of $\Lc$, which is positive. If $\Tc$ bounds a region, this normal is $l_+$.
+\end{proof}
+
+All spacetimes below are equal to the extremal Kerr metric outside a region that is spatially bounded, so future null infinity $\scri$ is the usual one. In the ingoing coordinates $(v,r,\theta_K,\varphi_K)$ of Section~\ref{sec:pieces} a point \emph{can send a signal to infinity}, or is \emph{visible}, if a future causal curve from it reaches the vacuum region outside all matter and ends there as an outgoing principal null ray with $r\to\infty$. This means that it lies in $J^-(\scri)$. The set $\Vc$ of visible points is open, by Lemma~\ref{lem:rays}. Its complement $\Bc$ is the \emph{black hole region}, and $\Hc=\partial\Bc$ is the \emph{event horizon}.
+
+\subsection{From averages to exact solutions}\label{sec:flex}
+The following is the main theorem of \cite{Paper1} for dust, together with its supplement on the behaviour at the boundary. If $J$ is a timelike vector field, $|\cdot|_J$ denotes the norm of tensors that is the Euclidean norm of the components in an orthonormal frame with first vector $J/|J|$.
+
+\begin{definition}\label{def:cone}
+For a Lorentzian inner product $g$, a symmetric tensor $T^{ab}$ and a vector $J^a$ let $n=-\tr T$. We write $(T,J)\in\Cc$ if
+\begin{equation}\label{eq:cone}
+n>0,\qquad J\ \text{timelike},\quad|J|>n,\qquad A:=T-\tfrac1n\,JJ\ \text{ positive definite.}
+\end{equation}
+A \emph{strict subsolution} for dust on an open set $\Omega\subset\RR^4$ is a smooth Lorentzian metric $g_0$ with a smooth vector field $J_0$ such that $\nabla_aJ_0^a=0$ and $(T[g_0],J_0)\in\Cc$ at every point.
+\end{definition}
+
+\begin{theorem}[{\cite[Theorem B and Lemma 5.4]{Paper1}}]\label{thm:flex}
+Let $(g_0,J_0)$ be a strict subsolution for dust on $\Omega$, $n=-\tr T[g_0]$, $A_0=T[g_0]-\frac1nJ_0J_0$, and let $\eta_0:\Omega\to(0,1)$ be continuous. There are a Lorentzian metric $g\in C^2(\Omega)$ and a continuous unit timelike vector field $u$ with
+\begin{enumerate}
+\item $G^{ab}[g]=8\pi n\,u^au^b$ at every point of $\Omega$;
+\item $\nabla_a(nu^a)=0$ in the sense of distributions;
+\item $|g-g_0|+|\partial g-\partial g_0|\le\eta_0$, and $\sg\,nu^a=\sgo\,J_0^a+\partial_b\beta^{ab}$ with a continuous antisymmetric $\beta$, $|\beta|\le\eta_0$; moreover $J_0$ is timelike for $g$ and $g(u,J_0)<0$.
+\end{enumerate}
+Let $p\in\partial\Omega$ have a neighbourhood in which $g_0$ extends as a $C^2$ metric, $J_0/|J_0|$ stays in a compact set of timelike directions, $n\to0$ at $\partial\Omega$, $\eta_0\le\dist(x,\partial\Omega)^2$ and, with some constant $K_0$,
+\begin{equation}\label{eq:bdcond}
+\tr A_0\ge\frac{|A_0|}{K_0},\qquad|A_0|\le K_0n,\qquad|J_0|\le K_0n
+\end{equation}
+in the norm $|\cdot|_{J_0}$. Then $g$ and $u$ can be chosen, for all such points $p$ together, such that $g$, extended by $g_0$, is of class $C^2$ near $p$, and $|u|_{J_0}$ is bounded near $p$.
+\end{theorem}
+
+The density of the exact solution is thus the given smooth function $n$. Only the velocity is not smooth. By \cite[Lemma~5.5]{Paper1} the current $nu$, extended by $0$, is conserved across $\partial\Omega$ if the density $\sgo J_0$, extended by $0$, is. The next theorem says that the exact solution is not unique.
+
+\begin{theorem}[{\cite[Theorem E(b) and Remark 7.3]{Paper1}}]\label{thm:nonunique}
+Let $\Omega$ be connected, $Z\subset\Omega$ relatively closed with interior points, $Z\ne\Omega$. In the situation of Theorem~\textup{\ref{thm:flex}} there is a family of exact solutions $(g,\eps,u)$, of the cardinality of the continuum, with smooth densities $\eps$, $|\eps-n|\le\eta_0$, in place of $n$ and otherwise the properties in Theorem~\textup{\ref{thm:flex}}, including those at $\partial\Omega$, that all coincide on $Z$ and have the following property. If $g$ and $g'$ are the metrics of two different members, then $(\Omega,g)$ and $(\Omega,g')$ do not have $C^2$ isometric embeddings into one four-dimensional Lorentzian manifold with a metric of class $C^2$ that agree on $Z$.
+\end{theorem}

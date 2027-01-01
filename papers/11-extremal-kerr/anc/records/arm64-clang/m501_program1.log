@@ -1,0 +1,70 @@
+{
+"file": "m501.json",
+"file_sha256": "1d0ffabf55b96693b4d37ae930b68b909d67adc43227dbe872d7590eff6f8925",
+"data_sha256": "52dd7f52fcba1cf5f4004e368806a7adebf343a94e39d259d1f250c949eb99d7",
+"source_sha256": "a2a93b9c25484dcc2166a665722db6342753c15605178f13f397f3d91252cd91",
+"driver_sha256": "6422a2f12560daec24be994399f08ac3085ffbb318ddf09cb435022912ea2ea2",
+"wrapper_sha256": "9dddb48caa991ce659ae096b03e52cdad4c0b78f20cf090f545ff2e5f63b0154",
+"constants": {
+"taub": "3/256",
+"vstar": "-88803/100000",
+"ra": "1017/500",
+"rc": "202691/100000",
+"vc": "-59203/100000",
+"v1": "-74003/100000"
+},
+"compiler": "clang++: Ubuntu clang version 21.1.8 (6ubuntu1)",
+"flags": [
+"-O2",
+"-std=c++17",
+"-ffp-contract=off",
+"-shared",
+"-fPIC"
+],
+"machine": "Linux aarch64",
+"taylor_degree": 4,
+"N": 64,
+"slabs_M9_spread": 64,
+"signal_step": "1/1024",
+"signal_strips": 16,
+"slab_at_tau_b": "1/16384"
+} 
+exact {'a=1': True, '0<m<1': True, 'r1<2m (M6)': True, 'R1<1 (M6)': True, '0<rb<1': True}
+0 jobs taken from the stored record, 537 to do
+... 1 of 537 jobs, 0s
+... 33 of 537 jobs, 0s
+... 65 of 537 jobs, 0s
+... 97 of 537 jobs, 0s
+... 129 of 537 jobs, 0s
+... 161 of 537 jobs, 0s
+... 193 of 537 jobs, 0s
+... 225 of 537 jobs, 0s
+... 257 of 537 jobs, 0s
+... 289 of 537 jobs, 0s
+... 321 of 537 jobs, 1s
+... 353 of 537 jobs, 19s
+... 385 of 537 jobs, 19s
+... 417 of 537 jobs, 20s
+... 449 of 537 jobs, 20s
+... 481 of 537 jobs, 34s
+... 513 of 537 jobs, 56s
+M6 M7 M8 outer surface           PROVED     boxes 1024 evaluations 1024 smallest slack 8.38e-01 cpu s 0.1
+M6 M7 M9a M11 inner surface      PROVED     boxes 1024 evaluations 1024 smallest slack 7.42e-01 cpu s 0.1
+M9b spread                       PROVED     boxes 2048 evaluations 2048 smallest slack 9.75e-02 cpu s 0.0
+M10 fall of r, outer             PROVED     boxes 1024 evaluations 1024 smallest slack 9.03e-01 cpu s 0.0
+M10 fall of r, inner             PROVED     boxes 1024 evaluations 1024 smallest slack 4.45e-01 cpu s 0.1
+M12s shell tau=0                 PROVED     boxes 507 evaluations 950 smallest slack 8.65e-03 cpu s 1.0
+M12s shell tau_b                 PROVED     boxes 454 evaluations 844 smallest slack 1.88e-03 cpu s 0.6
+M12o Kerr tau=0                  PROVED     boxes 206 evaluations 348 smallest slack 1.92e-02 cpu s 0.1
+M12o Kerr tau_b                  PROVED     boxes 214 evaluations 364 smallest slack 4.01e-03 cpu s 0.1
+M12i gap tau=0                   PROVED     boxes 189 evaluations 314 smallest slack 7.44e-03 cpu s 0.0
+M12i gap tau_b                   PROVED     boxes 128 evaluations 192 smallest slack 7.44e-01 cpu s 0.1
+M13 signals                      PROVED     boxes 15139 evaluations 19568 smallest slack 1.90e-04 cpu s 146.6 tau_e<=0.9443359375, R_o>=1.0017 until then, 14914 steps
+M14 tau=0                        PROVED     boxes 16 evaluations 16 smallest slack 9.35e-01 cpu s 0.0
+M14 M15 tau_b                    PROVED     boxes 16 evaluations 16 smallest slack 7.94e-01 cpu s 0.0
+M16 R_i>2m up to tau_b           PROVED     boxes 16 evaluations 16 smallest slack 9.97e-01 cpu s 0.0
+M2 outer layer                   PROVED     boxes 5454 evaluations 9884 smallest slack 9.31e-05 cpu s 9.4
+M3 inner layer                   PROVED     boxes 2707 evaluations 4390 smallest slack 1.51e-03 cpu s 4.3
+M1 M4 M5 body                    PROVED     boxes 853701 evaluations 1703306 smallest slack 5.45e-07 cpu s 833.3
+times {'R_i-2m': {'positive_on': [0, 0.33203125], 'negative_on': [0.49609375, 1]}, 'R_o-1': {'positive_on': [0, 0.98046875], 'negative_on': [0.99609375, 1]}}
+ALL CONDITIONS M1 TO M16 ARE PROVED for m501.json data 52dd7f52fcba1cf5 wall 118 s

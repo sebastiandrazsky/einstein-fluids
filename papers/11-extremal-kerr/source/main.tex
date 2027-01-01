@@ -1,0 +1,110 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{booktabs,array}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\hypersetup{pdftitle={From Schwarzschild to extremal Kerr by infalling dust, and the third law of black hole thermodynamics},pdfauthor={Sebastian Drazsky}}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\ang}{\operatorname{ang}}
+\newcommand{\sg}{\sqrt{|g|}}
+\newcommand{\sgo}{\sqrt{|g_0|}}
+\newcommand{\Mcal}{\mathcal{M}}
+\newcommand{\Sz}{\mathcal{S}_0}
+\newcommand{\Sb}{\mathcal{S}_b}
+\newcommand{\Sf}{\mathcal{S}_f}
+\newcommand{\Se}{\mathcal{S}_1}
+\newcommand{\Sig}{\Sigma}
+\newcommand{\So}{\Sigma_o}
+\newcommand{\Si}{\Sigma_i}
+\newcommand{\Cc}{\mathcal{C}}
+\newcommand{\Bc}{\mathcal{B}}
+\newcommand{\Hc}{\mathcal{H}}
+\newcommand{\Vc}{\mathcal{V}}
+\newcommand{\Lc}{\mathcal{L}}
+\newcommand{\Kc}{\mathcal{K}}
+\newcommand{\Tc}{\mathcal{T}}
+\newcommand{\DK}{\mathcal{D}}
+\newcommand{\jf}{\mathfrak{j}}
+\newcommand{\hT}{\hat T}
+\newcommand{\hJ}{\hat J}
+\newcommand{\hw}{\hat w}
+\newcommand{\tht}{\hat t}
+\newcommand{\scri}{\mathscr{I}^+}
+\newcommand{\vst}{v_{\mathrm s}}
+\newcommand{\vstar}{v_*}
+\newcommand{\Mm}[1]{\textup{M#1}}
+\newcommand{\step}[1]{\par\addvspace{4pt plus 1.5pt}\noindent\emph{#1}\ }
+\usepackage{mathrsfs}
+\newcommand{\responsibility}[1]{#1}
+
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em,itemsep=2pt,topsep=3pt}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[1]
+\emergencystretch=1.2em
+\raggedbottom
+\predisplaypenalty=800
+
+\begin{document}
+\abovedisplayshortskip=4pt plus 2pt
+\setbox0\hbox{\normalfont\tiny$a_{a_a}$\scriptsize$a_{a_a}$\footnotesize$a_{a_a}$\small$a_{a_a}$}
+
+\title[From Schwarzschild to extremal Kerr by infalling dust]{From Schwarzschild to extremal Kerr by infalling dust,\\ and the third law of black hole thermodynamics}
+\author{Sebastian Drazsky}
+\address{Independent researcher}
+\urladdr{https://sebastiandrazsky.com}
+\date{1 January 2027}
+\subjclass[2020]{Primary 83C57; Secondary 83C05, 83C75, 35Q76, 65G20}
+\keywords{Einstein's equations, dust, extremal Kerr black hole, third law of black hole thermodynamics, apparent horizon, convex integration, computer-assisted proof}
+
+\begin{abstract}
+We construct a solution of Einstein's equations with dust in which a black hole without rotation becomes exactly extremal in finite time. A star collapses, and around it the metric is exactly the Schwarzschild metric of mass~$m$; on complete slices the sphere $r=2m$ is the outermost marginally outer trapped surface. Then a rotating shell of dust falls in. After a finite advanced time the event horizon is exactly the horizon of the extremal Kerr metric of the whole mass~$M$. In the main example $m=0.3M$. The metric is $C^2$, the energy tensor is bounded and continuous, and there are no surface layers. The velocity of the dust in the shell is continuous, but it varies strongly on small scales, which can be chosen as small as we like, and only the averages move smoothly. The solution contradicts the third law of black hole thermodynamics in the sense in which Kehle and Unger disproved it for a charged scalar field. As in their example, the exterior is extremal from the start, and the first horizon is an apparent horizon and not an event horizon. There is one important difference: here the initial data do not determine the solution. The proof combines averaged solutions with convex integration. It is computer assisted and depends on the main theorem of a separate preprint, and no human expert has checked it.
+\end{abstract}
+
+\maketitle
+\setcounter{tocdepth}{1}
+
+\input{sections/intro}
+\input{sections/setting}
+\input{sections/data}
+\input{sections/pieces}
+\input{sections/layers}
+\input{sections/slice}
+\input{sections/signals}
+\input{sections/first}
+\input{sections/final}
+\input{sections/certificates}
+\input{sections/discussion}
+\input{sections/ai}
+
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

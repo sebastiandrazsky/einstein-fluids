@@ -1,0 +1,7 @@
+OK     results/m030a_program1.log (32 s)
+EVERYTHING THAT WAS RUN IS PROVED OR PASSED
+OK     results/m030a_program2.log (79 s)
+EVERYTHING THAT WAS RUN IS PROVED OR PASSED
+ALL CONDITIONS M1 TO M16 ARE PROVED for m030a.json data cde67ac8a08d78fd wall 30 s
+ALL CERTIFIED: m030a
+exit code 0

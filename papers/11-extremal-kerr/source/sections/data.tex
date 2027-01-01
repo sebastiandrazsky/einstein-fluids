@@ -1,0 +1,137 @@
+\section{The data and the sixteen inequalities}\label{sec:data}
+
+This section says what a data file is and which inequalities it has to satisfy. Nothing is proved here. The reader may look at Figure~\ref{fig:diagram} and then go on to Section~\ref{sec:pieces}; the conditions are referred to by their numbers.
+
+\subsection{The object}\label{sec:object}
+A \emph{data file} consists of the two masses, $m$ and $M=1$, the rotation parameter $a=1$, a few further parameters and the coefficients of polynomials. Together they describe a shell of matter between two exact vacuum metrics. Let $(\tau,x,y,z)$ be coordinates with $\tau\in[0,1]$, $r_b\le\varrho\le1$, $\varrho^2=x^2+y^2+z^2$, where $0<r_b<1$ is fixed. Let $\theta$ and $\varphi$ be the polar angle and the azimuth, $c=\cos^2\theta=z^2/\varrho^2\in[0,1]$ and $\mathsf u=(\varrho-r_b)/(1-r_b)\in[0,1]$. The shell is $[0,1]\times\{r_b\le\varrho\le1\}$, its outer boundary $\So=\{\varrho=1\}$ and its inner boundary $\Si=\{\varrho=r_b\}$.
+
+\step{The boundaries.} Both boundaries are mapped into a Kerr metric in ingoing coordinates,
+\begin{equation}\label{eq:kerr}
+\begin{split}
+&-(1-w)dv^2+2dv\,dr-2aw\sin^2\theta_K\,dv\,d\varphi_K-2a\sin^2\theta_K\,dr\,d\varphi_K\\
+&\qquad+\Sigma_K\,d\theta_K^2+\sin^2\theta_K\,\big(r^2+a^2+a^2w\sin^2\theta_K\big)d\varphi_K^2,\\
+&w=\tfrac{2\mathsf mr}{\Sigma_K},\qquad\Sigma_K=r^2+a^2\cos^2\theta_K ,
+\end{split}
+\end{equation}
+with the mass and rotation parameter $(\mathsf m,a)=(1,1)$ for $\So$ and $(m,0)$ for $\Si$; the latter is the Schwarzschild metric of mass $m$ in ingoing coordinates. For $s=o,i$ the map is
+\begin{equation}\label{eq:embed}
+r=R_s(\tau,c),\quad v=V_s(\tau,c),\quad\cos\theta_K=C_s=\cos\theta\,\big(1+(1-c)\mu_s(\tau,c)\big),\quad\varphi_K=\varphi+\phi_s(\tau,c)
+\end{equation}
+with polynomials $R_s,V_s,\mu_s,\phi_s$ in $\tau$ and $c$. In detail $R_s=\bar R_s(\tau)+4\tau(1-\tau)e_s$ with a polynomial $e_s$, where $\bar R_o$ is linear with the values $R_{o0},R_{o1}$ at $\tau=0,1$, and $\bar R_i$ is linear with the values $R_{i0},R_{i1}$. So $R_s$ does not depend on the angle for $\tau=0$ and for $\tau=1$.
+
+\step{The metric in the shell.} Let $h^s$ be the metric that the map \eqref{eq:embed} induces on $[0,1]\times S^2$, and
+\[
+b^s=\Big(h^s_{\tau\tau},\ \frac{h^s_{\tau\theta}}{\sin\theta\cos\theta},\ \frac{h^s_{\tau\varphi}}{\sin^2\theta},\ \frac{h^s_{\varphi\varphi}}{\sin^2\theta},\ \frac{h^s_{\theta\theta}-h^s_{\varphi\varphi}\cot^2\theta}{\sin^2\theta},\ \frac{h^s_{\theta\varphi}}{\sin^3\theta\cos\theta}\Big).
+\]
+These are smooth functions of $(\tau,c)$. Let $p_0,\dots,p_9$ be polynomials in $(\mathsf u,c,\tau)$. Of the ten functions
+\[
+(k_A,\ k_{B-},\ k_{B+},\ k_C,\ k_D,\ k_{E},\ k_F,\ k_G,\ k_{H-},\ k_{H+})
+\]
+those with the numbers $0,1,3,4,5,8$, counted from $0$, are $\mathsf u\,b^o+(1-\mathsf u)\,b^i+4\mathsf u(1-\mathsf u)\,p_k$, with the components of $b^s$ in the given order, and the other four are $p_k$. With the forms $w_1=x\,dx+y\,dy$, $w_2=z\,dz$, $w_3=x\,dy-y\,dx$ the metric is
+\begin{equation}\label{eq:shell}
+\begin{split}
+g_-=A\,d\tau^2&+2d\tau(B_1w_1+B_2w_2+Cw_3)+D(dx^2+dy^2)+E\,dz^2\\
+&+Fw_1^2+2Gw_1w_2+2Hw_1w_3+2Iw_2w_3,
+\end{split}
+\end{equation}
+where $A=k_A$ and, with $\mathsf v=\varrho^{-2}$,
+\begin{gather*}
+B_{1,2}=\tfrac{\mathsf v}2(k_{B+}\pm k_{B-}),\qquad C=\mathsf vk_C,\qquad D=\mathsf vk_D,\qquad F=\mathsf v(k_F-D),\\
+G=\mathsf v(k_G-D),\qquad E=\mathsf vk_E-z^2(F-2G),\qquad H,I=\tfrac{\mathsf v^2}2(k_{H+}\pm k_{H-}).
+\end{gather*}
+The metric $g_-$ is smooth, also on the axis, and it is invariant under rotations about the $z$ axis and under the reflection $z\mapsto-z$. The construction with $b^s$ has the effect that $g_-$ \emph{induces on $\So$ exactly the same metric as extremal Kerr, and on $\Si$ exactly the same metric as Schwarzschild}, whatever the coefficients are.
+
+\step{The currents.} The mean current of rest mass is given by polynomials $\nu(\mathsf u,c)$ and $\omega(\mathsf u,c,\tau)$ in the shell and $\nu^s(c)$, $\omega^s(\tau,c)$ on the two boundaries:
+\begin{equation}\label{eq:currents}
+8\pi\sqrt{|g_-|}\,J_-=\nu\,\partial_\tau+\omega\,\partial_\varphi,\qquad8\pi\,\jf_s=\nu^s\,\partial_\tau+\omega^s\,\partial_\varphi .
+\end{equation}
+Here $\jf_s$ is a density on $\Sig_s$ with respect to $d\tau$ times the measure of the unit sphere, and $j_s=\jf_s\sin\theta/\sqrt{|h^s|}$ in the coordinates $(\tau,\theta,\varphi)$.
+
+\step{Notation on the boundaries.} Let $Z_s=\partial C_s/\partial\cos\theta$, where $\cos\theta$ is the variable, and $Y_s=\sin^2\theta_K/\sin^2\theta$; both are polynomials in $\tau$ and $c$. For a function $f(\tau,c)$ let
+\begin{equation}\label{eq:DK}
+\DK_sf=Z_s\,\partial_\tau f-2c(1-c)\,\partial_\tau\mu_s\,\partial_cf .
+\end{equation}
+This is $Z_s$ times the derivative of $f$ with respect to $\tau$ at a fixed angle $\theta_K$. The derivative with respect to $\theta_K$ at fixed $\tau$ satisfies
+\begin{equation}\label{eq:dthetaK}
+|\partial_{\theta_K}f|^2=4c(1-c)\,Y_s\,(\partial_cf)^2/Z_s^2 .
+\end{equation}
+Finally, let
+\begin{equation}\label{eq:what}
+w_o=V_o-R_o,\qquad\hw_o=V_o-R_o+\frac1{R_o},\qquad\hw_i=V_i-R_i+\frac{m^2}{2(R_i-m)} .
+\end{equation}
+
+\subsection{Six constants}\label{sec:constants}
+Each data file comes with a dyadic number $\tau_b\in(0,1)$ and five rational multiples $\vstar,r_a,r_c,v_c,v_1$ of $m$. The path of the surface of the star will be $v=\vst(r)$, where
+\begin{equation}\label{eq:star}
+\vst(r)=\vstar-4m\Big[\mathsf F\big(\sqrt{r/2m}\,\big)-\mathsf F(1)\Big],\qquad\mathsf F(s)=\tfrac{s^3}3-\tfrac{s^2}2+s-\ln(1+s).
+\end{equation}
+It is a radial geodesic with energy $1$ that crosses $r=2m$ at $v=\vstar$. We put $v_a=\vst(r_a)$, and for $r>2m$
+\begin{equation}\label{eq:U}
+U(v,r)=v-2r-4m\ln\Big(\frac r{2m}-1\Big).
+\end{equation}
+$U$ is constant on the outgoing radial light rays of the Schwarzschild metric.
+
+\subsection{The conditions}\label{sec:conditions}
+Let $\hT=8\pi T[g_-]$, $\hJ=8\pi J_-$. On a boundary $\Sig_s$ let $n$ be the unit normal that points \emph{out of the shell into the vacuum}, towards larger $r$ on $\So$ and towards smaller $r$ on $\Si$. Let $K^-$ and $K^+$ be the second fundamental forms $\frac12\mathcal L_nh$ of $\Sig_s$ in the metric of the shell and in the vacuum metric, and
+\begin{equation}\label{eq:S}
+L=K^+-K^-,\qquad8\pi S_{ab}=-(L_{ab}-h_{ab}\tr L).
+\end{equation}
+$S$ is the energy tensor of the surface layer that is there before the modification in Section~\ref{sec:layers} \cite{Israel1966}. The cone $\Cc$ on $\Sig_s$ is defined as in Definition~\ref{def:cone} with the metric $h$.
+
+\smallskip\noindent\emph{Local conditions.}
+\begin{itemize}[leftmargin=3.3em,labelwidth=2.7em,labelsep=.6em,align=left]
+\item[\Mm1] (shell) $(\hT,\hJ)\in\Cc$ at all points of the closed shell.
+\item[\Mm2] (outer layer) $(8\pi S,8\pi j_o)\in\Cc$ and $S^{ab}K^+_{ab}<0$ on $\So$.
+\item[\Mm3] (inner layer) $(8\pi S,8\pi j_i)\in\Cc$ and $S^{ab}K^+_{ab}<0$ on $\Si$.
+\item[\Mm4] (direction) $\nu>0$ at one point of the shell, $\nu^o>0$ at one point, $\nu^i>0$ at one point.
+\item[\Mm5] (signature) On the closed shell $g_-(\partial_\tau,\partial_\tau)<0$, $g_-$ has the signature $(-+++)$, and the norm of $d\tau$ is negative.
+\end{itemize}
+\emph{Conditions on the boundary functions,} for all $(\tau,c)\in[0,1]^2$.
+\begin{itemize}[leftmargin=3.3em,labelwidth=2.7em,labelsep=.6em,align=left]
+\item[\Mm6] $Z_o>0$, $Z_i>0$, $R_i>m$, $R_o\ge\frac34$, $R_{o1}<1$, $R_{i1}<2m$.
+\item[\Mm7] $\DK_oV_o>0$, $\DK_ow_o>0$, $\DK_o\hw_o>0$; $\DK_iV_i>0$, $\DK_i\hw_i>0$.
+\item[\Mm8] $4c(1-c)\,Y_o\,(\partial_c\hw_o)^2<\big(8-(1-c)Y_o\big)Z_o^2$.
+\item[\Mm9] $4c(1-c)\,Y_i\,(\partial_c\hw_i)^2<m^2Z_i^2$, and $\max_c\hw_i(\tau,c)-\min_c\hw_i(\tau,c)<m$ for every $\tau$.
+\item[\Mm{10}] $\DK_oR_o<0$ wherever $R_o\ge1$; $\DK_iR_i<0$ everywhere.
+\end{itemize}
+\emph{Conditions with the six constants.}
+\begin{itemize}[leftmargin=3.3em,labelwidth=2.7em,labelsep=.6em,align=left]
+\item[\Mm{11}] $V_i(\tau,c)>\vst(R_i(\tau,c))$ for all $(\tau,c)\in[0,1]^2$.
+\item[\Mm{12}] For $\tau=0$ and for $\tau=\tau_b$ the following spheres have positive outgoing null expansion, and the hypersurfaces that they sweep out are spacelike.
+\begin{itemize}[leftmargin=2em,labelwidth=1.5em,labelsep=.5em,align=left]
+\item[(s)] The spheres $\varrho=\mathrm{const}$ of the slice $\tau=\mathrm{const}$ of the shell, $r_b\le\varrho\le1$.
+\item[(o)] The spheres $r=R_o/e$, $v=w_o+R_o/e$ in extremal Kerr, $0<e\le1$. If lengths are multiplied by $e$, this is the sphere $r=R_o$, $v=e\,w_o+R_o$ in the Kerr metric with $(\mathsf m,a)=(e,e)$. In this form the condition is required for all $e\in[0,1]$.
+\item[(i)] The spheres $r=(1-e)R_i+e\bar r$, $v=(1-e)V_i+e\bar v$, $0\le e\le1$, in the Schwarzschild metric of mass $m$, with $(\bar r,\bar v)=(r_a,v_a)$ for $\tau=0$ and $(\bar r,\bar v)=(r_c,v_c)$ for $\tau=\tau_b$; all their radii are larger than $2m$.
+\end{itemize}
+\item[\Mm{13}] For every $\theta$ let $s(\tau,\varrho,\theta)$ be the largest value of $d\varrho/d\tau$ on the causal vectors in the span of $\partial_\tau,\partial_\varrho,\partial_\varphi$. The solution of $d\varrho/d\tau=s$ with $\varrho(\tau_b)=r_b$ reaches $\varrho=1$ at a time $\tau_e(\theta)\le\tau_E<1$, where $\tau_E$ is a number such that $R_o(\tau,c)>1$ for all $\tau\le\tau_E$ and all $c$.
+\item[\Mm{14}] For all $c$: $2m<r_a<R_{i0}$, $v_a<V_i(0,c)$, $R_i(\tau_b,c)>2m$ and
+\[
+U(V_i(0,c),R_{i0})<U(v_a,r_a)<U\big(V_i(\tau_b,c),R_i(\tau_b,c)\big).
+\]
+\item[\Mm{15}] For all $c$: $\vstar<v_1<v_c$, $r_c>2m$, $v_c<V_i(\tau_b,c)$, $r_c<R_i(\tau_b,c)$, $v_c-v_1<2r_c$ and $U(v_c,r_c)>U(V_i(\tau_b,c),R_i(\tau_b,c))$.
+\item[\Mm{16}] $R_i(\tau,c)>2m$ for $0\le\tau\le\tau_b$.
+\end{itemize}
+
+\Mm1 to \Mm5 say that the shell is an average of dust, and that its surface layers can be resolved. \Mm6 to \Mm{10} make the two boundaries fall and provide a global time function. \Mm{11} to \Mm{16} concern the star, the slices and the signals. All are strict inequalities between explicit functions on compact sets, with two exceptions: \Mm{13} speaks of an ordinary differential equation, and $R_o\ge\frac34$ in \Mm6 is not strict. This bound is not needed in full: for \eqref{eq:eight} $r\ge0.61$ is enough, because then $r^4+4r^3-1>0$, and elsewhere only $r\ge\frac12$ is used.
+
+\subsection{Seven data files}\label{sec:files}
+Table~\ref{tab:constants} lists the files that we use. Every coefficient is a floating point number with $53$ binary digits and is taken as the exact rational number that it represents; this includes the mass $m$. Rounded decimals would not be enough, because in \texttt{m030a} a change of a single coefficient by $2\cdot10^{-7}$ can already violate \Mm1 (computed with $50$ digits). Each file has $8$ parameters and between $1745$ and $3174$ coefficients. They were found by numerical optimisation, and how they were found is irrelevant for the proof. The files are part of the package \cite{PackageE}.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lllcccccc@{}}
+\toprule
+file & $m/M$, exactly & & $\tau_b$ & $\vstar/m$ & $r_a/m$ & $r_c/m$ & $v_c/m$ & $v_1/m$\\
+\midrule
+\texttt{m030a} & $5404319552844595/2^{54}$ & $0.3$ & $\frac5{32}$ & $-\frac{38}5$ & $\frac94$ & $\frac94$ & $\frac12$ & $-\frac32$\\[3pt]
+\texttt{m030b} & $5404319552844595/2^{54}$ & $0.3$ & $\frac3{16}$ & $-\frac{239}{20}$ & $\frac{13}5$ & $\frac94$ & $\frac75$ & $-\frac35$\\[3pt]
+\texttt{m010} & $3602879701896397/2^{55}$ & $0.1$ & $\frac7{32}$ & $-\frac{537}{10}$ & $4$ & $\frac{12}5$ & $-\frac{41}{10}$ & $-\frac{61}{10}$\\[3pt]
+\texttt{m490} & $8831359292491175/2^{54}$ & $0.49023\ldots$ & $\frac1{64}$ & $-\frac{127}{74}$ & $\frac{309}{151}$ & $\frac{362}{179}$ & $-\frac{317}{293}$ & $-\frac{298}{213}$\\[3pt]
+\texttt{m501} & $4512177494577947/2^{53}$ & $0.50095\ldots$ & $\frac3{256}$ & $-0.88803$ & $2.034$ & $2.02691$ & $-0.59203$ & $-0.74003$\\[3pt]
+\texttt{m547} & $2465503458956339/2^{52}$ & $0.54745\ldots$ & $\frac1{128}$ & $-\frac{56}{33}$ & $\frac{620}{303}$ & $\frac{527}{260}$ & $-\frac{332}{217}$ & $-\frac{455}{282}$\\[3pt]
+\texttt{m583} & $1312262354128303/2^{51}$ & $0.58276\ldots$ & $\frac1{128}$ & $-\frac{183}{154}$ & $\frac{145}{71}$ & $\frac{581}{288}$ & $-\frac{224}{229}$ & $-\frac{13}{12}$\\
+\bottomrule
+\end{tabular}
+\vspace{6pt}
+\caption{The data files and their constants. ``$0.3$'' and ``$0.1$'' stand for the floating point numbers nearest to them, which are the fractions in the second column. All entries except the decimals in the third column are exact.}\label{tab:constants}
+\end{table}

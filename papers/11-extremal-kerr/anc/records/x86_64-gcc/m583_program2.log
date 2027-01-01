@@ -1,0 +1,200 @@
+machine Linux x86_64 | compiler g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0 | sources cf80d0380ebe5b3e
+constants {'taub': '1/128', 'vs': '-183/154 m', 'ra': '145/71 m', 'rc': '581/288 m', 'vc': '-224/229 m', 'v1': '-13/12 m'}
+== m583: a = 1 m = 1312262354128303/2251799813685248 = 0.5827615519608211 b0 = 0.09 R0,R1,r0,r1 = 1.443154771911652 0.998712720458553 1.1918379397330248 1.0895614089776915 {'nr': 6, 'nc': 4, 'nt': 12, 'nqo': 5, 'nqi': 4, 'nte': 13, 'ntw': 5, 'nqs': 5, 'nb': 21, 'nx': 3174}
+   sha256 of the data file 63c3fad02b649c9d25247b15a10fa628df3ecbc91ef6fc3eaf306111001ae65c
+   sha256 of the exported data 6040d2247454d8140a129e1235249472a5906518af1fb0beafb05a9278410dc6
+[     1s] m583 test negradius aborts: OK
+[     1s] m583 test neghull aborts: OK
+[     1s] m583 boundary: OK
+    boundary M6 to M10 outer surface: OK boxes 97 hmin 0.0156 time 0.0; lower bounds (Z,Y,R-3/4,D V,D w,D what,-D R,M8): 0.8396 0.9788 0.2476 0.8143 2.085 2.777 0.0174 0.0093
+    boundary M6 to M10 inner surface: OK boxes 15 hmin 0.0156 time 0.0; lower bounds (Z,Y,R-m,D V,D what,-D R,M9 gradient,m/2-(what-what(1/2)),m/2+(what-what(1/2))): 0.8089 0.8836 0.5032 0.666 0.7773 4.77e-05 0.04607 0.147 0.147
+    boundary M11 V_i-vstar(R_i)>0 on [0,1]^2: OK, lower bound 0.005754
+      constants: taub 0.0078125 vs -0.692502363694 ra 1.19014683147 va -0.704911541021 rc 1.17564049198 vc -0.570037500608 v1 -0.631325014624 ; U(va,ra)=5.9061407 U(vc,rc)=8.143388
+    boundary M14 ra-2m>0: OK, lower bound 0.024624
+    boundary M14 R_i(0,c)-ra>0: OK, lower bound 0.0016911
+    boundary M14 V_i(0,c)-va>0: OK, lower bound 0.14456
+    boundary M14 U(va,ra)-U(V_i,R_i)(0,c)>0: OK, lower bound 0.0032877
+    boundary M14 R_i(taub,c)-2m>0: OK, lower bound 0.026291
+    boundary M14 U(V_i,R_i)(taub,c)-U(va,ra)>0: OK, lower bound 0.0027432
+    boundary M15 v1-vs>0: OK, lower bound 0.061177
+    boundary M15 vc-v1>0: OK, lower bound 0.061288
+    boundary M15 rc-2m>0: OK, lower bound 0.010117
+    boundary M15 V_i(taub,c)-vc>0: OK, lower bound 0.020732
+    boundary M15 R_i(taub,c)-rc>0: OK, lower bound 0.016174
+    boundary M15 U(vc,rc)-U(V_i,R_i)(taub,c)>0: OK, lower bound 2.2244
+    boundary M15 2(rc-2m)/(1-2m/rc)-(vc-v1)>0: OK, lower bound 2.29
+    boundary M16 R_i-2m>0 for 0<=tau<=taub: OK, lower bound 0.026291
+    boundary M6 1-R_o(1,c)>0 (R_o(1,c)=R1): OK, lower bound 0.0012873
+    boundary M6 2m-R_i(1,c)>0 (R_i(1,c)=r1): OK, lower bound 0.075962
+    boundary OK
+[     2s] m583 fuzz_0.02: OK
+    fuzz evaluated boxes 596 checks 14006 violations 0 accepted boxes 436 with violation 0 largest relative remainder 3.05e+06
+[     2s] m583 fuzz_0.005: OK
+    fuzz evaluated boxes 600 checks 14100 violations 0 accepted boxes 595 with violation 0 largest relative remainder 36.3
+[     3s] m583 expansion: OK
+    M12 tau=0 (s) leaves of the shell: OK boxes 2530 hmin 0.00293 time 1.0; lower bounds (-g^{tt},disc,h22,det,exp*det): 0.02139 0.0002132 0.6096 1.914 0.01479
+    M12 tau=0 (o) spheres and slice in the Kerr region: OK boxes 98 hmin 0.00781 time 0.0; lower bounds (-N.N,disc,dth,det,exp*det): 0.762 0.5821 0.8812 3.21 0.121
+    M12 tau=0 (i) spheres and slice in the gap: OK boxes 30 hmin 0.0938 time 0.0; lower bounds (-N.N,disc,dth,det,exp*det,-d_e r,r-2m): 6.622e-06 0.9448 0.9861 1.908 0.02119 0.001691 0.02462
+    M12 tau=0.0078125 (s) leaves of the shell: OK boxes 2064 hmin 0.00586 time 1.0; lower bounds (-g^{tt},disc,h22,det,exp*det): 0.02128 0.0002204 0.6097 1.908 0.008466
+    M12 tau=0.0078125 (o) spheres and slice in the Kerr region: OK boxes 98 hmin 0.00781 time 0.0; lower bounds (-N.N,disc,dth,det,exp*det): 0.7612 0.5809 0.8809 3.103 0.1181
+    M12 tau=0.0078125 (i) spheres and slice in the gap: OK boxes 78 hmin 0.0312 time 0.0; lower bounds (-N.N,disc,dth,det,exp*det,-d_e r,r-2m): 0.0007359 0.9453 0.9863 1.818 0.002506 0.01618 0.01012
+    expansion OK
+[     4s] m583 selftest: OK
+    selftest checks 8873497 violations 0
+[     5s] m583 times: OK
+    outer surface: horizon r_h=1; r>r_h certified for tau<=0.9560546875, r<r_h for tau>=0.98046875; r>=0.40484>0 for all tau: OK; d_tau r<0 for tau<=1
+    outer surface: r decreases with v at fixed angles (of Kerr) certified for tau<=1
+    inner surface: horizon r_h=1.16552310392164; r>r_h certified for tau<=0.484375, r<r_h for tau>=0.5498046875; r>=1.02>0 for all tau: OK; d_tau r<0 for tau<=1
+    inner surface: r decreases with v at fixed angles (of Kerr) certified for tau<=1
+      outer tau 0: r in [1.443155,1.443155] v in [-31.240809,-31.061864] v-r in [-32.683963,-32.505018]
+      outer tau 0.484375: r in [1.061345,1.108999] v in [-20.214374,-17.560821] v-r in [-21.275890,-18.669617]
+      outer tau 0.5498046875: r in [1.044447,1.084037] v in [-16.246248,-13.542603] v-r in [-17.290834,-14.626470]
+      outer tau 0.9560546875: r in [1.000001,1.001722] v in [57.504811,57.734311] v-r in [56.503959,56.734310]
+      outer tau 0.98046875: r in [0.999230,0.999952] v in [67.051179,67.845380] v-r in [66.051279,66.846150]
+      outer tau 1: r in [0.998713,0.998713] v in [75.261206,76.806541] v-r in [74.262494,75.807829]
+      inner tau 0: r in [1.191838,1.191838] v in [-0.560170,-0.554320] v-r in [-1.752008,-1.746158]
+      inner tau 0.484375: r in [1.165560,1.170659] v in [0.628481,0.745671] v-r in [-0.540491,-0.419889]
+      inner tau 0.5498046875: r in [1.159231,1.165504] v in [0.736278,0.861345] v-r in [-0.427236,-0.297887]
+      inner tau 0.9560546875: r in [1.101469,1.102912] v in [1.386660,1.470684] v-r in [0.284789,0.367782]
+      inner tau 0.98046875: r in [1.095060,1.095690] v in [1.430521,1.520913] v-r in [0.335306,0.425228]
+      inner tau 1: r in [1.089561,1.089561] v in [1.465481,1.560682] v-r in [0.375920,0.471121]
+    order of the times (not needed for the theorem): max of v-r where the outer surface has just passed r_+ : 66.846150 < min of v-r at tau=1: 74.262494 : yes
+    times OK
+[    14s] m583 innertest_bug: OK
+    innertest cases 300 accepted 238 (with halving 163) refused 62 accepted although not positive 66 (falsified program)
+    innertest PASSED
+[    14s] m583 fuzzg: OK
+    fuzzg checks: leaves 21750 Kerr region 29778 gap 31227 speed 4212 boundary functions 152994 violations 0
+[    26s] m583 symcheck: OK
+    (A) metric in (t,l,c,phi) identical
+    (B) chart 0 identical
+    (B) chart 1 identical
+    (C) sin^2 th_K=sin^2 th Y identical
+    (C) h 0 0 identical
+    (C) h 0 1 identical
+    (C) h 0 2 identical
+    (C) h 1 1 identical
+    (C) h 1 2 identical
+    (C) h 2 2 identical
+    symcheck PASSED
+[    35s] m583 negative_more: OK
+    rejected M8: angular part of the advanced time of the outer surface times 1.050, right minus left side -0.335 at a point | boundary M6 to M10 outer surface: FAIL boxes 71 hmin 6.1e-05 time 0.0; lower bounds (Z,Y,R
+    rejected M9 gradient: angular part of the advanced time of the inner surface times 2.925, right minus left side -0.000846 at a point | boundary M6 to M10 inner surface: FAIL boxes 61 hmin 6.1e-05 time 0.0; lower bounds (Z,Y,R
+    rejected M9 oscillation: the same times 4.765, oscillation 1.0385m | boundary M6 to M10 inner surface: FAIL boxes 27 hmin 1 time 0.0; lower bounds (Z,Y,R-m,D V
+    rejected M16 taub=16/32: R_i<2m at a point | boundary M16 R_i-2m>0 for 0<=tau<=taub: FAIL, lower bound -1
+    negative_more PASSED 4 of 4 rejected
+[    55s] m583 signal: OK
+    M13: curves from the inner surface at tau=0.0078125>=taub arrive at tau<=tau_E=0.902685, r-r_+>=0.00070183 on the whole outer surface for tau<=tau_E : OK
+    signal: the same from every point with tau<=0.0078125 : arrival at tau<=0.902685, r-r_+>=0.0007018
+    signal OK cells 67873 time 54.2
+[    58s] m583 check_extra: OK
+    check_extra: 3 points where the slice is not spacelike, refused by the program as they must be
+    check_extra: 1559 values; largest relative distance (values outside): expansion shell 9.7e-12 (0), expansion shell, slice 7.3e-12 (0), expansion Kerr region 2.0e-13 (0), expansion Kerr region, slice 7.3e-14 (0), expansion gap 3.6e-14 (0), expansion gap, slice 1.5e-13 (0), speed 4.8e-12 (0), M6-M10 Kerr side 1.8e-14 (0), M6-M10 gap side 4.3e-15 (0), vstar 3.4e-16 (0), U 1.3e-15 (0)
+    check_extra PASSED
+[    72s] m583 negative: OK
+    rejected M1 current of the shell times 0.7439: |J|<n at a point | 2 line(s) with FAIL, the named one: interior0 16/32 FAIL leaves 25 evals 112 tests 413 hmin 0.000122 time 0.1 lower 8.601e-08 
+    rejected M1 current of the shell times 1.3488: T-JJ/n not positive at a point | 2 line(s) with FAIL, the named one: interior0 16/32 FAIL leaves 0 evals 64 tests 64 hmin 1 time 0.1 lower 1e+300 1e+300 1e+300
+    rejected M4 current of the shell reversed | 2 line(s) with FAIL, the named one: interior0 16/32 FAIL leaves 0 evals 64 tests 64 hmin 1 time 0.1 lower 1e+300 1e+300 1e+300
+    rejected M2 current of the outer layer times 0.7163: |J|<n at a point | 2 line(s) with FAIL, the named one: outer0 16/32 FAIL leaves 36 evals 119 tests 189 hmin 4.58e-05 time 0.1 lower 4.765e-09 113
+    rejected M2 current of the outer layer times 1.7755: T-JJ/n not positive at a point | 2 line(s) with FAIL, the named one: outer0 16/32 FAIL leaves 0 evals 54 tests 54 hmin 1 time 0.0 lower 1e+300 1e+300 1e+300 1e
+    rejected M4 current of the outer layer reversed | 2 line(s) with FAIL, the named one: outer0 16/32 FAIL leaves 0 evals 54 tests 54 hmin 1 time 0.0 lower 1e+300 1e+300 1e+300 1e
+    rejected M3 current of the inner layer times 0.6140: |J|<n at a point | 2 line(s) with FAIL, the named one: inner0 16/32 FAIL leaves 31 evals 99 tests 448 hmin 4.58e-05 time 0.1 lower 4.041e-13 0.00
+    rejected M3 current of the inner layer times 1.3241: T-JJ/n not positive at a point | 1 line(s) with FAIL, the named one: inner1 16/32 FAIL leaves 4 evals 58 tests 120 hmin 0.000244 time 0.0 lower 0.0008243 0.008
+    rejected M4 current of the inner layer reversed | 2 line(s) with FAIL, the named one: inner0 16/32 FAIL leaves 0 evals 54 tests 54 hmin 1 time 0.0 lower 1e+300 1e+300 1e+300 1e
+    rejected M5 bubble of g_tautau times 1.0898: d_tau spacelike at a point | 2 line(s) with FAIL, the named one: interior0 16/32 FAIL leaves 0 evals 64 tests 64 hmin 1 time 0.1 lower 1e+300 1e+300 1e+300
+    rejected M6 angle map of the outer surface times -4.2870: Z<0 at a point | 1 line(s) with FAIL, the named one: boundary M6 to M10 outer surface: FAIL boxes 27 hmin 1 time 0.0; lower bounds (Z,Y,R-3/4,D
+    rejected M7 advanced time of the outer surface reversed | 1 line(s) with FAIL, the named one: boundary M6 to M10 outer surface: FAIL boxes 27 hmin 1 time 0.0; lower bounds (Z,Y,R-3/4,D
+    rejected M10 radius of the outer surface, variable part times -0.5671: D R>0 at a point with r>M | 1 line(s) with FAIL, the named one: boundary M6 to M10 outer surface: FAIL boxes 98 hmin 6.1e-05 time 0.0; lower bounds (Z,Y,R
+    rejected M6 angle map of the inner surface times 16.5961: Z<0 at a point | 1 line(s) with FAIL, the named one: boundary M6 to M10 inner surface: FAIL boxes 78 hmin 6.1e-05 time 0.0; lower bounds (Z,Y,R
+    rejected M7 advanced time of the inner surface reversed | 3 line(s) with FAIL, the named one: boundary M6 to M10 inner surface: FAIL boxes 27 hmin 1 time 0.0; lower bounds (Z,Y,R-m,D V
+    rejected M10 radius of the inner surface, variable part times 1.1361: D R>0 at a point with r>m | 2 line(s) with FAIL, the named one: boundary M6 to M10 inner surface: FAIL boxes 41 hmin 6.1e-05 time 0.0; lower bounds (Z,Y,R
+    rejected M11 vs=-0.9360m: star surface outside the inner surface at a point | 4 line(s) with FAIL, the named one: boundary M11 V_i-vstar(R_i)>0 on [0,1]^2: FAIL, lower bound -1
+    rejected M14 vs=-1.2015m: U(va,ra)<U on the inner surface at tau=0 | 1 line(s) with FAIL, the named one: boundary M14 U(va,ra)-U(V_i,R_i)(0,c)>0: FAIL, lower bound -1
+    rejected M14 vs=-1.1829m: U(va,ra)>U on the inner surface at taub | 1 line(s) with FAIL, the named one: boundary M14 U(V_i,R_i)(taub,c)-U(va,ra)>0: FAIL, lower bound -1
+    rejected M14 ra=2.0472m>r0 | 2 line(s) with FAIL, the named one: boundary M14 R_i(0,c)-ra>0: FAIL, lower bound -1
+    rejected M15 vc=-0.9256m>V_i(taub) at a point | 1 line(s) with FAIL, the named one: boundary M15 V_i(taub,c)-vc>0: FAIL, lower bound -1
+    rejected M15 rc=2.0453m>R_i(taub) at a point | 2 line(s) with FAIL, the named one: boundary M15 R_i(taub,c)-rc>0: FAIL, lower bound -1
+    rejected M15 vc=-4.8449m: U(vc,rc)<U on the inner surface at a point | 2 line(s) with FAIL, the named one: boundary M15 U(vc,rc)-U(V_i,R_i)(taub,c)>0: FAIL, lower bound -1
+    rejected M12 ra=1.9m: the spheres of the gap at tau=0 reach r<2m | 1 line(s) with FAIL, the named one: M12 tau=0 (i) spheres and slice in the gap: FAIL boxes 21 hmin 1 time 0.0; lower bounds (-
+    rejected M12 taub=4/16: a leaf with expansion -0.114 at a point | 2 line(s) with FAIL, the named one: M12 tau=0.25 (s) leaves of the shell: FAIL boxes 72 hmin 0.000366 time 0.0; lower bounds (
+    rejected M13 taub=245/256: outer surface already at r<M at a point | 1 line(s) with FAIL, the named one: M13: curves from the inner surface at tau=0.95703125>=taub arrive at tau<=tau_E=0.000000, 
+    rejected M13 taub=1/2: later than the latest start (false by floating point only) | 1 line(s) with FAIL, the named one: M13: curves from the inner surface at tau=0.5>=taub arrive at tau<=tau_E=0.000000, r-r_+>=
+    negative PASSED 27 of 27 rejected
+[    75s] m583 innertest: OK
+    innertest cases 3000 accepted 1681 (with halving 931) refused 1319 accepted although not positive 0
+    innertest PASSED
+[   144s] m583 validate: OK
+    validate: 5700 values, 0 outside the enclosure; largest relative distance: metric 1.8e-12, 8piT 3.0e-9, current 2.6e-11, h 1.8e-12, K- 3.3e-12, K+ 5.5e-13, layer S 9.0e-12; largest relative radius 9.0e-05
+    validate PASSED
+[   145s] m583 surface 3/32: OK
+[   145s] m583 surface 2/32: OK
+[   145s] m583 surface 4/32: OK
+[   145s] m583 surface 1/32: OK
+[   145s] m583 surface 5/32: OK
+[   146s] m583 surface 0/32: OK
+[   146s] m583 surface 6/32: OK
+[   175s] m583 interior 7/32: OK
+[   175s] m583 surface 7/32: OK
+[   179s] m583 interior 6/32: OK
+[   179s] m583 surface 8/32: OK
+[   188s] m583 interior 5/32: OK
+[   188s] m583 surface 9/32: OK
+[   195s] m583 interior 4/32: OK
+[   195s] m583 surface 10/32: OK
+[   198s] m583 interior 8/32: OK
+[   199s] m583 surface 11/32: OK
+[   199s] m583 interior 9/32: OK
+[   199s] m583 surface 12/32: OK
+[   206s] m583 interior 10/32: OK
+[   206s] m583 surface 13/32: OK
+[   206s] m583 interior 3/32: OK
+[   206s] m583 surface 14/32: OK
+[   212s] m583 interior 11/32: OK
+[   212s] m583 surface 15/32: OK
+[   213s] m583 interior 13/32: OK
+[   213s] m583 surface 16/32: OK
+[   214s] m583 interior 12/32: OK
+[   214s] m583 surface 17/32: OK
+[   220s] m583 interior 14/32: OK
+[   220s] m583 interior 15/32: OK
+[   220s] m583 surface 18/32: OK
+[   220s] m583 surface 19/32: OK
+[   227s] m583 interior 16/32: OK
+[   227s] m583 surface 20/32: OK
+[   228s] m583 interior 17/32: OK
+[   229s] m583 surface 21/32: OK
+[   230s] m583 interior 18/32: OK
+[   230s] m583 surface 22/32: OK
+[   234s] m583 interior 2/32: OK
+[   234s] m583 surface 23/32: OK
+[   238s] m583 interior 19/32: OK
+[   238s] m583 surface 24/32: OK
+[   240s] m583 interior 20/32: OK
+[   240s] m583 surface 25/32: OK
+[   250s] m583 interior 21/32: OK
+[   250s] m583 surface 26/32: OK
+[   254s] m583 interior 22/32: OK
+[   254s] m583 surface 27/32: OK
+[   261s] m583 interior 23/32: OK
+[   261s] m583 surface 28/32: OK
+[   270s] m583 interior 24/32: OK
+[   270s] m583 surface 29/32: OK
+[   275s] m583 interior 1/32: OK
+[   276s] m583 surface 30/32: OK
+[   279s] m583 interior 25/32: OK
+[   280s] m583 surface 31/32: OK
+[   288s] m583 interior 26/32: OK
+[   306s] m583 interior 27/32: OK
+[   325s] m583 interior 28/32: OK
+[   327s] m583 interior 29/32: OK
+[   347s] m583 interior 30/32: OK
+[   358s] m583 interior 31/32: OK
+[   380s] m583 interior 0/32: OK
+m583 interior: 64 of 64 pieces OK, boxes 863113, evaluations 1722130, smallest half width 0.000488, CPU seconds 1447
+   smallest certified lower bounds (|J|^2-n^2(scaled) -det(g) nu g_ll minor -g^tautau n(scaled) -g_tautau): 1.243e-07 0.008469 0.02369 0.00903 0.004249 0.01279 0.002942 0.03482
+m583 outer: 64 of 64 pieces OK, boxes 4226, evaluations 7940, smallest half width 0.000977, CPU seconds 6
+   smallest certified lower bounds (|j|^2-n^2(scaled) -S.K+(scaled) -det(h) nuS |N-|^2 |N+|^2 Y Z jac h22 minor -h_tautau n(scaled) r): 2.454e-05 2.152 33.23 0.003833 0.007911 25.15 0.9991 0.8421 5.441 2.546 2.829 5.656 0.09577 0.9987
+m583 inner: 64 of 64 pieces OK, boxes 2254, evaluations 3996, smallest half width 0.000488, CPU seconds 2
+   smallest certified lower bounds (|j|^2-n^2(scaled) -S.K+(scaled) -det(h) nuS |N-|^2 |N+|^2 Y Z jac h22 minor -h_tautau n(scaled) r): 6.916e-07 0.001908 0.09672 0.01111 0.02186 0.0481 0.9352 0.935 1.391 1.126 1.267 0.03481 0.0002637 1.089
+data file sha256 63c3fad02b649c9d25247b15a10fa628df3ecbc91ef6fc3eaf306111001ae65c; tests run; wall time 380 s
+ALL CERTIFIED: m583

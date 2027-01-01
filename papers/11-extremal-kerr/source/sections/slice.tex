@@ -1,0 +1,100 @@
+\section{The first slice and a global time function}\label{sec:slice}
+
+\subsection{The first slice}\label{sec:S0}
+$\Sz$ consists of four pieces.
+\begin{itemize}
+\item \emph{Outside:} $v-r=w_o(0,\theta_K)$, $r\ge R_{o0}$. By \eqref{eq:inverse} the norm of the conormal $d(v-r)-\partial_{\theta_K}w_o\,d\theta_K$ is $\Sigma_K^{-1}\big((\partial_{\theta_K}w_o)^2-\Sigma_K-2r\big)$. It is negative on $\So$ by \Mm{12}(o), hence for all larger $r$. In Kerr--Schild coordinates, where the metric is $\eta+H\ell\ell$ with the Minkowski metric $\eta$, $H>0$ and the time $v-r$, this piece is the graph of a function of the angles. So it is asymptotically flat and complete. Its leaves are $r=R_{o0}/e$, $0<e\le1$.
+\item \emph{Shell:} $\tau=0$, with the leaves $\varrho=\mathrm{const}$.
+\item \emph{Gap:} the hypersurface of \Mm{12}(i) for $\tau=0$ from $\Si\cap\{\tau=0\}$ to the round sphere $(v,r)=(v_a,r_a)$ on the surface of the star.
+\item \emph{Star:} let $\eta>0$ be defined by $\rho(t)=\frac\kappa2\eta^2$ with $\rho$ and $\kappa$ from Lemma~\ref{lem:star}. Then $dt=-\rho\,d\eta$, and in the core the metric is $\rho^2(-d\eta^2+dx^2+x^2d\Omega^2)$, where $\eta$ decreases to the future. Let $\eta_a$ be the value for $t=0$. The piece is $\eta=\eta_a+q\,(1-\mathsf s(x))$ with a number $q<1$ close to $1$, where $\mathsf s$ is smooth, $\mathsf s(x)=x$ except near $x=0$, $\mathsf s$ is an even function near $0$, and $0\le\mathsf s'\le1$. Its leaves are $x=\mathrm{const}$.
+\end{itemize}
+The third piece lies in the gap: on it $v<V_i(0,\cdot)$ by \Mm{14}, and at a fixed angle a spacelike curve in the $(v,r)$ plane does not return to the timelike curve $v=\vst(r)$. The fourth piece is spacelike by \eqref{eq:starbounds}, also in the edge, because $|dt/dx|\le q\rho$ and $\rho/r_s\to1$. Seen from the surface of the star it runs inwards into the past, almost along an outgoing light cone. This is necessary for the signals in Section~\ref{sec:signals}. The pieces meet in spheres, where $\Sz$ has corners. They are smoothed by the following lemma.
+
+\begin{lemma}[corners]\label{lem:corner}
+Let two smooth spacelike hypersurfaces with boundary meet in a sphere $\Lc$, one as the inner and the other one as the outer part of a hypersurface with a corner. In every neighbourhood of $\Lc$ the corner can be replaced by a smooth spacelike piece with leaves that are as close to $\Lc$ in $C^2$ as we like. If $\Lc$ has $\theta_+>0$, so do these leaves.
+\end{lemma}
+\begin{proof}
+Near $\Lc$ the hypersurface is the image of a continuous map $X(s,\omega)$, $\omega\in\Lc$, $|s|$ small, that is smooth for $s\le0$ and for $s\ge0$, with $X(0,\omega)=\omega$ and with the one-sided derivatives $e_1(\omega)$, $e_2(\omega)$ in $s$ at $s=0$, which we may take normal to $\Lc$. Both are spacelike and point outwards. In the Lorentzian plane normal to $\Lc$ these directions form an open convex cone. Mollify $X$ in $s$ near $s=0$ on a small scale $\kappa'$, with a cut-off function. For $|s|\le C\kappa'$ the derivative with respect to $s$ is then a convex combination of $e_1$ and $e_2$ up to $O(\kappa')$, so it is spacelike and points outwards, and the surfaces $s=\mathrm{const}$ are $O(\kappa')$-close to $\Lc$ with all their derivatives. The last claim follows by continuity, since $\theta_+$ depends on the surface up to its second derivatives.
+\end{proof}
+
+\begin{lemma}\label{lem:notrapped}
+All leaves of $\Sz$ have $\theta_+>0$. So $\Sz$ contains no closed surface that is trapped, marginally trapped or weakly outer trapped.
+\end{lemma}
+\begin{proof}
+The sign of $\theta_+$ depends only on the sphere, on the metric and on its first derivatives there; for given null normal and metric $\theta_+$ is an affine function of the first derivatives. Outside, in the shell with the metric $g_-$ and in the gap the claim is \Mm{12} for $\tau=0$; outside this includes all $r\ge R_{o0}$, because the scaling $r\mapsto er$ maps the leaf with the number $e$ to the sphere in \Mm{12}(o), and it preserves the sign. In the star $\theta_+>0$ means $\mathsf R>2\mathsf M$ by Lemma~\ref{lem:star}(iii). On $\Sz$ we have $\eta\ge\eta_a$, so $\rho\ge r_a$, and $2\mathsf M/\mathsf R\le2m/r_a+o(1)<1$ by \eqref{eq:starbounds} and \Mm{14}.
+
+In the shell $g_-$ has been replaced by $g$, which is close to $g_\delta$ in $C^1$. Outside the collars $g_\delta$ is close to $g_-$ in $C^1$. In the collars the first derivatives of $g_\delta$ are by Lemma~\ref{lem:layer}(iii) convex combinations of those of $g_-$ and of the vacuum metric, up to small errors, and the leaves are close to the sphere $\Sz\cap\So$ or $\Sz\cap\Si$. On this sphere $\theta_+>0$ for both metrics, by \Mm{12}(s) and by \Mm{12}(o) or (i). So $\theta_+>0$ for $g$. The rest follows from Lemmas~\ref{lem:corner} and~\ref{lem:max}.
+\end{proof}
+
+\subsection{The spacetime and its time function}\label{sec:time}
+Let
+\begin{equation}\label{eq:h}
+\begin{aligned}
+h_o(r)&=r-\frac1r,&\qquad h_i(r)&=r-\frac{m^2}{2(r-m)},\\
+p_o=h_o'&=1+\frac1{r^2},&p_i=h_i'&=1+\frac{m^2}{2(r-m)^2},
+\end{aligned}
+\end{equation}
+so that $\hw_o=V_o-h_o(R_o)$ and $\hw_i=V_i-h_i(R_i)$. Continue both functions to $\tau<0$ by $\hw_s(\tau,\cdot)=\hw_s(0,\cdot)+\tau$ and to $\tau>1$ by $\hw_s(\tau,\cdot)=\hw_s(1,\cdot)+\tau-1$. As functions of $\theta_K$ they increase strictly with $\tau$ by \Mm7. Define $\tht$ by
+\begin{itemize}
+\item $\tht=\tau$ in the shell;
+\item $v-h_o(r)=\hw_o(\tht,\theta_K)$ outside and $v-h_i(r)=\hw_i(\tht,\theta_K)$ in the gap for $r>m$;
+\item in the star for $r_s>m$ by
+\begin{equation}\label{eq:tstar}
+W(t)=\bar w(\tht)+x^2\big(\hw_i(\tht,\theta)-\bar w(\tht)\big),\qquad x\le1,
+\end{equation}
+where $\bar w=\frac12(\max_\theta\hw_i+\min_\theta\hw_i)$ and $W(t)=v-h_i(r)$ on the surface of the star at its proper time $t$.
+\end{itemize}
+The spacetime $\Mcal$ consists of the points of the four parts that lie on or above $\Sz$ and have $\tht\le1$, and of the points outside with $\tht\ge1$ and $r>R_{o1}$. Here ``above'' refers to the future. Let $\Se=\{\tht=1\}$ inside $\Si$, in the shell and outside. So beyond $\Se$ in the matter and in the gap, and at $r=R_{o1}$, the spacetime simply ends; a little of the past of $\Sz$ can be added.
+
+\begin{proposition}\label{prop:time}
+$\tht$ is a time function on $\Mcal$. Its levels are spacelike. The part of $\{\tht\le1\}$ in the star and in the gap has a compact closure in $r>m$, and the star is regular there.
+\end{proposition}
+\begin{proof}
+\step{Definition.} Outside and in the gap $\tht$ is uniquely defined, as $\hw_s$ takes every value once. By Lemma~\ref{lem:graph}(iii) the level $\tht=\tau\in[0,1]$ outside starts on $\So$ at the time $\tau$ and then stays outside, and the level in the gap starts on $\Si$. In the gap this level is the curve $v=\hw_i(\tau,\theta_K)+h_i(r)$. The function $\hw_i+h_i(r)-\vst(r)$ increases with $r$, is positive at $r=R_i$ by \Mm{11} and tends to $-\infty$ for $r\to m$. So the level meets the surface of the star exactly once, at a radius larger than $m$. On this surface $\dot r=-b$ and $\dot v=1/(1+b)$ with $b=\sqrt{2m/r}$, so
+\begin{equation}\label{eq:Wprime}
+W'=\dot v-p_i\dot r=\frac1{1+b}+p_ib>0 ,
+\end{equation}
+and $W$ runs from $-\infty$ to $\infty$ as $r_s$ goes from $\infty$ to $m$. The right side of \eqref{eq:tstar} is $(1-x^2)\bar w+x^2\hw_i$. It increases strictly and continuously with $\tht$. So \eqref{eq:tstar} defines $\tht$ in the star. On a level, $t$ is a function of $(x,\theta)$ of class $C^1$. The definitions agree on all common boundaries. For $\tht\le1$ we have $W(t)\le\max\hw_i(1,\cdot)$, so $r_s$ is bounded below by a number larger than $m$. By Lemma~\ref{lem:star}(ii) the star is regular there for small $\epsilon'$, if we note that in the edge only times $t\ge-O(\epsilon')$ occur above $\Sz$.
+
+\step{The levels are spacelike.} In the shell this is \Mm5, for $g_-$ and then for $g$.
+
+\emph{Outside.} Let $\hw'=\partial_{\theta_K}\hw_o$. By \eqref{eq:inverse} $\Sigma_K$ times the norm of $dv-p\,dr-\hw'd\theta_K$ is $\sin^2\theta_K-2p(r^2+1)+p^2(r-1)^2+\hw'^2$. For $p=p_o$
+\begin{equation}\label{eq:eight}
+2p(r^2+1)-p^2(r-1)^2=\frac{(r^2+1)^2(r^2+2r-1)}{r^4}=8+\frac{(r-1)^2(r^4+4r^3-1)}{r^4},
+\end{equation}
+which is at least $8$ for $r\ge\frac34$. Outside $r\ge\frac34$ by \Mm6. So it suffices that $\hw'^2<8-\sin^2\theta_K$, and this is \Mm8, because $\sin^2\theta_K=(1-c)Y_o$ and by \eqref{eq:dthetaK}.
+
+\emph{Gap.} The norm of $dv-p\,dr-\hw'd\theta_K$, $\hw'=\partial_{\theta_K}\hw_i$, is $-2p+fp^2+\hw'^2/r^2$. For $p=p_i$ and $r=m(1+y)$, $y>0$,
+\begin{equation}\label{eq:gapnorm}
+\frac{r^2}{m^2}\,(2p-fp^2)=(1+y)\,p\,\Big[y+3-\frac{y-1}{2y^2}\Big],\qquad p=1+\frac1{2y^2} .
+\end{equation}
+For $y\ge1$ the bracket is at least $4-\frac18$ and $(1+y)p\ge2$. For $y<1$ the bracket is at least $3$, and $(1+y)p\ge3$, because this function decreases on $(0,1]$. So $r^2(2p-fp^2)\ge7m^2$, while $\hw'^2<m^2$ by \Mm9 and \eqref{eq:dthetaK}.
+
+\emph{Star.} The conormal of a level is $W'dt-2x(\hw_i-\bar w)\,dx-x^2\hw'd\theta$. By \eqref{eq:starbounds} its norm is at most
+\[
+-W'^2+(1+o(1))\,\frac{x^2}{r_s^2}\,\big(4(\hw_i-\bar w)^2+\hw'^2\big)\le-W'^2+(1-c)\,\frac{2m^2}{r_s^2}
+\]
+with a constant $c>0$, for small $\epsilon'$: by \Mm9 $2|\hw_i-\bar w|$, which is at most the oscillation of $\hw_i$, and $|\hw'|$ are smaller than $m$. And $r_sW'>r_sb=\sqrt{2mr_s}>\sqrt2\,m$.
+
+\step{Orientation.} The levels are piecewise $C^1$, spacelike, ordered by the values of $\tht$, and they fill each part. So a causal curve crosses each level from one side to the other, and $\tht$ is strictly monotone along it, in the same sense on each part. In the shell $\tht$ increases along $\partial_\tau$, in the star along $\partial_t$. On $\So$ and $\Si$ the vector $\partial_\tau$ is tangent and future also for the vacuum metrics by Lemma~\ref{lem:orient}. So $\tht$ increases to the future everywhere. The replacement of $g_-$ by $g$ in the shell is small in $C^0$ and does not change this.
+\end{proof}
+
+At the centre of the star the levels are only as smooth as the function $x^2\hw_i(\cdot,\theta)$, that is $C^1$; where we need smooth slices we smooth them there.
+
+\subsection{The domain of dependence}
+
+\begin{lemma}\label{lem:gronwall}
+In the extremal Kerr metric no future causal curve goes from $r\le1$ to $r>1$.
+\end{lemma}
+\begin{proof}
+At $r=1$ we have $\Sigma_K\nabla r=2\partial_v+\partial_\varphi$, which is null and points to the future. So on compact sets $\nabla r$ differs from a future causal vector by $O(|r-1|)$. Along a future causal curve that is parametrised by $T=v-r$ this gives $\dot r\le C|r-1|$. By Gronwall's lemma $r-1$ does not become positive if it is not positive at the beginning. In the same way a curve that starts with $r<1$ does not reach $r=1$.
+\end{proof}
+
+\begin{proposition}\label{prop:domain}
+$D^+(\Sz)$ contains $\{\tht\le1\}$ and all points outside with $\tht\ge1$ and $r\ge1$.
+\end{proposition}
+\begin{proof}
+Let $\tht(q)\le1$, and follow a past inextendible causal curve from $q$. As long as it does not meet $\Sz$ it stays in $\{\tht\le\tht(q)\}\subset\Mcal$. Outside $v-h_o(r)\ge w_o(0,\cdot)+\frac1r$ above $\Sz$, so $\tht$ is bounded below, and $T=v-r$ is bounded. In Kerr--Schild coordinates $g=\eta+H\ell\ell$ with $H>0$. So causal vectors of $g$ are causal for $\eta$, and outside $|\vec x|$ changes at most by the change of $T$. The parts of shell, gap and star in question have compact closures. Therefore the curve stays in a compact set, which contradicts Lemma~\ref{lem:trap}, unless it meets $\Sz$. This set may touch the level $\tht=1$, where $\Mcal$ ends in the matter and in the gap. Lemma~\ref{lem:trap} applies also then, because for $\tau$ a little larger than $1$ the metric in the shell is still defined (Proposition~\ref{prop:exact}) and the strict inequalities persist. So with the functions $\hw_o$, $\hw_i$ of the data file for these $\tau$ the metric and the time function $\tht$ are defined in a neighbourhood of the set.
+
+Let $q$ be outside with $\tht(q)>1$ and $r(q)\ge1$. By Lemma~\ref{lem:gronwall} a causal curve from $q$ into the past stays in $r\ge1$ as long as it is in $\tht\ge1$. So it does not reach the end $r=R_{o1}<1$ of $\Mcal$. It stays in a compact set until it reaches $\tht=1$, by the same argument, and there the first part applies.
+\end{proof}

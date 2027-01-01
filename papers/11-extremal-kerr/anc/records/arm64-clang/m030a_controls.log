@@ -1,0 +1,77 @@
+data    nu reversed (current into the past)                  body   refused, code 1 at (tau,p,X)=[0.0312, 0.9375, 0.9375]
+data    nu*1.3 (current too long)                            body   refused, code 1 at (tau,p,X)=[0.0312, 0.9375, 0.9375]
+data    nu*0.7 (current too short)                           body   refused, code 1 at (tau,p,X)=[0.0312, 0.9375, 0.9375]
+data    omega reversed                                       body   refused, code 1 at (tau,p,X)=[0.0312, 0.9375, 0.9375]
+data    P*1.2                                                body   refused, code 1 at (tau,p,X)=[0.0312, 0.9375, 0.9375]
+data    P*0.8                                                body   refused, code 1 at (tau,p,X)=[0.0312, 0.9375, 0.9375]
+data    outer nu*0.7                                         outer  refused, code 1 at (tau,p,X)=[0.0312, 0.0, 0.9688]
+data    outer nu*1.5                                         outer  refused, code 1 at (tau,p,X)=[0.0312, 0.0, 0.9688]
+data    outer omega reversed                                 outer  refused, code 2 at (tau,p,X)=[0.0002, 0.0, 0.6485]
+data    inner nu*0.7                                         inner  refused, code 1 at (tau,p,X)=[0.0312, 0.0, 0.9688]
+data    inner nu*1.5                                         inner  refused, code 1 at (tau,p,X)=[0.0312, 0.0, 0.9688]
+data    inner omega+0.5                                      inner  refused, code 1 at (tau,p,X)=[0.0312, 0.0, 0.9688]
+data    outer mass-spin: a=0.9 with unchanged coefficients   body   refused, code 1 at (tau,p,X)=[0.0312, 0.9375, 0.9375]
+data    inner mass 0.4500 (3/2 of the true one)              inner  refused, code 1 at (tau,p,X)=[0.0312, 0.0, 0.9688]
+data    inner mass 0.3500 (7/6 of the true one)              inner  refused, code 1 at (tau,p,X)=[0.0312, 0.0, 0.9688]
+data    inner mass 0.2500 (5/6 of the true one)              inner  refused, code 1 at (tau,p,X)=[0.0312, 0.0, 0.9688]
+data    a=-1                                                 outer  refused, code 1 at (tau,p,X)=[0.0312, 0.0, 0.9688]
+data    R1=1.05                                              outer  refused, code 1 at (tau,p,X)=[0.1562, 0.0, 0.9688]
+geometry V_o bent by 2 L_1(c)                                                   M12o Kerr tau=0              refused, code 1 in job 0
+geometry V_o bent by 5 L_1(c)                                                   M6 M7 M8 outer surface       refused, code 1 in job 0
+geometry V_i bent by m L_1(c)                                                   M6 M7 M9a M11 inner surface  refused, code 1 in job 0
+geometry V_i bent by m L_1(c)                                                   M9b spread                   refused, code 23 in job 0
+geometry V_i lower by 6.930 m: below v_a                                        M14 tau=0                    refused, code 1 in job 0
+geometry r0=1.95 m                                                              M16 R_i>2m up to tau_b       refused, code 1 in job 0
+geometry r1=r0+0.1                                                              M10 fall of r, inner         refused, code 2 in job 27
+geometry R1=R0+0.1                                                              M10 fall of r, outer         refused, code 1 in job 21
+geometry v_c<v_1                                                                M14 M15 tau_b                refused, code 1 in job 0
+geometry r_c=1.99 m                                                             M12i gap tau_b               refused, code 1 in job 0
+geometry r_a=r0+0.01 m                                                          M14 tau=0                    refused, code 1 in job 0
+geometry v_c later by m/2                                                       M14 M15 tau_b                refused, code 1 in job 0
+number  r1=2m                                                                  refused, exact comparison
+number  r1=2m(1+2^-52)                                                         refused, exact comparison
+number  R1=1                                                                   refused, exact comparison
+number  m=1                                                                    refused, exact comparison
+number  a=1-2^-53                                                              refused, exact comparison
+number  M11 star outside: v*=V_i(1)+20m                                        refused, 1
+number  M13 signals from tau_b at which R_o<1                                  refused, 20
+number  M14 r_a=r_i(0)+m/100                                                   refused, 1
+number  M14 star much earlier: v*=v*-20m                                       refused, 1
+number  M15 v_c=max V_i(tau_b)+m/100                                           refused, 1
+number  M15 v_1=v_*                                                            refused, 1
+number  M15 v_1=v_c-2r_c-m/100                                                 refused, 1
+number  M15 r_c=max R_i(tau_b)+m/100                                           refused, 1
+number  M16 tau_b at which R_i<2m                                              refused, 1
+number  M12(i) v_c=v_c+40m, r_c=2.01m: slice not spacelike                     refused, 1
+formula unchanged program                                    0 boxes not contained
+formula trace term 1/2 R g                                   seen in body
+formula sign of the curvature term                           seen in body
+formula one second derivative                                seen in body
+formula current: x*om                                        seen in body
+formula bubble 4u(1-u)                                       seen in body, cond 1
+formula weight of the inner side                             seen in body, cond 1, inner, outer
+formula chain rule u''                                       seen in body
+formula coefficient Hp-Hm                                    seen in body, cond 1, inner, outer
+formula w=2Mr/Sigma                                          seen in body, cond 1, inner, outer
+formula mass of the inner side                               seen in body, cond 1, cond 3, cond 4, cond b1, cond c3, cond c4, inner, outer
+formula spin sign in Kerr-Schild (layer)                     seen in outer
+formula direction of the normal                              seen in inner, outer
+formula direction of the inner normal only                   seen in inner
+formula sign of K                                            seen in inner, outer
+formula l*phi rotation                                       seen in inner, outer
+formula expansion: Christoffel sign (Kerr, gap)              seen in cond 2, cond 3, cond 4
+formula expansion: other null direction                      seen in cond 2, cond 3, cond 4
+formula expansion: second derivatives left out               seen in cond 2, cond 3, cond 4
+formula spin of the rescaled Kerr metric                     seen in cond 2
+formula shell spheres: curvature 1/rho                       seen in cond 1
+formula signal speed: other root                             seen in cond 1
+formula signal speed: no rotation                            seen in cond 1
+formula D_s f: slip term                                     seen in cond b0, cond b1
+formula M8: 1/R                                              seen in cond b0
+formula star: F(s)                                           seen in cond 3, cond b1, cond c3, cond c4
+formula logarithm                                            seen in cond b1, cond c3, cond c4, elem 2 NOT CONTAINED
+formula remainder of a product left out                      seen in body, cond 2, cond b0, cond b1, outer
+formula remainder of 1/a left out                            seen in cond b1, elem 0 NOT CONTAINED
+formula remainder of sqrt halved                             seen in elem 1 NOT CONTAINED
+formula remainder of log left out                            seen in elem 2 NOT CONTAINED
+controls 76 not caught 0

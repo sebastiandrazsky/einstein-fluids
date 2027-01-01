@@ -1,0 +1,89 @@
+{
+"file": "m030a.json",
+"file_sha256": "6ae9caf3d5af6eb2295e2d890983302e584b98038afcb311adc75373b7a03204",
+"data_sha256": "cde67ac8a08d78fd64eb06cd5216a529d21c1be6d6224776ee92c59077724ddf",
+"source_sha256": "363cd2ea1120f679809260a657723a1440f56b6ba7a0cb385861979f21a08b15",
+"driver_sha256": "6422a2f12560daec24be994399f08ac3085ffbb318ddf09cb435022912ea2ea2",
+"wrapper_sha256": "9dddb48caa991ce659ae096b03e52cdad4c0b78f20cf090f545ff2e5f63b0154",
+"constants": {
+"taub": "5/32",
+"vstar": "-38/5",
+"ra": "9/4",
+"rc": "9/4",
+"vc": "1/2",
+"v1": "-3/2",
+"dm": "1/2048",
+"da": "0"
+},
+"compiler": "clang++: Ubuntu clang version 21.1.8 (6ubuntu1)",
+"flags": [
+"-O2",
+"-std=c++17",
+"-ffp-contract=off",
+"-shared",
+"-fPIC"
+],
+"machine": "Linux aarch64",
+"taylor_degree": 4,
+"N": 128,
+"slabs_M9_spread": 128,
+"signal_step": "1/512",
+"signal_strips": 16,
+"slab_at_tau_b": "1/8192"
+} 
+exact {'a=1': True, '0<m<1': True, 'r1<2m (M6)': True, 'R1<1 (M6)': True, '0<rb<1': True}
+0 jobs taken from the stored record, 1049 to do
+... 1 of 1049 jobs, 0s
+... 33 of 1049 jobs, 0s
+... 65 of 1049 jobs, 0s
+... 97 of 1049 jobs, 0s
+... 129 of 1049 jobs, 0s
+... 161 of 1049 jobs, 0s
+... 193 of 1049 jobs, 0s
+... 225 of 1049 jobs, 0s
+... 257 of 1049 jobs, 0s
+... 289 of 1049 jobs, 0s
+... 321 of 1049 jobs, 0s
+... 353 of 1049 jobs, 0s
+... 385 of 1049 jobs, 0s
+... 417 of 1049 jobs, 0s
+... 449 of 1049 jobs, 0s
+... 481 of 1049 jobs, 0s
+... 513 of 1049 jobs, 0s
+... 545 of 1049 jobs, 0s
+... 577 of 1049 jobs, 0s
+... 609 of 1049 jobs, 0s
+... 641 of 1049 jobs, 0s
+... 673 of 1049 jobs, 4s
+... 705 of 1049 jobs, 5s
+... 737 of 1049 jobs, 5s
+... 769 of 1049 jobs, 5s
+... 801 of 1049 jobs, 5s
+... 833 of 1049 jobs, 5s
+... 865 of 1049 jobs, 5s
+... 897 of 1049 jobs, 5s
+... 929 of 1049 jobs, 11s
+... 961 of 1049 jobs, 16s
+... 993 of 1049 jobs, 24s
+... 1025 of 1049 jobs, 40s
+M6 M7 M8 outer surface           PROVED     boxes 2048 evaluations 2048 smallest slack 8.81e-01 cpu s 0.0
+M6 M7 M9a M11 inner surface      PROVED     boxes 2048 evaluations 2048 smallest slack 8.10e-01 cpu s 0.0
+M9b spread                       PROVED     boxes 4096 evaluations 4096 smallest slack 6.84e-01 cpu s 0.0
+M10 fall of r, outer             PROVED     boxes 2048 evaluations 2048 smallest slack 9.06e-01 cpu s 0.0
+M10 fall of r, inner             PROVED     boxes 2048 evaluations 2048 smallest slack 9.12e-01 cpu s 0.0
+M12s shell tau=0                 PROVED     boxes 192 evaluations 320 smallest slack 5.04e-02 cpu s 0.2
+M12s shell tau_b                 PROVED     boxes 101 evaluations 138 smallest slack 9.24e-04 cpu s 0.1
+M12o Kerr tau=0                  PROVED     boxes 79 evaluations 94 smallest slack 3.20e-01 cpu s 0.0
+M12o Kerr tau_b                  PROVED     boxes 113 evaluations 162 smallest slack 9.75e-03 cpu s 0.1
+M12i gap tau=0                   PROVED     boxes 241 evaluations 418 smallest slack 2.59e-02 cpu s 0.1
+M12i gap tau_b                   PROVED     boxes 143 evaluations 222 smallest slack 2.50e-02 cpu s 0.1
+M13 signals                      PROVED     boxes 3009 evaluations 3009 smallest slack 1.47e-01 cpu s 31.4 tau_e<=0.53125, R_o>=1.0721 until then, 3009 steps
+M14 tau=0                        PROVED     boxes 16 evaluations 16 smallest slack 9.94e-01 cpu s 0.0
+M14 M15 tau_b                    PROVED     boxes 16 evaluations 16 smallest slack 8.37e-01 cpu s 0.0
+M16 R_i>2m up to tau_b           PROVED     boxes 16 evaluations 16 smallest slack 7.27e-01 cpu s 0.0
+M2 outer layer                   PROVED     boxes 4047 evaluations 6046 smallest slack 8.27e-04 cpu s 6.5
+M3 inner layer                   PROVED     boxes 2470 evaluations 2892 smallest slack 1.02e-03 cpu s 3.5
+M1 M4 M5 body                    PROVED     boxes 243974 evaluations 479756 smallest slack 1.60e-05 cpu s 519.7
+times {'R_i-2m': {'positive_on': [0, 0.4296875], 'negative_on': [0.45703125, 1]}, 'R_o-1': {'positive_on': [0, 0.7421875], 'negative_on': [0.890625, 1]}}
+ALL CONDITIONS M1 TO M16 ARE PROVED for m030a.json data cde67ac8a08d78fd wall 63 s
+interval {'a': ['1', '1'], 'm': ['5395523459822387/18014398509481984', '5413115645866803/18014398509481984'], 'exact': {'M9b_spread_below_m0_minus_dm': True, 'r1_below_2m': True, 'm_between_0_and_1': True}}

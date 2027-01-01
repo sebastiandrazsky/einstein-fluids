@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the paper you use. For the formal proofs and programs cite this repository. The licence field refers to the code; the papers have their own terms, see papers/LICENSE.md."
 title: "Smooth data, many futures: Einstein's equations with a perfect fluid. Papers, formal proofs and numerical checks"
 type: software
-version: "1.2"
+version: "1.3"
 date-released: 2027-01-01
 license: Apache-2.0
 url: "https://github.com/sebastiandrazsky/einstein-fluids"
@@ -41,4 +41,7 @@ references:
     authors: [{family-names: Drazsky, given-names: Sebastian}]
   - type: unpublished
     title: "How fast a small difference grows along a slip surface in a slightly viscous fluid: a two-sided law"
+    authors: [{family-names: Drazsky, given-names: Sebastian}]
+  - type: unpublished
+    title: "From Schwarzschild to extremal Kerr by infalling dust, and the third law of black hole thermodynamics"
     authors: [{family-names: Drazsky, given-names: Sebastian}]

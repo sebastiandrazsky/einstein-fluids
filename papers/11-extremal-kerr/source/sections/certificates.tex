@@ -1,0 +1,101 @@
+\section{The inequalities are proved by computer}\label{sec:certificates}
+
+Theorem~\ref{thm:C} is proved by interval arithmetic \cite{Tucker2011}: every operation is carried out with bounds for the rounding error, so a computation with a box of arguments gives an interval that contains all values on this box. If on finitely many closed boxes that cover the set in question the intervals for the differences of the two sides are positive, the inequality is proved. This is a proof if the programs, the compiler and the processor do what they should. All programs, data and records are in \cite{PackageE}.
+
+\subsection{What is computed}\label{sec:method}
+\emph{Reduction.} Everything is symmetric about the axis and under $z\mapsto-z$. So \Mm1, \Mm4 and \Mm5 are statements about functions of three variables, $\tau$, $\varrho$ and the polar angle in the upper half space, and the others concern functions of two variables, with one more parameter in \Mm{12}. The Einstein tensor of \eqref{eq:shell} is computed from the exact first and second derivatives of the polynomials; no difference quotients are used. For \Mm1 to \Mm3 the three conditions in \eqref{eq:cone} are replaced by equivalent ones that do not contain the quotient $\frac1nJJ$: the symmetric matrix
+\[
+\begin{pmatrix}\hT^{ab}&\hJ^a\\ \hJ^b&n\end{pmatrix}
+\]
+is positive definite and $-g(\hJ,\hJ)>n^2$. That a matrix $M$ is positive definite on a box is shown with an approximate inverse $W$ of a triangular factor: $WMW^{\mathsf T}$ is close to the unit matrix, and this is checked with error bounds.
+
+\emph{Taylor models.} Plain interval arithmetic would overestimate the ranges far too much, since the Einstein tensor is built from thousands of coefficients. Both programs represent every function on a box by a polynomial of degree $4$ in the normalised variables and an interval for the remainder (a Taylor model). Boxes on which the test fails are halved. If all pieces are accepted in the end, the inequality is proved on the whole closed set.
+
+\emph{Slices and signals.} \Mm{12} is tested as it is stated, with the parameter $e$ or $\varrho$ as one of the variables, including $e=0$. For \Mm{13} the region between $\Si$ and $\So$ is crossed by a broken line with finitely many pieces, in strips of the polar angle. On each piece it is proved that the speed $s$ is larger than the slope of the line. So no solution that starts at $\tau_b$ can stay below the line, and the line reaches $\varrho=1$ at a time $\tau_E$ up to which $R_o>1$ is proved. The slopes and the steps are rational numbers, and the sum is taken exactly.
+
+\emph{Exact statements.} $a=1$, $R_{o1}<1$, $R_{i1}<2m$ and similar statements about single numbers are checked in rational arithmetic. The number $r_b$ is the floating point number nearest to the square root of a parameter of the file. The first program takes this number as exact. The second one works with an interval that contains it and the exact square root, and so proves the inequalities for both.
+
+\subsection{The two programs}\label{sec:programs}
+The programs were written separately, by different sessions of the AI system. The first one uses the variable $\tan\frac\theta2$ for the whole quarter circle, the second one two charts, with $\cos\theta$ near the equator and $\sin\theta$ near the axis. They have different formulas for the metric and its derivatives, different covers and different error bounds. They agree on all seven files. Table~\ref{tab:boxes} shows the amount of work.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{first program} & \multicolumn{2}{c}{second program}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+file & shell & both layers & shell & both layers\\
+\midrule
+\texttt{m030a} & $201\,579$ & $4\,213$ & $444\,728$ & $2\,436$\\
+\texttt{m030b} & $489\,268$ & $7\,935$ & $587\,713$ & $4\,563$\\
+\texttt{m010} & $141\,725$ & $6\,847$ & $494\,052$ & $5\,021$\\
+\texttt{m490} & $694\,709$ & $7\,997$ & $245\,761$ & $2\,242$\\
+\texttt{m501} & $853\,701$ & $8\,161$ & $254\,652$ & $2\,605$\\
+\texttt{m547} & $3\,891\,920$ & $34\,559$ & $718\,779$ & $6\,355$\\
+\texttt{m583} & $9\,645\,491$ & $45\,390$ & $863\,113$ & $6\,480$\\
+\bottomrule
+\end{tabular}
+\vspace{6pt}
+\caption{Numbers of accepted boxes for the conditions in the shell, \Mm1, \Mm4, \Mm5, and on the two boundaries, \Mm2 to \Mm5.}\label{tab:boxes}
+\end{table}
+
+\emph{What they share.} Both express $G^{ab}$ in the same way through the components of the Riemann tensor, and both invert the metric by the same formula with minors. Their arithmetic and the test for positive matrices come from two earlier programs of the same project, and they are compared with the same reference values. The conditions are written down only once, in Section~\ref{sec:data}. So an error in this list, or a wrong step in the proof of Theorem~\ref{thm:M}, would not be seen by either.
+
+\emph{Tests.} An independent program computes the metric, the Einstein tensor, the surface layers and the other quantities with $50$ decimal digits, from the definitions and by difference quotients. These values have to lie in the intervals of both programs, at random points of random boxes. A further program, written from the text of the conditions alone, was compared with the first one at $400$ random points for $71$ quantities, which agreed. The cover of the first program was checked a second time in rational arithmetic on parts of the shell. Finally, both programs were given falsified input: data with one group of coefficients changed, constants for which a condition is false, and, for the first program, its own source with one formula changed. For the first program there are $76$ such cases for each file. Each error was seen.
+
+\emph{All masses in an interval.} For Theorem~\ref{thm:C}\ref{C:interval} the first program was given one more variable, $m=m_0+2^{-11}\lambda$ with $-1\le\lambda\le1$, where $m_0$ is the mass in \texttt{m030a}. All boxes are tested for all $\lambda$ at once. The second program has no such version, so this part has only been proved once.
+
+\subsection{The numbers of the seven examples}\label{sec:numbers}
+Table~\ref{tab:events} lists where and when the things described in Theorem~\ref{thm:M} happen. The times and radii are proved by interval arithmetic with the first program and are rounded outwards.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+& \texttt{m030a} & \texttt{m030b} & \texttt{m010} & \texttt{m490} & \texttt{m501} & \texttt{m547} & \texttt{m583}\\
+\midrule
+mass $m$ & $0.3$ & $0.3$ & $0.1$ & $0.4902$ & $0.5009$ & $0.5474$ & $0.5827$\\
+shell on $\Sz$, $r$ from & $1.200$ & $2.200$ & $2.199$ & $1.007$ & $1.021$ & $1.121$ & $1.191$\\
+\hphantom{shell on $\Sz$, $r$} to & $2.106$ & $2.703$ & $3.809$ & $1.414$ & $1.363$ & $1.632$ & $1.444$\\
+star on $\Sz$, $r_a$ & $2.25m$ & $2.6m$ & $4m$ & $2.046m$ & $2.034m$ & $2.046m$ & $2.042m$\\
+$\vstar$ & $-2.28$ & $-3.585$ & $-5.37$ & $-0.841$ & $-0.445$ & $-0.929$ & $-0.693$\\
+$r=2m$ outermost, $v_c-\vstar$ & $8.1m$ & $13.35m$ & $49.6m$ & $0.634m$ & $0.296m$ & $0.167m$ & $0.210m$\\
+marginally trapped, $v_i-\vstar\ge$ & $9.90m$ & $14.09m$ & $75.57m$ & $2.32m$ & $1.87m$ & $2.32m$ & $2.26m$\\
+$\Si$ passes $r=2m$, $v$ from & $0.690$ & $0.643$ & $2.187$ & $0.300$ & $0.493$ & $0.342$ & $0.628$\\
+\hphantom{$\Si$ passes $r=2m$, $v$} to & $0.746$ & $0.663$ & $2.193$ & $0.852$ & $1.075$ & $0.447$ & $0.863$\\
+$\So$ passes $r=M$, $v$ from & $2.411$ & $3.343$ & $2.898$ & $9.790$ & $10.15$ & $41.68$ & $57.33$\\
+\hphantom{$\So$ passes $r=M$, $v$} to & $4.115$ & $4.842$ & $5.390$ & $10.38$ & $11.53$ & $58.45$ & $67.06$\\
+$T_0\le$ & $3.934$ & $4.158$ & $4.552$ & $10.55$ & $11.03$ & $58.56$ & $67.71$\\
+$\min\hw_o(1,\cdot)-1\ge$ & $4.204$ & $4.731$ & $5.595$ & $9.137$ & $9.285$ & $72.36$ & $74.26$\\
+\bottomrule
+\end{tabular}
+\vspace{6pt}
+\caption{Events for the seven data files. Lengths are in units of $M$, except in the rows marked with $m$. $m$, $r_a$, $\vstar$ and $v_c-\vstar$ are rounded values of the exact numbers in Table~\ref{tab:constants}. An interval means that the value depends on the angle or is known up to this interval. For \texttt{m490} and \texttt{m501} the last two rows give no $T$ with $\Sf(T)\subset D^+(\Sz)$.}\label{tab:events}
+\end{table}
+
+For the four files with the larger masses the first stage is short with the given constants, because star and shell start close to each other: on $\Sz$ the shell begins at $r=2.04\,m$ to $2.06\,m$. By Proposition~\ref{prop:long} the same shells give examples with a first stage of any length. The final slices $\Sf(T)$ exist for all seven files. For five of them some of these slices lie in $D^+(\Sz)$. For \texttt{m490} and \texttt{m501} this is not shown; the part $r\ge M$ of $\Sf(T)$ and all slices $\Sb(v_1)$ lie in $D^+(\Sz)$ there, too.
+
+\emph{Distance of the event horizon.} Table~\ref{tab:distance} contains the bound of Proposition~\ref{prop:distance}. While $r=2m$ is the outermost apparent horizon, the event horizon is close to it at first and then moves away, with a distance that grows by a factor $\mathrm e$ in the advanced time $4m$ as long as it is small. For the four larger masses we have no such bound.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+$v-\vstar$ & $0$ & $2m$ & $5m$ & $10m$ & $20m$ & $30m$ & $40m$\\
+\midrule
+\texttt{m030a} & $0.0834$ & $0.132$ & $0.248$\\
+& $0.0873$ & $0.137$ & $0.258$\\[2pt]
+\texttt{m030b} & $0.0242$ & $0.0393$ & $0.0798$ & $0.238$\\
+& $0.0243$ & $0.0394$ & $0.0800$ & $0.239$\\[2pt]
+\texttt{m010} & $5.70\cdot10^{-6}$ & $9.39\cdot10^{-6}$ & $1.99\cdot10^{-5}$ & $6.94\cdot10^{-5}$ & $8.45\cdot10^{-4}$ & $0.0102$ & $0.113$\\
+& $7.77\cdot10^{-6}$ & $1.29\cdot10^{-5}$ & $2.72\cdot10^{-5}$ & $9.47\cdot10^{-5}$ & $1.16\cdot10^{-3}$ & $0.0139$ & $0.148$\\
+\bottomrule
+\end{tabular}
+\vspace{6pt}
+\caption{In the gap the event horizon lies in $2m<r\le2m(1+x)$. The table contains proved upper bounds for $x$, rounded upwards, in the first line by the second program and in the second line by the first one. An empty place means that the method gives no bound.}\label{tab:distance}
+\end{table}
+
+\emph{Numbers that are not proved.} The following was computed in ordinary floating point arithmetic, and no proof uses it. The rest mass of the shell is $0.211M$, $0.175M$, $0.318M$, $0.128M$, $0.150M$, $0.144M$, $0.154M$, in the order of the table. On the equator of $\So$ $\frac{dr}{d(v-r)}$ is $-0.58$, $-0.75$, $-0.83$, $-0.19$, $-0.16$, $-0.31$, $-0.20$ for $\tau=0$ and between $-0.004$ and $0$ for $\tau=1$, because there the surface moves slowly near $r=M$. On the slices $\tau=\mathrm{const}$ the spheres of the shell next to $\Si$ become outer trapped at all angles at $\tau=0.39$, $0.54$, $0.93$, $0.58$, $0.73$, $0.32$, $0.73$.
+
+\subsection{Weak points}\label{sec:weak}
+The reserve in the conditions is small. For the cone $\Cc$ in \Mm1 to \Mm3 two numbers measure it: $|J|/n-1$, and the smallest eigenvalue of $A$ divided by $n$, with $A$ from \eqref{eq:cone} and in an orthonormal frame whose first vector is $J/|J|$. The conditions say that both are positive, for the pair in the shell and for those of the two layers. The smallest values of the two that we found in the shell and on both boundaries are $0.17$, $0.20$, $0.14$, $0.09$, $0.16$, $0.06$, $0.12$, in the order of Table~\ref{tab:events} (computed, rounded downwards). In \Mm{12}(o) the null expansion times the radius, with $l_+$ normalised by $l_+^v=1$, is as small as $0.02$ at $\So$ on the slice $\tau=\tau_b$ of \texttt{m030a} (computed). The numbers $\delta$, $\epsilon'$, $1-q$ and $\eta_0$ in the construction are chosen after the file. They exist, because they have to respect finitely many strict inequalities on compact sets, but we give no values for them.

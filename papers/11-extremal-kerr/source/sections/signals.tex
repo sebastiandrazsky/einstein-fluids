@@ -1,0 +1,66 @@
+\section{Signals to infinity, and the final event horizon}\label{sec:signals}
+
+\subsection{Points from which infinity can be reached}
+
+\begin{lemma}\label{lem:rays}
+\begin{enumerate}
+\item For every $\theta_K$ there is exactly one $N(\theta_K)\in(0,1)$ such that $\So$ has the radius $1$ at this angle and at the time $\tau=N(\theta_K)$. Before it $R_o>1$ and after it $R_o<1$. The function $N$ is continuous.
+\item A point outside or on $\So$ with $r>1$ is visible.
+\item $\Vc$ is open.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) At a fixed angle $\theta_K$ $R_o$ is larger than $1$ for small $\tau$ by \Mm{13} and smaller than $1$ for $\tau=1$ by \Mm6. By \Mm{10} it decreases strictly wherever it is at least $1$, so it takes the value $1$ once and then stays below. The function $N$ is continuous by the implicit function theorem.
+
+(ii) The outgoing principal null ray has constant $\theta_K$ and
+\[
+\frac{dr}{dv}=\frac{(r-1)^2}{2(r^2+1)}>0 .
+\]
+$\varrho_o(v,\theta_K)$ decreases in $v$ as long as it is at least $1$, and later it is smaller than $1$. So a ray that starts with $r\ge\varrho_o$ and $r>1$ does not meet $\So$ again, and $r\to\infty$.
+
+(iii) Let $\mathcal O$ be the open set of all points outside with $r>1$. By (ii) $\Vc=J^-(\mathcal O)$. If $p$ is joined to $q\in\mathcal O$ by a future causal curve, then $p$ is joined by a timelike curve to a point of $\mathcal O$ shortly after $q$. So $\Vc=I^-(\mathcal O)$, and this set is open.
+\end{proof}
+
+\begin{lemma}\label{lem:signals}
+Every point of $\Sz$ is visible. So is every point with $\tht\le\tau_b$ in the closed shell, and every point with $\tht\le\tau_b$ outside.
+\end{lemma}
+\begin{proof}
+\step{Outside.} For $\tht\le\tau_b$ we have $r\ge R_o(\tht,\cdot)>1$ by Lemma~\ref{lem:graph}(iii) and \Mm{13}. Lemma~\ref{lem:rays}(ii) applies.
+
+\step{Shell.} Let $\theta$ be fixed and $s$ as in \Mm{13}. Then $s>0$, since $\partial_\tau$ is timelike. Let $\kappa>0$ be small and let $\varrho(\tau)$ solve $\dot\varrho=s-\kappa$. With a suitable component along $\partial_\varphi$ this is a future timelike curve for $g_-$, and so it is for $g$, which is close to $g_-$ in $C^0$. For small $\kappa$ the solution with $\varrho(\tau_b)=r_b$ reaches $\varrho=1$ at a time at which $R_o>1$, by \Mm{13}. Two solutions of the same equation do not cross. So every solution that starts with $\tau\le\tau_b$ and $\varrho\in[r_b,1]$ reaches $\So$ not later, and Lemma~\ref{lem:rays}(ii) applies.
+
+\step{Gap.} Let $U_i(\tau,\theta_K)$ be the value of $U$ on $\Si$; it is defined for $\tau\le\tau_b$ by \Mm{16}. At fixed angle $\Sz$ is a spacelike curve in the $(v,r)$ plane with $r>2m$, which is the quadrant where $v$ increases and $U$ decreases to the outside. So on it $U_i(0,\theta_K)\le U\le U(v_a,r_a)$, and by \Mm{14} $U(v_a,r_a)<U_i(\tau_b,\theta_K)$. Follow the outgoing radial light ray from a point $p\in\Sz$, that is $U=\mathrm{const}$ at a fixed angle. Note that $U$ decreases with $r$ at fixed $v$. So at $v=V_i(0,\theta_K)$ the ray is not outside $\Si$, and at $v=V_i(\tau_b,\theta_K)$ it is outside. Therefore it meets $\Si$ at a time $\tau\le\tau_b$. Continue as in the shell.
+
+\step{Star.} In the core a radial ray satisfies $d\eta=-dx$. So a ray that starts on $\Sz$ at $x$ reaches the edge with $\eta=\eta_a-(1-q)(1-x)+o(1)$, where $o(1)$ is the effect of the rounding at the centre and of $\epsilon'$. It crosses the edge in a time $O(\epsilon')$ by the upper bound for $\mathsf R_x$ in \eqref{eq:starbounds}. So it leaves the star at a point as close as we like to the sphere $(v_a,r_a)$, if $q$ is close to $1$ and the rounding and $\epsilon'$ are small. There $U<U_i(\tau_b,\cdot)$ for all angles, by \Mm{14}. Continue as in the gap.
+
+This proves the claim for the four pieces of $\Sz$ before the smoothing at the corners. The smoothing changes $\Sz$ as little as we like and only near compact sets, so $\Sz$ stays in the open set $\Vc$.
+\end{proof}
+
+\subsection{The final event horizon}
+
+\begin{proposition}\label{prop:finalevent}
+Let $\tau_1=\max_{\theta_K}N(\theta_K)<1$. A point with $\tht\ge\tau_1$ is visible if and only if it lies outside and has $r>1$. So for $\tht>\tau_1$ the event horizon $\Hc$ is exactly the set $r=1$ outside the matter, the horizon of extremal Kerr.
+\end{proposition}
+\begin{proof}
+One direction is Lemma~\ref{lem:rays}(ii). Let $\gamma$ be a future causal curve that starts at a point with $\tht\ge\tau_1$ that is not in the open set $\mathcal O$ of points outside with $r>1$, and suppose that it enters $\mathcal O$. Let $p$ be the last point before this. Then $p\in\partial\mathcal O$. If $p$ lies outside, then $r(p)=1$. If $p\in\So$, then $r(p)\ge1$ by continuity and $r(p)\le1$ because $\tht(p)\ge\tau_1$, so again $r(p)=1$. After $p$ the curve is outside with $r>1$. This contradicts Lemma~\ref{lem:gronwall}.
+\end{proof}
+
+On $\So$ the advanced time $v$ is bounded. So from a finite advanced time on the black hole is exactly extremal.
+
+\subsection{Trapped spheres cannot be seen}
+That a trapped surface is hidden behind the event horizon is a well-known theorem \cite[Proposition~9.2.1]{HawkingEllis1973}. Since $\Mcal$ has an end inside and $g$ is only of class $C^2$, we give the short proof for the case that we need.
+
+\begin{lemma}\label{lem:hidden}
+Let $S$ be a sphere $v,r=\mathrm{const}$, $r<2m$, in the gap, above $\Sz$ and in $\{\tht<1\}$. No point of $S$ is visible.
+\end{lemma}
+\begin{proof}
+Suppose that a point of $S$ is visible. Then a future causal curve from $S$ ends with an outgoing principal null ray. Let $\theta_0$ be its angle $\theta_K$. For large $r_1>1$ it passes the curve $Z$ with $r=r_1$, $\theta_K=\theta_0$ and constant $\varphi_K$ on which $v$ runs, for a suitable $\varphi_K$. So $J^+(S)$ contains a point of $Z$. It does not contain the point of $Z$ on $\Sz$, because a future causal curve crosses the spacelike hypersurface $\Sz$ only from the past to the future. Hence there is a point $q\in Z\cap\partial J^+(S)$.
+
+\step{A geodesic to $q$.} Causal curves from $S$ to points near $q$ stay above $\Sz$ and in $\{\tht\le\tht(q)+1\}$, and outside in a region where $r$ is bounded. Near $q$ we have $r>1$. So by Lemma~\ref{lem:gronwall} these curves have $r>1$ at all their points with $\tht\ge1$, and they do not come near the end $r=R_{o1}<1$ of $\Mcal$. By the proof of Proposition~\ref{prop:domain} they stay in a compact set, to which Lemma~\ref{lem:trap} applies. By Lemma~\ref{lem:trap} they have a limit curve from $S$ to $q$. Since $q$ is not an interior point of $J^+(S)$, this curve is a null geodesic $\gamma$ that is orthogonal to $S$ and has no focal point of $S$ before $q$ \cite[Section~4.5]{HawkingEllis1973}. Let $s$ be its affine parameter, $s=0$ on $S$, normalised such that $\dot\gamma(0)$ is one of two fixed future null normals $l_\pm$ of $S$ that are invariant under rotations. Both expansions $\theta_\pm$ of $S$ are negative. Raychaudhuri's equation with $\Ric(\dot\gamma,\dot\gamma)=8\pi\eps\,g(u,\dot\gamma)^2\ge0$ gives $\dot\theta\le-\frac12\theta^2$, so there is a focal point at a parameter $s\le\Lambda:=2/\min|\theta_\pm|$. So $q=\gamma(s_q)$ with $s_q\le\Lambda$, and $\Lambda$ does not depend on $r_1$.
+
+\step{The radius is bounded.} Now let $r_1\to\infty$ along a sequence, with the points $q_n$ and geodesics $\gamma_n$. Their initial vectors have a convergent subsequence. Let $\gamma$ be the maximal geodesic with the limit as initial vector. Fix $\tau''\in(\max\{\tau_1,\max_S\tht\},1)$ with $\tau_1$ from Proposition~\ref{prop:finalevent}. The points of the $\gamma_n$ with $\tht\le\tau''$ lie in a compact set, so $\tht(q_n)>\tau''$ for large $n$. By Lemma~\ref{lem:trap} $\gamma$ reaches $\{\tht=\tau''\}$ at a finite parameter $s''$. So the vectors $\dot\gamma_n$ at $\{\tht=\tau''\}$ converge, too. From there on all points of $\gamma_n$ up to $q_n$ are visible, so by Proposition~\ref{prop:finalevent} they are outside with $r>1$, where the metric is extremal Kerr. Let $p=g(\dot\gamma_n,\cdot)$. The numbers $E=-p_v$ and $L=p_\varphi$ are constant along $\gamma_n$ and bounded in $n$. With $P=E(r^2+1)-L$ and \eqref{eq:inverse} the equation $g^{ab}p_ap_b=0$ reads
+\[
+\Delta p_r^2-2Pp_r+\Kc'=0,\qquad\Kc'=p_\theta^2+\Big(E\sin\theta_K-\frac L{\sin\theta_K}\Big)^2\ge0,
+\]
+and $\Sigma_K\dot r=\Delta p_r-P$. So $(\Sigma_K\dot r)^2=P^2-\Delta\Kc'\le P^2$ and $|\dot r|\le2|E|+|L|$ for $r\ge1$. As the parameter is at most $\Lambda$, $r(q_n)$ is bounded. This is a contradiction.
+\end{proof}

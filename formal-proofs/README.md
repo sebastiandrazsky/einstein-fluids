@@ -7,7 +7,7 @@ This package belongs to two papers by Sebastian Drazsky:
 
 The sequel of paper 2, "Smooth data, many futures II: uniqueness up to the shock, ordinary gases, and data without symmetry", uses
 results of both. None of its own theorems is formalised, and this package contains no programs for it. The same is
-true of papers 4 to 10 of this repository; its front page says which of them use a step that is proved here. The package contains
+true of papers 4 to 11 of this repository; its front page says which of them use a step that is proved here. The package contains
 
 - `lean/`: a proof of a part of the theorems in Lean 4, 156 modules, about 57,000 lines;
 - `checks/`: eleven Python programs that check formulas, constructions and one example of the papers;

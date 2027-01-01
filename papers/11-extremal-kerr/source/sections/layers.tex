@@ -1,0 +1,109 @@
+\section{The surface layers are resolved}\label{sec:layers}
+
+The metric that is $g_-$ in the shell and the exact vacuum metric outside and in the gap is continuous, but its first derivatives jump across $\So$ and $\Si$. So there are surface layers with the energy tensors \eqref{eq:S}. In this section they are spread out inside the shell, in such a way that the vacuum metrics are not changed at all and the shell becomes a strict subsolution with the boundary behaviour that Theorem~\ref{thm:flex} needs. Then the theorem gives exact dust.
+
+\begin{lemma}\label{lem:conv}
+$\Cc$ is a convex cone. More precisely, let $(T,J)$, $(T',J')$ have $n,n'>0$ and $J,J'$ future causal. Then $A(T+T',J+J')-A(T,J)-A(T',J')$ is positive semidefinite, and $|J+J'|-(n+n')\ge(|J|-n)+(|J'|-n')$.
+\end{lemma}
+\begin{proof}
+For a covector $\xi$ the function $J(\xi)^2/n$ is convex and homogeneous of degree one in $(n,J(\xi))$ for $n>0$, hence subadditive. The second claim is the reverse triangle inequality.
+\end{proof}
+
+\begin{lemma}\label{lem:layer}
+Let $I$ be a compact subinterval of $I'$. For $s=o,i$ let $g_-$, $J_-$, $\jf_s$ and the vacuum metrics $g_+$ be as in Section~\textup{\ref{sec:pieces}}, and let \Mm1, \Mm2 and \Mm3 hold for $\tau\in I'$. Then for every integer $k\ge2$ and all sufficiently small $\delta>0$ there are a metric $g_\delta$ on the union of the shell, a neighbourhood of $\So$ on the outer side and a neighbourhood of $\Si$ on the inner side, $\tau\in I$, and a vector field $J_\delta$ in the shell with the following properties.
+\begin{enumerate}
+\item $g_\delta=g_+$ outside the open shell. $g_\delta$ is of class $C^{k+1}$, and it is smooth in the shell up to the boundary.
+\item $\nabla_aJ_\delta^a=0$ and $(T[g_\delta],J_\delta)\in\Cc$ in the open shell, and the density $\sqrt{|g_\delta|}\,J_\delta$, extended by $0$, is conserved across $\So$ and $\Si$.
+\item For $\delta\to0$ $g_\delta$ converges uniformly to the metric that is $g_-$ in the shell and $g_+$ outside of it. Outside collars of $\So$ and $\Si$ whose thickness tends to $0$ the convergence is in $C^j$ for every $j$. In Gaussian coordinates of $\So$ and $\Si$ the first derivatives of $g_\delta$ in the collars are, up to $O(\delta)$, on the segment between those of $g_-$ and $g_+$.
+\item Near every point of $\So$ and $\Si$ the conditions for $(g_\delta,J_\delta)$ in the last part of Theorem~\textup{\ref{thm:flex}} are satisfied.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+The change takes place in collars of $\So$ and $\Si$ inside the shell. These can be taken disjoint, so we consider one of the two hypersurfaces and call it $\Sig$, with $h$, $K^\pm$, $L$, $S$ and $n$ as in Section~\ref{sec:conditions}. Let $s$ be the signed distance from $\Sig$ with $\partial_s=n$. So $s<0$ in the shell, for $\Si$ as for $\So$, and nowhere below it will matter on which side $r$ is larger.
+
+\step{Formulas.} In Gaussian coordinates $(s,y)$ a metric is $ds^2+h(s,y)$, and with $K=\frac12\partial_sh$
+\begin{equation}\label{eq:gauss}
+\begin{gathered}
+2G_{nn}=(\tr K)^2-K_{ab}K^{ab}-R[h],\qquad G_{na}=\nabla^bK_{ab}-\nabla_a\tr K,\\
+G_{ab}=-\partial_sK_{ab}+h_{ab}h^{cd}\partial_sK_{cd}+\Phi_{ab}(h,\partial h,\partial^2h,K)
+\end{gathered}
+\end{equation}
+with derivatives along $\Sig$ only in $\Phi$. Let $h_\pm(s,y)$ belong to $g_\pm$. The vacuum metric $h_+$ is defined on both sides of $\Sig$. Since $h_-=h_+=h$ for $s=0$,
+\[
+h_-=h_++s\,\ell(s,y)\quad(s\le0),\qquad\ell\text{ smooth},\quad\ell(0,\cdot)=2(K^--K^+)=-2L .
+\]
+
+\step{The change.} Let $\chi:\RR\to[0,1]$ be $0$ for $\sigma\le0$ and $1$ for $\sigma\ge1$, smooth on $(0,\infty)$, with $\chi'>0$ on $(0,1)$, and equal to a constant times $\sigma^{k+1}$ for small $\sigma>0$. Let $\mathsf m(\sigma)=\int_0^\sigma\chi$. Then $\mathsf m\le\sigma\chi$, and $\mathsf m=\sigma-c_0$ for $\sigma\ge1$ with $0<c_0<1$. With $\sigma=-s/\delta$ put
+\begin{equation}\label{eq:hdelta}
+h_\delta=h_+-\delta\,\mathsf m(\sigma)\,\ell .
+\end{equation}
+For $s\ge0$ this is $h_+$. For $s\le-\delta$ it is $h_-+c_0\delta\ell$, which we continue into the shell by $g_-+c_0\delta\zeta\ell$ with a fixed cut-off function $\zeta$. This is a change of $g_-$ by $O(\delta)$ in every $C^j$.
+
+For the current let $\jf_-=\sqrt{|g_-|}J_-$ in the coordinates $(s,y)$. Its component $\jf_-^s$ vanishes on $\Sig$, because $J_-$ is tangent to $\Sig$. So $\jf_-^s=s\,\mathsf q$ with $\mathsf q$ smooth, and there is a smooth density $\mathfrak w$ along the surfaces $s=\mathrm{const}$ with $\partial_a\mathfrak w^a=\mathsf q$, for instance $\mathfrak w=(\int\mathsf q\,dy^0)\,\partial_{y^0}$ with $y^0=\tau$. Put
+\begin{equation}\label{eq:jdelta}
+\jf_\delta=\chi(\sigma)\,\jf_-+\tfrac1\delta\,\chi'(\sigma)\,(\jf_\Sig+s\,\mathfrak w)\quad(s<0),\qquad\jf_\delta=0\quad(s\ge0),
+\end{equation}
+where $\jf_\Sig$ is the given density $\jf_o$ or $\jf_i$, and $J_\delta=\jf_\delta/\sqrt{|g_\delta|}$. Since $\partial_s\chi(\sigma)=-\frac1\delta\chi'(\sigma)$ and $\jf_-$, $\jf_\Sig$ are divergence free, the divergence of $\jf_\delta$ is $-\frac1\delta\chi'\jf_-^s+\frac1\delta\chi'\,s\,\partial_a\mathfrak w^a=0$. For $s\le-\delta$ we have $\jf_\delta=\jf_-$. As $k\ge2$, $\jf_\delta$ is of class $C^1$ and conserved across $\Sig$.
+
+For $s\le-\delta$ the change of the metric is $O(\delta)$ in every $C^j$ and the density is unchanged, so $(T_\delta,J_\delta)\in\Cc$ by \Mm1 for small $\delta$; here $T_\delta=T[g_\delta]$. It remains to consider $-\delta\le s\le0$.
+
+\step{Estimates in the collar.} Derivatives along $\Sig$ do not produce negative powers of $\delta$. From \eqref{eq:hdelta}
+\begin{equation}\label{eq:Kdelta}
+\begin{gathered}
+h_\delta-h_+=O(\delta\sigma\chi),\qquad K_\delta=K_+(s)-\chi L+O(\delta\sigma\chi),\\
+\partial_sK_\delta=\partial_sK_++\tfrac1\delta\chi'\,(L+O(\delta\sigma))+O(\chi).
+\end{gathered}
+\end{equation}
+Let $\mathsf B(K,L)=\tr K\tr L-K_{ab}L^{ab}$. By \eqref{eq:S} $\mathsf B(K^+,L)=8\pi S^{ab}K^+_{ab}$. The components $G_{nn}$ and $G_{na}$ in \eqref{eq:gauss} contain no $\partial_sK$ and vanish for $(h_+,K_+)$. Therefore
+\begin{equation}\label{eq:Gnn}
+2G_{nn}=\chi\,\big[-16\pi S^{ab}K^+_{ab}+\chi\,\mathsf B(L,L)\big]+O(\delta\sigma\chi),\qquad G_{na}=O(\chi).
+\end{equation}
+The bracket is affine in $\chi$. It is positive for $\chi=0$ by the second condition in \Mm2 and \Mm3. For $\chi=1$ it is $16\pi T_-(n,n)$, where $T_-=T[g_-]$; this is positive because $T_--\frac1{n_-}J_-J_-$ is positive definite, $n_-=-\tr T_-$. So $G_{nn}\ge c\chi$ for small $\delta$. Here and below $c$ and $C$ are positive constants that do not depend on $\delta$. For the other components \eqref{eq:gauss}, \eqref{eq:Kdelta} and $\Phi_{ab}(h_+,K_+)=\partial_sK_{+ab}-h_{+ab}\tr\partial_sK_+$ give
+\[
+8\pi T_{\delta,ab}=\tfrac{8\pi}\delta\,\chi'\,(S_{ab}+O(\delta\sigma))+O(\chi).
+\]
+Let $\mathcal E(\chi)$ be the limit for $\delta\to0$ of the part of $8\pi T_\delta$ that does not contain $\chi'$. It is a polynomial in $\chi$ with $\mathcal E(0)=0$ and $\mathcal E(1)=8\pi T_-|_\Sig$. With $\lambda=\chi'(\sigma)/\delta$, and with $j=j_o$ or $j_i$, we have
+\begin{equation}\label{eq:collar}
+\begin{aligned}
+T_\delta&=\lambda\,(S+O(\delta\sigma))+\tfrac1{8\pi}\mathcal E(\chi)+O(\delta\chi),\\
+J_\delta&=\lambda\,(j+O(\delta\sigma))+\chi\,J_-|_\Sig+O(\delta\chi).
+\end{aligned}
+\end{equation}
+The terms with $\lambda$, including their errors, are tangential to the surfaces $s=\mathrm{const}$, because $\chi'$ enters $T_\delta$ only through $\partial_sK_{ab}$, and $\jf_\Sig$ and $\mathfrak w$ are tangential. The normal component of $J_\delta$ is $\chi\jf_-^s/\sqrt{|g_\delta|}=O(\delta\sigma\chi)$.
+
+\step{Where $\chi$ is close to $1$.} Let $\eta>0$ be small and $\chi\ge1-\eta$. For small $\delta$ the pair
+\[
+X=\big(\tfrac1{8\pi}\mathcal E(\chi)+O(\delta),\ \chi J_-|_\Sig+O(\delta)\big)
+\]
+lies in a compact part of $\Cc$, since for $\chi=1$ it is $(T_-,J_-)|_\Sig$ up to $O(\delta)$. The pair $Y=\lambda\,(S+O(\delta),j+O(\delta))$ is $0$, or it satisfies the conditions of $\Cc$ for tangential covectors by \Mm2 and \Mm3; then $A(Y)$ is positive semidefinite and $|J|-n\ge0$ for $Y$. By Lemma~\ref{lem:conv} $(T_\delta,J_\delta)=X+Y\in\Cc$.
+
+\step{Where $\chi\le1-\eta$.} There $\chi'\ge c\sigma^k$ and $\chi\le C\sigma\chi'=C\delta\sigma\lambda$. So by \eqref{eq:collar}, with $n_S=-\tr S>0$,
+\begin{equation}\label{eq:near}
+\begin{gathered}
+n_\delta=\lambda\,(n_S+O(\delta\sigma)),\qquad|J_\delta|-n_\delta=\lambda\,(|j|-n_S+O(\delta\sigma))\ge c\lambda,\\
+A_{\delta,ab}=\lambda\,\big(S-\tfrac1{n_S}jj+O(\delta\sigma)\big)_{ab}\ge c\lambda\,\mathsf e_{ab},\qquad A_{\delta,na}=O(\chi),\\
+A_{\delta,nn}\ge c\chi-C\,\frac{(\delta\sigma\chi)^2}\lambda\ge\tfrac c2\chi,
+\end{gathered}
+\end{equation}
+where $\mathsf e_{ab}$ is a fixed positive definite form on the tangential directions. Since $\chi^2\le C\delta\sigma\,\chi\lambda$, the mixed terms are dominated for small $\delta$, and $A_\delta$ is positive definite.
+
+\step{At the boundary.} For small $\sigma$ \eqref{eq:near} shows $n_\delta\ge c\lambda$, $\tr A_\delta=(|J_\delta|^2-n_\delta^2)/n_\delta\ge c\lambda$ and $|A_\delta|,|J_\delta|\le C\lambda$ in a fixed basis, where $\lambda$ is $|s|^k$ times a constant that depends on $\delta$. The direction of $J_\delta$ tends to that of $j$, which is timelike, so it stays in a compact set of timelike directions, and the norms $|\cdot|_{J_\delta}$ are equivalent to a fixed norm. So \eqref{eq:bdcond} holds, and $n_\delta\to0$ at $\Sig$. This is (iv). The statements in (i) hold because $h_\delta-h_+$ is $|s|^{k+2}$ times a function that is smooth up to $\Sig$ for $s\le0$. (iii) follows from \eqref{eq:hdelta} and \eqref{eq:Kdelta}, as $K_\delta=K^+-\chi L+O(\delta)=(1-\chi)K^++\chi K^-+O(\delta)$.
+\end{proof}
+
+At $\So$ the condition $S^{ab}K^+_{ab}<0$ says that the gravity of the whole mass pulls the layer inwards more strongly than its stress pushes it outwards. At $\Si$, where $n$ points inwards, it says that the stress of the layer is more than enough to hold it against the attraction of the mass $m$. In both cases the matter of the shell pushes the layer towards the vacuum.
+
+\begin{proposition}\label{prop:exact}
+Let $\Omega$ be the open shell for $\tau$ in an open interval that contains $[0,1]$. There is a $C^2$ metric $g$ on the union of the four parts that is equal to extremal Kerr outside, to the Schwarzschild metric in the gap and to \eqref{eq:tolman} in the star, and that is a solution with dust in the sense of Definition~\textup{\ref{def:sol}}. In $\Omega$ the density $\eps$ is positive and smooth and the velocity is continuous, and $\eps$ tends to $0$ at $\So$ and $\Si$. In the closed shell $g$ is as close as we like to $g_-$ in $C^0$ and to a metric $g_\delta$ in $C^1$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:orient} and \Mm1 to \Mm3 the hypotheses of Lemma~\ref{lem:layer} hold, for $\tau$ in an interval a little larger than $[0,1]$. Apply Theorem~\ref{thm:flex} to $(g_\delta,J_\delta)$ on $\Omega$ with a function $\eta_0\le\dist(x,\partial\Omega)^2$ that is as small as needed. By Lemma~\ref{lem:layer}(iv) $g$, extended by the vacuum metrics, is of class $C^2$ across $\So$ and $\Si$. Since $n_\delta\to0$ there and $u$ is locally bounded, $\eps u$ and $\eps uu$ are continuous with the value $0$ on the boundary, so Einstein's equations hold at every point. The current is conserved by \cite[Lemma~5.5]{Paper1}, because that of $J_\delta$ is. In the vacuum and in the star nothing has been changed, and there the equations hold by Section~\ref{sec:star}.
+\end{proof}
+
+``$C^2$'' refers to the smooth structure in which the Gaussian coordinates of $\So$ and $\Si$ are smooth on both sides. In the following $g$ is a metric as in Proposition~\ref{prop:exact}, with errors that are small enough for finitely many strict inequalities on compact sets, and $\delta$ and $\epsilon'$ are small in the same sense.
+
+\begin{proposition}[the past does not determine the future]\label{prop:undetermined}
+Let $0<\tau'<1$. The metric $g$ in Proposition~\textup{\ref{prop:exact}} can be replaced by each member of a family of the cardinality of the continuum with the same properties, such that all members coincide outside a compact ball $\mathfrak b$ in the open shell with $\tau'<\tau<1$, and no two of them have $C^2$ isometric embeddings into one four-dimensional Lorentzian manifold with a $C^2$ metric that agree on the part $\tau\le\tau'$ of the shell.
+\end{proposition}
+\begin{proof}
+Let $\mathfrak b'$ be an open ball with closure in $\{\tau'<\tau<1\}\cap\Omega$, and apply Theorem~\ref{thm:nonunique} with $Z=\Omega\setminus\mathfrak b'$. The family coincides on $Z$, so the extension by the vacuum metrics is the same for all. Let $\mathfrak b$ be the closure of $\mathfrak b'$. Suppose that $\Psi,\Psi'$ are embeddings of two members into $(\hat N,\hat g)$ that agree for $\tau\le\tau'$. An isometry of a connected manifold with a $C^2$ metric is determined by its derivative at one point, so $\Psi=\Psi'$ outside $\mathfrak b$. Here the embeddings may be defined only on the part $0\le\tau\le1$ of the shell. Let $\mathfrak b_1\supset\mathfrak b$ be a slightly larger open ball, and glue $\Omega\setminus\mathfrak b$ and the open set $\Psi(\mathfrak b_1)\cup\Psi'(\mathfrak b_1)\subset\hat N$ along $\mathfrak b_1\setminus\mathfrak b$ by the map $\Psi=\Psi'$. The result is a Hausdorff manifold: otherwise the image of a point of $\partial\mathfrak b_1$ would lie in $\Psi(\mathfrak b_1)$ or in $\Psi'(\mathfrak b_1)$, which is impossible because both maps are injective. So the two members have isometric embeddings of all of $\Omega$ into one Lorentzian manifold that agree on $Z$, which contradicts Theorem~\ref{thm:nonunique}.
+\end{proof}

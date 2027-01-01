@@ -11,7 +11,8 @@ same law of matter, conserve energy and momentum exactly and, for fluids with pr
 
 Papers 3 and 7 prove where this begins: as long as the fluid is regular enough, the future is unique, also among rough solutions. Paper 8 asks what could
 select one of the futures after a shock, and shows that the general principles of a finer theory of matter do not. Paper 10 leaves gravity aside and
-bounds from both sides how fast a small difference can grow along a slip surface in a fluid with a small viscosity.
+bounds from both sides how fast a small difference can grow along a slip surface in a fluid with a small viscosity. Paper 11 uses the method of paper 1 for
+another question: infalling dust can turn a Schwarzschild black hole into an exactly extremal Kerr black hole in finite time.
 
 ![One smooth start, three futures: the dust stays, collapses to a black hole, or flies apart](pictures/black_hole_or_not.png)
 
@@ -32,11 +33,13 @@ bounds from both sides how fast a small difference can grow along a slip surface
 | **8** | [After a shock: what selects the future of a perfect fluid, and what does not](papers/8-after-a-shock/8-after-a-shock.pdf) (36 pages) | **The general principles do not select a future.** For each of the spherically symmetric data with a shock in paper 2 there is one covariant and causal theory that contains the perfect fluid, with additional fields of positive energy and with the second law, whose smooth solutions, determined by their data, converge on compact sets to the ordinary solution with its shock and also to every one of a continuum of rough futures, while their data converge to the given ones. Exact symmetry excludes the known rough futures, if they are made finely enough, and in flat space small viscosity selects weak plane shocks, if the noise is below a power of the viscosity. Main limit: the theory is made for this purpose, its friction is unbounded, at the limit data themselves it decides nothing, and no principle is shown to select the shock with gravity. |
 | **9** | [Smooth data with gravitational waves and many futures](papers/9-gravitational-waves/9-gravitational-waves.pdf) (38 pages) | **Also with gravitational waves.** Among smooth data with two commuting symmetries and a fluid that moves orthogonally to the orbits, with gravitational waves of any size, there is a set, open and in a coarser topology also dense, whose solutions form a shock and go on past it for a short time with a $C^{1,1}$ metric, for every genuinely nonlinear smooth law p(ε) with a sound speed below that of light; for radiation these data have a continuum of futures. The class contains all Gowdy spacetimes on the three-torus with positive density. Main limit: open means open among data with these symmetries and a fluid orthogonal to the orbits. Without symmetry such data are dense, in $C^2$ for the metric, $C^1$ for the second fundamental form and $C^0$ for the fluid, but not shown to be open. |
 | **10** | [How fast a small difference grows along a slip surface in a slightly viscous fluid](papers/10-growth-at-small-viscosity/10-growth-at-small-viscosity.pdf) (25 pages) | **A small viscosity, without gravity.** This paper is about the Navier–Stokes equations; it stands here because it asks, for the simplest flow in which small differences grow, how well the future is determined when a fluid has a small viscosity ν. Along the slip surface between two streams with velocities ±U the shortest time in which a difference of relative size δ can grow to a fixed small size $c_0$ is at least $\pi\frac{\nu}{U^2}\ln^2\frac{c_0}{\delta}$, for every disturbance in two and three dimensions, and at most $36.4\frac{\nu}{U^2}\ln^2\frac{1}{\delta}$ for all sufficiently small δ. Main limit: the size is a mean along the layer, the difference becomes of order one in the thin layer and not on a macroscopic scale, and the growing wave is chosen and starts at a positive time. |
+| **11** | [From Schwarzschild to extremal Kerr by infalling dust](papers/11-extremal-kerr/11-extremal-kerr.pdf) (32 pages) | **A black hole becomes extremal in finite time.** There is an exact solution with dust in which a star collapses, the vacuum around it is exactly that of a Schwarzschild black hole of mass m = 0.3 M, whose horizon r = 2m is the outermost marginally outer trapped surface of complete slices, then a rotating shell of dust falls in, and after a finite advanced time the event horizon is exactly that of the extremal Kerr metric of mass M. The metric is C², the energy tensor is bounded and continuous, and there are no surface layers. The dust brings the angular momentum, up to a fraction as small as one likes. This contradicts the third law of black hole thermodynamics in the sense in which Kehle and Unger disproved it for a charged scalar field. The theorem needs sixteen inequalities; two programs with interval arithmetic prove them for seven data files, with m/M from 0.1 to 0.583, and one of them for all m/M in an interval of width about 0.001 around 0.3; nothing is claimed for the other values between. To our knowledge it is the first rigorous example for Kerr with matter and without a cosmological constant; a preprint by Czimek ([2026](https://arxiv.org/abs/2610.35836)) announces one in vacuum. Main limit: the initial data do not determine the solution, the exterior is extremal Kerr from the start, and the first horizon is an apparent horizon and not an event horizon. |
 
 **What rests on paper 1.** All constructions of many futures in papers 2 to 6 and 9 use its Theorem B. So do the results of paper 7 on what happens
-at and after the contact, and the applications of paper 8 to the futures found in papers 2 and 3. If Theorem B falls, these results fall. The uniqueness theorems of papers 3
+at and after the contact, the applications of paper 8 to the futures found in papers 2 and 3, and the
+main theorem of paper 11. If Theorem B falls, these results fall. The uniqueness theorems of papers 3
 and 7, the shocks with gravitational waves in paper 9 (which use lemmas from papers 2 and 3), the general theorems of paper 8 and its results in flat
-space, and paper 10 do not depend on it.
+space, paper 10 and the sixteen inequalities of paper 11 do not depend on it.
 
 Two consequences of paper 1: every stationary, asymptotically flat vacuum field of positive mass, with or without symmetry, is the exact exterior
 field of a body of dust, if the body is large enough. And smooth solutions of the Einstein–Vlasov system with particles of one mass and locally bounded
@@ -65,12 +68,16 @@ second, independent kernel (`nanoda`) checked the main theorems with everything 
 - **Papers 6 to 10:** none of them has a formal proof of its own. The Lean theorems just named also cover the gases of paper 6, at the densities
   that occur there; that they are sufficient there is not proved formally. The number 36.4 in paper 10 is proved with a program in ball
   arithmetic, which is supplied with its output in [`anc/`](papers/10-growth-at-small-viscosity/anc); this is not a proof in Lean.
+- **Paper 11:** the sixteen inequalities are proved for each of the seven data files by two programs with interval arithmetic, which were written separately.
+  Both are supplied with the data and the records in [`anc/`](papers/11-extremal-kerr/anc). They share the list of conditions. The step from averaged to
+  exact dust is verified in Lean in the version just named, with a vacuum metric outside (`fill_vacuum`). By a comparison of the hypotheses made by hand
+  this is enough for the existence of the solution, but not for the statement that its data have other futures. Everything else is proved only on paper.
 - **In none of the papers:** two plane clouds of cold gas (ideal gas, Γ = 4/3) with one smooth past meet, and afterwards there is a continuum of
   solutions with conserved particles and non-decreasing entropy, no two of them isometric near the mixed region. This is proved in Lean without
   hypotheses (`Data.two_streams_meet`), locally in time; that the solution before the contact is the only one is not proved.
 - **Not formalised:** the general form of Theorem B of paper 1, on which the results named above under "What rests on paper 1" rest; the two
   consequences of paper 1 named above; the formation of the shock; every theorem of paper 3; the theorems of papers 4 and 5 as a whole; every theorem
-  of papers 6 to 10.
+  of papers 6 to 11.
 
 [`formal-proofs/lean/THEOREMS.md`](formal-proofs/lean/THEOREMS.md) says for each statement which Lean theorem it is, with every restriction. The
 statement of Theorem A for a conserved current fits in one file of 54 lines: [`Statement.lean`](formal-proofs/lean/Flex/Statement.lean).
@@ -94,17 +101,19 @@ section of each paper say what they found. This is where a mistake would do the 
 9. **Paper 8, Theorems 3.3 and 3.4** with their proofs, one theory for all futures.
 10. **Paper 9, Section 3**, the shock from the first singularity with light rays that cross it, above all Section 3.8.
 11. **Paper 10, Sections 3.4, 3.5 and 5**, the proof that the growth rate per wave number decreases, and the growing wave on the spreading layer.
+12. **Paper 11, Section 5**, the surface layers of the shell and how they are removed, the list of the sixteen conditions in Section 3, which both programs
+    share, and Sections 7 to 9, the two horizons.
 
-The last section of each of the papers 6 to 10 also names the passages that only one further session, or only their writer, has read.
+The last section of each of the papers 6 to 11 also names the passages that only one further session, or only their writer, has read.
 
 If you find an error, or know an earlier result that we missed, please open an issue. We will answer and correct it in public.
 
 ## What is not claimed
 
-- The new solutions are rough: in paper 1 the metric is C² and the velocity is only continuous; the futures in papers 2 to 6 and 9 have a $C^{1,1}$ metric
+- The new solutions are rough: in papers 1 and 11 the metric is C² and the velocity is only continuous; the futures in papers 2 to 6 and 9 have a $C^{1,1}$ metric
   and a bounded fluid. Before the shock or the contact the solution is smooth and, among smooth solutions, unique, as always. That every
-  maximal rough future contains it, too, is proved in papers 3, 6 and 7 for the matter named there.
-- Papers 1 to 7 and 9 are about ideal fluids without viscosity. Which future nature would choose is open. A further principle may select one. Paper 8
+  maximal rough future contains it, too, is proved in papers 3, 6 and 7 for the matter named there. In paper 11 already the initial data are rough.
+- Papers 1 to 7, 9 and 11 are about ideal fluids without viscosity. Which future nature would choose is open. A further principle may select one. Paper 8
   shows that the general principles do not, and it finds none that does so with gravity. Its results on viscosity and entropy are theorems on flat space.
 - In paper 4 the dust is not in free fall after the contact, a part of it moves close to the speed of light, the symmetry is lost, and the data are
   special.
@@ -127,12 +136,18 @@ If you find an error, or know an earlier result that we missed, please open an i
 - The results on shocks with gravity hold for a short time after the shock has formed, without a lower bound for this time.
 - Paper 10 does not prove that generic small noise grows in the same way, that a difference reaches a macroscopic size, or that randomness remains in the
   limit of vanishing viscosity. Whether its law has one leading constant is not known; the bounds are π and 36.4.
+- Paper 11 does not say what must happen to given matter. The same data have other futures, and whether all of them contain the two black holes is not known.
+  The exterior is extremal Kerr from the start. That r = 2m is the outermost horizon is proved only for a limited advanced time, and what the apparent
+  horizon does between the two stages is not examined, so the paper does not say which hypothesis of Israel's argument for the third law fails. The shell is
+  fast, and the velocity of its dust varies strongly on small scales, which can be chosen as small as one likes; that its particles move on geodesics cannot be concluded. Nothing is
+  constructed before the first slice, and no natural process is claimed to lead to such a shell.
 - Cosmic censorship is not refuted. All futures in papers 4 and 6 are globally hyperbolic, and papers 2, 3, 5, 7 and 9 say nothing about extensions beyond a
-  Cauchy horizon.
+  Cauchy horizon. In the shell and inside it the solution in paper 11 is constructed only up to a last time, and the paper says nothing about singularities or Cauchy horizons after it.
 
 ## Terms and citation
 
 Code: [Apache 2.0](LICENSE), except the two programs in `papers/10-growth-at-small-viscosity/anc/`, which have the terms of the papers.
+The programs and scripts in `papers/11-extremal-kerr/anc/` are code under Apache 2.0; paper 11 itself and the other files of that folder have the terms of the papers.
 Texts and logs in `formal-proofs/`: CC BY 4.0. Papers: [unchanged copies may be passed on](papers/LICENSE.md); pictures and films: CC BY 4.0.
 Citation: [`CITATION.cff`](CITATION.cff).
 

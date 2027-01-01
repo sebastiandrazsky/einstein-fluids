@@ -1,0 +1,49 @@
+== m030a
+m030a.json m = 0.3
+  first slice: shell from r = [1.2000,1.2001] to [2.1056,2.1057]
+  tau_b=0.15625: R_i/m in [3.1937,3.2291], V_i/m in [0.6280,0.8399], R_o in [1.5607,1.6577]
+  inner boundary passes r=2m: tau in [0.431641,0.455078], v in [0.6905,0.7456], so v_i >= 0.6905 = 2.30 m; length of the tube v_i-v* >= 9.90 m; r=2m outermost on slices for v_c-v* = 8.10 m
+  outer boundary passes r=1: tau in [0.744141,0.888672], v in [2.4113,4.1141], v-r in [1.4111,3.1148]
+  late slices: tau_f=0.890625, R_o<1 from then on; S_f(T) exists for T>=T0=3.934; T1=4.204; for T0<T<=T1 it lies in {t^<1}
+== m030b
+m030b.json m = 0.3
+  first slice: shell from r = [2.2001,2.2002] to [2.7022,2.7024]
+  tau_b=0.1875: R_i/m in [4.3110,4.3341], V_i/m in [1.5159,1.6131], R_o in [1.9893,2.0919]
+  inner boundary passes r=2m: tau in [0.527344,0.542969], v in [0.6433,0.6622], so v_i >= 0.6433 = 2.14 m; length of the tube v_i-v* >= 14.09 m; r=2m outermost on slices for v_c-v* = 13.35 m
+  outer boundary passes r=1: tau in [0.859375,0.927734], v in [3.3438,4.8417], v-r in [2.3436,3.8417]
+  late slices: tau_f=0.929688, R_o<1 from then on; S_f(T) exists for T>=T0=4.158; T1=4.731; for T0<T<=T1 it lies in {t^<1}
+== m010
+m010.json m = 0.1
+  first slice: shell from r = [2.1999,2.2000] to [3.8083,3.8084]
+  tau_b=0.21875: R_i/m in [8.6268,8.7647], V_i/m in [-4.0054,-3.2226], R_o in [2.0549,2.3173]
+  inner boundary passes r=2m: tau in [0.992188,0.994141], v in [2.1878,2.1930], so v_i >= 2.1878 = 21.87 m; length of the tube v_i-v* >= 75.57 m; r=2m outermost on slices for v_c-v* = 49.60 m
+  outer boundary passes r=1: tau in [0.785156,0.908203], v in [2.8981,5.3893], v-r in [1.8980,4.3894]
+  late slices: tau_f=0.910156, R_o<1 from then on; S_f(T) exists for T>=T0=4.552; T1=5.595; for T0<T<=T1 it lies in {t^<1}
+== m490
+m490.json m = 0.49023892126305174
+  first slice: shell from r = [1.0078,1.0079] to [1.4138,1.4139]
+  tau_b=0.015625: R_i/m in [2.0555,2.0556], V_i/m in [-0.9829,-0.8546], R_o in [1.3860,1.3980]
+  inner boundary passes r=2m: tau in [0.296875,0.392578], v in [0.3002,0.8518], so v_i >= 0.3002 = 0.61 m; length of the tube v_i-v* >= 2.32 m; r=2m outermost on slices for v_c-v* = 0.63 m
+  outer boundary passes r=1: tau in [0.953125,0.988281], v in [9.7906,10.3705], v-r in [8.7903,9.3707]
+  late slices: tau_f=0.990234, R_o<1 from then on; S_f(T) exists for T>=T0=10.543; T1=9.137; T0>=T1, so it is not shown that one lies in {t^<1}
+== m501
+m501.json m = 0.5009523345675889
+  first slice: shell from r = [1.0212,1.0213] to [1.3623,1.3624]
+  tau_b=0.01171875: R_i/m in [2.0384,2.0385], V_i/m in [-0.3938,-0.3587], R_o in [1.3447,1.3528]
+  inner boundary passes r=2m: tau in [0.332031,0.496094], v in [0.4938,1.0745], so v_i >= 0.4938 = 0.98 m; length of the tube v_i-v* >= 1.87 m; r=2m outermost on slices for v_c-v* = 0.30 m
+  outer boundary passes r=1: tau in [0.982422,0.996094], v in [10.1535,11.5206], v-r in [9.1534,10.5207]
+  late slices: tau_f=0.998047, R_o<1 from then on; S_f(T) exists for T>=T0=11.022; T1=9.285; T0>=T1, so it is not shown that one lies in {t^<1}
+== m547
+m547.json m = 0.5474517414852584
+  first slice: shell from r = [1.1217,1.1218] to [1.6311,1.6312]
+  tau_b=0.0078125: R_i/m in [2.0490,2.0491], V_i/m in [-1.4700,-1.4353], R_o in [1.6117,1.6179]
+  inner boundary passes r=2m: tau in [0.322266,0.335938], v in [0.3420,0.4461], so v_i >= 0.3420 = 0.62 m; length of the tube v_i-v* >= 2.32 m; r=2m outermost on slices for v_c-v* = 0.17 m
+  outer boundary passes r=1: tau in [0.910156,0.960938], v in [41.6878,58.4456], v-r in [40.6878,57.4456]
+  late slices: tau_f=0.962891, R_o<1 from then on; S_f(T) exists for T>=T0=58.560; T1=72.368; for T0<T<=T1 it lies in {t^<1}
+== m583
+m583.json m = 0.5827615519608211
+  first slice: shell from r = [1.1918,1.1919] to [1.4431,1.4432]
+  tau_b=0.0078125: R_i/m in [2.0451,2.0452], V_i/m in [-0.9356,-0.9304], R_o in [1.4316,1.4354]
+  inner boundary passes r=2m: tau in [0.484375,0.550781], v in [0.6284,0.8630], so v_i >= 0.6284 = 1.07 m; length of the tube v_i-v* >= 2.26 m; r=2m outermost on slices for v_c-v* = 0.21 m
+  outer boundary passes r=1: tau in [0.955078,0.980469], v in [57.3324,67.0561], v-r in [56.3323,66.0561]
+  late slices: tau_f=0.982422, R_o<1 from then on; S_f(T) exists for T>=T0=67.708; T1=74.263; for T0<T<=T1 it lies in {t^<1}

@@ -1,0 +1,6 @@
+m010.json m = 0.1
+  first slice: shell from r = [2.1999,2.2000] to [3.8083,3.8084]
+  tau_b=0.21875: R_i/m in [8.6268,8.7647], V_i/m in [-4.0054,-3.2226], R_o in [2.0549,2.3173]
+  inner boundary passes r=2m: tau in [0.992188,0.994141], v in [2.1878,2.1930], so v_i >= 2.1878 = 21.87 m; length of the tube v_i-v* >= 75.57 m; r=2m outermost on slices for v_c-v* = 49.60 m
+  outer boundary passes r=1: tau in [0.785156,0.908203], v in [2.8981,5.3893], v-r in [1.8980,4.3894]
+  late slices: tau_f=0.910156, R_o<1 from then on; S_f(T) exists for T>=T0=4.552; T1=5.595; for T0<T<=T1 it lies in {t^<1}

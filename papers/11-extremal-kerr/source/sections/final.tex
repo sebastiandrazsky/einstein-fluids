@@ -1,0 +1,88 @@
+\section{The final apparent horizon, and the proof of Theorem \ref{thm:M}}\label{sec:final}
+
+\begin{lemma}\label{lem:kerrtheta}
+In the Kerr metric \eqref{eq:kerr} with $\mathsf m=1$, $0<a\le1$ and $r>0$ a sphere $v,r=\mathrm{const}$ has $\theta_+=\lambda\Delta$ with a positive function $\lambda$. So for $a=1$ $\theta_+\ge0$, with equality only for $r=1$.
+\end{lemma}
+\begin{proof}
+Let $\mathcal A=(r^2+a^2)^2-a^2\sin^2\theta_K\,\Delta>0$. The outgoing null normal is $l=\nabla r+y\nabla v$ with
+\[
+y=-\frac\Delta{r^2+a^2+\sqrt{\mathcal A}},
+\]
+the root of $\Delta+2y(r^2+a^2)+y^2a^2\sin^2\theta_K=0$ that vanishes for $\Delta=0$. So $l^\theta=0$ and
+\[
+\Sigma_Kl^r=\Delta+y(r^2+a^2)=\Delta\,\frac{\sqrt{\mathcal A}}{r^2+a^2+\sqrt{\mathcal A}} .
+\]
+The components of $l$ depend only on $\theta_K$ along the sphere, and the metric on the sphere is diagonal with the determinant $\mathcal A\sin^2\theta_K$. So $\theta_+=\frac12l^r\partial_r\ln\mathcal A$, and $\partial_r\mathcal A$ is positive, since it is equal to $4r(r^2+a^2)-2a^2\sin^2\theta_K(r-1)$.
+\end{proof}
+
+\begin{proposition}\label{prop:finalapparent}
+Let
+\begin{equation}\label{eq:T0}
+T_0=\inf\Big\{\max_{\theta_K}\hw_o(\tau_f,\cdot)-1\ :\ \tau_f<1,\ R_o<1\text{ on }[\tau_f,1]\Big\}.
+\end{equation}
+For every $T>T_0$ there is a complete, asymptotically flat spacelike hypersurface $\Sf(T)\cong\RR^3$ in $\Mcal$ that contains $\{v-r=T,\ r\ge1\}$. Its outermost marginally outer trapped surface is exactly the sphere $r=1$. If $T_0<T<\min\hw_o(1,\cdot)-1$, then $\Sf(T)$ can be chosen in $\{\tht<1\}$, hence in $D^+(\Sz)$.
+\end{proposition}
+\begin{proof}
+\step{Construction.} Times $\tau_f$ as in \eqref{eq:T0} exist because $R_{o1}<1$. Take one with $T+1>\max\hw_o(\tau_f,\cdot)$, and let $\rho_1<1$ be the maximum of $R_o$ on $[\tau_f,1]$. In the star, in the gap, in the shell and outside for $r\le\rho_1$ let $\Sf(T)$ be the level $\tht=\tau_f$. It is spacelike by Proposition~\ref{prop:time} and contains the centre of the star. For $r\ge\rho_1$ let it be the graph $v=F(r,\theta_K)$ with
+\[
+F=h_o(r)+(1-\chi(r))\,\hw_o(\tau_f,\theta_K)+\chi(r)\,T'\qquad(\rho_1\le r\le1-\kappa),
+\]
+where $\kappa>0$ is small, $\chi$ increases from $0$ to $1$ and $T'>\max\hw_o(\tau_f,\cdot)$. For $r\ge1-\kappa$ let $F$ depend on $r$ only, with a slope that goes from $p_o$ down to $1$ at $r=1$, and let $F=r+T$ for $r\ge1$. For small $\kappa$ the number $T'$ is as close as we like to $T+1$. The corners on $\Si$, $\So$ and the surface of the star lie in $r<1$ or inside the matter. They are smoothed by Lemma~\ref{lem:corner}, and nothing is needed there about expansions.
+
+\step{$\Sf(T)$ is spacelike.} By \eqref{eq:inverse} this means for the graph that
+\[
+2F_r(r^2+1)-F_r^2(r-1)^2>\sin^2\theta_K+F_\theta^2 .
+\]
+The left side is a concave function of $F_r$. It increases up to $F_r=\frac{r^2+1}{(r-1)^2}$, and this number is at least $p_o(r)=\frac{r^2+1}{r^2}$ for $r\ge\frac12$. At $F_r=p_o$ it is at least $8$ by \eqref{eq:eight}, as $\rho_1\ge\frac34$. For $r\le1-\kappa$ we have $F_r\ge p_o$ and $F_\theta^2\le(\partial_{\theta_K}\hw_o)^2<8-\sin^2\theta_K$ by \Mm8. So it is enough that $F_r\le\frac{r^2+1}{(r-1)^2}$. This can be reached for every $T'$ by taking $\kappa$ small and letting $\chi$ increase close to $r=1$, since $\int^1\frac{dr}{(r-1)^2}=\infty$. For $r\ge1-\kappa$ $F_\theta=0$, and at $F_r=1$ the left side is $(r+1)^2>1$. By concavity the inequality holds for all slopes between $1$ and $p_o$.
+
+\step{$\Sf(T)$ lies in $\Mcal$.} For $r\le\rho_1$ this is Lemma~\ref{lem:graph}(iii). For $r>\rho_1$ we have $v\ge V_o(\tau_f,\cdot)$, and $r$ is larger than all later radii of $\So$ and than $R_{o1}$.
+
+\step{The apparent horizon.} The spheres $v-r=T$, $r=\mathrm{const}$ have $\theta_+>0$ for $r>1$ and $\theta_+=0$ for $r=1$ by Lemma~\ref{lem:kerrtheta}. They fill the part $r\ge1$ of $\Sf(T)$ up to infinity. So by Lemma~\ref{lem:max}, with $\Kc_0$ the closed region bounded by the sphere $r=1$, every weakly outer trapped closed surface lies in this region.
+
+\step{The last statement.} Outside $v-h_o(r)$ is on $\Sf(T)$ at most $\max\{\hw_o(\tau_f,\theta_K),T'\}$ for $r\le1-\kappa$. For $r\ge1-\kappa$ it is at most $T+1$ up to an error that tends to $0$ with $\kappa$. Both are smaller than $\hw_o(1,\theta_K)$ for small $\kappa$ if $T+1<\min\hw_o(1,\cdot)$. So $\tht<1$, and Proposition~\ref{prop:domain} applies.
+\end{proof}
+
+For larger $T$ the part of $\Sf(T)$ with $r\ge1$ and the part with $\tht\le1$ still lie in $D^+(\Sz)$. The rest, a region with $r<1$ in exact extremal Kerr, lies in $\Mcal$.
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:M}}]
+The spacetime $(\Mcal,g)$ is that of Section~\ref{sec:time} with $g$ from Proposition~\ref{prop:exact}. The four parts are described in Sections~\ref{sec:pieces} and~\ref{sec:layers}, and the boundaries of the shell are timelike by Lemma~\ref{lem:orient}. Statement (i) is Lemmas~\ref{lem:notrapped} and~\ref{lem:signals}. Statement (ii) is Lemma~\ref{lem:Sb} and Proposition~\ref{prop:first}(i), (ii). Statement (iii) is Propositions~\ref{prop:first}(iii) and~\ref{prop:interior}, and the addition is Proposition~\ref{prop:long}. Statement (iv) is Propositions~\ref{prop:finalevent} and~\ref{prop:finalapparent}. The shell passes $r=2m$ and $r=1$ at times $\tau<1$ by \Mm6 and \Mm{10}, and $V_i$, $V_o$ are bounded. Statement (v) is Proposition~\ref{prop:domain} and Lemma~\ref{lem:Sb}. The matter in $\{\tht\le1\}$ above $\Sz$ has a compact closure, $g$ is of class $C^2$ there, and dust with $\eps\ge0$ satisfies the dominant energy condition. Statement (vi) is Proposition~\ref{prop:undetermined} with $\tau'\in(\tau_b,1)$: the family coincides outside a ball $\mathfrak b$ in $\{\tau>\tau'\}$, and all other statements hold for each member, because they use only the properties in Proposition~\ref{prop:exact}. The ball does not meet $\Sz$ and the slices $\Sb(v_1)$.
+\end{proof}
+
+\medskip
+The spacetime $\Mcal$ begins with $\Sz$ and has an end at $r=R_{o1}$. So $\Sz$ is not a Cauchy surface of $\Mcal$, but it is one of a part of $\Mcal$ that contains both stages. The following proposition says this. It also says that the angular momentum that the first black hole lacks, measured with the rotation field $\psi$ below, is in the matter and not in the gravitational field. Let $\Mcal'$ be the open spacetime that arises from $\Mcal$ if the level $\tht=1$ is removed in the closed shell, in the gap and in the star, and a thin neighbourhood of $\Sz$ is added in the past. It exists, because the four parts exist also for slightly earlier times (Lemma~\ref{lem:graph}, Lemma~\ref{lem:star}(ii) and Proposition~\ref{prop:exact}).
+
+\begin{proposition}[Cauchy surface and angular momentum]\label{prop:angular}
+\begin{enumerate}
+\item The domain of dependence $D(\Sz)$ in $\Mcal'$ is open and globally hyperbolic, and $\Sz$ is a Cauchy surface of it. It contains all $\Sb(v_1)$, $\vstar<v_1<v_c$. Let $v_2>T_0+1$ with $T_0$ from \eqref{eq:T0}. All points $v\ge v_2$, $r\ge1$ of extremal Kerr that are not below $\Sz$ lie outside the matter and in $D(\Sz)$, and there the event horizon of $D(\Sz)$ is exactly the set $r=1$.
+\item Let $\vstar<v_1<v_c$ and $\kappa>0$. Let $P$ be the part of $\Sb(v_1)$ outside the sphere $r=2m$, $h$ its metric, $\mathsf N$ its future unit normal, $k=g(\nabla_{\cdot}\mathsf N,\cdot)$ and $\pi=k-(\tr k)h$. Let $\psi$ be the field $\partial_{\varphi_K}$ in the gap and outside and $\partial_\varphi$ in the shell. Then $\Sb(v_1)$ and $g$ can be chosen such that $\psi$ is a smooth vector field on $P$ that is tangent to $P$, $P$ is invariant under its flow, $\mathcal L_\psi h=0$ in the gap and outside, and
+\begin{equation}\label{eq:angular}
+|\mathcal L_\psi h|\le\kappa\ \text{ on }P,\qquad\frac1{16\pi}\int_P|\pi\cdot\mathcal L_\psi h|\le\kappa M^2,\qquad\Big|\int_P\eps\,|g(u,\mathsf N)|\,g(u,\psi)-M^2\Big|\le\kappa M^2 .
+\end{equation}
+\end{enumerate}
+Both parts hold for every member of the family in Theorem~\textup{\ref{thm:M}\ref{A:free}}.
+\end{proposition}
+\begin{proof}
+(i) $\Sz$ is a closed spacelike hypersurface that separates $\Mcal'$. A causal curve crosses it only from the past to the future, hence at most once. So $\Sz$ is acausal, and $D(\Sz)$ is open and globally hyperbolic with the Cauchy surface $\Sz$ \cite[Section~6.6]{HawkingEllis1973}. A causal curve that is followed from a point above $\Sz$ into the past stays in $\Mcal$ until it meets $\Sz$. So by Proposition~\ref{prop:domain} $D(\Sz)$ contains all points above $\Sz$ with $\tht<1$, among them $\Sb(v_1)$ by Lemma~\ref{lem:Sb}, and all points outside with $\tht\ge1$ and $r\ge1$.
+
+Let $\tau_1=\max N(\theta_K)$ as in Proposition~\ref{prop:finalevent}. By Lemma~\ref{lem:rays}(i) the condition on $\tau_f$ in \eqref{eq:T0} is $\tau_1<\tau_f<1$. As $\hw_o$ increases with $\tau$ at fixed $\theta_K$, $T_0+1=\max\hw_o(\tau_1,\cdot)$. Let $v\ge v_2$ and $r\ge1$. Since $R_o(\tau_1,\cdot)\le1$, we have $V_o(\tau_1,\theta_K)\le\hw_o(\tau_1,\theta_K)<v$. So at the angle $\theta_K$ the surface $\So$ has passed $r=1$ before the advanced time $v$, and the point lies outside. If $r=1$, then $\hw_o(\tht,\theta_K)=v-h_o(1)=v$, hence $\tht>\tau_1$, and the point is not visible by Proposition~\ref{prop:finalevent}. If $r>1$, it is visible by Lemma~\ref{lem:rays}(ii). It remains to see that a point of $D(\Sz)$ above $\Sz$ is visible in $D(\Sz)$ if it is visible in $\Mcal$. By Proposition~\ref{prop:finalevent} a causal curve from it to infinity is outside with $r>1$ where $\tht\ge\tau_1$, so all its points are in $D(\Sz)$ by the first paragraph.
+
+\step{(ii) The averaged metric is invariant.} By \eqref{eq:embed} $\varphi_K-\varphi$ does not depend on $\varphi$ on $\So$ and $\Si$, so $\partial_\varphi=\partial_{\varphi_K}$ there. The vacuum metrics, $g_-$, $\So$ and $\Si$ are invariant under the rotations, hence so are the Gaussian coordinates and $\ell$ in the proof of Lemma~\ref{lem:layer}. We take the cut-off function $\zeta$ there as a function of $s$. Then $g_\delta$ is invariant, $\mathcal L_\psi g_\delta=0$, and $\psi$ is smooth across $\So$ and $\Si$, because it does not depend on $s$ in Gaussian coordinates.
+
+\step{The slice is invariant.} The pieces of $\Sb(v_1)$ outside $r=2m$ are given by functions of $r$, $\theta_K$ and, in the shell, by $\tau=\tau_b$. So they are invariant, and so are the spheres in which they meet. The map $X$ in the proof of Lemma~\ref{lem:corner} can be chosen such that it commutes with the rotations. If it is mollified in coordinates in which the rotations are linear, the smoothed slice is invariant. We do this for the metric $g_\delta$, before $g$ is chosen, and at $\So$ and $\Si$ in the same way for all $v_1$. That the slice is spacelike and that its leaves have $\theta_+>0$ are strict inequalities on a compact set, which remain true for every $g$ that is close enough to $g_\delta$ in $C^1$ in the shell.
+
+\step{The estimate.} Now the data file, the star, $\delta$ and $\Sb(v_1)$ are fixed, and the function $\eta_0$ in the proof of Proposition~\ref{prop:exact} is still free. Let $\eta_0\le\bar\eta$ with a number $\bar\eta$, and let $\mathsf d=g-g_\delta$, so that $|\mathsf d|+|\partial\mathsf d|\le\bar\eta$ in the shell and $\mathsf d=0$ elsewhere on $P$. As $\psi$ is tangent to $P$, $\mathcal L_\psi h$ is the restriction of $\mathcal L_\psi g=\mathcal L_\psi\mathsf d$ to $P$. This tensor contains $\mathsf d$ and its first derivatives, multiplied by $\partial\psi$ and $\psi$. It vanishes in the gap and outside. The part of $P$ in the closed shell is compact and the same for all $v_1$, and $h$, $k$ and the volume depend only on $g$ and $\partial g$. So $|\mathcal L_\psi h|\le C\bar\eta$, $|\pi|\le C$ and $\int_P|\pi\cdot\mathcal L_\psi h|\le C\bar\eta$ for all small $\bar\eta$, with a constant $C$ that depends neither on $\bar\eta$ nor on $v_1$. This gives the first two inequalities in \eqref{eq:angular}, with one metric $g$ for all $v_1$.
+
+\step{The balance.} The momentum constraint is $D^a\pi_{ab}X^b=8\pi T(\mathsf N,X)$ for $X$ tangent to $P$, where $D$ is the connection of $h$. So $D^a(\pi_{ab}\psi^b)=8\pi T(\mathsf N,\psi)+\frac12\pi\cdot\mathcal L_\psi h$. We integrate this between $r=2m$ and a large sphere of $P$, with the unit normals $\nu$ that point to the outside. For a sphere $S$ that is invariant under the rotations and lies in vacuum, where $\psi$ is a Killing field,
+\[
+-\frac1{8\pi}\int_S\pi(\nu,\psi)=\frac1{8\pi}\int_S\nu^a\mathsf N^b\,\nabla_a\psi_b
+\]
+is the Komar integral for the angular momentum. It is $M^2$ for every such sphere around the shell in extremal Kerr, and $0$ for $r=2m$ in the Schwarzschild metric. Hence
+\begin{equation}\label{eq:balance}
+M^2=-\int_PT(\mathsf N,\psi)-\frac1{16\pi}\int_P\pi\cdot\mathcal L_\psi h,\qquad-T(\mathsf N,\psi)=\eps\,|g(u,\mathsf N)|\,g(u,\psi),
+\end{equation}
+and the third inequality follows from the second one.
+
+\step{The family.} Its members satisfy the same bounds by Theorem~\ref{thm:nonunique}. They coincide outside a compact ball that lies above $\Sb(v_1)$ and in $\{\tht<1\}$, so $P$, $h$ and $k$ are the same for all, and (i) uses only the properties in Proposition~\ref{prop:exact}.
+\end{proof}
+
+So on $\Sb(v_1)$ the first black hole has the angular momentum $0$, the whole space has $M^2$, and the difference is the angular momentum of the dust in the shell up to a fraction $\kappa$ that is as small as we like. The example is not a vacuum solution to which a little matter has been added. For the energy we make no such statement.

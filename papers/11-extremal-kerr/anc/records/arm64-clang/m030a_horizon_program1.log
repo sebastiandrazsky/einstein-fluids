@@ -1,0 +1,9 @@
+T=13/64=0.20312: signals arrive by tau=0.744140625, R_o>=1.0001 until then; R_i<=2.9960m, V_i>=1.0090m, U_L>=-2.1943m ; v*=-38/5 m
+  v=v*+0m: event horizon in the gap in 2m <= r <= 2m(1+x), x=8.73e-02
+  v=v*+2m: event horizon in the gap in 2m <= r <= 2m(1+x), x=1.37e-01
+  v=v*+5m: event horizon in the gap in 2m <= r <= 2m(1+x), x=2.58e-01
+  v=v*+10m: after V_i(T), no statement
+  v=v*+15m: after V_i(T), no statement
+  v=v*+20m: after V_i(T), no statement
+  v=v*+30m: after V_i(T), no statement
+  v=v*+40m: after V_i(T), no statement

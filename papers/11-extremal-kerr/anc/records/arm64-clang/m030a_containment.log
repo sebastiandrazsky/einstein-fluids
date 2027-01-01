@@ -1,0 +1,184 @@
+elementary functions: points 1600 not contained 0 largest error/radius for inv, sqrt, log, square, product [1.    0.769 0.991 0.019 0.013]
+data/m030a.json Gauss identity on both surfaces, points 12 largest error 1.1e-12
+body  [0.834 0.753 0.265] h 5.4e-04 largest error 6.7e-14 radius 4.1e-09 error/radius 0.023 contained
+outer [0.822 0.435] h 3.5e-04 largest error 5.8e-13 radius 4.2e-06 error/radius 0.018 contained
+inner [0.044 0.54 ] h 3.6e-04 largest error 8.3e-12 radius 3.0e-08 error/radius 0.038 contained
+body  [0.551 0.352 0.67 ] h 1.2e-02 largest error 4.0e-08 radius 6.6e-03 error/radius 0.006 contained
+outer [0.9   0.905] h 1.6e-03 largest error 5.3e-12 radius 2.5e-05 error/radius 0.006 contained
+inner [0.88  0.954] h 5.8e-03 largest error 2.0e-08 radius 1.6e-04 error/radius 0.315 contained
+body  [0.293 0.955 0.499] h 6.6e-04 largest error 1.3e-13 radius 1.8e-09 error/radius 0.011 contained
+outer [0.734 0.408] h 2.1e-03 largest error 2.2e-11 radius 2.0e-04 error/radius 0.038 contained
+inner [0.103 0.657] h 5.7e-03 largest error 3.2e-08 radius 2.3e-03 error/radius 0.086 contained
+body  [0.471 0.316 0.834] h 5.6e-03 largest error 1.7e-12 radius 4.2e-05 error/radius 0.000 contained
+outer [0.238 0.032] h 6.1e-04 largest error 1.4e-11 radius 5.1e-07 error/radius 0.023 contained
+inner [0.834 0.359] h 1.2e-03 largest error 2.3e-13 radius 2.0e-06 error/radius 0.003 contained
+body  [0.843 0.936 0.921] h 1.4e-03 largest error 7.9e-12 radius 4.1e-07 error/radius 0.161 contained
+outer [0.37  0.552] h 2.1e-03 largest error 7.2e-10 radius 6.8e-04 error/radius 0.626 contained
+inner [0.792 0.63 ] h 3.3e-03 largest error 1.6e-09 radius 7.4e-05 error/radius 0.359 contained
+body  [0.036 0.034 0.745] h 4.4e-04 largest error 2.2e-13 radius 1.3e-08 error/radius 0.005 contained
+outer [0.087 0.173] h 1.2e-03 largest error 8.0e-11 radius 2.0e-04 error/radius 0.022 contained
+inner [0.329 0.475] h 1.9e-03 largest error 3.9e-14 radius 5.3e-06 error/radius 0.000 contained
+body  [0.884 0.51  0.221] h 4.8e-04 largest error 5.4e-15 radius 1.5e-08 error/radius 0.004 contained
+outer [0.161 0.71 ] h 3.4e-04 largest error 2.8e-13 radius 7.4e-07 error/radius 0.029 contained
+inner [0.957 0.786] h 7.5e-04 largest error 5.8e-13 radius 3.3e-08 error/radius 0.007 contained
+body  [0.328 0.626 0.076] h 3.0e-03 largest error 4.3e-11 radius 4.0e-07 error/radius 0.030 contained
+outer [0.844 0.318] h 1.0e-03 largest error 3.2e-12 radius 6.4e-06 error/radius 0.004 contained
+inner [0.864 0.056] h 3.3e-04 largest error 8.5e-14 radius 1.3e-08 error/radius 0.004 contained
+body  [0.955 0.696 0.509] h 9.4e-03 largest error 7.2e-08 radius 3.4e-02 error/radius 0.069 contained
+outer [0.659 0.304] h 4.8e-04 largest error 7.0e-12 radius 1.8e-06 error/radius 0.064 contained
+inner [0.799 0.561] h 9.1e-03 largest error 1.9e-07 radius 2.4e-02 error/radius 0.589 contained
+body  [0.531 0.083 0.059] h 6.4e-03 largest error 1.2e-08 radius 1.2e-02 error/radius 0.019 contained
+outer [0.339 0.506] h 9.0e-04 largest error 7.0e-14 radius 1.4e-05 error/radius 0.041 contained
+inner [0.768 0.707] h 1.3e-02 largest error 3.4e-10 radius 8.9e-02 error/radius 0.003 contained
+body  [0.385 0.972 0.161] h 1.6e-03 largest error 1.8e-12 radius 1.4e-08 error/radius 0.010 contained
+outer [0.094 0.548] h 1.2e-02 largest error 1.1e-05 radius 9.8e+01 error/radius 0.183 contained
+inner [0.13  0.881] h 2.6e-03 largest error 1.7e-10 radius 1.1e-05 error/radius 0.309 contained
+body  [0.417 0.813 0.778] h 3.3e-04 largest error 5.0e-15 radius 1.1e-09 error/radius 0.002 contained
+outer [0.453 0.674] h 6.0e-04 largest error 2.0e-12 radius 2.2e-06 error/radius 0.024 contained
+inner [0.541 0.806] h 7.4e-03 largest error 5.1e-11 radius 3.3e-03 error/radius 0.005 contained
+data/m030a.json boxes 36 not contained 0 largest error/radius 0.626
+cond b0 [0.93  0.074 0.101] h 1.3e-02 largest error 9.2e-07 radius 3.5e-06 error/radius 0.705 contained
+cond b1 [0.603 0.578 0.172] h 3.4e-03 largest error 3.6e-11 radius 1.4e-09 error/radius 0.616 contained
+cond c3 [0.049 0.278 0.054] h 2.0e-03 largest error 7.6e-12 radius 3.2e-11 error/radius 0.771 contained
+cond c4 [0.156 0.869 0.178] h 1.1e-02 largest error 2.6e-08 radius 1.6e-07 error/radius 0.819 contained
+cond 1 [0.332 0.151 0.51 ] h 3.5e-04 largest error 1.6e-15 radius 1.9e-11 error/radius 0.001 contained
+cond 2 [0.89  0.752 0.778] h 5.6e-03 largest error 1.2e-08 radius 9.3e-06 error/radius 0.024 contained
+cond 3 [0.048 0.707 0.463] h 5.9e-04 largest error 9.6e-12 radius 2.4e-09 error/radius 0.091 contained
+cond 4 [0.156 0.36  0.868] h 2.2e-03 largest error 2.3e-10 radius 2.4e-04 error/radius 0.244 contained
+cond 2 [0.    0.332 0.692] h 7.6e-06 largest error 4.2e-14 radius 1.4e-10 error/radius 0.001 contained
+cond 2 [0.156 0.698 0.504] h 1.1e-03 largest error 6.5e-12 radius 4.5e-08 error/radius 0.027 contained
+cond 3 [0.    0.677 0.867] h 7.6e-06 largest error 1.7e-15 radius 7.5e-11 error/radius 0.020 contained
+cond c3 [0.    0.067 0.588] h 7.6e-06 largest error 6.8e-16 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.865 0.426 0.708] h 7.2e-04 largest error 8.4e-14 radius 2.7e-12 error/radius 0.038 contained
+cond b1 [0.1   0.936 0.044] h 4.4e-03 largest error 1.4e-11 radius 5.2e-09 error/radius 0.016 contained
+cond c3 [0.01  0.196 0.684] h 2.0e-03 largest error 1.3e-13 radius 4.5e-11 error/radius 0.020 contained
+cond c4 [0.156 0.611 0.733] h 3.6e-04 largest error 5.6e-16 radius 5.3e-13 error/radius 0.051 contained
+cond 1 [0.755 0.73  0.886] h 1.8e-03 largest error 8.1e-14 radius 6.8e-09 error/radius 0.000 contained
+cond 2 [0.237 0.654 0.324] h 2.0e-03 largest error 7.3e-11 radius 6.0e-07 error/radius 0.005 contained
+cond 3 [0.032 0.397 0.514] h 5.2e-04 largest error 4.4e-10 radius 6.8e-08 error/radius 0.020 contained
+cond 4 [0.156 0.556 0.155] h 1.6e-03 largest error 2.9e-11 radius 7.2e-07 error/radius 0.196 contained
+cond 2 [0.    0.508 0.964] h 7.6e-06 largest error 2.4e-14 radius 6.9e-11 error/radius 0.002 contained
+cond 2 [0.156 0.588 0.619] h 1.8e-03 largest error 9.5e-12 radius 4.1e-07 error/radius 0.002 contained
+cond 3 [0.    0.025 0.054] h 7.6e-06 largest error 5.8e-13 radius 3.8e-08 error/radius 0.020 contained
+cond c3 [0.    0.242 0.229] h 7.6e-06 largest error 1.0e-15 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.89  0.945 0.72 ] h 7.3e-04 largest error 4.1e-15 radius 1.5e-12 error/radius 0.011 contained
+cond b1 [0.421 0.524 0.194] h 3.9e-04 largest error 6.3e-16 radius 3.6e-13 error/radius 0.011 contained
+cond c3 [0.036 0.606 0.298] h 2.0e-03 largest error 3.2e-12 radius 3.0e-11 error/radius 0.624 contained
+cond c4 [0.156 0.827 0.666] h 4.7e-04 largest error 1.9e-15 radius 5.5e-13 error/radius 0.051 contained
+cond 1 [0.22  0.585 0.091] h 2.1e-03 largest error 2.0e-12 radius 5.9e-09 error/radius 0.000 contained
+cond 2 [0.745 0.205 0.569] h 4.3e-04 largest error 6.2e-15 radius 4.8e-11 error/radius 0.001 contained
+cond 3 [0.037 0.137 0.097] no enclosure; reference: undefined too spacelike number -0.83003 
+cond 4 [0.156 0.766 0.715] h 3.5e-04 largest error 1.7e-15 radius 9.4e-09 error/radius 0.020 contained
+cond 2 [0.    0.525 0.478] h 7.6e-06 largest error 2.5e-13 radius 5.1e-10 error/radius 0.001 contained
+cond 2 [0.156 0.242 0.489] h 8.3e-03 largest error 1.1e-08 radius 4.5e-04 error/radius 0.001 contained
+cond 3 [0.    0.805 0.112] h 7.6e-06 largest error 2.8e-15 radius 7.4e-11 error/radius 0.020 contained
+cond c3 [0.    0.88  0.969] h 7.6e-06 largest error 7.2e-16 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.674 0.441 0.523] h 4.4e-03 largest error 6.0e-11 radius 6.6e-09 error/radius 0.018 contained
+cond b1 [0.112 0.516 0.707] h 6.1e-03 largest error 1.2e-10 radius 3.4e-08 error/radius 0.020 contained
+cond c3 [0.003 0.975 0.772] h 2.0e-03 largest error 4.6e-15 radius 3.7e-11 error/radius 0.020 contained
+cond c4 [0.156 0.193 0.51 ] h 3.2e-03 largest error 4.4e-16 radius 3.3e-10 error/radius 0.051 contained
+cond 1 [0.697 0.474 0.943] h 1.2e-02 largest error 1.9e-09 radius 1.1e-04 error/radius 0.000 contained
+cond 2 [0.838 0.236 0.616] h 6.2e-03 largest error 2.5e-09 radius 5.4e-06 error/radius 0.011 contained
+cond 3 [0.003 0.466 0.703] h 2.0e-03 largest error 6.4e-10 radius 2.2e-06 error/radius 0.189 contained
+cond 4 [0.156 0.602 0.889] h 1.3e-02 largest error 3.1e-08 radius 3.8e+01 error/radius 0.092 contained
+cond 2 [0.    0.734 0.583] h 7.6e-06 largest error 7.0e-14 radius 6.6e-10 error/radius 0.001 contained
+cond 2 [0.156 0.264 0.563] h 3.5e-03 largest error 1.3e-10 radius 4.5e-06 error/radius 0.001 contained
+cond 3 [0.    0.486 0.824] h 7.6e-06 largest error 3.4e-15 radius 2.2e-10 error/radius 0.020 contained
+cond c3 [0.    0.503 0.046] h 7.6e-06 largest error 6.2e-16 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.408 0.668 0.776] h 6.8e-03 largest error 2.0e-09 radius 2.1e-08 error/radius 0.261 contained
+cond b1 [0.973 0.669 0.17 ] h 2.2e-03 largest error 2.2e-09 radius 4.0e-09 error/radius 0.553 contained
+cond c3 [0.026 0.387 0.445] h 1.3e-03 largest error 7.7e-13 radius 4.7e-12 error/radius 0.720 contained
+cond c4 [0.156 0.094 0.811] h 2.6e-03 largest error 1.8e-11 radius 1.2e-10 error/radius 0.355 contained
+cond 1 [0.397 0.827 0.109] h 4.1e-03 largest error 2.0e-10 radius 1.1e-07 error/radius 0.005 contained
+cond 2 [0.624 0.316 0.244] h 7.2e-03 largest error 1.7e-07 radius 2.4e-05 error/radius 0.027 contained
+cond 3 [0.02  0.668 0.776] h 4.0e-04 largest error 4.4e-13 radius 3.0e-10 error/radius 0.020 contained
+cond 4 [0.156 0.498 0.855] h 1.2e-03 largest error 7.7e-13 radius 7.1e-06 error/radius 0.136 contained
+cond 2 [0.    0.282 0.173] h 7.6e-06 largest error 2.3e-14 radius 2.7e-10 error/radius 0.000 contained
+cond 2 [0.156 0.198 0.155] h 6.0e-03 largest error 5.8e-08 radius 2.4e-05 error/radius 0.040 contained
+cond 3 [0.    0.404 0.811] h 7.6e-06 largest error 1.3e-15 radius 3.5e-10 error/radius 0.020 contained
+cond c3 [0.    0.918 0.743] h 7.6e-06 largest error 8.5e-16 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.268 0.885 0.443] h 2.1e-03 largest error 1.2e-12 radius 4.7e-11 error/radius 0.167 contained
+cond b1 [0.949 0.12  0.18 ] h 1.4e-03 largest error 3.6e-11 radius 1.6e-10 error/radius 0.359 contained
+cond c3 [0.047 0.328 0.812] h 2.0e-03 largest error 1.6e-15 radius 3.1e-11 error/radius 0.020 contained
+cond c4 [0.156 0.499 0.952] h 1.3e-03 largest error 1.6e-14 radius 3.8e-12 error/radius 0.051 contained
+cond 1 [0.106 0.2   0.699] h 1.3e-03 largest error 9.1e-13 radius 2.8e-09 error/radius 0.000 contained
+cond 2 [0.607 0.848 0.19 ] h 4.0e-03 largest error 3.9e-10 radius 3.8e-06 error/radius 0.009 contained
+cond 3 [0.005 0.132 0.642] h 1.1e-03 largest error 3.6e-09 radius 9.9e-05 error/radius 0.020 contained
+cond 4 [0.156 0.857 0.543] h 6.4e-03 largest error 1.2e-11 radius 1.3e-02 error/radius 0.020 contained
+cond 2 [0.    0.405 0.684] h 7.6e-06 largest error 2.1e-14 radius 1.8e-10 error/radius 0.000 contained
+cond 2 [0.156 0.588 0.134] h 9.9e-03 largest error 7.8e-07 radius 1.5e-03 error/radius 0.004 contained
+cond 3 [0.    0.699 0.263] h 7.6e-06 largest error 3.6e-15 radius 2.2e-10 error/radius 0.020 contained
+cond c3 [0.    0.807 0.467] h 7.6e-06 largest error 7.1e-16 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.688 0.54  0.066] h 3.6e-04 largest error 2.7e-15 radius 1.1e-12 error/radius 0.030 contained
+cond b1 [0.527 0.249 0.377] h 1.2e-03 largest error 1.0e-13 radius 3.9e-12 error/radius 0.103 contained
+cond c3 [0.049 0.611 0.621] h 2.0e-03 largest error 1.1e-14 radius 2.5e-11 error/radius 0.020 contained
+cond c4 [0.156 0.668 0.511] h 2.5e-03 largest error 1.1e-12 radius 8.6e-11 error/radius 0.097 contained
+cond 1 [0.214 0.347 0.158] h 6.2e-04 largest error 3.8e-14 radius 4.1e-11 error/radius 0.002 contained
+cond 2 [0.116 0.281 0.526] h 4.7e-04 largest error 1.0e-15 radius 2.9e-10 error/radius 0.000 contained
+cond 3 [0.004 0.12  0.598] h 5.4e-04 largest error 9.5e-09 radius 3.7e-06 error/radius 0.020 contained
+cond 4 [0.156 0.272 0.713] h 5.4e-04 largest error 9.4e-16 radius 1.4e-07 error/radius 0.020 contained
+cond 2 [0.    0.32  0.681] h 7.6e-06 largest error 1.3e-13 radius 1.4e-10 error/radius 0.002 contained
+cond 2 [0.156 0.109 0.679] h 1.1e-02 largest error 3.0e-07 radius 2.1e-03 error/radius 0.029 contained
+cond 3 [0.    0.807 0.836] h 7.6e-06 largest error 1.2e-15 radius 5.1e-11 error/radius 0.020 contained
+cond c3 [0.    0.848 0.631] h 7.6e-06 largest error 1.1e-15 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.719 0.59  0.738] h 8.8e-04 largest error 3.1e-14 radius 2.4e-12 error/radius 0.015 contained
+cond b1 [0.859 0.857 0.952] h 6.2e-04 largest error 2.8e-15 radius 1.9e-12 error/radius 0.008 contained
+cond c3 [0.033 0.745 0.836] h 2.0e-03 largest error 8.4e-14 radius 3.2e-11 error/radius 0.020 contained
+cond c4 [0.156 0.648 0.574] h 2.0e-03 largest error 6.9e-13 radius 3.0e-11 error/radius 0.168 contained
+cond 1 [0.81  0.114 0.777] h 2.6e-03 largest error 2.7e-09 radius 9.5e-07 error/radius 0.003 contained
+cond 2 [0.781 0.658 0.81 ] h 2.6e-03 largest error 5.9e-11 radius 5.5e-08 error/radius 0.016 contained
+cond 3 [0.024 0.224 0.176] h 9.6e-04 largest error 3.4e-07 radius 6.1e-04 error/radius 0.020 contained
+cond 4 [0.156 0.48  0.777] h 9.4e-04 largest error 1.6e-15 radius 2.3e-06 error/radius 0.020 contained
+cond 2 [0.    0.614 0.906] h 7.6e-06 largest error 1.3e-14 radius 1.1e-10 error/radius 0.001 contained
+cond 2 [0.156 0.559 0.271] h 1.6e-03 largest error 1.3e-12 radius 1.7e-07 error/radius 0.001 contained
+cond 3 [0.    0.458 0.399] h 7.6e-06 largest error 6.9e-15 radius 8.0e-10 error/radius 0.020 contained
+cond c3 [0.    0.599 0.542] h 7.6e-06 largest error 1.3e-15 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.37  0.367 0.924] h 9.2e-04 largest error 4.7e-13 radius 2.7e-12 error/radius 0.390 contained
+cond b1 [0.232 0.044 0.479] h 5.6e-03 largest error 3.4e-10 radius 7.4e-09 error/radius 0.120 contained
+cond c3 [0.024 0.611 0.641] h 1.1e-03 largest error 4.7e-13 radius 2.3e-12 error/radius 0.682 contained
+cond c4 [0.156 0.654 0.474] h 5.5e-04 largest error 7.6e-15 radius 5.7e-13 error/radius 0.125 contained
+cond 1 [0.123 0.773 0.369] h 3.4e-03 largest error 4.6e-11 radius 8.9e-07 error/radius 0.001 contained
+cond 2 [0.949 0.045 0.347] h 2.3e-03 largest error 3.4e-10 radius 3.3e-08 error/radius 0.052 contained
+cond 3 [0.014 0.539 0.605] h 2.0e-03 largest error 4.0e-10 radius 1.9e-06 error/radius 0.941 contained
+cond 4 [0.156 0.035 0.749] h 6.4e-04 largest error 9.0e-14 radius 4.2e-07 error/radius 0.051 contained
+cond 2 [0.    0.95  0.563] h 7.6e-06 largest error 1.0e-13 radius 1.2e-09 error/radius 0.001 contained
+cond 2 [0.156 0.593 0.085] h 1.1e-02 largest error 1.7e-06 radius 2.2e-03 error/radius 0.059 contained
+cond 3 [0.   0.5  0.29] h 7.6e-06 largest error 6.1e-15 radius 5.6e-10 error/radius 0.020 contained
+cond c3 [0.    0.144 0.726] h 7.6e-06 largest error 9.1e-16 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.808 0.854 0.448] h 3.3e-03 largest error 5.4e-12 radius 1.3e-09 error/radius 0.116 contained
+cond b1 [0.261 0.2   0.165] h 5.6e-04 largest error 6.2e-16 radius 3.9e-13 error/radius 0.004 contained
+cond c3 [0.022 0.438 0.764] h 2.0e-03 largest error 1.2e-14 radius 3.4e-11 error/radius 0.020 contained
+cond c4 [0.156 0.914 0.043] h 8.3e-03 largest error 2.0e-09 radius 3.9e-08 error/radius 0.277 contained
+cond 1 [0.468 0.459 0.521] h 9.1e-04 largest error 1.0e-15 radius 4.1e-10 error/radius 0.000 contained
+cond 2 [0.173 0.297 0.918] h 8.7e-03 largest error 1.6e-11 radius 4.4e-04 error/radius 0.000 contained
+cond 3 [0.007 0.654 0.391] h 8.3e-04 largest error 2.5e-15 radius 8.4e-09 error/radius 0.020 contained
+cond 4 [0.156 0.454 0.924] h 5.8e-03 largest error 5.0e-10 radius 4.1e-02 error/radius 0.020 contained
+cond 2 [0.    0.244 0.88 ] h 7.6e-06 largest error 6.4e-14 radius 5.2e-11 error/radius 0.002 contained
+cond 2 [0.156 0.273 0.32 ] h 5.3e-03 largest error 5.4e-08 radius 2.9e-05 error/radius 0.022 contained
+cond 3 [0.    0.321 0.031] h 7.6e-06 largest error 1.1e-14 radius 7.2e-10 error/radius 0.020 contained
+cond c3 [0.    0.324 0.41 ] h 7.6e-06 largest error 8.9e-16 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.615 0.246 0.87 ] h 2.1e-03 largest error 4.2e-14 radius 1.6e-10 error/radius 0.001 contained
+cond b1 [0.699 0.029 0.41 ] h 5.5e-04 largest error 3.2e-16 radius 3.1e-13 error/radius 0.002 contained
+cond c3 [0.022 0.215 0.731] h 2.0e-03 largest error 1.6e-14 radius 4.0e-11 error/radius 0.020 contained
+cond c4 [0.156 0.752 0.102] h 3.3e-03 largest error 3.3e-12 radius 3.7e-10 error/radius 0.051 contained
+cond 1 [0.789 0.879 0.538] h 1.4e-03 largest error 2.6e-15 radius 1.4e-08 error/radius 0.000 contained
+cond 2 [0.402 0.275 0.215] h 2.0e-03 largest error 5.3e-11 radius 4.9e-08 error/radius 0.002 contained
+cond 3 [0.002 0.67  0.718] h 2.0e-03 largest error 3.8e-12 radius 3.9e-07 error/radius 0.020 contained
+cond 4 [0.156 0.974 0.229] h 5.6e-03 largest error 1.1e-12 radius 3.5e-04 error/radius 0.020 contained
+cond 2 [0.    0.612 0.041] h 7.6e-06 largest error 2.2e-13 radius 5.3e-10 error/radius 0.002 contained
+cond 2 [0.156 0.093 0.464] h 1.3e-03 largest error 8.8e-12 radius 1.3e-08 error/radius 0.003 contained
+cond 3 [0.    0.276 0.855] h 7.6e-06 largest error 5.7e-15 radius 5.9e-10 error/radius 0.020 contained
+cond c3 [0.    0.545 0.558] h 7.6e-06 largest error 9.4e-16 radius 4.9e-13 error/radius 0.020 contained
+cond b0 [0.843 0.688 0.461] h 1.2e-02 largest error 4.1e-07 radius 1.7e-06 error/radius 0.235 contained
+cond b1 [0.314 0.691 0.124] h 1.2e-03 largest error 7.5e-14 radius 5.2e-12 error/radius 0.043 contained
+cond c3 [0.038 0.378 0.089] h 1.1e-03 largest error 2.5e-14 radius 2.1e-12 error/radius 0.051 contained
+cond c4 [0.156 0.427 0.733] h 5.4e-04 largest error 1.5e-15 radius 5.6e-13 error/radius 0.051 contained
+cond 1 [0.164 0.091 0.542] h 1.2e-03 largest error 1.9e-12 radius 3.9e-09 error/radius 0.002 contained
+cond 2 [0.364 0.656 0.305] h 1.6e-03 largest error 3.0e-11 radius 1.2e-07 error/radius 0.003 contained
+cond 3 [0.036 0.157 0.874] no enclosure; reference: undefined too spacelike number -0.03556 
+cond 4 [0.156 0.972 0.24 ] h 1.2e-02 largest error 6.0e-09 radius 2.5e-02 error/radius 0.020 contained
+cond 2 [0.    0.661 0.222] h 7.6e-06 largest error 2.8e-14 radius 7.7e-10 error/radius 0.000 contained
+cond 2 [0.156 0.558 0.907] h 1.7e-03 largest error 8.1e-13 radius 1.1e-07 error/radius 0.000 contained
+cond 3 [0.    0.159 0.755] h 7.6e-06 largest error 1.8e-14 radius 2.1e-09 error/radius 0.020 contained
+cond c3 [0.    0.568 0.614] h 7.6e-06 largest error 7.6e-16 radius 4.9e-13 error/radius 0.020 contained
+data/m030a.json M6-M16: boxes 144 not contained 0 largest error/radius 0.941 closed formula M12(i) against the general one: 4.1e-15 boxes made smaller 28 undefined in program and reference 2

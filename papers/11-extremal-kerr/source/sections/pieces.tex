@@ -1,0 +1,86 @@
+\section{Outside, gap, star and shell}\label{sec:pieces}
+
+In Sections~\ref{sec:pieces} to~\ref{sec:final} a data file with \Mm1 to \Mm{16} is given. In this section the four parts of the spacetime are described.
+
+\subsection{Outside and gap}
+Outside the shell the metric is \eqref{eq:kerr} with $\mathsf m=a=1$, extremal Kerr. In the gap between the shell and the star it is \eqref{eq:kerr} with $\mathsf m=m$, $a=0$, the Schwarzschild metric $-f\,dv^2+2dv\,dr+r^2d\Omega^2$ with $f=1-\frac{2m}r$. We use the letters $v,r,\theta_K,\varphi_K$ for the coordinates on both sides of the shell; they are not continuations of each other. Both metrics are regular for $r>0$, where the covector $d(v-r)$ is timelike, and the future is given by $d(v-r)>0$. The nonzero components of the inverse of \eqref{eq:kerr} are
+\begin{equation}\label{eq:inverse}
+\begin{gathered}
+\Sigma_Kg^{vv}=a^2\sin^2\theta_K,\quad\Sigma_Kg^{vr}=r^2+a^2,\quad\Sigma_Kg^{rr}=\Delta=r^2-2\mathsf mr+a^2,\\
+\Sigma_Kg^{v\varphi}=\Sigma_Kg^{r\varphi}=a,\quad\Sigma_Kg^{\theta\theta}=1,\quad\Sigma_Kg^{\varphi\varphi}=\sin^{-2}\theta_K .
+\end{gathered}
+\end{equation}
+
+\begin{lemma}\label{lem:graph}
+\begin{enumerate}
+\item For every $\tau$ and $s=o,i$ the map $\theta\mapsto\theta_K$ is a diffeomorphism of $[0,\pi]$.
+\item $\So$ is an embedded graph $r=\varrho_o(v,\theta_K)$ over $V_o(0,\cdot)\le v\le V_o(1,\cdot)$, and $\Si$ is a graph $r=\varrho_i(v,\theta_K)$ over $V_i(0,\cdot)\le v\le V_i(1,\cdot)$ with $\varrho_i$ decreasing in $v$.
+\item For every $\tau$ and $\theta_K$ the curves $v-r=w_o(\tau,\theta_K)$ and $v-r+\frac1r=\hw_o(\tau,\theta_K)$ with $r\ge R_o$ and fixed angles meet $\So$ only in their first point, and afterwards they are in $r>\varrho_o$, as long as $v\le V_o(1,\theta_K)$. The curve $v-r+\frac{m^2}{2(r-m)}=\hw_i(\tau,\theta_K)$, $m<r\le R_i$, meets $\Si$ only in the point with $r=R_i$ and is otherwise in $r<\varrho_i$, as long as $v\ge V_i(0,\theta_K)$.
+\item On $\So$ the vector $\partial_r$ at fixed $v$ points to the side $r>\varrho_o$, and on $\Si$ away from the side $r<\varrho_i$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) $C_s$ is an odd function of $\cos\theta$ with the derivative $Z_s>0$ by \Mm6, and $C_s=1$ at the pole. Then also $Y_s>0$.
+
+(ii) By \eqref{eq:DK} $\DK_sf/Z_s$ is the derivative of $f$ with respect to $\tau$ at fixed $\theta_K$. So $V_s$ increases by \Mm7, and $R_i$ decreases by \Mm{10}.
+
+(iii) By \Mm7 $v-r$ and $v-r+\frac1r$ increase along $\So$ at fixed $\theta_K$, so each of their values is taken only once. A vector $\alpha\partial_v+\beta\partial_r$ at a point of $\So$ points to $r>\varrho_o$ if and only if $\beta\,\DK_oV_o-\alpha\,\DK_oR_o>0$. For the tangents of the two curves, $\beta=1$ with $\alpha=1$ and $\alpha=1+r^{-2}$, this number is $\DK_ow_o$ and $\DK_o\hw_o$, which are positive. On $\Si$ the same holds with $v-r+\frac{m^2}{2(r-m)}$, and the curve is followed towards smaller $r$.
+
+(iv) This is the case $\alpha=0$, $\beta=1$.
+\end{proof}
+
+So the vacuum region \emph{outside} is $r>\varrho_o$, continued for $v>V_o(1,\cdot)$ by $r>R_{o1}$, and the \emph{gap} is $r<\varrho_i$ down to the surface of the star.
+
+\subsection{The star}\label{sec:star}
+We use marginally bound spherical dust \cite{Tolman1934,Bondi1947}. Let $t$ be the proper time of the particles and $x\ge0$ a label. Then
+\begin{equation}\label{eq:tolman}
+\begin{gathered}
+ds^2=-dt^2+\mathsf R_x^2\,dx^2+\mathsf R^2d\Omega^2,\qquad\mathsf R^{3/2}=\mathsf R_0(x)^{3/2}-\tfrac32\sqrt{2\mathsf M(x)}\;t,\\
+8\pi\eps=\frac{2\mathsf M'}{\mathsf R^2\mathsf R_x},
+\end{gathered}
+\end{equation}
+where $\mathsf R_x=\partial_x\mathsf R$, is a solution with dust at rest in these coordinates. We take $\mathsf R_0(x)=r_ax$, so that $t=0$ is the time at which the surface $x=1$ has the radius $r_a$. Let $0<\epsilon'<1$. The density at $t=0$ is a constant for $x\le1-\epsilon'$, then it decreases smoothly to $0$ at $x=1$, with all derivatives, and $\mathsf M=m$ for $x\ge1$. We call $1-\epsilon'\le x\le1$ the \emph{edge} and $x\le1-\epsilon'$ the \emph{core}. The number $\epsilon'$ will be small. Let $r_s(t)$ be the radius of the surface.
+
+\begin{lemma}\label{lem:star}
+\begin{enumerate}
+\item For $x\ge1$ \eqref{eq:tolman} is the Schwarzschild metric of mass $m$, and the metric is smooth across $x=1$. The surface $x=1$ is the curve $v=\vst(r)$ in \eqref{eq:star}.
+\item Let $r_{\min}>0$ and $\mathsf t>0$. For small $\epsilon'$ the solution is regular with $\eps\ge0$ and $\mathsf R_x>0$ as long as $r_s\ge r_{\min}$ and $t\ge-\mathsf t$. Uniformly for these times with $t\ge-O(\epsilon')$ and for $\epsilon'\to0$
+\begin{equation}\label{eq:starbounds}
+\frac{\mathsf R}{x\,r_s}\to1,\qquad(1-o(1))\,r_s\le\mathsf R_x\le(1+o(1))\,r_s\Big(\frac{r_a}{r_s}\Big)^{3/2},
+\end{equation}
+and in the core $\mathsf R_x/r_s\to1$. In the core the metric is $-dt^2+\rho(t)^2(dx^2+x^2d\Omega^2)$ with $\rho(t)=(r_a^{3/2}-\frac32\sqrt{2\kappa}\,t)^{2/3}$, $\kappa\to m$, for all $t$ with $\rho>0$.
+\item A sphere $x,t=\mathrm{const}$ has $\theta_+>0$ if and only if $\mathsf R>2\mathsf M$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) For constant $\mathsf M$ \eqref{eq:tolman} is the Schwarzschild metric in the coordinates of Lema\^itre. A radial geodesic with energy $1$ satisfies $\dot r=-b$, $b=\sqrt{2m/r}$, and $\dot v=\frac1{1+b}$. With $s=1/b$, $r=2ms^2$, we get $\frac{dv}{ds}=-4m\frac{s^3}{1+s}=-4m\,\mathsf F'(s)$.
+
+(ii) In the core $\mathsf M=\kappa x^3$ with $\kappa\to m$ for $\epsilon'\to0$, and $\mathsf R=x\rho(t)$. Differentiation of \eqref{eq:tolman} gives
+\[
+\mathsf R^{1/2}\mathsf R_x=\mathsf R_0^{1/2}\mathsf R_0'-\frac{\mathsf M'}{\sqrt{2\mathsf M}}\,t .
+\]
+In the edge $0\le\mathsf M'\le3\kappa x^2$ and $\mathsf M\ge(1-O(\epsilon'))\kappa x^3$. For $t\ge0$ the subtracted term therefore lies between $0$ and $1+O(\epsilon')$ times its value for the formula of the core. The value $0$ gives the upper bound in \eqref{eq:starbounds}, and the other one gives the lower bound. For $-O(\epsilon')\le t\le0$ both sides are $r_a(1+o(1))$, and for $-\mathsf t\le t\le0$ the right side is positive. The first limit in \eqref{eq:starbounds} follows from $\mathsf M=m+O(\epsilon')$ in the edge.
+
+(iii) The gradient of $\mathsf R$ has the norm $1-2\mathsf M/\mathsf R$, and $\mathsf R_x>0$. If it is positive, $\mathsf R$ increases along $l_+$ and decreases along $l_-$. If it is not positive, $\mathsf R$ does not increase along either, because $\partial_t\mathsf R<0$.
+\end{proof}
+
+The upper bound in \eqref{eq:starbounds} is attained at $x=1$, so $\mathsf R_x/r_s\to1$ is not true in the edge. The surface reaches $r=0$ at $v=\vstar+4m\mathsf F(1)<\vstar+0.562\,m$.
+
+\begin{lemma}\label{lem:inside}
+The star stays inside the shell: at every $v$ and every angle the surface of the star has a radius smaller than $\varrho_i$, or it has disappeared.
+\end{lemma}
+\begin{proof}
+$\vst$ is a decreasing function of $r$. So \Mm{11} says that at $v=V_i$ the surface has a radius smaller than $R_i$, or has reached $r=0$ before.
+\end{proof}
+
+\subsection{The shell}
+By construction the metrics that are induced on $\So$ from the shell and from extremal Kerr are equal, and so are those on $\Si$. In \eqref{eq:currents} $\nu$ and $\nu^s$ do not depend on $\tau$, nothing depends on $\varphi$, and no current has a component along $\partial_\varrho$. So $J_-$ is conserved and tangent to $\So$ and $\Si$, and $j_o$, $j_i$ are conserved on $\So$, $\Si$. All functions are polynomials in $\tau$ or algebraic in such polynomials, so they are defined for $\tau$ in an open interval $I'$ that contains $[0,1]$, and if $I'$ is small the strict inequalities \Mm1 to \Mm{10} persist there.
+
+\begin{lemma}\label{lem:orient}
+$\So$ and $\Si$ are timelike hypersurfaces. The vector $\partial_\tau$ is timelike in the shell and on its boundaries. If the time orientation of the shell is chosen such that $\partial_\tau$ points to the future, it agrees on $\So$ and $\Si$ with that of the vacuum metrics, and $J_-$, $j_o$ and $j_i$ are timelike and point to the future.
+\end{lemma}
+\begin{proof}
+$\partial_\tau$ is timelike by \Mm5 and tangent to both boundaries. The covector $d(v-r)$ is timelike in \eqref{eq:kerr}. So the derivative of $V_o-R_o$ along $\partial_\tau$ does not vanish on $\So$, and at the pole $c=1$ it is $\DK_ow_o/Z_o>0$ by \Mm7. Hence $\partial_\tau$ points to the future of extremal Kerr everywhere on $\So$. On $\Si$ the same argument applies to $v-r+\frac{m^2}{2(r-m)}$, with the derivative $\DK_i\hw_i/Z_i>0$ at the pole. Its differential $dv-p\,dr$, $p=1+\frac{m^2}{2(r-m)^2}$, is timelike for $r>m$ by \eqref{eq:gapnorm} below. It points to the same side as $d(v-r)$, because $dv-p'\,dr$ is timelike for all $p'$ between $1$ and $p$. To see this, note that its norm is $-2p'+fp'^2$. For $f\le0$ this is negative for every $p'>0$. For $f>0$ it is a convex function of $p'$ that is negative at both ends, at $p'=1$ because $-2+f<0$, and so it is negative between them.
+
+$J_-$ is timelike by \Mm1, and $d\tau$ is a timelike covector by \Mm5. So $\nu=8\pi\sqrt{|g_-|}\,d\tau(J_-)$ has no zero. By \Mm4 it is positive at one point, hence everywhere, and $d\tau$ is positive on future vectors. On $\Sig_s$ the slices $\tau=\mathrm{const}$ are spacelike as well, and the same argument with $\nu^s$ shows the claim for $j_s$.
+\end{proof}

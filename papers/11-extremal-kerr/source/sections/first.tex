@@ -1,0 +1,115 @@
+\section{The first black hole}\label{sec:first}
+
+\subsection{\texorpdfstring{Slices on which $r=2m$ is outermost}{Slices on which r=2m is outermost}}\label{sec:Sb}
+Let $\vstar<v_1<v_c$. The hypersurface $\Sb(v_1)$ consists of the following pieces.
+\begin{itemize}
+\item \emph{Outside:} $v-r=w_o(\tau_b,\theta_K)$, $r\ge R_o$. \emph{Shell:} $\tau=\tau_b$.
+\item \emph{Gap, first part:} the hypersurface of \Mm{12}(i) for $\tau=\tau_b$ from $\Si\cap\{\tau=\tau_b\}$ to the round sphere $(v,r)=(v_c,r_c)$.
+\item \emph{Gap, second part:} round spheres along a smooth curve $v=\mathsf q(r)$, $r_d\le r\le r_c$, with
+\begin{equation}\label{eq:q}
+\mathsf q(r_c)=v_c,\qquad\mathsf q(2m)=v_1,\qquad0<\mathsf q'(r)<\frac2{f(r)}\ \ (r>2m),\qquad\mathsf q'(r)>0\ \ (r\le2m),
+\end{equation}
+which becomes steep for $r<2m$ and meets the surface of the star at a radius $r_d<2m$ that is as close to $2m$ as we like.
+\item \emph{Star:} the slice $t=t_d$ through this sphere.
+\end{itemize}
+Such a curve $\mathsf q$ exists for every $v_1<v_c$. By \Mm{15} a straight line with the slope $(v_c-v_1)/(r_c-2m)$ is allowed if $v_c-v_1$ is less than $2r_c$, and for larger differences one uses $\int_{2m}^{r_c}\frac2f\,dr=\infty$. It meets the surface of the star near $r=2m$, because $v_1>\vstar=\vst(2m)$ and $\vst$ is continuous. The corners are smoothed by Lemma~\ref{lem:corner}. Near $r=2m$ there is no corner.
+
+\begin{lemma}\label{lem:Sb}
+$\Sb(v_1)$ is a complete, asymptotically flat spacelike hypersurface, diffeomorphic to $\RR^3$. It lies in $\{\tht<1\}$ and above $\Sz$, and its second gap part lies in the gap. If $r=2m$ at a point $p$ of the gap and $\vstar\le v(p)<v_i$, where
+\begin{equation}\label{eq:vi}
+v_i=\min\{V_i(\tau,c):R_i(\tau,c)=2m\},
+\end{equation}
+then $\tht(p)<1$, too. Moreover $v_i>v_c$.
+\end{lemma}
+\begin{proof}
+\step{Spacelike.} For the pieces in \Mm{12} this is assumed there. A radial direction in the gap with $dr>0$ is spacelike if and only if $0<\frac{dv}{dr}$ and $f\frac{dv}{dr}<2$.
+
+\step{Position in the gap.} Between $\Si$ and $r_d$ we have $v\le V_i(\tau_b,\cdot)$ and $r\le R_i(\tau_b,\cdot)$ by \Mm{15}. As $\varrho_i$ decreases in $v$, this is inside $\Si$. It is outside the star by the choice of $r_d$.
+
+\step{Above $\Sz$.} Outside and in the shell this is clear, since $w_o$ increases with $\tau$. On the part of the gap with $r>2m$ $U$ decreases to the outside along $\Sb(v_1)$, so $U\ge U_i(\tau_b,\cdot)>U(v_a,r_a)$ by \Mm{14}, which is at least the value of $U$ on $\Sz$ at the same angle; and $v>\vstar>v_a$. So the points are above $\Sz$. From a point with $r\le2m$ follow the null curve $v=\mathrm{const}>\vstar$ into the past. On it $r$ increases, until it is on $\Sz$ or on $\Si$ above $\Sz$. In the star $t_d>0$, and $t\le0$ on $\Sz$.
+
+\step{The bound for $\tht$.} Outside $v-h_o(r)=w_o(\tau_b,\cdot)+\frac1r\le\hw_o(\tau_b,\cdot)$, so $\tht\le\tau_b$. Let $p$ be a point of the gap with $R_{i1}<r(p)\le2m$ and $v(p)\le V_i(\tau',\theta_K)$, where $\tau'$ is the time at which $\Si$ has the radius $r(p)$ at the angle of $p$; it exists, is unique and smaller than $1$ by \Mm{10}. Then
+\begin{equation}\label{eq:thatgap}
+\hw_i(\tht(p),\cdot)=v(p)-h_i(r(p))\le V_i(\tau',\cdot)-h_i(R_i(\tau',\cdot))=\hw_i(\tau',\cdot),\qquad\text{so}\quad\tht(p)\le\tau'<1 .
+\end{equation}
+The same holds for $2m<r(p)\le R_i(\tau_b,\cdot)$. For $\Sb(v_1)$ the assumption is satisfied, because $\tau'\ge\tau_b$ and $V_i$ increases with $\tau$ at fixed $\theta_K$. As $R_{i1}<2m$ by \Mm6, this covers all $r\ge r_d$, if $r_d$ is close to $2m$. It also covers the points with $r=2m$ and $v<v_i$. In the star $W$ is on the slice $t=t_d$ equal to $\vst(r_d)-h_i(r_d)$, which is as close as we like to $\vstar-h_i(2m)$. By \Mm{11} $\vstar<V_i$ where $R_i=2m$, hence $\vstar-h_i(2m)<\hw_i(\tau',\cdot)<\hw_i(1,\cdot)$ at every angle. So $W(t_d)$ is smaller than the right side of \eqref{eq:tstar} for $\tht=1$, and $\tht<1$ on the slice.
+
+\step{$v_i>v_c$.} $\Si$ passes $r=2m$ at times $\tau>\tau_b$ by \Mm{16}, so $V_i(\tau,\cdot)>V_i(\tau_b,\cdot)>v_c$ there by \Mm7 and \Mm{15}.
+\end{proof}
+
+\begin{proposition}\label{prop:first}
+\begin{enumerate}
+\item The outermost marginally outer trapped surface of $\Sb(v_1)$ is the sphere $r=2m$, $v=v_1$. It is marginally trapped, the spheres of $\Sb(v_1)$ in the gap with $r<2m$ are trapped, and every weakly outer trapped closed surface in $\Sb(v_1)$ lies in $r\le2m$.
+\item All points of $\Sb(v_1)$ in the shell and outside are visible, and the points with $r<2m$ in the gap are not. So the part of $\Sb(v_1)$ that is in the black hole region is not empty and lies in the gap and in the star.
+\item $\{r=2m,\ \vstar\le v\le v_i\}$ is a null hypersurface in the vacuum that is made of marginally trapped spheres. Its surface gravity is $\frac1{4m}$ in the normalisation of $\partial_v$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+In the gap $r$ decreases along the ingoing null normal $-\partial_r$, and the derivative of $r$ along the outgoing one, $2\partial_v+f\partial_r$, is $f$. So a sphere $v,r=\mathrm{const}$ has $\theta_-<0$, and $\theta_+$ has the sign of $f$.
+
+(i) All leaves of $\Sb(v_1)$ outside $r=2m$ have $\theta_+>0$: outside, in the shell and in the first part of the gap by \Mm{12} for $\tau=\tau_b$, with the same argument for the exact metric and for the corners as in the proof of Lemma~\ref{lem:notrapped}, and in the second part by $f>0$. The claim follows from Lemma~\ref{lem:max} with the compact set $r\le2m$.
+
+(ii) This is Lemma~\ref{lem:signals} and Lemma~\ref{lem:hidden}.
+
+(iii) For each $\theta_K$ $\Si$ passes $r=2m$ once, at $v\ge v_i$, and the star passes it at $v=\vstar$. Between these times $r=2m$ is in the vacuum. It is null with the generators $\partial_v$, and $\nabla_{\partial_v}\partial_v=\frac1{4m}\partial_v$.
+\end{proof}
+
+\subsection{How far the event horizon is}
+The sphere $r=2m$ would be the event horizon if the shell did not come. Since the shell comes, the event horizon is further outside. The next two propositions say how far.
+
+\begin{proposition}\label{prop:distance}
+Let $\mathsf T\in(0,1)$ be a time for which \Mm{13} holds with $\mathsf T$ in place of $\tau_b$, and let $R_i>2m$ and $U(V_i,R_i)>U_L$ for $\tau=\mathsf T$ and all angles, with a number $U_L$. Then every point of the gap on or above $\Sz$ with $r>2m$, $U(v,r)\le U_L$ and $v<\min V_i(\mathsf T,\cdot)$ is visible. So for $\vstar<v<\min V_i(\mathsf T,\cdot)$ the event horizon in the gap lies in
+\begin{equation}\label{eq:distance}
+2m\le r\le2m(1+x),\qquad\text{where}\quad v-4m(1+x)-4m\ln x=U_L,\qquad x<e^{\frac{v-U_L}{4m}-1}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+By \Mm{10} $R_i>2m$ for $\tau\le\mathsf T$, and with \Mm7 $U_i(\tau,\theta_K)=U(V_i,R_i)$ increases with $\tau$ at fixed $\theta_K$ as long as $R_i>2m$. Let $p$ be such a point. Follow the radial light ray $U=U(p)$ to the outside at fixed angle. If $v(p)\ge V_i(0,\theta_K)$, then it starts inside $\Si$. Otherwise $\Sz$ has at the same $v$ and the same angle a radius that is not smaller than $r(p)$, so $U(p)\ge U_i(0,\theta_K)$, and the ray is not outside $\Si$ at $v=V_i(0,\theta_K)$. At $v=V_i(\mathsf T,\theta_K)$ it has $U\le U_L<U_i(\mathsf T,\theta_K)$ and is outside. So it meets $\Si$ at a time $\tau<\mathsf T$. By the choice of $\mathsf T$ and the argument for the shell in the proof of Lemma~\ref{lem:signals} a signal goes from there to infinity. The points with $r<2m$ are not visible by Lemma~\ref{lem:hidden}; for $v>\vstar$ and near $r=2m$ they are in $\{\tht<1\}$ by \eqref{eq:thatgap}. At fixed $v$ $U$ decreases with $r$, and \eqref{eq:distance} is $U(v,2m(1+x))=U_L$.
+\end{proof}
+
+\begin{proposition}\label{prop:interior}
+All points with $r=2m$, $\vstar<v<v_i$ lie in the interior of $\Bc$. So for these $v$ the event horizon in the gap lies in $r>2m$.
+\end{proposition}
+\begin{proof}
+Suppose that $p$ is such a point and not in the interior of $\Bc$. By Lemma~\ref{lem:hidden} there are points with $r<2m$ in $\Bc$ as close to $p$ as we like, and $\Vc$ is open, so $p\in\Hc$ and $p\notin\Vc$.
+
+\step{Step 1: a null geodesic in the event horizon.} There are visible points $p_n\to p$ and causal curves from $p_n$ to infinity. By Lemma~\ref{lem:Sb} $\tht(p)<1$. Choose $\tau''$ with $\max\{\tau_1,\tht(p)\}<\tau''<1$. The curves meet the level $\tht=\tau''$, and before this they stay in a compact set by the proof of Proposition~\ref{prop:domain}. So they have a limit curve $\gamma$ from $p$ to the level $\tht=\tau''$. The points of $\gamma$ are limits of visible points. None of them is visible, because $p$ is not. So $\gamma\subset\Hc$. If $x,y\in\gamma$ were joined by a timelike curve from $x$ to $y$, then visible points close to $y$ would be in the open set $I^+(x)$, and $x$ would be visible. So $\gamma$ is a null geodesic.
+
+\step{Step 2: where it goes.} We first show that the points $y$ of the gap with $r(y)<2m$ that are close to $p$ are interior points of $\Bc$. If $y$ is close enough to $p$, then $\vstar<v(y)<v_i$ and $v(y)>\vst(r(y))$, because $\vst(2m)=\vstar<v(p)$, and $r(y)>R_{i1}$. Let $S_y$ be the sphere $v,r=\mathrm{const}$ through $y$. It lies outside the star. It lies inside $\Si$ at every angle, because $\Si$ has a radius larger than $2m$ as long as $v<v_i$. It lies above $\Sz$ and in $\{\tht<1\}$ by the proof of Lemma~\ref{lem:Sb}; for \eqref{eq:thatgap} note that $\Si$ reaches the radius $r(y)<2m$ at each angle after the radius $2m$, so $V_i(\tau',\cdot)\ge v_i>v(y)$. So Lemma~\ref{lem:hidden} applies to $S_y$, and $y$ is not visible. The same holds for all points near $y$.
+
+Hence $\gamma\subset\Hc$ contains no such point. A future causal vector at $p$ points into $r<2m$ unless it is a multiple of $\partial_v$. So the tangent of $\gamma$ at $p$ is a multiple of $\partial_v$. By Proposition~\ref{prop:finalevent} the points of $\gamma$ with $\tau_1<\tht\le\tau''$ lie outside on $r=1$, so $\gamma$ leaves the gap before. In the gap the curves $r=2m$ with constant angles are null geodesics with the tangent $\partial_v$, and a geodesic is determined by its tangent at one point. So $\gamma$ runs on $r=2m$ until it reaches $\Si$. Let $q$ be an inner point of its part with $\tau_1<\tht\le\tau''$. Near $q$ $\Hc$ is the null hypersurface $r=1$, and $\gamma$ is one of its generators. Between $p$ and $q$ it has crossed the open shell, where $\eps>0$, so $\Ric(l,l)>0$ there for its tangent $l$.
+
+\step{Step 3: a null hypersurface with positive expansion.} Let $p'$ be a point of $\gamma$ shortly after $p$, still on $r=2m$ in the gap and with $v(p')<v_i$, and let $S$ be a small piece of the sphere $v=\mathrm{const}$, $r=1$ around $q$. The geodesic $\gamma$ is orthogonal to $S$. There is no focal point of $S$ on $\gamma$ between $p$ and $q$. Otherwise there would be a timelike curve from $p$ to $S$ \cite[Section~4.5]{HawkingEllis1973}, and as the points of $S$ are limits of visible points, $p$ would be visible. So the null geodesics that are orthogonal to $S$ and close to $\gamma$ form a null hypersurface $\mathcal N$ near the part of $\gamma$ between $p'$ and $q$. For a $C^2$ metric the geodesic flow is of class $C^1$, so $\mathcal N$ and its conormal are of class $C^1$, and $\mathcal N$ is of class $C^2$. Let $l$ be its affine tangent. Its expansion $\theta$ vanishes at $q$, since $r=1$ is the horizon of Kerr. Raychaudhuri's equation gives
+\[
+\theta(p')=\int_{p'}^q\big(\tfrac12\theta^2+|\sigma|^2+\Ric(l,l)\big)\,ds>0
+\]
+with the shear $\sigma$.
+
+\step{Step 4: $\mathcal N$ lies in $r\ge2m$.} The points of $\mathcal N$ near $p'$ are limits of visible points. For let $y\in\mathcal N$ and let $y'$ be in the timelike past of $y$. The geodesic of $\mathcal N$ leads from $y$ to a point $s\in S$, so $s\in I^+(y')$. This set is open and $s$ is a limit of visible points, so $y'$ is visible. Now let $y'\to y$. By the first part of Step~2, applied to $p'$ in place of $p$, the points with $r<2m$ near $p'$ are interior points of $\Bc$, so they are not limits of visible points. Therefore $r\ge2m$ on $\mathcal N$ near $p'$, with equality at $p'$. There $l$ is a positive multiple of $\partial_v$, and we may assume $l=\partial_v$. The section of $\mathcal N$ with $v=v(p')$ is a graph $r=\rho(\omega)$ over the sphere with a minimum at $p'$. For a tangent vector $X$ of the section at $p'$ we have $g(\nabla_Xl,X)=-g(l,\nabla_XX)$, and $\nabla_XX$ differs from its value for the sphere $r=2m$ by $\Hess\rho(X,X)\,\partial_r$ and a tangential vector. The sphere $r=2m$ has vanishing second fundamental form in the direction $\partial_v$, and $g(\partial_v,\partial_r)=1$. So $\theta(p')=-\tr\Hess\rho\le0$, a contradiction.
+\end{proof}
+
+So between $r=2m$ and the event horizon there is a region from which light runs outwards for a while and is then caught, because the shell arrives.
+
+\subsection{The first stage can be as long as we like}\label{sec:long}
+With the constants of a data file $r=2m$ is outermost for an advanced time of at least $v_c-\vstar$. This number is not a property of the shell, because the star may collapse earlier.
+
+\begin{proposition}\label{prop:long}
+Let a data file satisfy \Mm1 to \Mm{16} with the constants $\tau_b,\vstar,r_a,r_c,v_c,v_1$. Then for every $\vstar'<\vstar$ all results of this paper hold with the same metric in the shell, the same $\tau_b$, $r_c$, $v_c$, and $\vstar'$ in place of $\vstar$. In particular $r=2m$, $v=v_1$ is the outermost marginally outer trapped surface of a slice $\Sb(v_1)$ for every $v_1$ with $\vstar'<v_1<v_c$.
+\end{proposition}
+\begin{proof}
+Only the star and the part of $\Sz$ in the star and next to it change. The path of the new surface is $\vst'(r)=\vst(r)-(\vstar-\vstar')$. By \Mm{14} there is a number $U_1$ with $U(v_a,r_a)<U_1<\min_cU(V_i(\tau_b,c),R_i(\tau_b,c))$. Take a smooth function $\mathsf y$ on $(2m,r_a]$ with $\mathsf y(r_a)=U(v_a,r_a)$, $\mathsf y<U_1$ and $-1<\mathsf y'<0$, and the curve
+\[
+v=\mathsf k(r)=\mathsf y(r)+2r+4m\ln\Big(\frac r{2m}-1\Big).
+\]
+On it $U=\mathsf y$ and $\mathsf k'=\mathsf y'+\frac2f$, so $0<\mathsf k'<\frac2f$, and the round spheres along it form a spacelike hypersurface. At $r_a$ we have $\mathsf k=v_a=\vst(r_a)>\vst'(r_a)$. For $r\to2m$ $\mathsf k\to-\infty$, while $\vst'\to\vstar'$. Let $r_a'\in(2m,r_a)$ be the largest radius with $\mathsf k(r_a')=\vst'(r_a')$, and $v_a'=\mathsf k(r_a')$.
+
+The new $\Sz$ is the old one outside, in the shell and in the gap up to the sphere $(v_a,r_a)$. Then it follows the spheres $(\mathsf k(r),r)$, $r_a'\le r\le r_a$. The star is that of Section~\ref{sec:star} with $r_a'$ in place of $r_a$, and $\Sz$ in it is constructed as in Section~\ref{sec:S0}. The new piece lies in the gap: for $r_a'<r\le r_a$ $\mathsf k(r)>\vst'(r)$, so it is outside the star, and $v\le v_a<V_i(0,\cdot)$. Its leaves are round spheres with $r>2m$ and have $\theta_+>0$.
+
+It remains to see that everything that the proofs use of $\vstar$ and $r_a$ holds again. \Mm{11} holds because $\vst'<\vst$. For \Mm{14} we have $2m<r_a'<R_{i0}$, $v_a'<V_i(0,\cdot)$ and
+\[
+U(V_i(0,\cdot),R_{i0})<U(v_a,r_a)<U(v_a',r_a')<U_1<U\big(V_i(\tau_b,\cdot),R_i(\tau_b,\cdot)\big).
+\]
+In \Mm{15} $\vstar'<v_c$. The difference $v_c-v_1$ may now be larger than $2r_c$, which is allowed by \eqref{eq:q}. The other conditions do not contain $\vstar$ and $r_a$, except for \Mm{12}(i) at $\tau=0$, which is used for the unchanged piece of $\Sz$.
+\end{proof}
+
+For a long first stage $r_a'$ is close to $2m$. The number $\frac{r_a'}{2m}-1$ is of the order $e^{-(\vstar-\vstar')/4m}$, and in the gap $\Sz$ runs almost along an outgoing light cone. The star is then on $\Sz$ already close to its Schwarzschild radius. The shell is not further away than before.

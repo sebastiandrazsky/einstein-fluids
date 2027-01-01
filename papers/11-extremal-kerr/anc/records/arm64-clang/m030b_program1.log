@@ -1,0 +1,146 @@
+{
+"file": "m030b.json",
+"file_sha256": "20a65d59821646877032e1c07c7a0fcdd6d8b012dabae25ef95b6e67a590875a",
+"data_sha256": "9514a60a1a040c4c839e66392d558d92bc8ba1e7ac29c3193d65b6c0a50be6d8",
+"source_sha256": "a2a93b9c25484dcc2166a665722db6342753c15605178f13f397f3d91252cd91",
+"driver_sha256": "6422a2f12560daec24be994399f08ac3085ffbb318ddf09cb435022912ea2ea2",
+"wrapper_sha256": "9dddb48caa991ce659ae096b03e52cdad4c0b78f20cf090f545ff2e5f63b0154",
+"constants": {
+"taub": "3/16",
+"vstar": "-239/20",
+"ra": "13/5",
+"rc": "9/4",
+"vc": "7/5",
+"v1": "-3/5"
+},
+"compiler": "clang++: Ubuntu clang version 21.1.8 (6ubuntu1)",
+"flags": [
+"-O2",
+"-std=c++17",
+"-ffp-contract=off",
+"-shared",
+"-fPIC"
+],
+"machine": "Linux aarch64",
+"taylor_degree": 4,
+"N": 128,
+"slabs_M9_spread": 2048,
+"signal_step": "1/512",
+"signal_strips": 16,
+"slab_at_tau_b": "1/8192"
+} 
+exact {'a=1': True, '0<m<1': True, 'r1<2m (M6)': True, 'R1<1 (M6)': True, '0<rb<1': True}
+0 jobs taken from the stored record, 2969 to do
+... 1 of 2969 jobs, 0s
+... 33 of 2969 jobs, 0s
+... 65 of 2969 jobs, 0s
+... 97 of 2969 jobs, 0s
+... 129 of 2969 jobs, 0s
+... 161 of 2969 jobs, 0s
+... 193 of 2969 jobs, 0s
+... 225 of 2969 jobs, 0s
+... 257 of 2969 jobs, 0s
+... 289 of 2969 jobs, 0s
+... 321 of 2969 jobs, 0s
+... 353 of 2969 jobs, 0s
+... 385 of 2969 jobs, 0s
+... 417 of 2969 jobs, 0s
+... 449 of 2969 jobs, 0s
+... 481 of 2969 jobs, 0s
+... 513 of 2969 jobs, 0s
+... 545 of 2969 jobs, 0s
+... 577 of 2969 jobs, 0s
+... 609 of 2969 jobs, 0s
+... 641 of 2969 jobs, 0s
+... 673 of 2969 jobs, 0s
+... 705 of 2969 jobs, 0s
+... 737 of 2969 jobs, 0s
+... 769 of 2969 jobs, 0s
+... 801 of 2969 jobs, 0s
+... 833 of 2969 jobs, 0s
+... 865 of 2969 jobs, 0s
+... 897 of 2969 jobs, 0s
+... 929 of 2969 jobs, 0s
+... 961 of 2969 jobs, 1s
+... 993 of 2969 jobs, 1s
+... 1025 of 2969 jobs, 1s
+... 1057 of 2969 jobs, 1s
+... 1089 of 2969 jobs, 1s
+... 1121 of 2969 jobs, 1s
+... 1153 of 2969 jobs, 1s
+... 1185 of 2969 jobs, 1s
+... 1217 of 2969 jobs, 1s
+... 1249 of 2969 jobs, 1s
+... 1281 of 2969 jobs, 1s
+... 1313 of 2969 jobs, 1s
+... 1345 of 2969 jobs, 1s
+... 1377 of 2969 jobs, 1s
+... 1409 of 2969 jobs, 1s
+... 1441 of 2969 jobs, 1s
+... 1473 of 2969 jobs, 1s
+... 1505 of 2969 jobs, 1s
+... 1537 of 2969 jobs, 1s
+... 1569 of 2969 jobs, 1s
+... 1601 of 2969 jobs, 2s
+... 1633 of 2969 jobs, 2s
+... 1665 of 2969 jobs, 2s
+... 1697 of 2969 jobs, 2s
+... 1729 of 2969 jobs, 2s
+... 1761 of 2969 jobs, 2s
+... 1793 of 2969 jobs, 2s
+... 1825 of 2969 jobs, 2s
+... 1857 of 2969 jobs, 2s
+... 1889 of 2969 jobs, 2s
+... 1921 of 2969 jobs, 2s
+... 1953 of 2969 jobs, 2s
+... 1985 of 2969 jobs, 2s
+... 2017 of 2969 jobs, 3s
+... 2049 of 2969 jobs, 3s
+... 2081 of 2969 jobs, 3s
+... 2113 of 2969 jobs, 3s
+... 2145 of 2969 jobs, 3s
+... 2177 of 2969 jobs, 3s
+... 2209 of 2969 jobs, 3s
+... 2241 of 2969 jobs, 3s
+... 2273 of 2969 jobs, 3s
+... 2305 of 2969 jobs, 3s
+... 2337 of 2969 jobs, 3s
+... 2369 of 2969 jobs, 4s
+... 2401 of 2969 jobs, 4s
+... 2433 of 2969 jobs, 4s
+... 2465 of 2969 jobs, 4s
+... 2497 of 2969 jobs, 4s
+... 2529 of 2969 jobs, 4s
+... 2561 of 2969 jobs, 4s
+... 2593 of 2969 jobs, 4s
+... 2625 of 2969 jobs, 4s
+... 2657 of 2969 jobs, 4s
+... 2689 of 2969 jobs, 5s
+... 2721 of 2969 jobs, 5s
+... 2753 of 2969 jobs, 5s
+... 2785 of 2969 jobs, 5s
+... 2817 of 2969 jobs, 5s
+... 2849 of 2969 jobs, 12s
+... 2881 of 2969 jobs, 15s
+... 2913 of 2969 jobs, 22s
+... 2945 of 2969 jobs, 37s
+M6 M7 M8 outer surface           PROVED     boxes 2048 evaluations 2048 smallest slack 8.03e-01 cpu s 0.0
+M6 M7 M9a M11 inner surface      PROVED     boxes 2048 evaluations 2048 smallest slack 9.21e-01 cpu s 0.0
+M9b spread                       PROVED     boxes 65536 evaluations 65536 smallest slack 6.73e-01 cpu s 0.0
+M10 fall of r, outer             PROVED     boxes 2048 evaluations 2048 smallest slack 9.04e-01 cpu s 0.0
+M10 fall of r, inner             PROVED     boxes 2048 evaluations 2048 smallest slack 9.44e-01 cpu s 0.0
+M12s shell tau=0                 PROVED     boxes 302 evaluations 540 smallest slack 4.25e-02 cpu s 0.2
+M12s shell tau_b                 PROVED     boxes 102 evaluations 140 smallest slack 1.82e-02 cpu s 0.0
+M12o Kerr tau=0                  PROVED     boxes 70 evaluations 76 smallest slack 5.75e-02 cpu s 0.0
+M12o Kerr tau_b                  PROVED     boxes 94 evaluations 124 smallest slack 4.48e-02 cpu s 0.0
+M12i gap tau=0                   PROVED     boxes 376 evaluations 688 smallest slack 1.76e-03 cpu s 0.1
+M12i gap tau_b                   PROVED     boxes 670 evaluations 1276 smallest slack 1.52e-03 cpu s 0.1
+M13 signals                      PROVED     boxes 2069 evaluations 2234 smallest slack 6.30e-05 cpu s 10.9 tau_e<=0.44921875, R_o>=1.3716 until then, 1904 steps
+M14 tau=0                        PROVED     boxes 16 evaluations 16 smallest slack 9.96e-01 cpu s 0.0
+M14 M15 tau_b                    PROVED     boxes 16 evaluations 16 smallest slack 9.39e-01 cpu s 0.0
+M16 R_i>2m up to tau_b           PROVED     boxes 16 evaluations 16 smallest slack 5.23e-01 cpu s 0.0
+M2 outer layer                   PROVED     boxes 3620 evaluations 5192 smallest slack 9.11e-05 cpu s 3.0
+M3 inner layer                   PROVED     boxes 4315 evaluations 6582 smallest slack 1.60e-03 cpu s 3.5
+M1 M4 M5 body                    PROVED     boxes 489268 evaluations 970344 smallest slack 5.98e-06 cpu s 542.9
+times {'R_i-2m': {'positive_on': [0, 0.52734375], 'negative_on': [0.54296875, 1]}, 'R_o-1': {'positive_on': [0, 0.859375], 'negative_on': [0.9296875, 1]}}
+ALL CONDITIONS M1 TO M16 ARE PROVED for m030b.json data 9514a60a1a040c4c wall 65 s

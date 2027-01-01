@@ -1,0 +1,4 @@
+slab 1 body, outer, inner: (boxes, evaluations, exact volume) [(56455, 112846, True), (606, 1196, True), (338, 660, True)]
+slab 30 body, outer, inner: (boxes, evaluations, exact volume) [(37737, 75410, True), (166, 316, True), (33, 50, True)]
+slab 58 body, outer, inner: (boxes, evaluations, exact volume) [(534606, 1069148, True), (1727, 3438, True), (98, 180, True)]
+ALL ACCEPTED
