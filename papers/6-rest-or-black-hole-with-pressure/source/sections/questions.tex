@@ -1,0 +1,38 @@
+\section{Sizes, and open questions}\label{sec:questions}
+
+\subsection{How thin and how cold}\label{sec:sizes}
+In the middle of a thin body at rest \eqref{eq:thin} gives $P\approx\frac18\,\ell k^2E$. So the condition $p<P$ means that $p/\rho$ is below about $\frac18\ell k^2$, with $r_0=M/k$ and the thickness $\ell M$. For comparison, in an ordinary star of this size in equilibrium $p/\rho$ is of the order $k$. The gas in the theorem is therefore far from the threshold at which its own pressure would hold it.
+
+The proof needs more, because the conditions have to hold at the edges and at the contact. We tried explicit functions $b$, $B$, $\mathsf g$ of the kind in Section~\ref{sec:constants}, for $k=\frac1{20}$ and $\Gamma=\frac53$. Let $\hh_1(s)=\hh(s)/(\hh(s)+\hh(1-s))$ and $\tau_0=\kappa_0t_1$. Let $\mathsf R$ be the function with $\mathsf R(0)=0$ and
+\[
+\mathsf R'(s)=\big(1-\hh_1(s')\big)\,\frac{\kappa_0\tau_0}{s^2}\,e^{-\tau_0/s}+\lambda_0\,\hh_1(s'),\qquad s'=\frac{s-0.3\,\tau_0}{0.7\,\tau_0},
+\]
+so that $\mathsf R=\kappa_0e^{-\tau_0/s}$ for small $s$. We took $b(t)=1-b(t_1-t)=\mathsf R(t)$ for $0\le t\le\frac12t_1$, with the constant $\lambda_0$ for which $\mathsf R(\frac12t_1)=\frac12$; further $B(z)=1-\mathsf R(1-z)$ for $0\le z\le1$, with the $\lambda_0$ for which $\mathsf R(1)=1$; and $\kappa(\beta)=\frac1{\Gamma_1}\big(1-\hh_1(\ln(50\beta)/\ln25)\big)$, $\mathsf g=1$ for $\beta\ge\frac12$. The averages were strict during the arrival up to the following thickness $\ell$, and, for the smaller $\ell$ in the fourth column, up to the following values of $p/\rho$ in the middle of the body at rest.
+\begin{center}
+\begin{tabular}{ccccc}
+$\kappa_0$ & $\max a$ & largest $\ell$ & $\ell$ & largest $p/\rho$\\[2pt]
+$0.01$ & $0.296$ & $6.9\cdot10^{-8}$ & $3\cdot10^{-8}$ & $3\cdot10^{-13}$\\
+$0.02$ & $0.299$ & $2.5\cdot10^{-7}$ & $1\cdot10^{-7}$ & $2\cdot10^{-12}$\\
+$0.03$ & $0.301$ & $5.4\cdot10^{-7}$ & $2\cdot10^{-7}$ & $6\cdot10^{-12}$
+\end{tabular}
+\end{center}
+In the last line $a$ is slightly above the bound $0.3$ of Section~\ref{sec:constants}. For hydrogen $p/\rho=10^{-11}$ corresponds to a temperature of about $100$ kelvin. The first inequality to fail when $\ell$ grows is $|J_0|>n$, at $t\approx0.06\,\tau_0$. During rest and collapse the same functions with $\kappa_0=0.01$ allow $\ell=\frac12$. So only the arrival forces the body to be so thin.
+
+\emph{A thicker example, not covered by the proof.} Another stress during the arrival may do much better. Let $r_0=20M$, $\ell=\frac12$, $\Gamma=\frac53$, but $y_0=0.9765$ and $t_1=4v_0/k$, and let $Y$ during the arrival be the function for which $\mathsf X$ in \eqref{eq:polarT} does not depend on $x$ and $Y=ka$ at both walls. Let $\mathsf S_c$ be $0$ for $s\le0$ and $1$ for $s\ge1$, with $\mathsf S_c'$ a multiple of $e^{-c/(s(1-s))}$ between. We took $b'$ as a multiple of $\mathsf S_{1/2}(\frac s{0.3})\,\mathsf S_{1/2}(\frac{1-s}{0.3})$ with $s=t/t_1$, $B'(2x-1)$ as a multiple of $\mathsf S_{1/2}(\frac x{0.18})\,\mathsf S_{1/2}(\frac{1-x}{0.18})$, $\kappa(\beta)=\frac1{\Gamma_1}\mathsf S_{1/10}(-\frac13\ln(1000\beta))$ with $\mathsf g=1$ for $\beta\ge10^{-3}$, and $\vartheta_1=0.03$ in the collapse. For $p/\rho$ up to about $2\cdot10^{-5}$ in the middle of the body at rest all strict inequalities then hold at the computed points during arrival, rest and collapse. For hydrogen this is of the order of $10^8$ kelvin. The computed points have $t\ge0.002\,t_1$ and a distance of at least $0.1\,\%$ of the thickness from $x=0$ and $x=1$ during the arrival, and of $0.4\,\%$ later. Closer to the edges and to the contact nothing is known in this example.
+
+All numbers in this subsection are ordinary numerical results, and no proof uses them.
+
+\subsection{Dispersal}
+For the data of Theorem~\ref{thm:A} the rest mass of all particles is $\int\nf_x\,dx\to\mu M$ for $\ell,\varpi\to0$, with $\mu=y_0/\sst>1$ by the proof of Lemma~\ref{lem:slow}. It exceeds the total mass $M$. So one does not expect that all the gas can escape to infinity from these data: matter that is dispersed has at least its rest mass as energy. In \cite{Paper3} dust escapes completely from data whose rest mass is below $M$. Whether this is possible for a gas is a question about the edges again. In a body of constant thickness that expands, the averaged $P$ falls like $r^{-4}$ and the pressure of the gas like $r^{-2\Gamma}$. So for $\Gamma<2$ the pressure finally wins, and one needs a body whose thickness grows.
+
+\subsection{Open questions}
+\begin{enumerate}
+\item \emph{Laws.} Is there an analogue of Theorem~\ref{thm:A} for radiation, $p=\frac13\eps$, or for a stiff fluid, $p=\eps$ at every density? The present method cannot give it with bodies that end in vacuum outside $3M$ (Theorem~\ref{thm:rad}). What happens for laws with $\eps/\rho\to1$ that have no expansion \eqref{eq:law}, for instance $p=\rho^\Gamma(1+1/|\ln\rho|)$ or $p=\rho/\ln^2\rho$?
+\item \emph{Sizes.} How large does $M_0$ have to be, and how thick can the body be?
+\item \emph{Data.} Is there an open set of data, in a natural class, with both kinds of futures? Are there examples without symmetry?
+\item \emph{Other futures.} Do the same data of a gas admit black holes of smaller mass, with the rest of the gas escaping or at rest?
+\item \emph{Before the contact.} Does Theorem~\ref{thm:max}\ref{max:unique} hold for $\Gamma>2$, and with entropy production for the gases of Theorem~\ref{thm:B}?
+\item \emph{After the contact.} How soon after the contact can two maximal futures differ? Those of Theorem~\ref{thm:max}\ref{max:many} are equal until $t_2$.
+\item \emph{Stability.} Nothing is proved here about the stability of the averages. Is there a natural law for the averaged stress with which the body at rest is stable?
+\item \emph{Selection.} Is there a natural principle that selects one of these futures, for instance as a limit of solutions with small viscosity and heat conduction, or of systems of many particles? Conservation laws and the second law do not.
+\end{enumerate}

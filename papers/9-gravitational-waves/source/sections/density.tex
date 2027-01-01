@@ -1,0 +1,130 @@
+\section{Density in \texorpdfstring{$C^2$}{C2} without symmetry: proof of Theorem~\ref{thm:C}}\label{sec:density}
+
+In this section $S$ is a connected $3$-manifold with arbitrary $C^\infty$ data $\mathbf d=(\bar g,k,\eps,u)$ with $\eps>0$. Let $\mathbf n$ be the future unit normal of a spacelike surface, $k=\nabla\mathbf n$, and $u=\gamma(\mathbf n+v)$ with $v$ tangent to the surface. With $\rho=T(\mathbf n,\mathbf n)=w\gamma^2-p$ and $j=-T(\mathbf n,\cdot)=w\gamma^2v$ the constraints are
+\begin{equation}\label{eq:con}
+16\pi\rho=\mathrm R(\bar g)+(\tr k)^2-|k|^2,\qquad-8\pi j_i=\nabla^lk_{il}-\nabla_i\tr k ,
+\end{equation}
+and $(\eps,v)\mapsto(\rho,j)$ is a diffeomorphism onto an open set. Indeed $v$ is parallel to $j$, and $|v|$ is determined by $(\rho,|j|)$ as $\tanh\psi$ by $(\mathsf e,\mathsf j)$ in Section~\ref{sec:data}. So \eqref{eq:con} can be read as the definition of the fluid. The plan is as follows. Near $x_0$ we replace the data by those of a suitable solution $\mathcal K$ of the class $\Gc$ with the orbits $\RR^2$; in this solution we put a short pulse; and we cut the pulse off, also along the orbits.
+
+\subsection{Two tools}\label{sec:tools}
+The first tool replaces data near a point.
+
+\begin{lemma}[{replacement, \cite[Lemmas~4.16 and~4.18]{Companion}}]\label{lem:replace}
+Let $x_0\in S$, and let $\mathcal K$ be a $C^\infty$ solution with a point $O$. Let an isometry between the tangent spaces at $x_0$ and $O$ be given that maps $u(x_0)$ to $u(O)$, and let $\mathbf n_O$ be the image of $\mathbf n(x_0)$. Let $\eps(x_0)=\eps(O)$, and let the electric and magnetic parts of the Weyl tensors at $x_0$ and $O$, in the rest frame of the fluid, differ by at most $\nu'$. There is a surface $S^\flat\subset\mathcal K$ through $O$ with the normal $\mathbf n_O$, and for small $\varrho>0$ there are $C^\infty$ data $\mathbf d_1$ on $S$ that are equal to $\mathbf d$ for $|x|\ge\varrho$ and to the data of $S^\flat$ for $|x|\le\varrho^2$, where $x$ are normal coordinates at $x_0$, with
+\begin{equation}\label{eq:replace}
+\sup|\partial^2(\bar g_1-\bar g)|+\sup|\partial(k_1-k)|\le C_0\nu'+C\big(|\log\varrho|^{-1}+\varrho\big),\quad|\eps_1-\eps|+|v_1-v|\le C\varrho .
+\end{equation}
+Here $C_0$ depends only on $|v(x_0)|$, and $C$ depends on $\mathbf d$ and $\mathcal K$.
+\end{lemma}
+
+In \cite{Companion} the lemmas are formulated for a spherically symmetric solution in place of $\mathcal K$. Their proofs use only the values of $\eps,v,k$ and of the Weyl tensor at the point, and in this form they are applied in the proof of \cite[Proposition~4.7]{Companion}. The second tool puts a piece of a solution with a shock into the development of given data. It is \cite[Proposition~4.12(i)]{Companion}, which is stated there in spherical symmetry; we give the proof for our case.
+
+\begin{lemma}[gluing]\label{lem:glue}
+Let $\mathcal K'$ be a solution, $\Fc_*\subset\mathcal K'$ a closed set that no future directed causal curve leaves, and let $\mathcal K'$ be $C^\infty$ with $\eps>0$ outside $\Fc_*$. Let $\mathfrak D\subset\mathcal K'\setminus\Fc_*$ be a $C^\infty$ spacelike hypersurface that every causal curve of $\mathcal K'$ meets at most once, and let $q_*\in\Fc_*$ be in $D^+(\mathfrak D)$: every past directed causal curve from $q_*$ without past end point meets $\mathfrak D$. Let $C^\infty$ data with $\eps>0$ on a connected $3$-manifold $S$ be equal to the data of $\mathfrak D$ on an open set that is identified with $\mathfrak D$. Then these data have a development $M=M_0\cup M_1$, where $M_0$ is a neighbourhood of $S$ on which the solution is $C^\infty$, and $M_1$ is an open neighbourhood of $q_*$ in $\mathcal K'$ that is contained in $D(\mathfrak D)=D^+(\mathfrak D)\cup D^-(\mathfrak D)$. The set $M_1\cap\Fc_*$ is closed in $M$ and lies in the future of $S$, and $M$ is $C^\infty$ outside $M_1\cap\Fc_*$.
+\end{lemma}
+
+\begin{proof}
+We use \cite[Lemma~4.8]{Companion}: for a hypersurface as $\mathfrak D$ the set $D(\mathfrak D)$ is open and has the Cauchy surface $\mathfrak D$, $J^-(q_*)\cap\mathfrak D$ is compact, and if an open subset $\mathfrak D'$ of $\mathfrak D$ contains this set, then a neighbourhood of $q_*$ is contained in $D^+(\mathfrak D')$. Let $\mathfrak D_2\Subset\mathfrak D_3\Subset\mathfrak D$ be open with $J^-(q_*)\cap\mathfrak D\subset\mathfrak D_2$, and $M_1=D(\mathfrak D_2)$. This set is open, $\mathfrak D_2$ is a Cauchy surface of it, and $q_*\in M_1$.
+
+The data on $S$ have a $C^\infty$ development $\hat M$ \cite{FouresBruhat1958}. By uniqueness there is an isometry $\phi$ of a neighbourhood of $\mathfrak D\subset S$ in $\hat M$ onto a neighbourhood of $\mathfrak D$ in $\mathcal K'$ that preserves the fluid and the time orientation and is the given identification on $\mathfrak D$. Let $\zeta$ be a smooth future directed timelike vector field on $\hat M$, $t$ the parameter of its integral curves with $t=0$ on $S$, and $\pi(t,x)=x$ for $x\in S$. The compact set $\overline{\mathfrak D_3}$ does not meet $\Fc_*$. So there is a neighbourhood $\mathsf N=\{|t|<\delta(x)\}$ of $S$ such that $\phi$ is defined on the part of $\mathsf N$ over $\overline{\mathfrak D_3}$ and maps it into $\mathcal K'\setminus\Fc_*$, and such that $t$ increases strictly along future directed causal curves of $\mathsf N$. Let $M_0$ be the domain of dependence of $S$ in $\mathsf N$. It is open, and $S$ is a Cauchy surface of it. Let
+\[
+Y=\{y\in M_0:\ \pi(y)\in\mathfrak D_3,\ \phi(y)\in M_1\},\qquad M=(M_0\sqcup M_1)/(y\sim\phi(y),\ y\in Y).
+\]
+
+\emph{$M$ is Hausdorff.} Let $y_i\in Y$, $y_i\to y\in M_0$ and $\phi(y_i)\to y'\in M_1$. We show $y\in Y$. As $\pi(y)\in\overline{\mathfrak D_3}$, $\phi$ is defined at $y$ and $\phi(y)=y'$. The integral curve of $\zeta$ between $y$ and $\pi(y)$ is mapped by $\phi$ to a timelike curve between $y'$ and $\phi(\pi(y))\in\mathfrak D$. We extend it to an inextendible causal curve of $\mathcal K'$. It goes through $y'\in D(\mathfrak D_2)$, so it meets $\mathfrak D_2$, and it meets $\mathfrak D$ only once. So $\phi(\pi(y))\in\mathfrak D_2$, hence $\pi(y)\in\mathfrak D_2\subset\mathfrak D_3$ and $y\in Y$.
+
+\emph{$S$ is a Cauchy surface.} Let $\gamma$ be an inextendible causal curve of $M$. It has a point in $M_0$ or in $M_1$, and the part of $\gamma$ around this point in this open set is inextendible there. So it meets $S$ or $\mathfrak D_2\subset S$. The futures of $S$ in $M_0$ and of $\mathfrak D_2$ in $M_1$ agree on $Y$, because the image under $\phi$ of the integral curve of $\zeta$ between $y\in Y$ and $\pi(y)$ joins $\phi(y)$ to $\mathfrak D_2$; the same is true for the pasts. So $M\setminus S$ is the union of two disjoint open sets $M^\pm$, and a future directed causal curve that meets $S$ passes from $M^-$ to $M^+$. So it meets $S$ only once. Every point of $M$ is joined to $S$ by a causal curve, so $M$ is connected.
+
+\emph{The set $M_1\cap\Fc_*$.} It is closed in $M_1$. If points $z_i$ of it converge to a point of $M_0$, then for large $i$ they are images $\phi(y_i)$ of points $y_i\in Y$ over $\mathfrak D_3$, and these are not in $\Fc_*$. So it is closed in $M$. Let $z\in M_1\cap\Fc_*$. A future directed causal curve from $z$ stays in $\Fc_*$ and does not meet $\mathfrak D$. So $z\notin D^-(\mathfrak D_2)$, and $z\in D^+(\mathfrak D_2)\setminus\mathfrak D_2\subset M^+$.
+\end{proof}
+
+\subsection{The comparison solution}\label{sec:comparison}
+Let $\eps_0=\eps(x_0)$, $v_0=v(x_0)$, $\mathbf n_0=\mathbf n(x_0)$, $u_0=\gamma(\mathbf n_0+v_0)$, and let $(\mathbf E,\mathbf B)$ be the electric and the magnetic part of the Weyl tensor at $x_0$ in the rest frame of $u_0$. We put $e_0=u_0$ and choose the orthonormal vectors $e_1,e_2,e_3$ such that $\mathbf n_0$ lies in the plane of $e_0$ and $e_1$. So $e_2,e_3$ are orthogonal to $u_0$ \emph{and} to $\mathbf n_0$.
+
+\begin{lemma}\label{lem:comparison}
+For every $\nu'>0$ there are $(\mathbf E_1,\mathbf B_1)$ with $|\mathbf E_1-\mathbf E|+|\mathbf B_1-\mathbf B|\le\nu'$ and a $C^\infty$ solution $\mathcal K$ of the class $\Gc$ with the orbits $\RR^2$, defined near an invariant spacelike surface, such that at a point $O$ of it the following holds in an orthonormal frame $e_0,\dots,e_3$ with $e_2,e_3$ tangent to the orbit: $u=e_0$, $\eps=\eps_0$, and the Weyl tensor has the electric and magnetic parts $(\mathbf E_1,\mathbf B_1)$.
+\end{lemma}
+
+\begin{proof}
+We look for data on $\RR\times\RR^2$ of the form $\bar g=dx^2+h_{CD}(x)\,d\vartheta^Cd\vartheta^D$, $k=k(x)$, with $h_{CD}(0)=\delta_{CD}$ and $e_0$ the unit normal; $C,D$ run over $2,3$. The values of the expressions of Gauss and Codazzi at $x=0$ are $14$ numbers, and they are equivalent to $(\mathbf E,\mathbf B,\rho,j)$ there \cite[Section~4.6]{Companion}. We prescribe them by $(\mathbf E_1,\mathbf B_1)$, $\rho=\eps_0$ and $j=0$.
+
+\emph{Six of them contain only first derivatives.} They are the components $R(e_2,e_3)$ of the curvature. Let $\mathrm{II}_{CD}$ be the second fundamental form of the orbit, with values in the plane of $e_0,e_1$, let $\omega_C=g(\nabla_{e_C}e_0,e_1)=k_{1C}$, $\mathsf je_0=e_1$, $\mathsf je_1=e_0$, and $(\mathsf a_i)_{CD}=g(\mathrm{II}_{CD},e_i)$. The orbits are flat, and the equations of Gauss, Codazzi and Ricci for the orbit are (see the proof of \cite[Proposition~4.7]{Companion})
+\begin{equation}\label{eq:orbit}
+\begin{gathered}
+g(R(e_2,e_3)e_3,e_2)=-g(\mathrm{II}_{22},\mathrm{II}_{33})+g(\mathrm{II}_{23},\mathrm{II}_{23}),\\
+\big(R(e_2,e_3)e_C\big)^\perp=\omega_2\,\mathsf j\,\mathrm{II}_{3C}-\omega_3\,\mathsf j\,\mathrm{II}_{2C},\qquad g(R(e_2,e_3)e_0,e_1)=[\mathsf a_0,\mathsf a_1]_{23} .
+\end{gathered}
+\end{equation}
+We put $\omega_2=1$ and $\omega_3=0$. As $\mathsf j^2=1$, the second equation gives $\mathrm{II}_{23}$ and $\mathrm{II}_{33}$. The other two are then linear equations for the two components of $\mathrm{II}_{22}$, with the determinant $\pm g(\mathrm{II}_{23},\mathrm{II}_{33})$. This is a polynomial in $(\mathbf E_1,\mathbf B_1)$. It does not vanish identically, because its part of second order in $\mathbf B_1$ is $\pm(\mathbf B_1)_{12}(\mathbf B_1)_{13}$. So for an open and dense set of $(\mathbf E_1,\mathbf B_1)$ there is a solution, and we choose one of them with $|\mathbf E_1-\mathbf E|+|\mathbf B_1-\mathbf B|\le\nu'$. The numbers $h'_{CD}(0)$, $k_{CD}(0)$ and $k_{1C}(0)$ are equivalent to $\mathrm{II}$ and $\omega$, and $k_{11}(0)$ is free.
+
+\emph{The other eight} contain linearly, with a coefficient $\pm\frac12$ or $\pm1$ and up to terms of first order, the second derivatives $h''_{CD}$ (in $R_{1C1D}$), $k'_{CD}$ (in the symmetric part of $R_{0C1D}$) and $k'_{1C}$ (in $R_{011C}$). So they determine $h''_{CD}(0)$, $k'_{CD}(0)$ and $k'_{1C}(0)$.
+
+\emph{The twist.} $\partial_{\vartheta^C}$ is a Killing field of $\bar g$ and of $k$, so by \eqref{eq:con}
+\begin{equation}\label{eq:jC}
+-8\pi j_C=\nabla^ik_{iC}-\partial_C\tr k=\frac1{\sqrt{\det h}}\big(\sqrt{\det h}\,k_{1C}\big)' .
+\end{equation}
+The prescribed value $j_C(0)=0$ says that $(\sqrt{\det h}\,k_{1C})'(0)=0$. So the function $k_{1C}(x)=k_{1C}(0)/\sqrt{\det h(x)}$ has the prescribed derivative at $0$. We take this function, polynomials $h_{CD}$ and $k_{CD}$ with the prescribed derivatives, and a constant $k_{11}$. Then $j_C=0$ for all $x$, and for small $x$ the constraints define a smooth fluid with a velocity that is orthogonal to the orbits, with density $\eps_0$ and velocity $e_0$ at $x=0$. These are data of the class $\Gc$, and $\mathcal K$ is their solution.
+\end{proof}
+
+Now let $\mathbf n_O=\gamma^{-1}e_0-v_0$ correspond to $\mathbf n_0$. It is orthogonal to the orbit of $O$. Lemma~\ref{lem:replace} applies. Given $\nu>0$ and a neighbourhood $\mathsf U$ of $x_0$ we choose $\nu'$, then $\mathcal K$, and then $\varrho$ such that $\{|x|\le\varrho\}\subset\mathsf U$ and $\mathbf d_1$ is closer to $\mathbf d$ than $\nu/2$ in $C^2\times C^1\times C^0\times C^0$.
+
+\subsection{The pulse and its cut-off}\label{sec:cutoff}
+Let $S_{\rm inv}\subset\mathcal K$ be an \emph{invariant} spacelike surface through $O$ with the normal $\mathbf n_O$ at $O$. It exists because $\mathbf n_O$ is orthogonal to the orbit. We use coordinates with $x^\pm=\pm x$ on $S_{\rm inv}$, $x=0$ and $\vartheta=0$ at $O$, $\varpi=0$ and $\lambda=1$ at $O$, and the gauge $\mathcal A_+=0$, $\mathcal A_-=0$ on $x^+=0$. So the metric at $O$ is that of Minkowski space, and $S^\flat$ is a graph $t=F(x,\vartheta)$ with $F=0$, $dF=0$ at $O$.
+
+Fix a small $\alpha>0$. Let $T_1=1/(\alpha|\varphi'(\xi_0)|)$ as in Theorem~\ref{thm:pulse} and $\mathsf R=16(T_1+2)$, so that $\alpha\mathsf R$ is bounded. For $\mu\to0$ let $\mathcal K_\mu$ be the solution with the data of Theorem~\ref{thm:pulse} on $S_{\rm inv}$, with $x_*=0$. Near $x=0$ it exists for $-c_0\mu\le t<t_*+\tau_\mu$, with a shock after $t_*$, by Lemma~\ref{lem:outside} and Theorem~\ref{thm:cusp}. We use $y=(t,x,\vartheta)/\mu=(t_1,x_1,\vartheta_1)$. Let $g_\mu$ and $g_{\mathcal K}$ be the matrices of the metrics in the coordinates $(t,x,\vartheta)$ and $\mathfrak d=g_\mu-g_{\mathcal K}$, as functions of $y$, $|y|\le2\mathsf R$.
+
+\begin{lemma}\label{lem:diff}
+For $|t_1|\le c_0$ we have $|\partial_y^m\mathfrak d|\le C_m(\alpha)\mu^2$ for all $m$. On $S^\flat$, for small $\mu$ and with a constant $C$ that does not depend on $\alpha$ and $\mu$,
+\begin{equation}\label{eq:diff}
+|\mathfrak d|\le C\alpha\mathsf R\mu^2,\qquad|\partial_y\mathfrak d|+|\partial_y^2\mathfrak d|\le C\alpha\mu^2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+On $t=0$ the differences of $\varpi,\lb,\varpi_t,\lb_t$ are $0$, and those of $r,r_t$ satisfy \eqref{eq:rclose}; integration of $r_x-r^b_x$ gives $|r-r^b|\le C\alpha\mu\cdot\mathsf R\mu$. The second derivatives in $t$ follow from $G_{tt}=G_{xx}+4\Sc$, where $\Sc$ differs by $O(\alpha)$. This is \eqref{eq:diff} on $t=0$ for $\varpi$ and $\lambda$. For the shift, $\partial_+\mathcal A_-=\mathcal F(\varpi,\lambda)$ is integrated over a length of at most $C\mathsf R\mu$, and its difference is smaller by a factor $O(\mathsf R\mu)$. In the variables $y$ the difference of $(G,\mu P,\mu Q)$ satisfies a linear hyperbolic system with bounded smooth coefficients, whose sources and data are $\mu^2$ times functions that are bounded in every $C^m$ with constants that depend on $\alpha$; here the fluid enters only through the sources, with the factor $8\pi\mu^2$. This is the first claim. On $S^\flat$ we have $t_1=F(\mu x_1,\mu\vartheta_1)/\mu=O(\mathsf R^2\mu)$. So going from $t_1=0$ to $S^\flat$ changes $\partial^m_y\mathfrak d$, $m\le2$, by at most $C(\alpha)\mu^3$.
+\end{proof}
+
+Let $(\bar g^\flat,k^\flat)$ and $(\bar g_\mu,k_\mu)$ be the data of the graph $S^\flat$ in $g_{\mathcal K}$ and in $g_\mu$, with components in the coordinates $(x,\vartheta)$ and as functions of $y'=(x,\vartheta)/\mu$. Here $\bar g$ is a smooth function of $g$ and $dF$, and $k$ is a smooth function of $g,\partial g,dF,\partial^2F$. With \eqref{eq:diff}, for small $\mu$,
+\[
+|\bar g_\mu-\bar g^\flat|\le C\alpha\mathsf R\mu^2,\quad|\partial_{y'}^i(\bar g_\mu-\bar g^\flat)|\le C\alpha\mu^2\ (i=1,2),\quad|\partial_{y'}^i(k_\mu-k^\flat)|\le C\alpha\mu\ (i=0,1).
+\]
+Let $\chi_2(y')=1$ for $|y'|\le\frac12\mathsf R$ and $\chi_2(y')=0$ for $|y'|\ge\mathsf R$, with $|\partial^i\chi_2|\le C\mathsf R^{-i}$, and
+\[
+\bar g'=\bar g^\flat+\chi_2(\bar g_\mu-\bar g^\flat),\qquad k'=k^\flat+\chi_2(k_\mu-k^\flat)\qquad\text{on }S^\flat .
+\]
+In the original units
+\begin{align*}
+|\partial^2(\bar g'-\bar g^\flat)|&\le C\mu^{-2}\big(\alpha\mu^2+\mathsf R^{-1}\alpha\mu^2+\mathsf R^{-2}\alpha\mathsf R\mu^2\big)\le C\alpha,\\
+|\partial(k'-k^\flat)|&\le C\mu^{-1}(\alpha\mu+\mathsf R^{-1}\alpha\mu)\le C\alpha ,
+\end{align*}
+and the lower derivatives are $O(\mu)$. \emph{The cut-off along the orbits costs nothing, because the pulse needs a region of the size $\mathsf R\mu$, which is of the order $\mu/\alpha$ and large compared with its width $\mu$.} The expressions $(\rho,j)$ in \eqref{eq:con} change by $O(\alpha)$ in $C^0$. So $(\bar g',k')$ define a $C^\infty$ fluid with $|\eps'-\eps^\flat|+|v'-v^\flat|\le C\alpha$. For $|y'|\le\frac12\mathsf R$ the data are those of $S^\flat\subset\mathcal K_\mu$, fluid included. We put these data in $\mathbf d_1$, for $\mu$ so small that $\{|y'|\le\mathsf R\}$ lies in the set where $\mathbf d_1$ is given by $S^\flat$. The result $\mathbf d'$ is $C^\infty$, satisfies the constraints, and is equal to $\mathbf d$ outside $\{|x|\le\varrho\}$. For $\alpha$ and then $\mu$ small it is closer to $\mathbf d$ than $\nu$ in $C^2\times C^1\times C^0\times C^0$.
+
+\subsection{The shock is in the development}\label{sec:shockindev}
+Let $\mathfrak D=\{|y'|<\frac12\mathsf R\}\subset S^\flat$, a surface in $\mathcal K_\mu$, and let $\mathcal K'$ be the part $|(x_1,\vartheta_1)|<2\mathsf R$, $-c_0\mu<t<t_*+\tau_\mu$ of $\mathcal K_\mu$. For $\mu\to0$ the matrix $g_\mu$ in the coordinates $y$ converges uniformly on $\mathcal K'$ to the Minkowski metric, if $\tau_\mu$ is chosen small enough: for $t\le t_*$ because $\mu P,\mu Q\to0$ and $G\to G(O)$ by the proofs of Theorems~\ref{thm:open} and~\ref{thm:pulse}, and after $t_*$ by continuity. So for small $\mu$ causal curves in $\mathcal K'$ satisfy $|d(x_1,\vartheta_1)|\le2|dt_1|$, and $t_1-F(\mu x_1,\mu\vartheta_1)/\mu$ is a time function there. This has two consequences.
+\begin{itemize}
+\item Every causal curve of $\mathcal K'$ meets $\mathfrak D$ at most once, and $\mathfrak D$ does not meet the set $\{t\ge t_*\}$, where $t_1\ge\frac12T_1$.
+\item Let $q_*$ be the point $\vartheta=0$ of the orbit of $p_*$. There $t_1\le T_1+1$ and $|x_1|\le T_1+2$. So causal curves to the past from $q_*$ stay in $|(x_1,\vartheta_1)|\le3T_1+7<\frac12\mathsf R$ until they meet $S^\flat$, which happens in $\mathfrak D$. Hence $q_*\in D^+(\mathfrak D)$.
+\end{itemize}
+Let $\Fc_*=\{x^\pm\ge x^\pm(p_*)\}\subset\mathcal K'$. On causal curves $\dot x^+\dot x^-\ge0$ by \eqref{eq:metric}, because $\lambda$ is positive definite. So $x^\pm$ do not decrease to the future, and no future directed causal curve leaves $\Fc_*$. Since $t\ge t_*$ on $\Fc_*$, $\mathfrak D$ does not meet $\Fc_*$. By Lemma~\ref{lem:outside} $\mathcal K'$ is $C^\infty$ outside $\Fc_*$. So Lemma~\ref{lem:glue} applies and gives a development $M=M_0\cup M_1$ of $\mathbf d'$.
+
+Let $X$ be the intersection of $M_1$ with the orbit of $p_*$. It contains $q_*$. We claim
+\begin{equation}\label{eq:JX}
+J^+_M(X)=M_1\cap\Fc_* .
+\end{equation}
+Let a future directed causal curve start in $X$. The set of its parameters at which it is in $M_1\cap\Fc_*$ is closed, because this set is closed in $M$, and it is open, because $M_1$ is open and $\Fc_*$ is a future set. So the curve stays in $M_1\cap\Fc_*$. Conversely let $z\in M_1\cap\Fc_*$. We know that $z\in D^+(\mathfrak D_2)$ with $\mathfrak D_2$ as in the proof of Lemma~\ref{lem:glue}. We go from $z$ to the past along a horizontal light ray on which $x^+$ is constant until $x^-=x^-(p_*)$, and then along one on which $x^-$ is constant until $x^+=x^+(p_*)$. This curve stays in $\Fc_*$, so it does not meet $\mathfrak D$. Since every past directed causal curve from $z$ without past end point in $\mathcal K'$ meets $\mathfrak D_2$, the curve does not leave $\mathcal K'$ before it reaches the orbit of $p_*$, and every point of it is in $D^+(\mathfrak D_2)\subset M_1$. So it ends in $X$, and $z\in J^+_M(X)$.
+
+By \eqref{eq:JX} $M$ is $C^\infty$ outside $J^+(X)$, and $X$ is closed in $M$ and lies in the future of $S$. Near $X$ the development is the solution of Section~\ref{sec:cusp}, with the shock $\Sigma$, and every point of $\Sigma\setminus X$ in $M$ is a shock point by Remark~\ref{rem:entropy}.
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:C}}]
+The data $\mathbf d'$ and the development $M$ have the properties \ref{C:close} and \ref{C:shock}. For $p=\eps/3$ the first part of \ref{C:many} is Theorem~\ref{thm:oneshock}, applied at a point of $\Sigma\setminus X$ in $M$, and the second one is Theorem~\ref{thm:until}, whose hypotheses on $M$ and $X$ have just been checked.
+\end{proof}
+
+\subsection{Remarks}\label{sec:densremarks}
+
+\begin{remark}[what is exact]\label{rem:exact}
+The new data contain a small piece, of a radius of the order $\mu/\alpha$, that is exactly symmetric under two commuting translations. So Theorem~\ref{thm:C} is a statement on density, and it gives no open set of data without symmetry.
+\end{remark}
+
+\begin{remark}[the twist is needed for this method]\label{rem:twist}
+By Lemma~\ref{lem:comparison} a solution of the class $\Gc$ can have, up to an arbitrarily small change, every Weyl tensor at a point. For solutions \emph{without twist}, for instance Gowdy space-times, this is not so. If $\kappa=0$, then $d\mathcal A^A=0$, so locally $\mathcal A^A=d\alpha^A$, and with $\vartheta^A+\alpha^A$ in place of $\vartheta^A$ the shift is $0$. Then $\vartheta\mapsto-\vartheta$ is an isometry. At the points with $\vartheta=0$ it fixes $e_0=u$ and $e_1$ and reverses $e_2,e_3$. So $\mathbf E_{1C}=\mathbf B_{1C}=0$ for $C=2,3$, and $e_1$ is a common eigenvector of $\mathbf E$ and $\mathbf B$. The same is true in spherical, plane and hyperbolic symmetry \cite[Proposition~4.5]{Companion}. The pairs $(\mathbf E,\mathbf B)$ with a common eigenvector form a closed set of dimension at most $2+6=8$ in a space of dimension $10$. The pair at a point depends continuously on the data in $C^2\times C^1\times C^0\times C^0$. So if the pair of $\mathbf d$ at $x_0$ is not in this set, then near $x_0$ data with one of these symmetries are not close to $\mathbf d$ in this topology. This is the reason why the corresponding theorem in \cite{Companion}, which uses spherically symmetric pulses, is in $W^{2,\mathsf q}\times W^{1,\mathsf q}$ with $\mathsf q<\infty$.
+\end{remark}

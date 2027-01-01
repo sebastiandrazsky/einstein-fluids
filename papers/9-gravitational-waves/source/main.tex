@@ -1,0 +1,118 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\hypersetup{pdftitle={Smooth data with gravitational waves and many futures: shocks in space-times with two commuting symmetries},pdfauthor={Sebastian Drazsky}}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\diver}{\operatorname{div}}
+\newcommand{\sm}{\mathfrak{o}}
+\newcommand{\Cc}{\mathcal{C}}
+\newcommand{\Ec}{\mathcal{E}}
+\newcommand{\Fc}{\mathcal{F}}
+\newcommand{\Gc}{\mathcal{G}}
+\newcommand{\Nc}{\mathcal{N}}
+\newcommand{\Oc}{\mathcal{O}}
+\newcommand{\Pc}{\mathcal{P}}
+\newcommand{\Rc}{\mathcal{R}}
+\newcommand{\Sc}{\mathcal{S}}
+\newcommand{\Uc}{\mathcal{U}}
+\newcommand{\lb}{\bar\lambda}
+\newcommand{\ts}{\mathbf{t}}
+\newcommand{\uu}{\mathbf{u}}
+\newcommand{\ab}{\mathbf{a}}
+\newcommand{\cc}{\mathsf{c}}
+\newcommand{\hh}{\mathsf{h}}
+\newcommand{\kk}{\mathsf{k}}
+\newcommand{\mm}{\mathsf{m}}
+\newcommand{\nn}{\mathsf{n}}
+\newcommand{\pp}{\mathsf{p}}
+\newcommand{\rr}{\mathsf{r}}
+\newcommand{\vv}{\mathsf{v}}
+\newcommand{\yy}{\mathsf{y}}
+\newcommand{\zz}{\mathsf{z}}
+\newcommand{\dd}{\mathsf{d}}
+\newcommand{\ff}{\mathsf{f}}
+\newcommand{\As}{\mathsf{A}}
+\newcommand{\Ds}{\mathsf{D}}
+\newcommand{\Es}{\mathsf{E}}
+\newcommand{\Ks}{\mathsf{K}}
+\newcommand{\Ls}{\mathsf{L}}
+\newcommand{\Ms}{\mathsf{M}}
+\newcommand{\Ts}{\mathsf{T}}
+\newcommand{\Ys}{\mathsf{Y}}
+\newcommand{\Zs}{\mathsf{Z}}
+\newcommand{\Nn}{\mathfrak{N}}
+\newcommand{\vs}{\varsigma}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\step}[1]{\par\addvspace{4pt plus 1.5pt}\noindent\emph{#1}\ }
+\newcommand{\responsibility}[1]{#1}
+
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em,itemsep=2pt,topsep=3pt}
+\setlist[enumerate,2]{label=\textup{(\alph*)},leftmargin=1.9em,itemsep=2pt,topsep=2pt}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[1]
+\emergencystretch=1.2em
+\raggedbottom
+\predisplaypenalty=800
+
+\begin{document}
+\abovedisplayshortskip=4pt plus 2pt
+\setbox0\hbox{\normalfont\tiny$a_{a_a}$\scriptsize$a_{a_a}$\footnotesize$a_{a_a}$\small$a_{a_a}$}
+
+\title[Smooth data with gravitational waves and many futures]{Smooth data with gravitational waves\\ and many futures: shocks in space-times\\ with two commuting symmetries}
+\author{Sebastian Drazsky}
+\address{Independent researcher}
+\urladdr{https://sebastiandrazsky.com}
+\date{1 January 2027}
+\subjclass[2020]{Primary 83C05; Secondary 35L67, 35Q76, 35A02, 76L05, 83C35}
+\keywords{Einstein--Euler equations, shock formation, gravitational waves, Gowdy symmetry, torus symmetry, non-uniqueness, initial value problem}
+
+\begin{abstract}
+We consider Einstein's equations with a perfect fluid and two commuting spacelike Killing fields, where the fluid moves orthogonally to the orbits. This class contains all Gowdy space-times on the three-torus with positive density, and the gravitational waves may have any size. Among smooth data of this class there is a set whose solutions are smooth until a shock forms and go on for a short time with this shock. It is open in $C^4$ ($C^3$ for the second fundamental form), and it is dense in $C^2$ for the metric, $C^1$ for the second fundamental form and $C^0$ for the fluid. The metric is $C^{1,1}$, and the unimodular part of the metric of the orbits, which carries the waves, is $C^2$ also across the shock. This holds for every smooth equation of state $p(\varepsilon)$ with sound speed below that of light that is genuinely nonlinear, for instance for a radiation fluid, $p=\varepsilon/3$. For radiation these data have a continuum of futures, no two of them isometric relative to the data: all satisfy the same equations, the second law and global hyperbolicity. In the class of all weak solutions they determine exactly that part of the shock solution which the start of the shock cannot influence. Without any symmetry, smooth data with these properties are dense in the same topology. Open means open among data with two commuting symmetries and with the fluid orthogonal to the orbits; for fluids that move along the orbits, and without symmetry, no open set is obtained. The solution with the shock is constructed for a short time only, and the other futures constructed here do not have the symmetries of the data. The proofs use theorems of three separate preprints that have not been refereed. The proofs of this paper were developed with an AI system, and no human expert has checked them yet.
+\end{abstract}
+
+\maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\input{sections/intro}
+\input{sections/equations}
+\input{sections/cusp}
+\input{sections/spacetime}
+\input{sections/open}
+\input{sections/pulses}
+\input{sections/futures}
+\input{sections/density}
+\input{sections/questions}
+\input{sections/ai}
+
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

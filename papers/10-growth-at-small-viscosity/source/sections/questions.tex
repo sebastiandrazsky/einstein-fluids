@@ -1,0 +1,17 @@
+\section{Questions}\label{sec:questions}
+
+The following is not answered in this paper.
+
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \emph{Does $T\,U^2/(\nu\ln^2\frac1\delta)$ have a limit for $\delta\to0$, and what is it?} The number $1/\kappa_1^2\approx36.37$ is the optimum over all solutions of Theorem~\ref{thm:B}, each of which follows one wave. We expect that it is the limit for small $c_0$. The lower bound $\pi$ uses only the largest slope of the layer at each time, and ignores how the shape of the disturbance changes.
+\item \emph{Generic noise.} Does a disturbance that is random, with a given small size on all wave lengths, grow to order one after a time of the order $\frac\nu{U^2}\ln^2\frac1\delta$? For the linear equation this is plausible from Theorem~\ref{thm:B}, since each wave is amplified independently of the others. The nonlinear interaction of many waves is not treated here.
+\item \emph{The supremum norm.} The upper bound in Theorem~\ref{thm:A} holds for it, too. Is there a lower bound of the form $c\,\frac\nu{U^2}\ln^2\frac1\delta$ for all disturbances with $\abs{w(t_0)}\le\delta U$, however far they extend (Remark~\ref{rem:sup})?
+\item \emph{Solutions from the time zero on.} In Theorem~\ref{thm:A} the disturbance is introduced at a time $t_0>0$. By Proposition~\ref{prop:upper} $t_0$ can be any fixed fraction of the bound, however small. Does the upper bound remain true if only solutions of \eqref{eq:NS} on the whole interval $(0,t]$ are admitted? For this one has to follow the wave from the beginning, when the layer is much thinner than the wave is long. This is the limit $q_0\to0$, in which our constants are not controlled.
+\item \emph{From the thin layer to a macroscopic scale.} Does the time in which a small disturbance of a slip surface makes a difference of order one on the length $L$ have the form
+\[
+\frac L{c'U}+C\,\frac\nu{U^2}\ln^2\frac1\delta
+\]
+with constants $c'$ and $C$? The first term would say that the saturated layer grows at a rate that does not depend on $\nu$ and $\delta$, as in the computations of \cite{ThalabardBecMailybaev2020}. We know upper bounds for the growth of such a layer, Proposition~\ref{prop:macro} and \cite{KalininMenonWu2025}, but no lower bound.
+\item \emph{Explicit constants.} For which $\delta$ does the upper bound hold? The constants $\eps_0$ and $\theta$ come from compactness arguments in Lemma~\ref{lem:resolvent} and from energy estimates. With more computations in ball arithmetic they could be made explicit.
+\item \emph{Compressible fluids.} Here the disturbances are coupled to sound, which changes the growth rates. In the linearised equation this coupling is not a compact perturbation, so the method of Section~\ref{sec:linear} does not apply directly.
+\end{enumerate}

@@ -1,0 +1,106 @@
+\section{The body while the shells arrive}\label{sec:arrival}
+
+\subsection{Constants and functions}\label{sec:constants}
+Let $0<k\le\frac1{20}$ and
+\begin{equation}\label{eq:constants}
+\begin{gathered}
+r_0=\frac1k,\qquad f_0=1-2k,\qquad\sst=\tfrac12\big(1+\sqrt{f_0}\,\big),\\
+y_0=1-0.45\,k,\qquad v_0=\sqrt{1-y_0^2},\qquad t_1=1.75\,\frac{v_0}k .
+\end{gathered}
+\end{equation}
+So $v_0^2=0.9k-0.2025k^2$, $k=2\sst(1-\sst)$, and $\sst\ge0.9743$. Let $\hh(s)=e^{-1/s}$ for $s>0$ and $\hh(s)=0$ for $s\le0$. We choose four functions.
+\begin{itemize}
+\item $b\in C^\infty(\RR)$ with $b=0$ for $t\le0$, $b=1$ for $t\ge t_1$, $b'>0$ between, $b=\hh(t)$ for small $t$ and $1-b=\hh(t_1-t)$ for $t$ near $t_1$. Let
+\begin{equation}\label{eq:a}
+a(t)=\frac{v_0}{k^2}(1-\sst)\,b'(t).
+\end{equation}
+The mean of $a$ over $[0,t_1]$ is $\frac{1-\sst}{1.75\,k}=\frac1{3.5\,\sst}\le0.2933$. So we can choose $b$ such that $a\le0.3$.
+\item $B\in C^\infty(\RR)$ odd, $B=1$ on $[1,\infty)$, $B'>0$ in $(-1,1)$, and $1-B(z)=\hh(1-z)$ for $z$ near $1$.
+\item $\mathsf g\in C^\infty(0,\infty)$, a constant multiple of $\beta^{1/\Gamma_1}$ for small $\beta$ and equal to $1$ for $\beta\ge\beta_*$ with some $\beta_*<1$, with $0\le\kappa(\beta):=\beta\mathsf g'/\mathsf g\le1/\Gamma_1$. We put $\ef(t)=\mathsf g(b(t))$ for $t>0$ and $\ef=0$ for $t\le0$. This is smooth, because the powers of $\hh$ are.
+\item $\varsigma(t)$, defined for $0<t<t_1$ by $B(2\varsigma)=b/\ef$, and $\varsigma=0$ for $t\le0$. The function $\beta/\mathsf g(\beta)$ is increasing, since its logarithmic derivative is $(1-\kappa)/\beta$, and it is a multiple of $\beta^{1-1/\Gamma_1}$ for small $\beta$. So $\varsigma$ is smooth, flat at $0$, and $\varsigma'>0$ on $(0,t_1)$. For $t$ near $t_1$ we have $\ef=1$, hence $1-2\varsigma=t_1-t$. We continue $\varsigma$ by this formula a little beyond $t_1$.
+\end{itemize}
+
+\subsection{The metric}\label{sec:gbar}
+The metric $\gin$ has the polar form \eqref{eq:polar} with $r=r_0+\ell x$, $\psi(t,0)=0$ and
+\begin{equation}\label{eq:gbar}
+\begin{gathered}
+\sw(t,x)=\sst-(1-\sst)\,\ef(t)\,B(2x-1),\qquad m=\frac{1-\sw^2}{2k},\qquad\sh(t)=(1-\sst)\,b(t),\\
+Y=ka+\big(\tfrac12+ka\big)\,\frac{\sh^2-(\sw-\sst)^2}{\sst^2-\sh^2} .
+\end{gathered}
+\end{equation}
+It is smooth for all $t$ and all $x\in(-\epsilon,1+\epsilon)$ with some $\epsilon>0$; note $\sst^2-\sh^2\ge\sst^2-(1-\sst)^2=\sqrt{f_0}$. For $t\le0$ we have $\sw=\sst$ and $Y=0$, so $\gin$ is a Schwarzschild metric of mass
+\[
+m_*=\frac{1-\sst^2}{2k} .
+\]
+For $t\ge t_1$ it is static, flat with $\psi=0$ for $x\le0$, where $\sw=1$, and Schwarzschild with mass $1$ for $x\ge1$, where $\sw^2=(2\sst-1)^2=f_0$. We write $\Tin=T[\gin]$.
+
+The \emph{walls} are $x_\pm(t)=\frac12\pm\varsigma(t)$. There $\ef B(2x_\pm-1)=\pm b$, and therefore
+\begin{equation}\label{eq:walls}
+\sw=\sw_\pm:=\sst\mp\sh,\qquad\sw_\pm'=\mp\frac{k^2a}{v_0},\qquad\frac d{dt}\,m(t,x_\pm(t))=\pm\frac{\sw_\pm\,ka}{v_0},\qquad Y=ka .
+\end{equation}
+So the outer wall, where the outer shell enters, sweeps the mass from $m_*$ up to $1$, and the inner wall from $m_*$ down to $0$. Until $t_1$ the body is the region between the walls. Let
+\[
+\Omega_1=\{(t,x):0<t\le t_1,\ |x-\tfrac12|<\varsigma(t)\}\cup\{(t,x):t\ge t_1,\ 0<x<1\}.
+\]
+
+\begin{lemma}[edges]\label{lem:edges}
+On $\Omega_1$ let $D:=\ef(t)\,B'(2x-1)>0$. Then $cD\le m_x\le CD$ and
+\begin{equation}\label{eq:edges}
+b'\le CD,\qquad|\ef'B|\le b',\qquad|\ef''B|\le CD,\qquad c\,b'\le Y\le CD,\qquad Y\ge cD^{\Gamma_1}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+$m_x=-\sw\sw_x/k=2\sw(1-\sst)D/k$. In $\Omega_1$ we have $|B|<b/\ef$, so $|\ef'B|\le b'\kappa(b)\le b'$. As $\sh^2-(\sw-\sst)^2=(1-\sst)^2(b^2-\ef^2B^2)>0$, $Y\ge ka\ge cb'$, and
+\[
+c\,(b'+b^2-\ef^2B^2)\le Y\le C\,(b'+b^2-\ef^2B^2).
+\]
+It remains to show
+\begin{equation}\label{eq:fourclaims}
+b'\le CD,\qquad|\ef''B|\le CD,\qquad b^2-\ef^2B^2\le CD,\qquad b'+b^2-\ef^2B^2\ge cD^{\Gamma_1}.
+\end{equation}
+
+\emph{$t$ near $0$.} Here $B'\ge c$, so $D$ is comparable with $\ef$, that is, with $b^{1/\Gamma_1}$. We have $b'=t^{-2}b\le Cb^{1/\Gamma_1}$, and $|\ef''B|\le Ct^{-4}\ef\cdot C\,b^{1-1/\Gamma_1}\le C\ef$, since $|B|<b/\ef$, and $b^2\le b^{1/\Gamma_1}$. Finally $b'\ge b\ge cD^{\Gamma_1}$.
+
+\emph{$t$ in a compact part of $(0,t_1)$.} $D$ and $b'$ are bounded below.
+
+\emph{$t$ near $t_1$ or later.} Here $\ef=1$. Put $\xi=\max(t_1-t,0)$ and $\xi'=1-|2x-1|$. In $\Omega_1$ we have $\xi'>\xi$. If $\xi'$ is not small, then $D\ge c$, and $b^2-B^2\ge c$ for $t$ close to $t_1$ and later. If $\xi'$ is small, then $D=\hh'(\xi')=\hh(\xi')/\xi'^2$ and $b'=\hh(\xi)/\xi^2$ (which means $0$ for $\xi=0$). Since $\hh(s)/s^2$ is increasing for small $s$, $b'\le D$. Further $b^2-B^2\le2(1-|B|)=2\hh(\xi')\le CD$. If $\hh(\xi)\ge\frac12\hh(\xi')$, then $b'\ge\frac12D\ge cD^{\Gamma_1}$. Otherwise $b-|B|=\hh(\xi')-\hh(\xi)\ge\frac12\hh(\xi')\ge cD^{\Gamma_1}$, because $\hh(\xi')^{\Gamma_1-1}\xi'^{-2\Gamma_1}$ is bounded.
+\end{proof}
+
+The factor $\ef$ is there for the following reason. If $\ef$ were equal to $1$ from the beginning, the energy density of the average would be positive at the contact, while $P$ vanishes there. The exponent $1/\Gamma_1$ lets the density grow from $0$ so slowly that $P\ge c(\ell)E^{\Gamma_1}$, and so quickly that $P\le C\ell E$.
+
+\begin{lemma}\label{lem:sweep}
+On $\Omega_1$ the metric $\gin$ has $P\le C\ell E$, $P\ge c(\ell)E^{\Gamma_1}$, $E\le C(\ell)$, $j^2\le C\ell PE$, and $|X-X_0(t)|\le C\ell$ with
+\begin{equation}\label{eq:X0}
+X_0=\frac{\frac12+ka}{\sst^2-\sh^2}-\frac12,\qquad(1-y_0)+0.05\,k\ \le\ X_0\ \le\ (1-y_0^2)-0.03\,k .
+\end{equation}
+\end{lemma}
+\begin{proof}
+$\psi$ and its derivatives are $O(\ell)$, and $F=\sw^2+O(\ell)$, because $1-2mk=\sw^2$. The first three statements follow from \eqref{eq:polarT} and Lemma~\ref{lem:edges}. We have $m_t=-\sw\sw_t/k=\sw(1-\sst)\ef'B/k=O(b')$, so $j=O(b')$ and $j^2\le Cb'\,b'\le CDY\le C\ell PE$. Moreover $m_{tt}=-(\sw_t^2+\sw\sw_{tt})/k=O(b'^2+|\ef''B|)=O(D)$. So the last term of $\mathsf X$ in \eqref{eq:polarT} is $\frac\ell{m_x}O(|m_t|+|m_{tt}|)=O(\ell)$. Since $Y$ depends on $x$ only through $\sw$, $Y_x/m_x=-kY_\sw/\sw$. Hence
+\[
+X=r_0\mathsf X+O(\ell)=-\frac{Y_\sw}\sw+\frac{Y+\frac12}{\sw^2}-\frac12+O(\ell).
+\]
+With $\mathsf A=\frac12+ka$ and $\mathsf D=\sst^2-\sh^2$ we have $Y+\frac12=\frac{\mathsf A}{\mathsf D}(2\sw\sst-\sw^2)$ and $Y_\sw=-\frac{2\mathsf A}{\mathsf D}(\sw-\sst)$, so the sum of the first two terms is $\frac{\mathsf A}{\mathsf D}\big(2-\frac{2\sst}\sw+\frac{2\sst}\sw-1\big)=\frac{\mathsf A}{\mathsf D}$. This is the formula for $X_0$.
+
+\emph{Bounds.} $\mathsf D\le\sst^2$ gives $X_0\ge\frac12(\sst^{-2}-1)=\frac k4\,\frac{1+\sst}{\sst^3}\ge\frac k2$, and $1-y_0=0.45k$. From $\mathsf D\ge\sqrt{f_0}$ and $a\le0.3$ we get $X_0\le(\frac12+0.3k)(1-2k)^{-1/2}-\frac12$. This function of $k$ is convex and vanishes at $0$. So on $(0,\frac1{20}]$ it is at most $k$ times $20$ times its value at $\frac1{20}$, that is, at most $0.858k$. On the other side $1-y_0^2=0.9k-0.2025k^2\ge0.8898k$.
+\end{proof}
+
+\subsection{The current}\label{sec:current}
+Let $n_+(t)$ and $n_-(t)$ be the numbers of particles, that is, the rest mass, which the two walls must have inside them, up to a common constant. Only $n_+(0)=n_-(0)$ and the derivatives matter. We put $n_\pm(0)=\frac{y_0}k(1-\sst)$, and $n_\pm'$ is the flux of the shells through the walls, which will be computed in Section~\ref{sec:wallstate}. There only $\gin$ and $\Tin$ are used, so this is not circular. By \eqref{eq:Dpm} below the differences
+\[
+D_\pm:=n_\pm-\frac{y_0}k(1-\sw_\pm)\qquad\text{satisfy}\qquad D_\pm(0)=0,\quad|D_\pm'|\le C(\ell+|\varpi|)\,a .
+\]
+For $0<t\le t_1$ let
+\begin{equation}\label{eq:current}
+\begin{gathered}
+\nf(t,x)=\frac{y_0}k(1-\sw)+D_-+\mathsf q\,(\sw-\sw_-),\qquad\mathsf q(t)=\frac{D_+-D_-}{\sw_+-\sw_-},\\
+J_0=\frac{\sqrt F\,\nf_x}{4\pi r^2\ell}\,e_0-\frac{e^{-\psi}\nf_t}{4\pi r^2}\,e_1,
+\end{gathered}
+\end{equation}
+and for $t\ge t_1$ let $\nf(t,x)=\nf(t_1,x)$. Then $\nabla_aJ_0^a=0$, because $\sg J_0$ is proportional to $(\nf_x,-\nf_t)$, and $\nf(t,x_\pm)=n_\pm$. As $|\sw_+-\sw_-|=2\sh=\frac{2k^2}{v_0}\int_0^ta$, we have $|\mathsf q|\le C(\ell+|\varpi|)$ and
+\[
+|\mathsf q'(\sw-\sw_-)|\le|D_+'|+|D_-'|+|\mathsf q|\,|\sw_+'-\sw_-'|\le Ca .
+\]
+Hence, by \eqref{eq:polarT}, $\frac NE=\frac{\sqrt F}\sw(y_0-k\mathsf q)=y_0+O(\ell+|\varpi|)$ and $|J^1|\le Cb'$, so that $(J^1)^2\le C\ell PE$ in the same way as for $j$. Together with Lemma~\ref{lem:sweep} this shows:
+\begin{equation}\label{eq:arrivalstrict}
+\text{\emph{the conditions \eqref{eq:window} and \eqref{eq:edgecond} hold on }}\Omega_1\cap\{t\le t_1\}\text{\emph{ with }}y=y_0 .
+\end{equation}

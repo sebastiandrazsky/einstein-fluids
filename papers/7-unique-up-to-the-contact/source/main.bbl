@@ -1,0 +1,168 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{AnderssonMoncrief2003}
+Lars Andersson and Vincent Moncrief, \emph{Elliptic-hyperbolic systems and the
+  {E}instein equations}, Ann. Henri Poincar{\'e} \textbf{4} (2003), no.~1,
+  1--34.
+
+\bibitem{BrenierDeLellisSzekelyhidi2011}
+Yann Brenier, Camillo De~Lellis, and L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr.,
+  \emph{Weak-strong uniqueness for measure-valued solutions}, Comm. Math. Phys.
+  \textbf{305} (2011), no.~2, 351--361.
+
+\bibitem{CarrilloEtAl2021}
+Jos{\'e}~A. Carrillo, Tomasz D{\k{e}}biec, Piotr Gwiazda, and Agnieszka
+  {\'S}wierczewska-Gwiazda, \emph{Dissipative measure-valued solutions to the
+  {E}uler-{P}oisson equation}, 2021, Preprint, arXiv:2109.07536.
+
+\bibitem{ChenLeFloch2009}
+Bing-Long Chen and Philippe~G. LeFloch, \emph{Local foliations and optimal
+  regularity of {E}instein spacetimes}, J. Geom. Phys. \textbf{59} (2009),
+  no.~7, 913--941.
+
+\bibitem{ChoquetBruhatFriedrich2006}
+Yvonne Choquet-Bruhat and Helmut Friedrich, \emph{Motion of isolated bodies},
+  Classical Quantum Gravity \textbf{23} (2006), no.~20, 5941--5949.
+
+\bibitem{ChoquetBruhatGeroch1969}
+Yvonne Choquet-Bruhat and Robert Geroch, \emph{Global aspects of the {C}auchy
+  problem in general relativity}, Comm. Math. Phys. \textbf{14} (1969), no.~4,
+  329--335.
+
+\bibitem{Dafermos1979}
+Constantine~M. Dafermos, \emph{The second law of thermodynamics and stability},
+  Arch. Ration. Mech. Anal. \textbf{70} (1979), no.~2, 167--179.
+
+\bibitem{Dafermos2016}
+\bysame, \emph{Hyperbolic conservation laws in continuum physics}, 4th ed.,
+  Grundlehren der mathematischen Wissenschaften, vol. 325, Springer, Berlin,
+  2016.
+
+\bibitem{DiPerna1979}
+Ronald~J. DiPerna, \emph{Uniqueness of solutions to hyperbolic conservation
+  laws}, Indiana Univ. Math. J. \textbf{28} (1979), no.~1, 137--188.
+
+\bibitem{Bodies}
+Sebastian Drazsky, \emph{Bodies of dust that touch: non-unique futures for an
+  open set among data that consist of separate bodies}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Package}
+\bysame, \emph{Formal proofs and numerical checks for two papers on perfect
+  fluids in general relativity}, 2027, Version 1.0, Lean~4 and Python,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper1}
+\bysame, \emph{A {N}ash--{K}uiper theorem for perfect fluids in general
+  relativity}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper3}
+\bysame, \emph{The same smooth initial data with and without a black hole},
+  2027, Preprint, \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Companion}
+\bysame, \emph{Smooth data, many futures {II}: uniqueness up to the shock,
+  ordinary gases, and data without symmetry}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{FazziniMehmood2025}
+Francesco Fazzini and Hassan Mehmood, \emph{Weak solutions in {E}instein theory
+  and beyond}, Phys. Rev. D \textbf{112} (2025), no.~6, Paper No. 064064.
+
+\bibitem{FouresBruhat1958}
+Yvonne Four{\`e}s-Bruhat, \emph{Th{\'e}or{\`e}mes d'existence en m{\'e}canique
+  des fluides relativistes}, Bull. Soc. Math. France \textbf{86} (1958),
+  155--175.
+
+\bibitem{FrauendienerKlein1995}
+J{\"o}rg Frauendiener and Christian Klein, \emph{On crossing dust shells}, J.
+  Math. Phys. \textbf{36} (1995), no.~7, 3632--3643.
+
+\bibitem{Geroch1968}
+Robert Geroch, \emph{Spinor structure of space-times in general relativity.
+  {I}}, J. Math. Phys. \textbf{9} (1968), no.~11, 1739--1744.
+
+\bibitem{GhoshalJanaWiedemann2021}
+Shyam~Sundar Ghoshal, Animesh Jana, and Emil Wiedemann, \emph{Weak-strong
+  uniqueness for the isentropic {E}uler equations with possible vacuum}, 2021,
+  Preprint, arXiv:2103.16560.
+
+\bibitem{GilbargTrudinger2001}
+David Gilbarg and Neil~S. Trudinger, \emph{Elliptic partial differential
+  equations of second order}, Classics in Mathematics, Springer, Berlin, 2001,
+  Reprint of the 1998 edition.
+
+\bibitem{GwiazdaEtAl2026}
+Piotr Gwiazda, David~N. Reynolds, Agnieszka {\'S}wierczewska-Gwiazda, and Jakub
+  Wo{\'z}nicki, \emph{Weak-strong stability and uniqueness of measure-valued
+  solutions to (nonlocal) pressureless {E}uler-type systems}, 2026, Preprint,
+  arXiv:2611.34227.
+
+\bibitem{HadzicSpeck2015}
+Mahir Had{\v{z}}i{\'c} and Jared Speck, \emph{The global future stability of
+  the {FLRW} solutions to the dust-{E}instein system with a positive
+  cosmological constant}, J. Hyperbolic Differ. Equ. \textbf{12} (2015), no.~1,
+  87--188.
+
+\bibitem{KunzingerSteinbauerStojkovic2014}
+Michael Kunzinger, Roland Steinbauer, and Milena Stojkovi{\'c}, \emph{The
+  exponential map of a {$C^{1,1}$}-metric}, Differential Geom. Appl.
+  \textbf{34} (2014), 14--24.
+
+\bibitem{KunzingerEtAl2014}
+Michael Kunzinger, Roland Steinbauer, Milena Stojkovi{\'c}, and James~A.
+  Vickers, \emph{A regularisation approach to causality theory for
+  {$C^{1,1}$}-{L}orentzian metrics}, Gen. Relativity Gravitation \textbf{46}
+  (2014), no.~8, Paper No. 1738.
+
+\bibitem{LeFloch2013}
+Philippe~G. LeFloch, \emph{Hyperbolic balance laws with entropy on a curved
+  spacetime: the weak--strong uniqueness theory}, J. Hyperbolic Differ. Equ.
+  \textbf{10} (2013), no.~4, 773--798.
+
+\bibitem{LeFloch2026}
+\bysame, \emph{A theory of nonlinear relativistic elastodynamics with shocks,
+  cavitation, and rank loss}, 2026, Preprint, arXiv:2611.40066.
+
+\bibitem{Minguzzi2015}
+Ettore Minguzzi, \emph{Convex neighborhoods for {L}ipschitz connections and
+  sprays}, Monatsh. Math. \textbf{177} (2015), no.~4, 569--625.
+
+\bibitem{Nolan2003}
+Brien~C. Nolan, \emph{Dynamical extensions for shell-crossing singularities},
+  Classical Quantum Gravity \textbf{20} (2003), no.~4, 575--585.
+
+\bibitem{OppenheimerSnyder1939}
+J.~R. Oppenheimer and H.~Snyder, \emph{On continued gravitational contraction},
+  Phys. Rev. \textbf{56} (1939), no.~5, 455--459.
+
+\bibitem{Parlongue2011}
+David Parlongue, \emph{Geometric uniqueness for non-vacuum {E}instein equations
+  and applications}, 2011, Preprint, arXiv:1109.0644.
+
+\bibitem{Saemann2016}
+Clemens S{\"a}mann, \emph{Global hyperbolicity for spacetimes with continuous
+  metrics}, Ann. Henri Poincar{\'e} \textbf{17} (2016), no.~6, 1429--1455.
+
+\bibitem{Sbierski2016}
+Jan Sbierski, \emph{On the existence of a maximal {C}auchy development for the
+  {E}instein equations: a dezornification}, Ann. Henri Poincar{\'e} \textbf{17}
+  (2016), no.~2, 301--329.
+
+\bibitem{Smith2026}
+Matt Smith, \emph{Shell crossing and the dynamical formation of thin shells in
+  the collapse of self-gravitating relativistic dust}, 2026, Preprint,
+  arXiv:2611.22970.
+
+\bibitem{Wiedemann2017}
+Emil Wiedemann, \emph{Weak-strong uniqueness in fluid dynamics}, 2017,
+  Preprint, arXiv:1705.04220.
+
+\end{thebibliography}

@@ -1,0 +1,48 @@
+\section{Many futures: proof of Theorem~\ref{thm:B}}\label{sec:futures}
+
+In this section $p=\eps/3$, except where other laws are mentioned. We quote two results. The first one is \cite[Corollary~3.8]{Paper2}.
+
+\begin{theorem}[one shock is enough, \cite{Paper2}]\label{thm:oneshock}
+Let $M$ be a development of data on a $3$-manifold $S$ for the law $p=\eps/3$ that has a shock point in the future of $S$. Then the data have a continuum of developments for the same law, pairwise not isometric relative to $S$. Given a neighbourhood $\Uc$ of the shock point, they can be chosen on the same manifold $M$, equal to $M$ outside $\Uc$, metric included, and arbitrarily close to $M$ in $C^1$.
+\end{theorem}
+
+Here two developments are \emph{isometric relative to $S$} if there is a $C^2$ isometry of one onto the other that preserves the time orientation and is the identity on $S$ \cite[Definition~2.16]{Paper2}. The proof of Theorem~\ref{thm:oneshock} uses the main theorem of \cite{Paper1} on convex integration with Einstein's equations. The new solutions differ from $M$ in small open sets behind the shock. There a part of the pressure turns into irregular motion for some time, with a continuous velocity, and the entropy that is missing at the shock is produced later \cite[Theorem~3.7]{Paper2}.
+
+The second result is about all weak solutions. A \emph{future} of data on $S$ is a future development in the wide sense of \cite[Definition~2.15]{Paper2}: a space-time $N$ with boundary $S$ and a metric of class $C^{1,1}$ up to $S$, for which $S$ is a Cauchy surface with the given data, with locally bounded fluid variables, possibly with vacuum regions, that satisfies \eqref{eq:EE} almost everywhere and the entropy inequality up to $S$. A future $N$ is \emph{contained} in another one if there is an injective isometric $C^2$ map from $N$ into it that carries fluid to fluid and is the identity on $S$. It is \emph{maximal} if all such maps from it are surjective.
+
+\begin{theorem}[unique until the shock, and not longer, {\cite[Theorems~2.7 and~2.8]{Companion}}]\label{thm:until}
+Let $p(\eps)$ be a $C^\infty$ law for $\eps>0$ with $0<p'\le1$ and $p(\eps)\to0$ for $\eps\to0$. Let $C^\infty$ data with $\eps>0$ on $S$ be given, let $M$ be a future of these data, and let $X\subset M\setminus S$ be non-empty and closed in $M$ such that $M$ is $C^\infty$ with $\eps>0$ near every point outside $J^+(X)$, and every neighbourhood of every point of $X$ contains a shock point.
+\begin{enumerate}
+\item\label{un:max} Every future is contained in a maximal one, and every maximal future contains $M\setminus J^+(X)$.
+\item Let $p=\eps/3$, let $N$ be a maximal future that contains $M$, and let $D'\subset N$ be relatively open, contain with each point its causal past in $N$, and meet $J^+(X)$. Then there is a maximal future that does not contain $D'$.
+\item Let $p=\eps/3$. There is a continuum of maximal futures, no two of which are isometric relative to $S$.
+\end{enumerate}
+\end{theorem}
+
+In \cite{Companion} the theorem is stated with a fixed piece $P^-$ of the past of $S$. By \cite[Lemma~2.6]{Companion} this is the same. Near a shock point the energy tensor jumps, so it is not Lipschitz there; this is the hypothesis (b) in \cite[Theorem~2.8]{Companion}. Part (i) does not use \cite{Paper1}; (ii) and (iii) do.
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:B}}]
+Let $M$ be the development in Theorem~\ref{thm:A} of a datum in $\Oc$, and $X$ the orbit on which $\Sigma$ starts. By Remark~\ref{rem:entropy} every point of $\Sigma\setminus X$ is a shock point: near it $\Sigma$ is a smooth timelike hypersurface, metric and fluid are $C^\infty$ on both sides up to $\Sigma$ in suitable coordinates, $g$ is of class $C^{1,1}$ in them, the fluid passes through $\Sigma$, and $\Lambda>1$.
+
+\ref{B:many} follows from Theorem~\ref{thm:oneshock}. In its proof the developments are those of \cite[Theorem~3.7]{Paper2}, and this is used for \ref{B:sym}.
+
+\ref{B:until} The part of $M$ in the future of $S$, with $S$ as boundary, is a future in the sense above \cite[Section~2.5]{Paper2}. $X=\{p_*\}\times H$ is closed in $M$ and does not meet $S$. Outside $J^+(X)$ the solution is $C^\infty$ with $\eps>0$. Every neighbourhood of a point of $X$ contains points of $\Sigma\setminus X$. So Theorem~\ref{thm:until} applies.
+
+\ref{B:sym} Let $\mathsf R$ be a translation $\vartheta\mapsto\vartheta+\vartheta_0$ of $H$ that is not the identity. It is a smooth isometry of $M$ that preserves the fluid, also in the coordinates of Proposition~\ref{prop:spacetime}\ref{st:gauge}. Let $\Uc$ be so small that $\mathsf R(\overline\Uc)\cap\overline\Uc=\emptyset$ and that $\overline\Uc$ does not meet $S$. By \cite[Proposition~3.9]{Paper2} no solution of the continuum other than $M$ has an isometry of class $C^2$ that is equal to $\mathsf R$ on a non-empty open subset of $M\setminus(\overline\Uc\cup\mathsf R^{-1}(\overline\Uc))$. An isometry that is equal to $\mathsf R$ on $S$ and preserves the time orientation is equal to $\mathsf R$ near $S$ (\cite[Lemma~2.17]{Paper2} and the remark after it). So none of them has an isometry of this kind that extends $\mathsf R$.
+
+\emph{Futures that contain these developments.} Let $g'$ be the metric of one of these developments, $g'\ne g$, with the pressure $p'$. By \cite[Theorem~3.7]{Paper2} $g'$ and the fluid differ from those of $M$ exactly in some of the cells $O_j$ there, whose closures are disjoint and lie in $\overline\Uc$. Let $\Omega'$ be the union of these cells, and $M^+$ the part of $M$ after $S$. Let $N$ be a future of the data and $\iota:M^+\to N$ an injective isometric $C^2$ map, for the metric $g'$, that carries fluid to fluid and is the identity on $S$. Suppose that $\phi$ is an isometry of $N$ of class $C^2$ that preserves the time orientation and is equal to $\mathsf R$ on $S$. The set
+\[
+W=M^+\setminus\big(\overline{\Omega'}\cup\mathsf R^{-1}(\overline{\Omega'})\big)
+\]
+contains $S$, and it is connected by the argument in the proof of \cite[Proposition~3.9]{Paper2}, which the following adapts. For $x\in W$ neither $x$ nor $\mathsf R(x)$ is in $\overline{\Omega'}$, so $\mathsf R^*g'=g'$ on $W$. Hence $\phi\circ\iota$ and $\iota\circ\mathsf R$ are both isometric $C^2$ maps of $(W,g')$ into $N$. They are equal on $S$. Their differentials are equal there, too, because both map the future unit normal of $S$ to itself. By the proof of \cite[Lemma~2.17]{Paper2} the value and the differential at one point determine such a map along every curve that starts there. So $\phi\circ\iota=\iota\circ\mathsf R$ on $W$, and by continuity on $\overline W$.
+
+Let $z$ be a point of the boundary of one of the cells in $\Omega'$ that lies neither on $\Sigma$ nor on the end of the cell, and $x=\mathsf R^{-1}(z)$. As $\mathsf R(\overline\Uc)\cap\overline\Uc=\emptyset$, we have $x\notin\overline\Uc$. The point $z$ is a limit of points outside $\overline{\Omega'}$, and their images under $\mathsf R^{-1}$ are in $W$ as soon as they are not in $\overline\Uc$. So $x\in\overline W$ and $\phi(\iota(x))=\iota(z)$. By the equation \cite[(2.9)]{Paper2} for isometries the second derivatives of $\phi$ are Lipschitz. So $\phi$ maps the curvature of $N$ to itself almost everywhere, by Einstein's equations also the energy tensor, and with it the pressure, which is its threefold eigenvalue. On the open set $\iota(M^+\setminus S)$ the pressure of $N$ is $p'\circ\iota^{-1}$. As $\mathsf R$ maps $\Sigma$ to itself, we have $x\notin\Sigma$. So $p'$ is equal to the pressure $p$ of $M$ near $x$ and is continuous there. It follows that $p'$ is almost everywhere equal to a continuous function near $z$. But at $z$ it jumps, from $p$ to a smaller value in the cell \cite[Theorem~3.7(ii)]{Paper2}. So there is no such $\phi$. Every development in \ref{B:many} is contained in a maximal future by Theorem~\ref{thm:until}\ref{un:max}.
+\end{proof}
+
+\begin{remark}[size]\label{rem:size}
+For radiation the relative loss of pressure in these solutions is limited by the entropy that is produced at the shock. By the local computation in \cite[Remark~5.7]{Paper2} and Theorem~\ref{thm:A}\ref{A:shock} it is at most of the order $\delta^3$, that is, of the order $(t-t_*)^{3/2}$ for $t\to t_*$. So in the beginning the futures differ only a little.
+\end{remark}
+
+\begin{remark}[other laws]\label{rem:otherlaws}
+Theorem~\ref{thm:A} holds for all laws with \eqref{eq:G}, and then Theorem~\ref{thm:until}(i) applies to its solutions if $p(\eps)\to0$ for $\eps\to0$: the data determine at least $M\setminus J^+(X)$. That they do not determine more is proved here for radiation only, because Theorem~\ref{thm:oneshock} uses that a radiation fluid has a trace-free energy tensor. For shocks in spherical symmetry many futures are obtained for general laws in \cite[Section~3]{Companion} by a different construction, in which the metric changes in a wedge behind the shock. We do not carry this over to the class $\Gc$.
+\end{remark}

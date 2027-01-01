@@ -1,0 +1,81 @@
+\section{The motion of the gas in the body}\label{sec:fine}
+
+Let $R_1,R_2,R_3$ be the rotation fields, $u_\perp$ the part of $u$ tangent to the spheres, both with respect to $g_0$, and $\Gamma_u:=-g_0(u,e_0)$ the Lorentz factor of the gas relative to its mean motion. Let $h:=w(n)/n$ be the enthalpy per particle; it is a given function of $(t,x)$ in $\Omega$. A smooth gas of constant entropy satisfies Euler's equation
+\begin{equation}\label{eq:euler}
+u^a\nabla_a(h\,u_b)=-\partial_bh,
+\end{equation}
+because $\nabla_aT^a{}_b=nu^a\nabla_a(hu_b)+\partial_bp$ if $\nabla_a(nu^a)=0$, and $dp=n\,dh$. This is the usual equation of motion of the particles of a gas.
+
+\begin{proposition}\label{prop:fine}
+Consider one of the spacetimes of Section~\textup{\ref{sec:exact}}, with exact solutions for $\sup\eta_1\to0$, everything else being fixed. Let $\eta$ be the constant in \eqref{eq:etadecay}, $\eta\to0$.
+\begin{enumerate}
+\item\label{fine:perp} $w\,|u_\perp|^2\to2(Q-p)$ on $\Omega'$ in the sense of distributions, and $Q-p\ge cE$.
+\item\label{fine:sym} Let $\mathcal O\ne\emptyset$ be an open set of centred spheres in $\Omega'$. For small $\eta$ the metric is not invariant under the rotations on $\mathcal O$.
+\item\label{fine:euler} Let $K_1$ and $t_4$ be given. Let a $C^1$ curve in $\overline\Omega$ with unit tangent $q$ start at a wall with $q_\perp=0$ and $-g_0(q,e_0)\le K_1$, run in $\Omega$ afterwards, and satisfy $q^a\nabla_a(hq_b)=-\partial_bh$ in $\Omega'$ up to the time $t_4$. Then $|q_\perp|\le C(K_1,t_4)\,\eta$ on it.
+\item\label{fine:fast} For every open set $\mathcal O\ne\emptyset$ with compact closure in $\Omega'$
+\begin{equation}\label{eq:fast}
+\liminf_{\eta\to0}\ \sup_{\mathcal O}\Gamma_u\ \ge\ \sup_{\mathcal O}\Big[1+\frac{\frac nw(E+p)-2N+n}{N-n}\Big],
+\end{equation}
+where $N=-g_0(J_0,e_0)$. For $\ell,\varpi\to0$ the bracket tends to
+\begin{equation}\label{eq:fastlimit}
+\frac{1-y}{X-(1-y)} .
+\end{equation}
+\item\label{fine:small} Let $G>1$ and $0\le\varphi\in C_c^\infty(\Omega')$, $\varphi\not\equiv0$. The share of the rest mass that has $\Gamma_u\ge G$, averaged with the weight $\varphi$ and the volume of $g_0$, satisfies
+\begin{equation}\label{eq:share}
+\limsup_{\eta\to0}\ \frac{\int\varphi\,n\Gamma_u1_{\{\Gamma_u\ge G\}}}{\int\varphi\,n\Gamma_u}\ \le\ \frac G{G-1}\cdot\frac{\int\varphi\,(N-n)}{\int\varphi\,N} .
+\end{equation}
+For $\ell,\varpi\to0$ the function $(N-n)/N$ tends uniformly to $(X-(1-y))/y$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+$T[g]$ is linear in $\partial^2g$, with coefficients that depend on $g$, plus an expression in $g$ and $\partial g$. As $g\to g_0$ in $C^1$, one integration by parts shows $T[g]\to T[g_0]$ in the sense of distributions, and $nu\to J_0$ by Theorem~\ref{thm:flex}. The functions $n,p,w$ do not change with $\eta$. Moreover $u$ is bounded uniformly in $\eta$, because the function $K(\cdot)$ in Theorem~\ref{thm:flex} is universal.
+
+\ref{fine:perp} We have $T[g]_{ab}-pg_{ab}=wu_au_b$, so
+\[
+w\sum_ig(R_i,u)^2=\sum_i(T[g]-pg)(R_i,R_i)\ \to\ \sum_i(T[g_0]-pg_0)(R_i,R_i)=2r^2(Q-p),
+\]
+because $\sum_i|R_i|^2=2r^2$; and $\sum_ig_0(R_i,u)^2=r^2|u_\perp|^2$. The lower bound was shown in the proof of Lemma~\ref{lem:strict}.
+
+\ref{fine:sym} If $g$ is invariant on $\mathcal O$, so are $T[g]$ and its timelike eigenvector $u$. At a point $z$ the rotations about the axis through $z$ fix $u(z)$, so $u(z)$ is orthogonal to the sphere and $g(R_i,u)=0$. But for a fixed $\varphi\ge0$ in $C_c^\infty(\mathcal O)$, $\varphi\not\equiv0$, the integral $\int\varphi\,w\sum_ig(R_i,u)^2$ tends to $\int\varphi\,2r^2(Q-p)>0$. For small $\eta$ this is a contradiction.
+
+\ref{fine:euler} $R_i(h)=0$, as $h$ depends only on $(t,x)$. So along the curve, with the derivative for the parameter $s$ that belongs to $q$,
+\[
+\frac d{ds}\big(h\,g(R_i,q)\big)=\tfrac h2\,(\mathcal L_{R_i}g)(q,q)=\tfrac h2\,\big(\mathcal L_{R_i}(g-g_0)\big)(q,q)=O(\eta\,\Gamma_q^2),\qquad\Gamma_q:=-g_0(q,e_0),
+\]
+and $g(R_i,q)=O(\eta\,\Gamma_q)$ at the start. It remains to bound $\Gamma_q$. We claim that $h$ is Lipschitz on $\Omega\cap\{t\le t_4\}$. By \eqref{eq:smallp} and \eqref{eq:scaled} $|dh|=|dp|/n\le C(\ell)\,n^{\Gamma-2}|dn|$, and for every $\vartheta<1$
+\[
+|dn|\le C(\ell,\vartheta)\,n^\vartheta .
+\]
+Indeed $n$ is comparable with $D$ for $t\le t_2$ and with $\hat\nu$ later. Near the edges each derivative of the functions $\ef$, $b'$, $B'$ and $\mathsf m$ that occur in $E,P,Q$ costs at most a power of $\frac1t$, $\frac1\xi$ or $\frac1{\xi'}$, in the notation of the proof of Lemma~\ref{lem:edges}, while the functions themselves are at most powers of these times $D$ and contain the factors $e^{-1/(\Gamma_1t)}$, $e^{-1/\xi}\leq e^{-1/\xi'}$. So the powers are absorbed by $D^{\vartheta-1}$. With $\vartheta\ge2-\Gamma$ the claim follows. Hence $|\frac d{dt}\ln\Gamma_q|\le C(\ell,t_4)$, because $dt/ds\ge c\,\Gamma_q$ and the equation of the curve has the form $q^a\nabla_aq_b=-(\partial_bh+q_bq^a\partial_ah)/h=O(\Gamma_q^2)$ in the frame of $g_0$. So $\Gamma_q$ is bounded up to the time $t_4$, and the claim follows by integration.
+
+\ref{fine:fast} Since $u$ is bounded, $g_0(u,u)=-1+O(\eta)$ and $\Gamma_u\ge1-O(\eta)$. Let $\varphi\ge0$ be in $C_c^\infty(\mathcal O)$. As $T[g]_{ab}=wu_au_b+pg_{ab}$, the component along $e_0,e_0$ gives $\int\varphi w\Gamma_u^2\to\int\varphi(E+p)$, and $nu\to J_0$ gives $\int\varphi w\Gamma_u\to\int\varphi\frac wnN$. So
+\[
+\int\varphi w(\Gamma_u-1)^2\to\int\varphi\Big(E+p-\frac{2w}nN+w\Big),\qquad\int\varphi w(\Gamma_u-1)\to\int\varphi\,\frac wn(N-n),
+\]
+while $(\Gamma_u-1)^2\le(\sup_{\mathcal O}\Gamma_u-1)(\Gamma_u-1)+O(\eta)$. Let $\varphi$ concentrate at a point; $N>n$ because $|J_0|>n$. This gives \eqref{eq:fast}. In the limit $w/n\to1$, $p/E\to0$, $N/E\to y$, $n/E\to1-X$, and $1+\frac{2-2y-X}{X-(1-y)}$ is \eqref{eq:fastlimit}.
+
+\ref{fine:small} Here $n\Gamma_u=-g_0(nu,e_0)$ is the density of rest mass for observers with the velocity $e_0$, up to $O(\eta)$. As $\frac s{s-1}$ decreases for $s>1$, we have $\Gamma_u\le\frac G{G-1}(\Gamma_u-1)$ where $\Gamma_u\ge G$, and elsewhere $0\le\Gamma_u-1+O(\eta)$. Hence
+\[
+\Gamma_u1_{\{\Gamma_u\ge G\}}\le\frac G{G-1}(\Gamma_u-1)+O(\eta)
+\]
+with a constant that depends on $G$. Multiply by $\varphi n$ and integrate. Since $nu\to J_0$, $\int\varphi n\Gamma_u\to\int\varphi N>0$ and $\int\varphi n(\Gamma_u-1)\to\int\varphi(N-n)$. This gives \eqref{eq:share}, and the last statement follows from $N/E\to y$ and $n/E\to1-X$.
+\end{proof}
+
+At the walls two statements hold for every choice of $\eta_1$ in \eqref{eq:eta}, and not only for small $\eta$.
+
+\begin{lemma}[the velocity jumps at the walls]\label{lem:jump}
+Let $z$ be a point of one of the walls with $0<t<t_1$. In the shell $u$ has no part tangent to the spheres. In the body there are points $z_i\to z$ at which $|u_\perp|\ge c$ with some $c=c(z)>0$. So $u$ is not continuous across the wall at $z$. If $\mathcal O$ is an open set of centred spheres that meets a wall at such a time, the metric is not invariant under the rotations on $\mathcal O$.
+\end{lemma}
+\begin{proof}
+Near $z$ we have $\Omega'=\Omega$. Let $z'\in\Omega$ tend to $z$, $d=d(z')$, and let $B$ be the ball of radius $\frac d2$ about $z'$. Let $\varphi\ge0$ be a smooth function with support in $B$, $\int\varphi=1$ and $\int|\partial\varphi|\le C/d$. As at the beginning of the last proof, $T[g]-T[g_0]=\partial_cV^c+Z$, where $|V|+|Z|\le C\big(|g-g_0|+|\partial(g-g_0)|\big)\le Cd^2$ on $B$ by \eqref{eq:eta}. So $\int\varphi\,(T[g]-T[g_0])(R_i,R_i)=O(d)$, and as in the proof of \ref{fine:perp}
+\[
+\int\varphi\,w\sum_ig(R_i,u)^2=\int\varphi\sum_i(T[g]-pg)(R_i,R_i)=\int\varphi\,2r^2(Q-p)+O(d)\ \longrightarrow\ 2r^2(Q-p)\big|_z .
+\]
+Here $Q-p\ge cE$ up to the wall by \ref{fine:perp}, and $E>0$ at $z$, because $D=\ef(t)B'(\pm2\varsigma(t))>0$ for $0<t<t_1$. Since $w$ is continuous and positive at $z$, $\sum_ig(R_i,u)^2$ is at least a positive constant at some point of $B$. There $g-g_0=O(d^2)$ and $u$ is bounded, so $|u_\perp|\ge c$. If the metric were invariant on $\mathcal O$, then $g(R_i,u)=0$ on $\mathcal O\cap\Omega$, as was shown in the proof of \ref{fine:sym}. This is a contradiction.
+\end{proof}
+
+\emph{What \ref{fine:euler} says.} By \ref{fine:perp} the gas in the body has tangential velocities whose mean square does not become small. By \ref{fine:euler} particles that come in through the walls from the shells, where the motion is radial, and then obey Euler's equation would have almost none. So for small $\eta$ the gas in the body does not consist of particles that arrive from the shells and move by \eqref{eq:euler}. There is no contradiction with the conservation laws. For a differentiable velocity they give \eqref{eq:euler} by the product rule. For a velocity that is only continuous this rule is not available, and what remains is the exact balance of energy, momentum and particle number in every region. For dust a stronger statement is proved in \cite[Proposition~8.2]{Paper3}: after the contact no $C^{1,1}$ metric allows one velocity at each point together with free fall. For a gas we claim nothing of this kind. Radial flows with shock waves and growing entropy, which obey \eqref{eq:euler} between the shocks, are the usual candidates for a continuation. They are not studied here.
+
+\emph{Numbers.} In the body at rest and for $\ell,\varpi\to0$ we have $X\to\bar X_0=\frac12(f_0^{-1/2}-1)$ by \eqref{eq:Xrest}, and $2(Q-p)/w\to\bar X_0/(1-\bar X_0)$, which is $0.028$ for $k=\frac1{20}$. So less than three per cent of the density appears as flux of tangential momentum, and this holds the body. The bound \eqref{eq:fastlimit} is $4.9$ for $k=\frac1{20}$ and $7.8$ for $k=\frac1{100}$, and it tends to $9$ for $k\to0$. Close to the contact it is $5.4$ for $k=\frac1{20}$. In the fall it is $1/(\vartheta_1y)$, as large as we like for small $\vartheta_1$. 
+
+\emph{The fast part is small.} In the body at rest $(X-(1-y))/y$ tends to $(\bar X_0-0.45k)/y_0$. This increases with $k$ and is $0.0047$ for $k=\frac1{20}$. So by \eqref{eq:share} with $G=2$ less than one per cent of the rest mass has $\Gamma_u\ge2$, for all $k\le\frac1{20}$, if $\ell$, $\varpi$ and then $\eta$ are small; how small $\eta$ has to be depends on the weight $\varphi$, that is, on the region over which the mean is taken. For $k=\frac1{20}$ and $G=4.95$ the bound is $0.6\,\%$. If only the two values $\Gamma_u=1$ and $\Gamma_u=4.95$ occurred, there would be equality, and the fast part would carry $2.8\,\%$ of the energy; we do not claim that the exact solutions have this distribution. For slow motion at small radii the bound \eqref{eq:share} is weaker: with $G=2$ it is $27\,\%$ at $R=\frac{10}3M$ for $k=\frac1{20}$.

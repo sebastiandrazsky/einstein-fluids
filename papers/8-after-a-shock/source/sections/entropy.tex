@@ -1,0 +1,178 @@
+\section{Flat space: does the shock make the most entropy?}\label{sec:entropy}
+
+Dafermos proposed to select the solution that produces entropy at the largest rate \cite{Dafermos1973}. In this section space is flat, and we show that the answer depends on one condition: whether a competitor may overtake the front of the ordinary solution.
+
+\subsection{Averaged flows}\label{sec:averaged}
+We write $x^a=(t,x,y,z)$. All flows are periodic in $y$ and $z$ with period $1$, and \emph{per area} means: integrated over one period. Put $\kappa=w/n^2=\mu/n$. An \emph{averaged flow} consists of bounded measurable functions $(T,J,p)$, where $T$ is a symmetric tensor, $J$ a vector, and $p$ has values in a compact part of the range of the law and determines $n,\eps,\mu$, with
+\begin{equation}\label{eq:averaged}
+\partial_aT^{ab}=0,\qquad\partial_aJ^a\ge0,\qquad\tr T=3p-\eps,\qquad A:=T-p\,\ginv-\kappa\,JJ\ge0 .
+\end{equation}
+For $T=\Tf$, $J=nu$ we have $A=0$, so every exact flow with the second law is an averaged flow. In $A\ge0$ there is room for the stress of irregular motion on small scales. For radiation, and for every law $p=c_s^2\eps$ with constant $c_s$, the function $(p,X)\mapsto\kappa X^2$ is a positive multiple of $X^2p^{-\theta}$ with $\theta=\frac{1-c_s^2}{1+c_s^2}\in(0,1)$, so it is convex. Therefore weak limits of exact flows, with pressures in a fixed compact set, are averaged flows, too. For other laws we do not claim this; there \eqref{eq:averaged} is a definition of a class that contains all exact flows with the second law.
+
+Let $U_{\cl}$ be one of the following plane flows, which depend only on $x/t$: a single shock $b\,|\,a$, with the state $b$ behind it on the left and the state $a$ ahead of it, or two shocks $a_-\,|\,b\,|\,a_+$ that leave a state $b$ between them, as after the collision of two streams. An \emph{averaged future} of these data is an averaged flow on $\{t>0\}$ that is equal to $U_{\cl}$ for $|x|\ge t$, where no signal from the plane $t=x=0$ arrives. An observer that moves along the $x$-axis has the time $\tau=\gamma(t-Vx)$, $|V|<1$. The entropy that is produced per area up to the time $\tau$ is
+\[
+\mathsf P_\tau=\int_{\{|x|\le t,\ \gamma(t-Vx)<\tau\}}\partial_aJ^a .
+\]
+We write $\mathsf P_\tau^{\cl}$ for $U_{\cl}$. The region between $x=-t$ and the front, or between the two fronts, is called \emph{behind}.
+
+\subsection{If the front is kept, the shock makes the most}
+
+\begin{theorem}\label{thm:keep}
+Let the law be any law with $0<c_s<1$ and $U_{\cl}$ as above. Let an averaged future be equal to $U_{\cl}$ ahead of the fronts of $U_{\cl}$ and arbitrary behind them. Let
+\[
+H^a=n_bu_b^a-J^a-\mu_b^{-1}(u_b)_c\,(T-T_b)^{ac}.
+\]
+Behind the fronts $H$ is future causal or zero, and it is zero only where $(T,J,p)=(T_b,n_bu_b,p_b)$. For every observer moving along the $x$-axis and almost every $\tau>0$
+\begin{equation}\label{eq:entropydiff}
+\mathsf P_\tau^{\cl}-\mathsf P_\tau=\int_{\text{\rm behind, time }\tau}H^\tau\ \ge0,
+\end{equation}
+with equality only if at this time the state is $b$ everywhere behind the fronts. So among all averaged futures that do not overtake the fronts $U_{\cl}$ has the largest $\mathsf P_\tau$ for every $\tau$ and every such observer, and it is the only one for which this is so for almost every $\tau$.
+\end{theorem}
+
+\begin{proof}
+$H$ is the vector \eqref{eq:H} for the averaged state $(T,J)$ and the state $b$. We use the rest frame of $b$. Let $\mathsf t=dt$, let $\mathsf n$ be a unit covector in space, $l=\mathsf t-\mathsf n$ and $l'=\mathsf t+\mathsf n$, both null, and $X=l_aJ^a$. $H$ is future causal or zero if $l_aH^a\ge0$ for all $\mathsf n$. By $A(l,l)\ge0$ we have $T(l,l)\ge\kappa X^2$. By the trace condition $T(l,l')=T^{tt}-T(\mathsf n,\mathsf n)$ is the sum of $\eps-3p$ and of the stresses along the two other axes, each of which is at least $p$ by $A\ge0$. So $T(l,l')\ge\eps-p$. With $\mathsf t=\frac12(l+l')$, $(u_b)_c=-\mathsf t_c$, $T_b(l,\mathsf t)=\eps_b$ and $\mu_bn_b=\eps_b+p_b$
+\[
+\mu_b\,l_aH^a=T(l,\mathsf t)+p_b-\mu_bX\ \ge\ \tfrac12\big(\kappa X^2-2\mu_bX+\eps-p+2p_b\big)\ \ge\ \tfrac12F_b(n),
+\]
+because the minimum of $\kappa X^2-2\mu_bX$ is $-\mu_b^2n/\mu$; $F_b$ is the function \eqref{eq:F}, and it is $\ge0$.
+
+If $H=0$ at a point, all these inequalities are equalities for every $\mathsf n$. So $n=n_b$, and $X=\mu_b/\kappa=n_b$ for every $\mathsf n$, which means $J=n_bu_b$. All stresses along unit vectors of space are $p_b$. From $T(l,l)=\kappa n_b^2=\eps_b+p_b$ for every $\mathsf n$ we get $T^{ti}=0$ and $T^{tt}=\eps_b$.
+
+The differences $T-T_{\cl}$ and $J-J_{\cl}$ are bounded and vanish for $|x|>t$, and $\partial_a(T-T_{\cl})^{ac}=0$. So by the divergence theorem in $\{|x|<t\}$, for almost every $\tau$,
+\[
+\int_{\text{time }\tau}(T-T_{\cl})^{\tau c}=0,\qquad\int_{\text{time }\tau}(J-J_{\cl})^\tau=\mathsf P_\tau-\mathsf P_\tau^{\cl};
+\]
+there is no contribution of the plane $t=x=0$, since the slices shrink there and everything is bounded. Ahead of the fronts both differences are zero, and behind them $J_{\cl}=n_bu_b$ and $T_{\cl}=T_b$. This is \eqref{eq:entropydiff}. A future causal vector with $H^\tau=0$ is zero. As $\mathsf P_\tau$ and $\mathsf P_\tau^{\cl}$ are continuous from the left, $\mathsf P_\tau\le\mathsf P_\tau^{\cl}$ for every $\tau$.
+\end{proof}
+
+As a criterion this would be circular, because the condition on the front uses the solution that is to be selected. The theorem says how much room the second law leaves behind a given front. And the condition cannot be omitted.
+
+\subsection{If the front may be overtaken, every radiation shock loses}
+
+\begin{theorem}\label{thm:lose}
+Let $p=\eps/3$, and let $U_{\cl}$ be a plane shock $b\,|\,a$ of any strength, that is, with $\frac1{\sqrt3}<v_a<1$ for the speed $v_a$ of the matter ahead in the rest frame of the front, or two shocks $a_-\,|\,b\,|\,a_+$. Let $\mathcal V\subset(-1,1)$ be compact. For every sufficiently small $\epsilon>0$ there are $c>0$ and infinitely many bounded measurable $(p,u)$ on $\{t>0\}$, independent of $z$ and periodic in $y$, with $u^z=0$ and $p$ bounded below by a positive constant, such that
+\begin{enumerate}
+\item $\partial_a\big(4p\,u^au^b+p\,g^{ab}\big)=0$ and $\partial_a(nu^a)\ge0$ as distributions;
+\item in the rest frame of $b$, with the front at $x=\sigma t$, $(p,u)$ is equal to $U_{\cl}$ outside the wedge $\{0<x/t<\sigma+\epsilon\}$, so the data are the same;
+\item for every observer with a velocity $V\in\mathcal V$ along the $x$-axis $\mathsf P_\tau\ge\mathsf P_\tau^{\cl}+c\,\tau$.
+\end{enumerate}
+\end{theorem}
+
+By Theorem~\ref{thm:keep} these flows must overtake the front. The excess $\epsilon$ of speed is as small as one likes, and they are slower than light. The idea is as follows. Let the front be split into two fronts with the speeds $\sigma\pm\epsilon$. Between them we put a state whose energy and momentum are nearly the mean of those of $a$ and $b$. Since $\kappa X^2$ is strictly convex, such a state has more entropy than the mean. The conservation laws are not quite satisfied, because $(1,\sigma)$, $(1,\sigma\pm\epsilon)$ have different second moments. The wide wedge behind pays for this, at a cost of order $\epsilon^2$, while the gain is of order $\epsilon$ (Figure~\ref{fig:fan}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=3.1,>=stealth,font=\small]
+\begin{scope}
+\fill[black!12] (0,0)--(-1,1)--(0.45,1)--cycle;
+\draw[dashed] (0,0)--(-1,1) node[above] {$x=-t$};
+\draw[dashed] (0,0)--(1,1) node[above] {$x=t$};
+\draw[very thick] (0,0)--(0.45,1) node[above] {$x=\sigma t$};
+\draw[->] (-1.1,0)--(1.15,0) node[right] {$x$};
+\node at (-0.22,0.72) {behind};
+\node at (-0.78,0.35) {$b$};
+\node at (0.62,0.35) {$a$};
+\end{scope}
+\begin{scope}[xshift=2.55cm]
+\fill[black!7] (0,0)--(0,1)--(0.35,1)--cycle;
+\fill[black!28] (0,0)--(0.35,1)--(0.55,1)--cycle;
+\draw[dashed] (0,0)--(-1,1);
+\draw[dashed] (0,0)--(1,1);
+\draw (0,0)--(0,1) node[above] {$0$};
+\draw (0,0)--(0.35,1) node[above,xshift=-2pt] {$\xi_1$};
+\draw (0,0)--(0.55,1) node[above,xshift=2pt] {$\xi_2$};
+\draw[densely dotted,thick] (0,0)--(0.45,1);
+\draw[->] (-1.1,0)--(1.15,0) node[right] {$x$};
+\node at (0.135,0.8) {$b'$};
+\node[inner sep=1pt] (M) at (0.9,0.62) {$M$};
+\draw[thin] (M)--(0.38,0.78);
+\node at (-0.55,0.35) {$b$};
+\node at (0.7,0.3) {$a$};
+\end{scope}
+\end{tikzpicture}
+\caption{Time upwards, in the rest frame of $b$. Left: a plane shock with the speed $\sigma$. By Theorem~\ref{thm:keep} it makes more entropy than all averaged futures that differ from it only in the shaded region. Right: the fan of Lemma~\ref{lem:fan}. The front of the shock (dotted) is replaced by a narrow wedge $M$ between the speeds $\xi_{1,2}=\sigma\mp\epsilon$, in which entropy is gained. The state $b'$ in the wide wedge differs from $b$ by $O(\epsilon^2)$.}\label{fig:fan}
+\end{figure}
+
+\subsubsection*{The middle state}
+We take $n=p^{3/4}$, so $\kappa=4p^{-1/2}$. In the rest frame of the front the matter moves in the direction $-x$. $T^{tx}=-\mathsf M$ and $T^{xx}$ are the same for $a$ and $b$. With $v=v_a$ we have $v_b=\frac1{3v}$. Let $\bar v=\frac12(v_a+v_b)=\frac{3v^2+1}{6v}\in(\frac1{\sqrt3},\frac23)$. A bar denotes the mean over $a$ and $b$ for $T,p,J$, and $\bar\kappa=\kappa(\bar p)$. In the $(t,x)$ block let $B=T-p\,\ginv$.
+
+\begin{lemma}\label{lem:middle}
+There are a unit timelike covector $l$, positive on future vectors, and a vector $J_M$ in the $(t,x)$-plane such that $\bar B-\bar\kappa J_MJ_M\ge0$ with the kernel $\RR l$, $J_M-\bar J$ is timelike and future directed, and $J_b^x<J_M^x<J_a^x$.
+\end{lemma}
+
+\begin{proof}
+From $w_i\gamma_i^2v_i=\mathsf M$ for $i=a,b$ we have $T_i^{tt}+p_i=\mathsf M/v_i$ and $T_i^{xx}-p_i=\mathsf Mv_i$. As $v_av_b=\frac13$, $\bar B^{tt}=3\mathsf M\bar v$, $\bar B^{tx}=-\mathsf M$ and $\bar B^{xx}=\mathsf M\bar v$, so $\det\bar B=\mathsf M^2(3\bar v^2-1)>0$. Let $\mathcal Z=\{J:\bar\kappa JJ\le\bar B\}$, a solid ellipse. We have $B_i=\kappa_iJ_iJ_i$, and $p^{-1/2}X^2$ is strictly convex where $X\ne0$. So $\bar\kappa\bar J\bar J<\bar B$, and $\bar J$ is an inner point of $\mathcal Z$. Let $J^t=\mathsf h(x)$, $x=J^x$, be the upper boundary of $\mathcal Z$. $\mathsf h$ is strictly concave, and $\mathsf h'\to\pm\infty$ at the two ends. At a boundary point $J$ the kernel of $\bar B-\bar\kappa JJ$ is spanned by $\bar B^{-1}J$, and on the upper boundary this is a positive multiple of the outer normal $(1,-\mathsf h')$. So we need a point that lies in
+\[
+I_1=\{|\mathsf h'|<1\},\qquad I_2=\{\mathsf h(x)-\bar J^t>|x-\bar J^x|\},\qquad I_3=(J_b^x,J_a^x).
+\]
+These are open intervals, since $\mathsf h$ is concave, and $J^x_b<J^x_a$ because the shock produces entropy. Intervals that meet in pairs have a common point.
+
+$I_2\cap I_3$ contains $\bar J^x$. \emph{$I_1\cap I_2\ne\emptyset$.} If $|\mathsf h'(\bar J^x)|<1$, $\bar J^x$ lies in both. If $\mathsf h'(\bar J^x)\ge1$, let $x_1\ge\bar J^x$ be the point with $\mathsf h'(x_1)=1$. On $[\bar J^x,x_1]$ the function $\mathsf h(x)-\bar J^t-(x-\bar J^x)$ does not decrease, so it is positive at $x_1$, and points slightly to the right of $x_1$ lie in both. The case $\mathsf h'\le-1$ is the mirror image.
+
+\emph{$I_1\cap I_3\ne\emptyset$.} Write $x=-(\mathsf MZ/\bar\kappa)^{1/2}$. As $\kappa_i(J_i^x)^2=\mathsf Mv_i$, $I_3$ is the interval $s_a<Z<s_b$ with $s_i=(p_i/\bar p)^{1/2}v_i$. In the variable $j=-J^x/J^t$ the boundary of $\mathcal Z$ is
+\[
+f(j):=\bar v-2j+3\bar vj^2-(3\bar v^2-1)\,\frac{j^2}Z=0,
+\]
+and the upper boundary point belongs to the smallest positive root. The outer normal is a positive multiple of $(\bar v-j,\,1-3\bar vj)$. It is future timelike if and only if $\mathsf l<j<\mathsf r$ with $\mathsf l=\frac{1-\bar v}{3\bar v-1}$ and $\mathsf r=\frac{1+\bar v}{3\bar v+1}$, and $\mathsf l<\mathsf r$ because $3\bar v^2>1$. One finds
+\begin{align*}
+f(\mathsf l)&=\frac{3\bar v^2-1}{(3\bar v-1)^2}\Big[4\bar v-2-\frac{(1-\bar v)^2}Z\Big],&
+f(\mathsf r)&=\frac{3\bar v^2-1}{(3\bar v+1)^2}\Big[4\bar v+2-\frac{(1+\bar v)^2}Z\Big].
+\end{align*}
+Let $Z_\mp=\frac{(1\mp\bar v)^2}{4\bar v\mp2}$. For $Z_-<Z<Z_+$ we have $f(0)>0$, $f(\mathsf l)>0>f(\mathsf r)$, and as $f$ is quadratic its smallest positive root lies in $(\mathsf l,\mathsf r)$. So it remains to see that the intervals $(s_a,s_b)$ and $(Z_-,Z_+)$ are not empty and meet. This follows from the identities
+\begin{align*}
+Z_+-Z_-&=\frac{3\bar v^2-1}{4\bar v^2-1},\qquad s_b^2-s_a^2=\frac{(3v^2-1)^3}{9v^2(3v^2+1)},\\
+4s_b^2(2\bar v-1)^2-(1-\bar v)^4&=\frac{(3v^2-1)^2\,\mathsf S(1-v)}{1296\,v^4(3v^2+1)},\\
+(1+\bar v)^4-4s_a^2(2\bar v+1)^2&=\frac{(3v^2-1)^2\,(1755v^6+3672v^5+3015v^4+1296v^3+237v^2+24v+1)}{1296\,v^4(3v^2+1)},
+\end{align*}
+with $\mathsf S(\zeta)=112-360\zeta+372\zeta^2-72\zeta^3-36\zeta^4-54\zeta^5-27\zeta^6$. They are checked by inserting $\bar v=\frac{3v^2+1}{6v}$ and $s_a^2=\frac{2v^2p_a}{p_a+p_b}$, $s_b^2=\frac{2p_b}{9v^2(p_a+p_b)}$, $p_i=\mathsf M\frac{1-v_i^2}{4v_i}$. For $0<\zeta<1-\frac1{\sqrt3}<0.423$ the first three terms of $\mathsf S$ are at least $112-\frac{360^2}{4\cdot372}>24.9$ and the others at least $-7.5$. So all four expressions are positive, and $Z_-<Z_+$, $s_a<s_b$, $Z_-<s_b$, $s_a<Z_+$.
+\end{proof}
+
+For $(T,p)$ near $(\bar T,\bar p)$ let $J_M(T,p):=\kappa^{-1/2}\,Bl/(l\cdot Bl)^{1/2}$ with this fixed $l$. It depends smoothly on $(T,p)$, $B-\kappa J_MJ_M\ge0$ has the kernel $\RR l$, and the two other properties in the lemma persist.
+
+\subsubsection*{The fan}
+Now we use the rest frame of $b$. A flow that depends on $x/t$ and has constant states between edges $x=\xi_it$ satisfies $\partial_aT^{ab}=0$ if at every edge the $(t,x)$ block of $T$ jumps by a multiple of $N_iN_i$, $N_i=(1,\xi_i)$. The edge produces the entropy $[J^x]-\xi_i[J^t]$ per area and time, where $[\cdot]$ is the value on the right minus that on the left. Let $T_b-T_a=\alpha NN$ with $N=(1,\sigma)$. We have $\alpha>0$, because in the rest frame of the front $T_b^{tt}-T_a^{tt}=2\mathsf M(v_a-v_b)$. For small $\epsilon>0$ put
+\[
+\xi_{1,2}=\sigma\mp\epsilon,\qquad N_0=(1,0)=u_b,\qquad\Delta_{1,2}=\frac\sigma{2\,\xi_{1,2}},\qquad\Delta_0=\frac{\epsilon^2}{\sigma^2-\epsilon^2}.
+\]
+Then $NN=\Delta_1N_1N_1+\Delta_2N_2N_2-\Delta_0N_0N_0$. Define states $M$ and $b'$ by
+\begin{gather*}
+T_M=T_a+\alpha\Delta_2N_2N_2,\qquad T_{b'}=T_M+\alpha\Delta_1N_1N_1=T_b+\delta\,u_bu_b,\qquad\delta=\alpha\Delta_0=O(\epsilon^2),\\
+p_M=\bar p-\vartheta,\quad J_M=J_M(T_M,p_M),\qquad p_{b'}=p_b-\tfrac\delta6,\quad J_{b'}=\mathsf j\,u_b,\quad\kappa(p_{b'})\,\mathsf j^2=T_{b'}^{tt}+p_{b'} .
+\end{gather*}
+
+\begin{lemma}\label{lem:fan}
+If first $\vartheta>0$ and then $\epsilon>0$ are small, the fan $b\,|\,b'\,|\,M\,|\,a$ with the edges $0,\xi_1,\xi_2$ satisfies the conservation laws, no edge destroys entropy, and for every observer in $\mathcal V$ it produces at least $\mathsf P^{\cl}_\tau+c\tau$ with $c>0$. In the states $M$ and $b'$ the matrix $B-\kappa JJ$ is $\ge0$ with a kernel spanned by a timelike covector, and $T^{tt}-T^{xx}>2p$.
+\end{lemma}
+
+\begin{proof}
+The jumps have the right form by construction. \emph{State $M$.} $T_M\to\bar T$ for $\epsilon\to0$. For $a$ and $b$ $T^{tt}-T^{xx}=2p$, so $\frac12(T_M^{tt}-T_M^{xx})-p_M\to\vartheta>0$. The rest is Lemma~\ref{lem:middle} with the remark after it. \emph{State $b'$.} $B-\kappa JJ$ has only the component $\frac\delta6$ in the place $xx$, its kernel is spanned by $dt$, and $\frac12(T^{tt}-T^{xx})-p_{b'}=\frac23\delta$. Moreover
+\[
+\frac{\mathsf j^2}{n_b^2}=\Big(1+\frac{5\delta}{24p_b}\Big)\Big(1-\frac\delta{6p_b}\Big)^{1/2}=1+\frac\delta{8p_b}+O(\delta^2)>1 .
+\]
+\emph{Edges.} At $\xi=0$ $J^x=0$ on both sides, and no entropy is produced. At $\xi_1$ and $\xi_2$ the production tends, for $\vartheta,\epsilon\to0$, to positive multiples of $J_M^x-J_b^x>0$ and $J_a^x-J_M^x>0$ in the rest frame of the front. \emph{Total.} As in the proof of Theorem~\ref{thm:keep} $\mathsf P_\tau-\mathsf P_\tau^{\cl}$ is the integral of $(J-J_{\cl})^\tau$ over the slice. The wedge $b'$ contributes a positive amount, as $\mathsf j>n_b$. For the observer with the velocity $V$ the parts of the wedge $M$ on the two sides of $\sigma$ have at the time $\tau$ the widths $\mathsf d\,\epsilon\tau+O(\epsilon^2)\tau$ with $\mathsf d=(1-V^2)(1-V\sigma)^{-2}$. So $M$ contributes
+\[
+\mathsf d\,\epsilon\tau\,(2J_M-J_a-J_b)^\tau+O(\epsilon^2)\tau=2\mathsf d\,\epsilon\tau\,(J_M-\bar J)^\tau+O(\epsilon^2)\tau .
+\]
+$J_M-\bar J$ is future timelike, so this is at least $c\,\tau$ with $c>0$ for all $V\in\mathcal V$, if $\epsilon$ is small.
+\end{proof}
+
+\subsubsection*{From the average to exact flows}
+
+\begin{lemma}[Chiodaroli, De Lellis, Kreml {\cite[Lemma~3.7]{ChiodaroliDeLellisKreml2015}}]\label{lem:cdk}
+Let $\tilde v\in\RR^2$, $\tilde U$ a symmetric trace-free $2\times2$ matrix and $\mathsf C>0$ with $\tilde v\otimes\tilde v-\tilde U<\frac{\mathsf C}2\id$. For every open $\Omega\subset\RR^2\times\RR$ there are infinitely many bounded $(\mathsf v,\mathsf U)$ with values in $\RR^2$ and in the symmetric trace-free matrices, zero outside $\Omega$, with $\dvg\mathsf v=0$ and $\partial_t\mathsf v+\dvg\mathsf U=0$ on $\RR^2\times\RR$ and $(\tilde v+\mathsf v)\otimes(\tilde v+\mathsf v)-(\tilde U+\mathsf U)=\frac{\mathsf C}2\id$ almost everywhere in $\Omega$.
+\end{lemma}
+
+\begin{proof}[Proof of Theorem \textup{\ref{thm:lose}}]
+We replace the states $b'$ and $M$ of the fan by exact flows; for two shocks nothing is changed for $x/t<0$. In each of the two wedges use the inertial frame in which the kernel of $A=B-\kappa JJ$ is spanned by $dt$. There $A^{tt}=A^{tx}=0$. Let $e,m,q$ be $T^{tt},T^{tx},T^{xx}$ in this frame, $W=e+p$ and $\tilde v=(m/W,0)$. Then $\kappa(J^t)^2=W$ and $J^x=J^t\tilde v^x$. The conservation laws of the fan do not contain the stresses along $y$ and $z$. We set $T^{zz}=p$ and $T^{yy}=e-q-p$, as the trace condition requires. By Lemma~\ref{lem:fan} $T^{yy}>p$; the quantity $T^{tt}-T^{xx}$ is the same in all these frames. Define $\mathsf C$ and the trace-free $\tilde U$ by
+\[
+(T^{ij})_{i,j\in\{x,y\}}=W\big(\tilde U+\tfrac{\mathsf C}2\id\big)+p\,\id .
+\]
+The trace gives $W\mathsf C=q+T^{yy}-2p=e-3p=W-4p$. So $\mathsf C=1-4p/W$, and this lies in $(0,1)$ because $e-q>2p$ and $q>p$. The hypothesis $\tilde v\otimes\tilde v-\tilde U<\frac{\mathsf C}2\id$ of Lemma~\ref{lem:cdk} says that $A^{xx}>0$ and $T^{yy}>p$. So it holds. Take for $\Omega$ the part $0<y<1$ of the wedge, and continue $(\mathsf v,\mathsf U)$ with period $1$ in $y$. Let $v=\tilde v+\mathsf v$ in the wedge. Then $|v|^2=\mathsf C$, so $\gamma^2=(1-\mathsf C)^{-1}=W/4p$, and $u=\gamma(1,v,0)$ satisfies with the constant $p$
+\begin{gather*}
+4p\,u^tu^t-p=e,\qquad4p\,u^tu^i=T^{ti}+W\mathsf v^i,\qquad4p\,u^iu^j+p\,\delta^{ij}=T^{ij}+W\,\mathsf U^{ij},\\
+nu^t=n\gamma=J^t,\qquad nu^i=J^i+J^t\,\mathsf v^i,
+\end{gather*}
+as $\kappa n^2\gamma^2=4p\gamma^2=W$. The additions solve the linear conservation laws on the whole space and vanish outside the wedge. So $\partial_aT^{ab}=0$, and $\partial_a(nu^a)$ is the measure $\partial_aJ^a$ of the fan. This gives (i) and (iii), and (ii) is clear.
+\end{proof}
+
+For the isentropic Euler equations without relativity, Chiodaroli and Kreml \cite{ChiodaroliKreml2014} showed that the criterion of Dafermos rejects solutions with two shocks for a range of exponents. Theorem~\ref{thm:lose} holds for radiation, for single shocks, and for shocks of every strength. Its flows depend on $y$, since Lemma~\ref{lem:cdk} needs two space variables. About the flows that depend only on $t$ and $x$ we show nothing beyond Theorem~\ref{thm:keep}.

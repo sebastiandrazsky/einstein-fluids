@@ -1,0 +1,100 @@
+\section{Exact symmetry excludes the rough futures}\label{sec:symmetry}
+
+The rough futures of spherically symmetric data are not spherically symmetric. In flat space this would settle the matter at once: there the isometries are given, so if a finer theory is symmetric and its data determine the solution, then symmetric data have symmetric solutions, and so are all their limits. With gravity solutions are unique only up to isometry, and the solutions of the finer theory could be symmetric under a hidden action that degenerates in the limit. In this section we exclude this. Only rotations about single points are needed, and nothing needs to be known about the matter of the finer theory.
+
+\subsection{Setting and result}\label{sec:symsetting}
+Let $\mathsf S$ be the round sphere, the Euclidean plane or the hyperbolic plane, with its metric $k$ of constant curvature. Near the region considered let $M=\mathsf Q\times\mathsf S$ with a surface $\mathsf Q$, let $\pi:M\to\mathsf S$ be the projection, and
+\[
+g_0=\mathsf h+r^2k\in C^{1,1},\qquad\mathsf h\ \text{a Lorentzian metric on }\mathsf Q,\quad r>0\ \text{a function on }\mathsf Q .
+\]
+Let $S$ be a spacelike hypersurface that is the product of a curve in $\mathsf Q$ and $\mathsf S$. Fix $m\ge3$. For $z\in\mathsf S$ and $\gamma\in\ZZ_m$ let $R^z_\gamma$ be the product of the identity of $\mathsf Q$ and the rotation of $\mathsf S$ about $z$ by the angle $2\pi\gamma/m$. It is an isometry of $g_0$, it preserves $S$ and its sides, it fixes the points of $\mathsf Q\times\{z\}$, and there it turns the tangent plane of $\mathsf S$.
+
+Let $\Wc\subset M$ be open with compact closure, such that every point of it is joined to $S\cap\Wc$ by a curve in $\Wc$ of length at most $L$. Let $\mathsf B\subset\mathsf S$ be a closed disc and $\Kc$ a compact set with $R^z_\gamma(\overline\Wc)\subset\intr\Kc$ for all $z\in\mathsf B$ and all $\gamma$. Let $O\subset\Wc$ be open with $\pi(\overline O)\subset\intr\mathsf B$. The set $O$ need not be invariant under any rotation. On $O$ let
+\begin{equation}\label{eq:strict}
+T[g_0](X,X)\ge(p+\mathsf a)\,g_0(X,X)\quad\text{for }X\text{ tangent to }\mathsf S ,
+\end{equation}
+where $\mathsf a>0$ is a constant and $p$ is continuous and bounded. So $g_0$ has in $O$ a larger pressure along $\mathsf S$ than $p$. This is the situation in which convex integration produces a rough solution near $g_0$ with the pressure $p$: what is missing is supplied by irregular motion along $\mathsf S$.
+
+\begin{theorem}\label{thm:symmetry}
+There is $\eta_*>0$, which depends on the setting, that is, also on $g_0,O,p,\mathsf a$, with the following property. Let $g\in C^{1,1}(\Kc)$, $|g-g_0|_{C^1(\Kc)}\le\eta_*$, $g=g_0$ near $S\cap\Kc$, and almost everywhere on $O$ let $T[g]=w\,uu+p_g\,g$ with $w\ge0$, a timelike vector $u$ and $|p_g-p|\le\eta_*$. Let $g_\nu$, $\nu\to0$, be $C^{1,1}$ metrics on connected manifolds $M_\nu\supset\Kc$ with
+\[
+g_\nu\to g\ \text{ uniformly on }\Kc,\qquad|\partial g_\nu|\le\Lambda .
+\]
+Then for small $\nu$ it is impossible that for every $z\in\mathsf B$ there is an action of $\ZZ_m$ on $(M_\nu,g_\nu)$ by $C^2$ isometries that agrees with $R^z$ on $S\cap\Wc$ and preserves the sides of $S$. Nothing is assumed about $T[g_\nu]$.
+\end{theorem}
+
+\begin{corollary}\label{cor:symtheory}
+Let a covariant theory have for given data on $S$ at most one maximal solution, up to isometries that fix $S$. If the data of \emph{all} its fields are invariant under all $R^z$, for instance spherically symmetric, then its solutions do not converge to any $g$ as in Theorem~\textup{\ref{thm:symmetry}} in the sense stated there, in any identification that is the given one on $S$.
+\end{corollary}
+
+\begin{proof}
+Let $\iota$ be the embedding of $S$ in the maximal solution $M_\nu$. With $\iota\circ R^z_\gamma$ in place of $\iota$ the solution has the same data. So there is an isometry $\phi_\gamma$ of $M_\nu$ onto itself with $\phi_\gamma\circ\iota=\iota\circ R^z_\gamma$ that preserves the sides. An isometry of a connected manifold is determined by its value and its differential at one point, so $\phi_\gamma$ is unique and $\phi_\gamma\phi_{\gamma'}=\phi_{\gamma+\gamma'}$. This is an action that Theorem~\ref{thm:symmetry} excludes.
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:symmetry}}
+\step{Step 1: the actions converge.} Let there be actions $\phi^{\nu,z}$ as in the theorem for a sequence $\nu\to0$. \emph{Claim: $\phi^{\nu,z}_\gamma$ converges in $C^1$ on compact subsets of $\Wc$, uniformly in $z\in\mathsf B$, to an isometry $\phi^z_\gamma$ of $g$ into $\Kc$ that agrees with $R^z_\gamma$ on $S\cap\Wc$. We have $\phi^z_\gamma\phi^z_{\gamma'}=\phi^z_{\gamma+\gamma'}$ where both sides are defined, and $|\phi^z_\gamma-R^z_\gamma|_{C^1}\le C\eta_*$, where $C$ depends on the setting only.}
+
+An isometry $\phi$ of a $C^{1,1}$ metric satisfies
+\begin{equation}\label{eq:isometry}
+\partial_a\partial_b\phi^c=\Gamma^d_{ab}\,\partial_d\phi^c-\Gamma^c_{de}(\phi)\,\partial_a\phi^d\,\partial_b\phi^e .
+\end{equation}
+On $S\cap\Wc$ the tangential derivatives of $\phi^{\nu,z}_\gamma$ are those of $R^z_\gamma$, and the unit normal of $g_\nu$ goes to the unit normal on the same side. The normals of $g_\nu$ converge uniformly to those of $g$, and near $S$ $g=g_0$. So $\phi^{\nu,z}_\gamma$ and its first derivatives converge on $S\cap\Wc$ to those of $R^z_\gamma$. Let $A$ be a bound for all $|\partial R^z_\gamma|$ on $\overline\Wc$, plus $1$. As $|\Gamma[g_\nu]|\le C(\Lambda)$, \eqref{eq:isometry} bounds the first and second derivatives of $\phi^{\nu,z}_\gamma$ on a ball of a fixed radius $\rho(\Lambda,A)$ about every point at which $|\partial\phi^{\nu,z}_\gamma|\le A$ and whose image is close to its image under $R^z_\gamma$. By the theorem of Arzelà and Ascoli a subsequence converges in $C^1$ on such a ball about a point of $S\cap\Wc$. For the limit $\phi$ we have $\phi\in C^{1,1}$ and $\phi^*g=g$. Differentiating this equation we get \eqref{eq:isometry} for $\phi$ with $\Gamma=\Gamma[g]$, which is Lipschitz. So along curves $(\phi,\partial\phi)$ solves an ordinary differential equation, with the initial values of $R^z_\gamma$ on $S$. Hence the limit is unique, and the whole sequence converges. $R^z_\gamma$ solves the corresponding equation for $g_0$, and $|\Gamma[g]-\Gamma[g_0]|\le C\eta_*$, so Gronwall's lemma gives $|\phi-R^z_\gamma|_{C^1}\le C\eta_*$ with $C$ depending on $L$ and the setting. For small $\eta_*$ and small $\nu$ therefore $|\partial\phi^{\nu,z}_\gamma|\le A$ at all points of the ball, with the same $A$, and we can go on to the next ball. Every compact subset of $\Wc$ is reached with finitely many chains of at most $L/\rho+1$ balls. For the uniformity in $z$ apply the argument to sequences $z_\nu\to z$. The group law passes to the limit.
+
+\step{Step 2: preparation.} Suppose that the theorem is false. Then there are metrics $g_j$ as in the theorem with $\eta_*=\frac1j$,
+\[
+T[g_j]=w_j\,u_ju_j+p_j\,g_j\ \text{ on }O,\qquad p_j\to p\ \text{ uniformly},
+\]
+and by Step~1 local isometric actions $\phi^{j,z}\to R^z$ in $C^1$ on compact subsets of $\Wc$, uniformly in $z$. Let $B$ be a Riemannian metric on $\mathsf Q\times\mathsf S$ that is the sum of a metric on $\mathsf Q$ and of $k$. All $R^z_\gamma$ are isometries of $B$. Let $F_{j,z}(x)$ be the centre of mass for $B$ of the $m$ points $(R^z_\gamma)^{-1}\phi^{j,z}_\gamma(x)$, $\gamma\in\ZZ_m$, which are close to $x$ \cite{GroveKarcher1973,Karcher1977}. It is a smooth function of these points. So $F_{j,z}\in C^1$, $F_{j,z}\to\id$ in $C^1$, uniformly in $z$, and $F_{j,z}$ is injective for large $j$. It depends continuously on $z$, because $\phi^{j,z}_\gamma$ is the solution of \eqref{eq:isometry} for $g_j$ with the initial values of $R^z_\gamma$ on $S$. As
+\[
+(R^z_\gamma)^{-1}\phi^{j,z}_\gamma\,\phi^{j,z}_\beta=R^z_\beta\,(R^z_{\gamma+\beta})^{-1}\phi^{j,z}_{\gamma+\beta}
+\]
+and $R^z_\beta$ is an isometry of $B$, we have
+\begin{equation}\label{eq:conjugate}
+F_{j,z}\circ\phi^{j,z}_\beta=R^z_\beta\circ F_{j,z}
+\end{equation}
+where both sides are defined. This is so at all points of a compact part of $O$ that are close to $\mathsf Q\times\{z\}$, since $\phi^{j,z}_\beta$ moves them only a little.
+
+\step{Step 3: every point of $O$ is a fixed point of one of these actions.} Let $O'$ be a compact part of $O$ and $x\in O'$. The map $z\mapsto\pi(F_{j,z}(x))$ is continuous on $\mathsf B$ and for large $j$ close to the constant $\pi(x)$. So it maps a small closed disc about $\pi(x)$ into itself, and by Brouwer's theorem there is $z$ in this disc with $\pi(F_{j,z}(x))=z$. Then $R^z_\gamma$ fixes $F_{j,z}(x)$. By \eqref{eq:conjugate} $F_{j,z}(\phi^{j,z}_\gamma(x))=F_{j,z}(x)$, so $\phi^{j,z}_\gamma(x)=x$ for all $\gamma$.
+
+\step{Step 4: no flow along $\mathsf S$.} For almost every $x\in O'$ the equation $T[g_j]=w_ju_ju_j+p_jg_j$ holds at $x$, and $x$ is a Lebesgue point of the bounded function $T[g_j]$. Let $x$ be such a point, and $\phi=\phi^{j,z}_\gamma$ for the $z$ of Step~3. For almost every $y$ near $x$, $\phi$ carries $T[g_j](y)$ to $T[g_j](\phi(y))$. We average this over small balls about $x$. Their images under $\phi$ shrink regularly to $\phi(x)=x$, and $d\phi$ is continuous. So $d\phi(x)$ preserves $T[g_j](x)$. By \eqref{eq:conjugate} $dF_{j,z}(x)$ carries $d\phi^{j,z}_\gamma(x)$ to the differential of $R^z_\gamma$ at a fixed point, which turns the tangent plane of $\mathsf S$ by $2\pi\gamma/m$. So these maps preserve the plane $\Pi_x=dF_{j,z}(x)^{-1}(T\mathsf S)$, which is spacelike for large $j$, and since $m\ge3$ the only quadratic forms on $\Pi_x$ that are invariant are the multiples of $g_j|_{\Pi_x}$. So $w_ju_ju_j|_{\Pi_x}$ is a multiple of $g_j|_{\Pi_x}$. It has rank at most one, and $g_j|_{\Pi_x}$ is definite. So
+\begin{equation}\label{eq:noflow}
+w_j\,g_j(u_j,Y)^2=0\qquad\text{for all }Y\in\Pi_x .
+\end{equation}
+
+\step{Step 5: contradiction.} Let $X$ be a smooth field tangent to $\mathsf S$ that is not zero on an open part of $O'$. As $F_{j,z}\to\id$ in $C^1$, uniformly in $z$, for the $x$ and $z$ just considered there is $Y\in\Pi_x$ with $|X(x)-Y|\le\epsilon_j$ and $\epsilon_j\to0$. Let $V$ be a fixed timelike field. As $u_j$ is timelike, $|u_j|\le C|g_j(u_j,V)|$. So at almost every $x\in O'$
+\[
+w_j\,g_j(u_j,X)^2=w_j\,g_j(u_j,X-Y)^2\le C\epsilon_j^2\,w_j\,g_j(u_j,V)^2 .
+\]
+The point $z$ and $Y$ depend on $x$, but they do not occur in the result. Let $\chi\ge0$ be a smooth function with support in the interior of $O'$ and $\int\chi\,g_0(X,X)>0$. Then
+\[
+\int\chi\,(T[g_j]-p_jg_j)(X,X)\le C\epsilon_j^2\int\chi\,(T[g_j]-p_jg_j)(V,V).
+\]
+As $g_j\to g_0$ in $C^1$, $T[g_j]\to T[g_0]$ as distributions. So the right side tends to $0$, and the left side tends to $\int\chi\,(T[g_0]-p\,g_0)(X,X)\ge\mathsf a\int\chi\,g_0(X,X)>0$. \qed
+
+\subsection{The known rough futures}\label{sec:symknown}
+
+The futures of \cite{Paper2,Companion} begin at $S_0$. Here they are understood with the past side of Lemma~\ref{lem:past}, which is spherically symmetric, so that $S_0$ has two sides. For the bursts of \cite{Paper2} no smallness is needed.
+
+\begin{theorem}[bursts]\label{thm:symbursts}
+Let $(M,g)$ be a spherically symmetric solution for the radiation fluid with a spherically symmetric Cauchy surface $S_0$, as in Corollary~\textup{\ref{cor:application}(i)}, with the past side of Lemma~\textup{\ref{lem:past}}, and let $g_A$, $A\ne\emptyset$, be a future of \cite[Theorem~3.7]{Paper2} whose cells $O_j$ lie in an open set $\Uc$ to the future of $S_0$, $\overline\Uc$ compact, with $R_0\overline\Uc\cap\overline\Uc=\emptyset$ for some rotation $R_0$. There are no $C^{1,1}$ metrics $g_\nu$ on manifolds $M_\nu$ that contain every given compact subset of $M$ for small $\nu$, with $C^2$ isometries $\phi^\nu$ of $M_\nu$ that agree with $R_0$ on $S_0$ and preserve its sides, such that $g_\nu\to g_A$ uniformly on compact sets with bounded first derivatives. So for $g_A$ the conclusion of Corollary~\textup{\ref{cor:symtheory}} holds, however large $g_A-g$ is.
+\end{theorem}
+
+\begin{proof}
+Suppose that there are. Let $\Omega$ be the union of the $O_j$ with $j\in A$, and $\mathsf W=M\setminus(\overline\Omega\cup R_0^{-1}\overline\Omega)$. The two sets that are removed are disjoint. \emph{$\mathsf W$ is connected.} The closed cells $\overline{O_j}$ are disjoint closed cylinders that converge to a point $q$. Two points of $\mathsf W$ are joined by a curve in $M$ that avoids $q$ and $R_0^{-1}q$. It meets only finitely many of the sets $\overline{O_j}$ and $R_0^{-1}\overline{O_j}$. Each of them has a neighbourhood that is a slightly larger cylinder, does not meet the others and becomes connected if the closed cell is removed. So the curve can be changed near each of them such that it avoids them.
+
+$R_0$ is an isometry of $(\mathsf W,g_A)$ into $(M,g_A)$, because $g_A=g$ outside $\Omega$, and for $x\in\mathsf W$ neither $x$ nor $R_0x$ lies in $\overline\Omega$. Let $j\in A$, let $z$ be a point of the part of $\partial O_j$ that consists of streamlines, not on $\Sigma$ and not on the end of $O_j$, and $x=R_0^{-1}z$. Then $x\in\overline{\mathsf W}$. Use Step~1 of the last proof with $\phi^\nu$ and $R_0$ in place of $\phi^{\nu,z}_\gamma$ and $R^z_\gamma$, with $g_A$ in place of both $g$ and $g_0$, along a curve from $S_0$ to $x$ that lies in $\mathsf W$ except for its end point, and on a ball about $x$. We obtain $\phi^\nu\to\phi$ in $C^1$ there, with $\phi^*g_A=g_A$. Along the curve $(\phi,\partial\phi)$ and $(R_0,\partial R_0)$ solve the same differential equation with the same initial values. So $\phi=R_0$ on the curve and $\phi(x)=z$.
+
+$\phi$ carries $T[g_A]$ to itself almost everywhere, so also the pressure, which is its threefold eigenvalue. Near $x$, a point of $R_0^{-1}\overline\Uc$ that is not on $\Sigma$, the metric $g_A$ is $g$ and its pressure is continuous. At $z$ the pressure of $g_A$ jumps, from $p$ to $y^4p$ with a constant $y<1$. As $\phi$ is a homeomorphism near $x$, this is a contradiction.
+\end{proof}
+
+That the symmetry of the data is lost in the burst itself was proved in \cite[Proposition~3.9]{Paper2}. What is added here is that it cannot be the limit of solutions of a symmetric theory.
+
+\begin{corollary}[wedges]\label{cor:symwedge}
+Let $M_\lambda$ be one of the developments in \cite[Corollary~3.20]{Companion}, for a law with $0<p'<1$. If the approximation in its construction is fine enough, Theorem~\textup{\ref{thm:symmetry}} and Corollary~\textup{\ref{cor:symtheory}} apply to it.
+\end{corollary}
+
+\begin{proof}
+By \cite[Theorem~3.19]{Companion} the metric $g_\lambda$ is as close in $C^1$ as one likes to a spherically symmetric metric $g_0\in C^{1,1}$ that depends only on the data and on $\lambda$ and is equal to $g$ outside the causal future of the sphere at which the wedge starts. In particular $g_\lambda$ and $g_0$ are equal to $g$ near $S_0$, and we join the same past to both. In the wedge the fluid of $g_\lambda$ has the constant pressure $p'_\lambda$. There $g_0$ is a strict subsolution \cite[proof of Theorem~3.19, Step~5]{Companion}: with lower indices $T[g_0]-p'_\lambda g_0-\kappa J_0J_0$ is positive definite, where $\kappa>0$ and $J_0$ is orthogonal to the spheres, and all inequalities hold with a positive margin. This is \eqref{eq:strict} with $p=p'_\lambda$ on every open $O$ in the wedge with compact closure in it. Choose a small $O$, a disc $\mathsf B$, and for $\Wc$ a neighbourhood of a curve from $O$ to $S_0$ that avoids the centre, and the constant $\eta_*$ for them.
+\end{proof}
+
+\emph{What this says.} If the finer theory and its data are exactly symmetric and solutions are unique, none of these rough futures is a limit. This does not contradict Theorem~\ref{thm:many}. There the fields $\psi$ label the events, so their data are not symmetric. They are symmetric up to an error that tends to $0$ in $C^\infty$. The theorem excludes, and it does not select: it does not say that a limit exists, nor that it is the ordinary solution. With gravity nothing is proved about uniqueness among the symmetric solutions after a shock. And it is a property of a theory and not of nature: as soon as the data of any field contain noise, however small, it does not apply.

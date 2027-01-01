@@ -1,0 +1,79 @@
+\section{The nonlinear equation: proof of Theorem~\ref{thm:B}}\label{sec:nonlinear}
+
+We keep the notation of Section~\ref{sec:linear}. $H^j$ is the Sobolev space $H^j(\mathbb S)$ of vector fields on $\mathbb S=\TT_{2\pi}\times\RR$. By $\eps\le\eps_0$ we always mean that $\eps_0$ is small enough for the lemmas above.
+
+\subsection{An approximate solution}\label{sec:approx}
+Let $w^{(1)}$ be the velocity field in Proposition~\ref{prop:growing}\ref{gr:local}. It solves the linear part of \eqref{eq:scaled}. For $2\le i\le m$ let $w^{(i)}$ be the divergence-free solution of
+\begin{equation}\label{eq:wi}
+\partial_\tau w^{(i)}+B_q\,\partial_Xw^{(i)}+w^{(i)}_2B_q'\,e_1+\nabla\pi^{(i)}-\eps\Delta w^{(i)}=-\sum_{a+b=i}w^{(a)}\cdot\nabla w^{(b)},\qquad w^{(i)}(0)=0 .
+\end{equation}
+
+\begin{lemma}\label{lem:approx}
+If $\eps_0$ is small, then $\norm{w^{(i)}(\tau)}_{H^j}\le C_{j}\,\mu(\tau)^i$ for $1\le i\le m$, $j\ge0$, $0\le\tau\le\tau_1$.
+\end{lemma}
+
+\begin{proof}
+For $i=1$ this is Proposition~\ref{prop:growing}\ref{gr:H}. Let $i\ge2$ and let the claim be true for smaller indices. $w^{(i)}$ contains only the wave numbers $\abs n\le i$ in $X$. By the product estimate in $H^j$ the right side of \eqref{eq:wi} is bounded in every $H^j$ by $C_j\mu^i$.
+
+\step{Wave numbers $n\ne0$.} The functions are real, so let $1\le n\le i$. The vorticity $\omega_n$ of the $n$-th mode satisfies $\partial_\tau\omega_n=L_\eps\omega_n+f_n$, $\omega_n(0)=0$, with $\norm{f_n}_{H^j(\RR)}\le C_j\mu^i$. For $n=1$ Duhamel's formula and Lemma~\ref{lem:slow} give
+\[
+\norm{\omega_1(\tau)}\le C\int_0^\tau\frac{\mu(\tau)}{\mu(\sigma)}\,e^{2\eta(\tau-\sigma)}\mu(\sigma)^i\,d\sigma\le C\mu(\tau)^i\int_0^\tau e^{-(\lambda_--2\eta)(\tau-\sigma)}d\sigma\le C\mu(\tau)^i ,
+\]
+because $i\ge2$, so $\mu(\sigma)^{i-1}\le e^{-\lambda_-(\tau-\sigma)}\mu(\tau)^{i-1}$, and $2\eta<\lambda_-$. For $2\le n\le i$ the choice \eqref{eq:eta} of $\eta$ gives
+\[
+\beta_n(q)+2\eta\le n\lambda(q)-4\eta+2\eta\le i\,\lambda_\eps(q)+Cm\eps-2\eta\le i\,\lambda_\eps(q)-\eta ,
+\]
+if $Cm\eps_0\le\eta$. As $\mu(\sigma)^i=\mu(\tau)^i\exp(-\int_\sigma^\tau i\lambda_\eps)$,
+\[
+\norm{\omega_n(\tau)}\le C\int_0^\tau\exp\Big(\int_\sigma^\tau(\beta_n+2\eta)\,ds\Big)\mu(\sigma)^i\,d\sigma\le C\mu(\tau)^i\int_0^\tau e^{-\eta(\tau-\sigma)}d\sigma\le C\mu(\tau)^i .
+\]
+The derivatives are estimated as in Proposition~\ref{prop:growing}\ref{gr:H}, with the additional source $\partial_Y^jf_n$. The velocity of the $n$-th mode follows from $\omega_n$ by a bounded operator, since $n^2\ge1$.
+
+\step{Wave number $n=0$.} The mean of $w_2^{(i)}$ over $X$ vanishes, because $w^{(i)}$ is divergence free and in $L^2$. The mean of $w_1^{(i)}$ over $X$ satisfies the heat equation $\partial_\tau v=\eps\partial_Y^2v+f_0$ with $\norm{f_0}_{H^j(\RR)}\le C_j\mu^i$ and $v(0)=0$. So $\norm v_{H^j(\RR)}\le C_j\int_0^\tau\mu^i\le C_j\mu(\tau)^i$.
+\end{proof}
+
+Here Theorem~\ref{thm:C}\ref{C:mono} was used: without $\beta_n<n\lambda$ the harmonics could grow faster than the source that creates them.
+
+Let $\delta>0$ and $w_a=\sum_{i=1}^m\delta^iw^{(i)}$. Then $w_a$ satisfies \eqref{eq:scaled} up to the residual
+\begin{equation}\label{eq:residual}
+\Rc=\sum_{\substack{1\le a,b\le m\\a+b>m}}\delta^{a+b}\,w^{(a)}\cdot\nabla w^{(b)},\qquad\norm{\Rc(\tau)}_{H^j}\le C_j\big(\delta\mu(\tau)\big)^{m+1}\quad\text{as long as }\delta\mu(\tau)\le1 ;
+\end{equation}
+that is, the left side of \eqref{eq:scaled} minus the right side is equal to $\Rc$ for $w=w_a$, with a suitable pressure.
+
+\subsection{The exact solution}\label{sec:exact}
+Let $w$ be the solution of \eqref{eq:scaled} with the initial value $w(0)=\delta w^{(1)}(0)$, and let $r=w-w_a$. Then $r(0)=0$ and
+\begin{equation}\label{eq:rest}
+\partial_\tau r+(B_qe_1+w_a+r)\cdot\nabla r+r\cdot\nabla(B_qe_1+w_a)+\nabla\pi=\eps\Delta r-\Rc .
+\end{equation}
+
+\step{Energy estimate in $H^4$.} Apply $\partial^\alpha$, $\abs\alpha\le4$, to \eqref{eq:rest}, multiply by $\partial^\alpha r$ and integrate. The pressure drops out, and the viscous term has a sign. The transporting field $B_qe_1+w_a+r$ is divergence free, so only its commutators with $\partial^\alpha$ remain. By the usual commutator and product estimates in $H^4(\mathbb S)$, and since $H^3(\mathbb S)$ is contained in the space of bounded continuous functions, these commutators, applied to $\nabla r$, and the term $r\cdot\nabla(B_qe_1+w_a)$ are in $L^2$ and $H^4$ at most
+\[
+C\big(\norm{B_q'}_{C^3}+\norm{w_a}_{H^4}+\norm r_{H^4}\big)\norm r_{H^4}\qquad\text{and}\qquad C\big(\norm{B_q'}_{C^4}+\norm{w_a}_{H^5}\big)\norm r_{H^4} .
+\]
+So there is a number $\Lambda$ such that
+\begin{equation}\label{eq:H4}
+\frac d{d\tau}\norm r_{H^4}\le\Lambda\,\norm r_{H^4}+C\norm r_{H^4}^2+\norm\Rc_{H^4}\qquad\text{as long as }\norm{w_a}_{H^6}\le1 .
+\end{equation}
+$\Lambda$ depends only on $\sup_{q\in I}\norm{B_q'}_{C^4}$ and on the bound $\norm{w_a}_{H^6}\le1$, and so only on $I$. This is the number in \eqref{eq:m}. The integer $m$, and with it $w_a$, was chosen after $\Lambda$. This is no circle, because $\norm{w_a}_{H^6}\le C\delta\mu\le1$ is achieved for every $m$ if $\delta\mu\le\theta$ and $\theta$ is small.
+
+\step{Closing the estimate.} \eqref{eq:scaled} is the planar Navier--Stokes equation with additional linear terms that have smooth bounded coefficients. Existence and uniqueness of a smooth solution $w$ are classical, as long as its norm in $H^4$ stays bounded. Let $\delta\mu(\tau)\le\theta$, and suppose $C\norm r_{H^4}\le1$ on $[0,\tau]$ with the constant in front of $\norm r^2_{H^4}$ in \eqref{eq:H4}. Then
+\[
+\norm{r(\tau)}_{H^4}\le C\int_0^\tau e^{(\Lambda+1)(\tau-\sigma)}\big(\delta\mu(\sigma)\big)^{m+1}d\sigma\le C\big(\delta\mu(\tau)\big)^{m+1}\int_0^\tau e^{-(\tau-\sigma)}d\sigma\le C\big(\delta\mu(\tau)\big)^{m+1} ,
+\]
+since $\mu(\sigma)^{m+1}\le e^{-(m+1)\lambda_-(\tau-\sigma)}\mu(\tau)^{m+1}$ and $(m+1)\lambda_-\ge\Lambda+2$. The right side is at most $C\theta^{m+1}$. For small $\theta$ the assumption on $\norm r_{H^4}$ is therefore never violated while $\delta\mu\le\theta$ and $\tau\le\tau_1$, and the solution exists in this time. With Lemma~\ref{lem:approx} we conclude
+\begin{equation}\label{eq:close}
+\norm{w-\delta w^{(1)}}_{H^4}\le C(\delta\mu)^2,\qquad\norm w_{H^4}\le C\,\delta\mu\qquad\text{as long as }\delta\mu\le\theta,\ \tau\le\tau_1 .
+\end{equation}
+
+\subsection{End of the proof}
+By \eqref{eq:close} and Proposition~\ref{prop:growing}\ref{gr:local}
+\[
+\norm w_{L^2(\abs Y\le1)}\ge C^{-1}\delta\mu-C(\delta\mu)^2\ge(2C)^{-1}\delta\mu ,
+\]
+if $\theta$ is small. The set $\{\abs Y\le1\}\subset\mathbb S$ has the area $4\pi$, so $\sup\abs w\ge(4\pi)^{-1/2}\norm w_{L^2(\abs Y\le1)}$. Hence $\sup\abs w$ and $\norm w_{L^2(\mathbb S)}$ are bounded below by $C^{-1}\delta\mu$, and by \eqref{eq:close} they are bounded above by $C\delta\mu$. By \eqref{eq:mutoG} $\delta\mu(\tau)$ is equal to $A(t)$ up to a factor between $C^{-1}$ and $C$. So the two-sided bound holds with $A$ in place of $\delta\mu$ as long as $A\le\theta$, if we make $\theta$ smaller once more.
+
+It remains to return to the original units. Velocities are multiplied by $U$. The norm $\norm\cdot$ of Section~\ref{sec:energy} is the mean over $x$ and the integral over $y=Y/k$, so it is $(2\pi k)^{-1/2}U$ times the norm in $L^2(\mathbb S)$. This gives \eqref{eq:wave}. The initial value is $w_0=\delta U\,w^{(1)}(0)$, where $w^{(1)}(0)$ is the velocity field with the vorticity $2\re(e^{iX}\phi_{q_0})$. It is smooth, it is a sum of $e^{\pm iX}$ times functions of $Y$ that decay exponentially, and its norms depend only on $q_0$. This proves the bounds for $w_0$ and Theorem~\ref{thm:B}.\qed
+
+\begin{remark}[tests]\label{rem:tests}
+The following was computed in floating point and is not used. Let $q_0=0.55$ and $q_1=0.9$. The linear equation \eqref{eq:lin}, with its initial value $\phi_{q_0}$, was integrated up to $\tau_1$, and the logarithm of the growth of a norm from $0$ to $\tau_1$, minus the exponent $\frac1{2\eps}\int_IG$, was computed for $\eps=0.02$, $0.01$, $0.005$, $0.0025$. For the energy norm $\norm{w^{(1)}}_{L^2(\mathbb S)}$ of the velocity it is $-0.165$, $-0.155$, $-0.150$, $-0.148$, and for the norm $\norm\omega$ of the vorticity $-0.611$, $-0.599$, $-0.591$, $-0.583$. This agrees with \eqref{eq:mutoG}, where the error is bounded for $\eps\to0$. The nonlinear equation \eqref{eq:scaled} was integrated with $\eps=0.00125$ and the same initial wave, multiplied by a constant such that $\sup\abs{w(0)}=\delta=10^{-9}$. In units of $U$, the values of $\sup\abs{u-\ub}$ were $8.4\cdot10^{-7}$, $7.3\cdot10^{-4}$ and $0.020$ when $A$ was $10^{-6}$, $10^{-3}$ and $0.03$. The growth stopped at $0.25$, when $A$ was about $1$.
+\end{remark}

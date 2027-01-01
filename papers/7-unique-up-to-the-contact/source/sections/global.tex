@@ -1,0 +1,147 @@
+\section{From local to global}\label{sec:global}
+
+We follow Choquet-Bruhat and Geroch \cite{ChoquetBruhatGeroch1969} and Sbierski \cite{Sbierski2016}, in the form for $C^{1,1}$ metrics in \cite[Section~2.8]{Companion}. In Sections~\ref{sec:common} and~\ref{sec:union} no future is assumed to be strong; this is used for the contact in Section~\ref{sec:contact}. Fix strong data and an admissible class $\Kc$.
+
+\begin{lemma}\label{lem:pastopen}
+Let $N$ be a future and $W\subset N$ an open past set with $P^-\subset W$. Then $W$ is a future.
+\end{lemma}
+\begin{proof}
+Let $c$ be an inextendible causal curve of $W$. Suppose that it has a point in $J^+(\Sigma)$. An endpoint of $c$ in $N$ to the past would be in the past set $W$. So the past part of $c$ is inextendible in $N$ and meets $\Sigma$. If $c$ has no such point, it lies in $\Sigma^-$, an endpoint in $N$ would be in the closed set $P^-\subset W$, so $c$ is inextendible in $N$ and meets $\Sigma$, a contradiction. It meets $\Sigma$ only once, as in $N$.
+\end{proof}
+
+\subsection{The largest common part}\label{sec:common}
+Let $M$ and $N$ be two futures of the data. A \emph{common part} is a pair $(W,\psi)$ of an open past set $W\subset M$ with $\Sigma^-\subset W$ and an embedding $\psi:W\to N$. One example is $W=\Sigma^-$.
+
+\begin{lemma}\label{lem:commonpart}
+\begin{enumerate}
+\item\label{cp:past} If $(W,\psi)$ is a common part, $\psi(W)$ is a past set of $N$.
+\item\label{cp:agree} Two common parts $(W_1,\psi_1)$, $(W_2,\psi_2)$ satisfy $\psi_1=\psi_2$ on $W_1\cap W_2$.
+\item\label{cp:largest} The union $(U,\psi)$ of all common parts is a common part.
+\end{enumerate}
+In particular an embedding of a future in another one is unique, and its image is a past set.
+\end{lemma}
+\begin{proof}
+(i) Let $c'$ be a causal curve from $\psi(x)$ to the past. As long as it runs in the open set $\psi(W)$, $c=\psi^{-1}\circ c'$ is a causal curve in $J^-(x)\subset W$. If $c$ enters $\Sigma^-$, then from there on $c'$ stays in $\Sigma^-\subset\psi(W)$. Suppose that $c'$ leaves $\psi(W)$ before that, first at the parameter $r_*$. For $r<r_*$ $c(r)$ lies in $J^-(x)\cap J^+(\Sigma)$, which is compact and contained in $W$. So there are $r_j\to r_*$ with $c(r_j)\to x_*\in W$, and $c'(r_*)=\psi(x_*)\in\psi(W)$, a contradiction.
+
+(ii) Every point of $W_1\cap W_2$ is joined to $\Sigma^-$ by a timelike curve to the past in $W_1\cap W_2$. Use (U).
+
+(iii) We have to show that $\psi$ is injective. Let $\psi_1(x)=\psi_2(y)$. A timelike curve from this point to the past until $\Sigma^-$ lies in $\psi_1(W_1)\cap\psi_2(W_2)$ by (i), and along it $\psi_1^{-1}=\psi_2^{-1}$ by (U). So $x=y$.
+\end{proof}
+
+From now on $(U,\psi)$ is the largest common part of $M$ and $N$. We say that $p\in\partial U$ and $p'\in N\setminus\psi(U)$ \emph{correspond} if there are $x_j\in U$ with $x_j\to p$ and $\psi(x_j)\to p'$.
+
+\begin{lemma}[corresponding boundary points]\label{lem:corr}
+Let $p$ and $p'$ correspond. Then $I^-(p)\subset U$, $I^-(p')\subset\psi(U)$, and:
+\begin{enumerate}
+\item\label{corr:order} For $y\in U$ we have $y\ll p$ if and only if $\psi(y)\ll p'$.
+\item\label{corr:curve} If a timelike curve $c$ in $U$ ends at $p$, then $\psi\circ c$ ends at $p'$.
+\item\label{corr:lip} There is a bi-Lipschitz homeomorphism $\hat\psi$ of a neighbourhood of $p$ onto a neighbourhood of $p'$ that is equal to $\psi$ in $U$, and every point of $\partial U$ near $p$ has a corresponding point.
+\item\label{corr:below} Every $x\in\partial U\cap J^-(p)$ has a corresponding point.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+If $x\ll p$, then $x\ll x_j$ for large $j$, so $x\in U$; in the same way for $p'$.
+
+(i) Let $y\ll x\ll p$. Then $x\ll x_j$ for large $j$, and since $U$ is a past set, $\psi(x)\ll\psi(x_j)$. So $\psi(x)\le p'$ and $\psi(y)\ll p'$. The converse is proved in the same way, as $\psi(U)$ is a past set.
+
+(ii) Let $\Vc'$ be a neighbourhood of $p'$. By \ref{K2} there is $x'\ll p'$ with $J^+(x')\cap J^-(p')\subset\Vc'$, and $x=\psi^{-1}(x')\ll p$ by (i). So $c$ is finally in $I^+(x)\cap I^-(p)$, and $\psi\circ c$ in $\Vc'$.
+
+(iii) Let $c$ be a timelike geodesic in $I^-(p)\subset U$ that ends at $p$, and $y$ a point of $c$ close to $p$. By (ii) $\psi\circ c$ is a geodesic that ends at $p'$. In convex neighbourhoods of $p$ and $p'$ let $\hat\psi=\exp_{\psi(y)}\circ\,d\psi(y)\circ\exp_y^{-1}$. If $x\in U$ is near $p$, the geodesic from $y$ to $x$ is timelike, so it lies in $J^-(x)\subset U$, and $\hat\psi(x)=\psi(x)$. Now let $x_j\in U$ and $x_j\to x\in\partial U$. Then $\psi(x_j)\to\hat\psi(x)$. If this were a point $\psi(x')$ with $x'\in U$, then $x_j\to x'$, and $x=x'\in U$, a contradiction.
+
+(iv) If $x\in\Sigma$, then $x$ itself is a corresponding point, because $\psi=\id$ on $\Sigma^-$, and it is not in $\psi(U)$, as in (iii). Otherwise $x$ lies in the future of $\Sigma$. Take $y_j\ll x$ on a timelike curve with $y_j\to x$. Then $y_j\ll p$, and by (i) the points $\psi(y_j)$ lie for large $j$ in $J^-(p')\cap J^+(\Sigma)$, which is compact. Limit points are not in $\psi(U)$, as in (iii).
+\end{proof}
+
+\begin{proposition}[the union]\label{prop:union}
+Let $M$ and $N$ be futures in $\Kc$, and suppose that there are no corresponding boundary points. Then $M$ and $N$ are contained in a common future $\Xc$ in $\Kc$. If $N$ is maximal in $\Kc$, then $M$ is contained in $N$.
+\end{proposition}
+\begin{proof}
+We have $\Sigma\subset U$, since a point of $\Sigma\setminus U$ corresponds to itself. Let $\Xc$ be the disjoint union of $M$ and $N$ with $x$ and $\psi(x)$ identified for $x\in U$. By hypothesis it is Hausdorff. So it is a manifold with a $C^{1,1}$ metric and a current $J$, and it is an averaged solution, because this is a local property. It is covered by two open sets that are isometric to $M$ and to $N$, so it is in $\Kc$. $M$ and $N$ are past sets of $\Xc$: a causal curve that leaves $N$ to the past would run in $U$ and then leave $U$ inside $M$, but $U$ is a past set of $M$; in the same way for $M$ with Lemma~\ref{lem:commonpart}\ref{cp:past}.
+
+\emph{$\Sigma$ is a Cauchy surface of $\Xc$.} Let $c$ be an inextendible causal curve. If it has a point $x\in J^+(\Sigma)$, say in $M$, its part before $x$ lies in $M$ and is inextendible to the past there, so it meets $\Sigma$. If it has no such point, it is an inextendible curve of $M$ in $\Sigma^-$, which is impossible. If it met $\Sigma$ twice, its part before the second meeting would lie in the past set $N$, where $\Sigma$ is a Cauchy surface; this is impossible, too. So $\Xc$ is a future. If $N$ is maximal in $\Kc$, then $N=\Xc$.
+\end{proof}
+
+\subsection{Maximal futures}\label{sec:union}
+
+\begin{lemma}\label{lem:zorn}
+Every future in $\Kc$ is contained in one that is maximal in $\Kc$.
+\end{lemma}
+\begin{proof}
+Manifolds have at most the cardinality of the continuum, so the futures in $\Kc$, up to isometries that are the identity on $P^-$ and carry $J$ to $J$, form a set. It is ordered by ``$M'$ contains $M$'': if two futures contain each other, the compositions of the embeddings are the identity by Lemma~\ref{lem:commonpart}. Let a totally ordered family be given. As embeddings are unique, they are compatible, and the members can be regarded as open parts of their union $\Xc$. Two points of $\Xc$ lie in one member, so $\Xc$ is Hausdorff, and it is in $\Kc$ by Definition~\ref{def:class}. A causal curve of $\Xc$, followed to the past from a point of a member, stays in this member by Lemma~\ref{lem:commonpart}. So $\Sigma$ is a Cauchy surface of $\Xc$, as in the last proof.
+
+\emph{$\Xc$ has a countable base.} This is Geroch's theorem \cite{Geroch1968}; its proof needs only a continuous connection. The canonical form and the connection form are a continuous parallelisation of the bundle of frames over $\Xc$. They define a continuous Riemannian metric on it. So each component of the bundle is metrizable, connected and locally compact, and therefore it has a countable base. The projection to $\Xc$ is continuous, open and, on a component, surjective.
+
+So $\Xc$ is a future in $\Kc$ that contains all members, and Zorn's lemma applies.
+\end{proof}
+
+\subsection{Strong futures have no corresponding boundary points}
+This is the only place where Theorem~\ref{thm:local} is used.
+
+\begin{proposition}\label{prop:strong}
+Let $M$ be a strong future and $N$ any future of the same data. Then there are no corresponding boundary points.
+\end{proposition}
+\begin{proof}
+Suppose that $p$ and $p'$ correspond.
+
+\step{Step 1: a point at which $\partial U$ is not null.} The set $\partial U\cap J^-(p)$ is contained in $J^+(\Sigma)$, so it is compact. Let $\hat p$ be a point of it where a time function is smallest. Then
+\begin{equation}\label{eq:phat}
+J^-(\hat p)\setminus\{\hat p\}\subset U,
+\end{equation}
+because $J^-(\hat p)\subset\overline{I^-(\hat p)}\subset\overline U$, and a point $x\ne\hat p$ of $\partial U\cap J^-(\hat p)$ would have a smaller time. By Lemma~\ref{lem:corr}\ref{corr:below} and~\ref{corr:lip} $\hat p$ has a convex neighbourhood $\Vc$ in which all points of $\partial U$ have corresponding points. Let $\Vc_1\subset\Vc$ be a neighbourhood of $\hat p$ such that causal curves with endpoints in $\Vc_1$ stay in $\Vc$. There is a point $\bar q\gg\hat p$ in $\Vc_1$ with
+\[
+\Oc:=J^-(\bar q)\setminus U\subset\Vc_1 .
+\]
+Otherwise there are $\bar q_j\to\hat p$ and $x_j\in J^-(\bar q_j)\setminus(U\cup\Vc_1)$. As $\Sigma^-\subset U$, these $x_j$ lie in a compact set, and a limit point is in $J^-(\hat p)\setminus(U\cup\Vc_1)$, against \eqref{eq:phat}. The set $\Oc$ is compact and contains $\hat p$. For $x\in\Oc$ let $L(x)$ be the length of the longest causal curve from $x$ to $\bar q$. By \ref{K5} $L(x)^2=-g(\exp_{\bar q}^{-1}x,\exp_{\bar q}^{-1}x)$, so $L$ is continuous. Let $\tilde p\in\Oc$ be a point where $L$ is largest. Then $L(\tilde p)\ge L(\hat p)>0$, and $\tilde p\in\partial U$, for otherwise there would be points $x\ll\tilde p$ in $\Oc$ with larger $L$. Near $\tilde p$ every point $x$ with $L(x)>L(\tilde p)$ belongs to $U$. By \ref{K5} $L$ is there of class $C^{1,1}$, with a timelike differential, and it decreases to the future. In a chart let
+\[
+f(x)=-dL(\tilde p)(x-\tilde p)+C'|x-\tilde p|^2 .
+\]
+If $C'$ is large, $L(\tilde p)-L(x)<f(x)$ for $x\ne\tilde p$ near $\tilde p$. So $f$ is smooth, near $\tilde p$ $df$ is timelike and $f$ increases to the future, and
+\begin{equation}\label{eq:fU}
+\{f\le0\}\setminus\{\tilde p\}\subset U\qquad\text{near }\tilde p .
+\end{equation}
+
+\step{Step 2: a larger common part.} By Lemma~\ref{lem:corr}\ref{corr:lip} at $\tilde p$ and by \eqref{eq:fU}, $\psi$ satisfies on $\{f\le0\}$ the hypotheses of Theorem~\ref{thm:local}, with $\psi(\tilde p):=\hat\psi(\tilde p)$. So there is an injective isometric map $\Phi$ of a coordinate ball $B_r(\tilde p)$ into $N$ that carries $J$ to $J$ and is equal to $\psi$ on $\{f\le0\}\setminus\{\tilde p\}$. Let $\Nc=\{x\in B_{r/2}(\tilde p):f(x)<s_0\}$. If $s_0>0$ is small, then $\Nc\setminus U\subset B_{r/4}(\tilde p)$, by \eqref{eq:fU} and compactness.
+
+\emph{$U\cup\Nc$ is a past set.} Along a causal curve from a point of $\Nc$ to the past $f$ decreases. So before it enters $U$ it stays in $\Nc\setminus U\subset B_{r/4}(\tilde p)$.
+
+\emph{$\Phi=\psi$ on $\Nc\cap U$.} If $s_0$ is small, the integral curve of the past directed gradient of $f$ that starts at such a point reaches $\{f<0\}$ within $B_r(\tilde p)$, and it stays in $U$. Use (U).
+
+So $\psi$ and $\Phi$ together are an isometric map $\psi_1$ on $U\cup\Nc$. \emph{It is injective.} Let $\psi_1(x)=\psi_1(y)$. Let $c$ be a past directed timelike geodesic from $x$, and $c_1$ the geodesic from $y$ with $d\psi_1(\dot c_1(0))=d\psi_1(\dot c(0))$, both inextendible in $M$. They stay in $U\cup\Nc$ and enter $\Sigma^-$, and $\psi_1\circ c=\psi_1\circ c_1$ on the common interval of the parameter. We may assume that the interval of $c$ is not longer than that of $c_1$. Let $c(r)\in\Sigma^-$. Suppose that $c_1(r)\in J^+(\Sigma)$. Then $c_1$ meets $\Sigma$ at some $r_1\ge r$, and $\psi_1(c_1(r_1))=c_1(r_1)\in\Sigma$. But $\psi_1\circ c_1$ is in $\Sigma^-$ at the parameter $r$, since $\psi_1(c_1(r))=\psi_1(c(r))=c(r)$, and it stays there. This is a contradiction. So $c_1(r)\in\Sigma^-$ and $c_1(r)=c(r)$, with the same velocity. Hence $c=c_1$ and $x=y$.
+
+So $(U\cup\Nc,\psi_1)$ is a common part that contains $\tilde p\notin U$. This contradicts the definition of $U$.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:A}}
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:A}}]
+(i) The first statement is Lemma~\ref{lem:zorn}. Let $M$ be a strong future and $N$ maximal in $\Kc$. By Definition~\ref{def:class} $M$ is in $\Kc$. By Propositions~\ref{prop:strong} and~\ref{prop:union} $M$ is contained in $N$, and the embedding is unique by Lemma~\ref{lem:commonpart}.
+
+(ii) The given solution $P$ is a strong future. By (i) it is contained in $N$, so $N$ is strong near every point of $P^-$, and the closed set $\Sing(N)$ lies in $I^+(\Sigma)$. By \ref{K3} $J^+(\Sing(N))$ is closed. So $\Df(N)$ is open, it is a past set and contains $P^-$, and by Lemma~\ref{lem:pastopen} it is a future. It is strong. Let $M$ be any strong future. By (i) it is contained in $N$. Its image is a past set in which $N$ is strong, so it does not meet $J^+(\Sing(N))$, and $M$ is contained in $\Df(N)$. Now let $N'$ be maximal in an admissible class $\Kc'$. Then $\Df(N)$ and $\Df(N')$ are contained in each other, and by Lemma~\ref{lem:commonpart} the compositions of the embeddings are the identity. So they are isometries, and by (U) there is only one that is the identity on $P^-$.
+
+(iii) If $\Sing(N)=\emptyset$, then $N=\Df(N)$ is a strong future, and it is contained in every future $N'$ that is maximal in $\Kc$. As $N$ is maximal in $\Kc$, the embedding is surjective.
+\end{proof}
+
+\subsection{Two consequences}
+The first one is a criterion that we use in Section~\ref{sec:contact}.
+
+\begin{proposition}\label{prop:criterion}
+Let $M$ be a future of strong data and $X\subset M\cap I^+(\Sigma)$ a non-empty closed subset of $M$ such that $M$ is strong near every point outside $J^+(X)$.
+\begin{enumerate}
+\item\label{crit:in} $M\setminus J^+(X)$ is a strong future. Every future that is maximal in an admissible class contains it.
+\item\label{crit:exact} If, moreover, $M$ is not strong near any point of $X$, and $N$ is a future that is maximal in an admissible class and contains $M$, then $\Df(N)\cap M=M\setminus J^+(X)$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) $J^+(X)$ is closed by \ref{K3}. So $M\setminus J^+(X)$ is an open past set that contains $P^-$, and by Lemma~\ref{lem:pastopen} it is a future. Use Theorem~\ref{thm:A}\ref{A:contain}.
+
+(ii) $M$ is a past set of $N$. So $J^+(\Sing(N))\cap M$ is the causal future in $M$ of the set $\Sing(N)\cap M$. This set contains $X$ and is contained in $J^+(X)$.
+\end{proof}
+
+\begin{corollary}[no fine motion before the first singularity]\label{cor:fine}
+Let $(g_\nu,J_\nu)$, $\nu\in\NN$, be futures of the same strong data on one manifold $N$, and let $g_\nu\to g$ locally uniformly with the first derivatives, with locally bounded second derivatives, where $g$ is a Lorentz metric for which $\Sigma$ is a Cauchy surface. Let $J$ be the weak$^*$ limit of a subsequence of $J_\nu$. Then $(N,g,J)$ is an averaged future. Let $\hat N\supset N$ be maximal in the class \textup{(A)}. At every point of $N\cap\Df(\hat N)$ the limit is strong: $T[g]=\rho uu$, $J=\rho u$, with one Lipschitz velocity.
+\end{corollary}
+\begin{proof}
+By Lemma~\ref{lem:limits} $(g,J)$ is an averaged solution. On $P^-$ all metrics and currents are the given ones. The sets $\Sigma^-$ and $N\setminus P^-$ are open, disjoint and together equal to $N\setminus\Sigma$. So a causal curve of $g$ that starts in $N\setminus P^-$ and meets $\Sigma$ for the first time arrives there from the side of $N\setminus P^-$. As $\Sigma$ is spacelike and $g$ is the given metric on $P^-$, this curve is directed to the past. So $J^-(\Sigma)=P^-$ for $g$, too. The rest is Theorem~\ref{thm:A}.
+\end{proof}
+
+In general a weak limit of exact solutions has an averaged energy tensor with several velocities at each point, and after the contact of two bodies this really happens \cite[Theorem~B]{Bodies}. In $\Df$ it does not: no averaged motion, no heat, no radiation fluid can appear before the first singularity of the velocity, as long as the limits are of the kind described in the corollary.
+
+\emph{Examples.} The developments of a recollapsing Friedmann universe with dust, until the singularity, and of the homogeneous ball of Oppenheimer and Snyder \cite{OppenheimerSnyder1939} are strong. So they are contained in every maximal future of their data, in each of the three classes. For the ball, whose density jumps at the surface, theorems on smooth solutions do not apply.

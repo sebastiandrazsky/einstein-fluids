@@ -1,0 +1,225 @@
+\section{The linear equation on the spreading layer}\label{sec:linear}
+
+\subsection{Scaling, and the order of the constants}\label{sec:scaling}
+Fix $0<q_0<q_1<k_s$ and let $I=[q_0,q_1]$. We use the variables $X=kx$, $Y=ky$, $\tau=kU(t-t_0)$ and measure velocities in units of $U$. Then \eqref{eq:layer} becomes $B_qe_1$ with
+\[
+B_q(Y)=\erf(Y/q),\qquad q=q(\tau)=k\sqrt{4\nu t},\qquad q^2=q_0^2+4\eps\tau,\qquad\dot q=\frac{2\eps}q,\qquad\eps=\frac{\nu k}U .
+\]
+The domain is $\mathbb S=\TT_{2\pi}\times\RR$, and the equation \eqref{eq:dist} for the disturbance, in units of $U$, is
+\begin{equation}\label{eq:scaled}
+\partial_\tau w+B_q\,\partial_Xw+w_2B_q'\,e_1+w\cdot\nabla w+\nabla\pi=\eps\Delta w,\qquad\diver w=0 .
+\end{equation}
+We consider it for $0\le\tau\le\tau_1:=(q_1^2-q_0^2)/(4\eps)$, which corresponds to $t_0\le t\le t_1$. So $q(\tau)\in I$.
+
+For the wave number $n\in\{1,2,\dots\}$ the operators in Section~\ref{sec:operator} with the profile $B_q$ are
+\[
+L_0(q)\,\omega=-in\big(B_q\omega-B_q''\psi\big),\qquad\psi=(\partial_Y^2-n^2)^{-1}\omega ;
+\]
+the dependence on $n$ is not written. The substitution $Y\to qY$ transforms $L_0(q)$ into $q^{-1}L_\kappa$ with $\kappa=nq$. So by Theorem~\ref{thm:C} $L_0(q)$ has in $\re z>0$ no spectrum if $nq\ge k_s$, and otherwise only the simple real eigenvalue $q^{-1}G(nq)=n\,\Gamma(nq)$. For $q\in I$ let
+\[
+\lambda(q)=\Gamma(q)=\frac{G(q)}q,\qquad\lambda_-=\tfrac12\min_I\lambda>0,\qquad\beta_n(q)=n\,\Gamma(nq)\quad(n\ge2).
+\]
+These are the growth rates of the main wave $n=1$ and of the harmonics. By \eqref{eq:harm} $\beta_n(q)<n\lambda(q)$. Since $d\tau=\frac q{2\eps}dq$,
+\begin{equation}\label{eq:exponent}
+\int_0^\tau\lambda(q(s))\,ds=\frac1{2\eps}\int_{q_0}^{q(\tau)}G(q)\,dq ,
+\end{equation}
+which is the exponent in \eqref{eq:amp}.
+
+The constants are chosen in the following order. First $I$; then a number $\Lambda$ that depends only on $I$ and comes from an energy estimate (Section~\ref{sec:exact}); then an integer $m\ge2$ with
+\begin{equation}\label{eq:m}
+(m+1)\,\lambda_-\ge\Lambda+2 ;
+\end{equation}
+then, with $4\gap:=\min_{2\le n\le m}\min_{q\in I}\big(n\lambda(q)-\beta_n(q)\big)>0$, the number
+\begin{equation}\label{eq:eta}
+\eta=\min\big(\tfrac18\lambda_-,\gap\big);
+\end{equation}
+then the constants in the lemmas of this section for $1\le n\le m$, among them $\eps_0$; finally $\theta$. The letter $C$ denotes constants that depend on these choices, but not on $\eps\le\eps_0$, $\delta$, $\tau$ or $q\in I$. They may change from line to line.
+
+\subsection{Resolvents, uniformly in the viscosity}\label{sec:resolvent}
+Let $1\le n\le m$, $q\in I$ and $0\le\eps\le1$. Write
+\[
+\Ac_\eps=-inB_q+\eps(\partial_Y^2-n^2),\qquad\Cc\,\omega=in\,B_q''\,(\partial_Y^2-n^2)^{-1}\omega,\qquad L_\eps=\Ac_\eps+\Cc .
+\]
+For $\eps>0$ the domain is $H^2(\RR)$. $\Ac_\eps$ is maximal dissipative, so it generates a semigroup of contractions and
+\begin{equation}\label{eq:dissip}
+\norm{(z-\Ac_\eps)^{-1}}\le\frac1{\re z}\qquad(\re z>0).
+\end{equation}
+$\Cc$ is compact on $L^2(\RR)$; $\Cc$ and its adjoint $\Cc^*\omega=-in\,(\partial_Y^2-n^2)^{-1}(B_q''\omega)$ map $L^2(\RR)$ to $H^2(\RR)$, with norms bounded by $C$. Let
+\[
+\Kc_\eps(z)=(z-\Ac_\eps)^{-1}\Cc,\qquad\Kc_\eps^\dagger(z)=\Cc\,(z-\Ac_\eps)^{-1} .
+\]
+Then $z-L_\eps=(z-\Ac_\eps)(1-\Kc_\eps(z))$.
+
+\begin{lemma}\label{lem:resolvent}
+For $\re z\ge\eta$, $q\in I$ and $0\le\eps\le1$
+\begin{equation}\label{eq:Kbound}
+\norm{\Kc_\eps(z)}\le\frac C{\abs z},\qquad\norm{\Kc_\eps(z)-\Kc_0(z)}+\norm{\Kc^\dagger_\eps(z)-\Kc^\dagger_0(z)}\le C\eps .
+\end{equation}
+There are $\eps_0$ and $M$ such that for $0\le\eps\le\eps_0$ and $q\in I$
+\begin{equation}\label{eq:resolvent}
+\norm{(1-\Kc_\eps(z))^{-1}}\le M,\qquad\norm{(z-L_\eps(q))^{-1}}\le\frac M\eta
+\end{equation}
+\begin{enumerate}
+\item for $n=1$, if $\re z\ge\eta$ and $\abs{z-\lambda(q)}\ge\frac12\lambda_-$;
+\item for $2\le n\le m$, if $\re z\ge\beta_n(q)+\eta$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We have $z\,\Kc_\eps=\Cc+(z-\Ac_\eps)^{-1}\Ac_\eps\Cc$, and $\Ac_\eps\Cc$ is bounded on $L^2(\RR)$, since $\Cc$ maps to $H^2(\RR)$. This and \eqref{eq:dissip} give the first bound. Next,
+\[
+\Kc_\eps-\Kc_0=\eps\,(z-\Ac_\eps)^{-1}(\partial_Y^2-n^2)(z-\Ac_0)^{-1}\Cc .
+\]
+$(z-\Ac_0)^{-1}$ is multiplication by $(z+inB_q)^{-1}$, a function that is bounded with its derivatives, uniformly for $\re z\ge\eta$. So it preserves $H^2(\RR)$, and the norm is at most $C\eps$. Likewise
+\[
+\Kc^\dagger_\eps-\Kc^\dagger_0=\eps\,\Cc(z-\Ac_0)^{-1}(\partial_Y^2-n^2)(z-\Ac_\eps)^{-1} ,
+\]
+and $\Cc(z-\Ac_0)^{-1}(\partial_Y^2-n^2)$ extends to a bounded operator, because its adjoint $(\partial_Y^2-n^2)(\bar z-\Ac_0^*)^{-1}\Cc^*$ is bounded: $\Cc^*$ maps to $H^2(\RR)$, and the multiplication operator in the middle preserves $H^2(\RR)$. This proves \eqref{eq:Kbound}.
+
+$\Kc_0(z)$ is compact. So $1-\Kc_0(z)$ is invertible unless there is $\omega\ne0$ with $\omega=\Kc_0(z)\omega$, that is $L_0\omega=z\omega$. The set of all $(z,q)$ described in (i), or in (ii), is closed, since $\lambda$ and $\beta_n$ are continuous, and by Section~\ref{sec:scaling} it contains no eigenvalue. $\Kc_0(z)$ is continuous in $(z,q)$ in the operator norm. By \eqref{eq:Kbound} $\norm{\Kc_0(z)}\le\frac12$ for large $\abs z$, and the remaining part of the set is compact. So $\norm{(1-\Kc_0(z))^{-1}}\le\frac12M$ on the whole set, with some $M$. By the second bound in \eqref{eq:Kbound} the same holds with $M$ for $\Kc_\eps$, if $\eps\le\eps_0$ and $\eps_0$ is small. The last statement follows from $(z-L_\eps)^{-1}=(1-\Kc_\eps)^{-1}(z-\Ac_\eps)^{-1}$.
+\end{proof}
+
+\subsection{The growing mode with viscosity}
+Let $n=1$. For $q\in I$ and $\eps\le\eps_0$ let
+\[
+P_\eps(q)=\frac1{2\pi i}\oint_{\abs{z-\lambda(q)}=\lambda_-/2}(z-L_\eps(q))^{-1}\,dz .
+\]
+The circle and its interior are in $\re z\ge\frac32\lambda_->\eta$, because $\lambda\ge2\lambda_-$.
+
+\begin{lemma}\label{lem:projection}
+If $\eps_0$ is small, then for $\eps\le\eps_0$ and $q\in I$ the projection $P_\eps(q)$ has rank one and $\norm{P_\eps(q)-P_0(q)}\le C\eps$. The corresponding eigenvalue $\lambda_\eps(q)$ of $L_\eps(q)$ is real and satisfies
+\[
+\abs{\lambda_\eps(q)-\lambda(q)}\le C\eps,\qquad\lambda_\eps(q)\ge\lambda_- .
+\]
+$P_\eps$ and $\lambda_\eps$ are continuously differentiable in $q$, and $\norm{\partial_qP_\eps}+\abs{\partial_q\lambda_\eps}\le C$.
+\end{lemma}
+
+\begin{proof}
+From $(z-L_\eps)^{-1}=(1-\Kc_\eps)^{-1}(z-\Ac_\eps)^{-1}$ and $(1-\Kc_\eps)^{-1}=1+\Kc_\eps+\Kc_\eps(1-\Kc_\eps)^{-1}\Kc_\eps$ we get
+\[
+(z-L_\eps)^{-1}=(z-\Ac_\eps)^{-1}+\Kc_\eps(z-\Ac_\eps)^{-1}+\Kc_\eps(1-\Kc_\eps)^{-1}\Ec_\eps,\qquad
+\Ec_\eps=(z-\Ac_\eps)^{-1}\Cc(z-\Ac_\eps)^{-1}.
+\]
+The first two terms are analytic inside the circle and do not contribute to $P_\eps$. This is important, since they do not converge in norm for $\eps\to0$. In the third term everything converges: by \eqref{eq:dissip} and \eqref{eq:Kbound}
+\[
+\Ec_\eps-\Ec_0=(z-\Ac_\eps)^{-1}\big(\Kc^\dagger_\eps-\Kc^\dagger_0\big)+\big(\Kc_\eps-\Kc_0\big)(z-\Ac_0)^{-1}=O(\eps).
+\]
+So $\norm{P_\eps-P_0}\le C\eps$. Projections with a distance less than $1$ have the same rank, and $P_0(q)$ has rank one. The eigenvalue $\lambda_\eps$ is real, because $\Pc$ commutes with $L_\eps$, so the spectrum is symmetric, and the circle is symmetric, too.
+
+Let $\phi_q$ and $\phi_q^*$ be eigenfunctions of $L_0(q)$ and $L_0(q)^*$ for the eigenvalue $\lambda(q)$ with $\norm{\phi_q}=1$ and $\langle\phi_q,\phi_q^*\rangle=1$. This is possible since the eigenvalue is simple; $P_0=\langle\,\cdot\,,\phi_q^*\rangle\phi_q$, so $\norm{\phi_q^*}=\norm{P_0}\le C$. Moreover $(\lambda-inB_q)\phi_q^*=\Cc^*\phi_q^*$ with $n=1$, so $\phi_q^*$ is bounded in $H^2(\RR)$. Now
+\[
+\lambda_\eps\langle P_\eps\phi_q,\phi_q^*\rangle=\langle L_\eps P_\eps\phi_q,\phi_q^*\rangle=\big\langle P_\eps\phi_q,(L_0^*+\eps(\partial_Y^2-1))\phi_q^*\big\rangle=\lambda\langle P_\eps\phi_q,\phi_q^*\rangle+O(\eps)
+\]
+and $\langle P_\eps\phi_q,\phi_q^*\rangle=1+O(\eps)$. So $\abs{\lambda_\eps-\lambda}\le C\eps$, and $\lambda_\eps\ge\lambda_-$ for small $\eps_0$.
+
+Only the bounded operators $B_q$ and $\Cc$ in $L_\eps(q)$ depend on $q$. They are continuously differentiable in $q$ in the operator norm, with bounded derivatives. For $q$ near a fixed $q'$ the circle may be taken independent of $q$, so $\partial_qP_\eps=\frac1{2\pi i}\oint(z-L_\eps)^{-1}(\partial_qL_\eps)(z-L_\eps)^{-1}dz$ is bounded by \eqref{eq:resolvent}. The same holds for $\lambda_\eps P_\eps=\frac1{2\pi i}\oint z\,(z-L_\eps)^{-1}dz$. With the fixed functions $\phi=\phi_{q'}$ and $\phi^*=\phi_{q'}^*$
+\[
+\lambda_\eps(q)=\frac{\langle\lambda_\eps P_\eps(q)\phi,\phi^*\rangle}{\langle P_\eps(q)\phi,\phi^*\rangle}
+\qquad\text{for $q$ near $q'$},
+\]
+and the denominator is $1+O(\eps)\ge\frac12$ at $q=q'$. So $\lambda_\eps$ is continuously differentiable near $q'$, and $\abs{\partial_q\lambda_\eps(q')}\le C$.
+\end{proof}
+
+\subsection{Semigroups}
+The next lemma is the theorem of Gearhart and Pr\"uss in a quantitative form \cite{Pruess1984,HelfferSjoestrand2010}. We include a proof, because we need the constant to be uniform.
+
+\begin{lemma}\label{lem:GP}
+Let $e^{\tau\Gc}$ be a strongly continuous semigroup on a Hilbert space with $\norm{e^{\tau\Gc}}\le e^{\omega_0\tau}$, let $0<\beta<\omega_0$, and let $\norm{(z-\Gc)^{-1}}\le M_1$ for all $z$ with $\re z\ge\beta$. Then
+\[
+\norm{e^{\tau\Gc}}\le e^{\omega_0}\big(1+(\omega_0+1)M_1\big)\,e^{\beta\tau}\qquad(\tau\ge0).
+\]
+\end{lemma}
+\begin{proof}
+Let $a=\omega_0+1$. The function $s\mapsto(a+is-\Gc)^{-1}x$ is the Fourier transform of $e^{-a\tau}e^{\tau\Gc}x$, $\tau\ge0$. So by Plancherel its $L^2$ norm squared is at most $2\pi\int_0^\infty e^{-2\tau}d\tau\,\norm x^2=\pi\norm x^2$. For $\beta\le b\le a$
+\[
+(b+is-\Gc)^{-1}x=\big[1+(a-b)(b+is-\Gc)^{-1}\big](a+is-\Gc)^{-1}x ,
+\]
+so the $L^2$ norm in $s$ is at most $(1+aM_1)\sqrt\pi\norm x$ on each of these lines. Therefore $(z-\Gc)^{-1}x$ belongs to the Hardy space of the half plane $\re z>\beta$. By the theorem of Paley and Wiener it is the Laplace transform of a function $f$ with $e^{-\beta\tau}f\in L^2(0,\infty)$, and $f(\tau)=e^{\tau\Gc}x$ by uniqueness. By Plancherel
+\[
+\int_0^\infty e^{-2\beta\tau}\norm{e^{\tau\Gc}x}^2\,d\tau\le\tfrac12(1+aM_1)^2\norm x^2 .
+\]
+For $\tau\ge1$ and $s\in[\tau-1,\tau]$ we have $\norm{e^{\tau\Gc}x}\le e^{\omega_0}\norm{e^{s\Gc}x}$. Square this, integrate over $s$, and use $1\le e^{2\beta\tau}e^{-2\beta s}$. For $\tau\le1$ the claim is clear.
+\end{proof}
+
+For $n=1$ let $L_\eps^\perp=L_\eps(1-P_\eps)=L_\eps-\lambda_\eps P_\eps$.
+
+\begin{lemma}\label{lem:semi}
+For $\eps\le\eps_0$, $q\in I$ and $\tau\ge0$
+\begin{align*}
+\norm{e^{\tau L_\eps(q)}}&\le C\,e^{(\beta_n(q)+\eta)\tau}&&\text{for }2\le n\le m,\\
+\norm{e^{\tau L_\eps^\perp(q)}}&\le C\,e^{\eta\tau},\qquad\norm{e^{\tau L_\eps(q)}}\le C\,e^{\lambda_\eps(q)\tau}&&\text{for }n=1 .
+\end{align*}
+\end{lemma}
+\begin{proof}
+$\Ac_\eps$ generates contractions, and $\Cc$ and $\lambda_\eps P_\eps$ are bounded. So $\norm{e^{\tau\Gc}}\le e^{\omega_0\tau}$ for $\Gc=L_\eps(q)$ and $\Gc=L_\eps^\perp(q)$, with one number $\omega_0>\eta+\max\beta_n$ for all $n$, $q$ and $\eps$. For $2\le n\le m$ apply Lemma~\ref{lem:GP} with $\beta=\beta_n(q)+\eta$ and \eqref{eq:resolvent}. For $n=1$ and $\Gc=L_\eps^\perp$ the resolvent is
+\[
+(z-L_\eps^\perp)^{-1}=(z-L_\eps)^{-1}(1-P_\eps)+z^{-1}P_\eps .
+\]
+It is bounded for $\re z\ge\eta$: outside the circle by \eqref{eq:resolvent}, and inside the circle the first term is analytic and bounded by its maximum on the circle. So $\beta=\eta$ is allowed. The last bound follows from $e^{\tau L_\eps}=e^{\lambda_\eps\tau}P_\eps+e^{\tau L_\eps^\perp}(1-P_\eps)$ and $\eta<\lambda_-\le\lambda_\eps$.
+\end{proof}
+
+\subsection{Slow change of the layer}
+Now $q=q(\tau)$ with $\dot q=2\eps/q$. The operators $L_\eps(q(\tau))$ and $L^\perp_\eps(q(\tau))$ are the fixed operator $\eps(\partial_Y^2-n^2)$ plus bounded operators that depend on $\tau$ in a continuously differentiable way in the operator norm. So they generate evolution families $\Phi(\tau,\sigma)$, $0\le\sigma\le\tau\le\tau_1$ \cite{Pazy1983}. Let
+\begin{equation}\label{eq:mu}
+\mu(\tau)=\exp\int_0^\tau\lambda_\eps(q(s))\,ds .
+\end{equation}
+
+\begin{lemma}\label{lem:slow}
+If $\eps_0$ is small, then for $\eps\le\eps_0$ and $0\le\sigma\le\tau\le\tau_1$ the norm of $\Phi(\tau,\sigma)$ is at most
+\begin{align*}
+&C\exp\int_\sigma^\tau\big(\beta_n(q(s))+2\eta\big)ds&&\text{for }L_\eps\text{ with }2\le n\le m,\\
+&C\,e^{2\eta(\tau-\sigma)}&&\text{for }L_\eps^\perp,\ n=1,\\
+&C\,\frac{\mu(\tau)}{\mu(\sigma)}\,e^{2\eta(\tau-\sigma)}&&\text{for }L_\eps,\ n=1 .
+\end{align*}
+\end{lemma}
+\begin{proof}
+Let $\beta(q)$ be the rate in Lemma~\ref{lem:semi}, that is $\beta_n(q)+\eta$, $\eta$ or $\lambda_\eps(q)$, and let $C_2\ge1$ be the constant there. Consider an interval of length $\ell$ that starts at $\sigma'$, and let $\bar q=q(\sigma')$. On it $\abs{q-\bar q}\le2\eps\ell/q_0$, so the generator differs from the one at $\bar q$ by a bounded operator of norm at most $C\eps\ell$. Duhamel's formula and Gronwall's lemma give
+\[
+\norm{\Phi(\sigma'+s,\sigma')}\le C_2\exp\big((\beta(\bar q)+C_3\eps\ell)\,s\big),\qquad0\le s\le\ell .
+\]
+The rates are continuous in $q\in I$, uniformly in $\eps$; let $\varpi$ be a common modulus of continuity. Then $\beta(\bar q)\,s\le\int_{\sigma'}^{\sigma'+s}\beta(q(s'))\,ds'+\varpi(C\eps\ell)\,s$. First choose $\ell$ so large that $C_2\le e^{\eta\ell/2}$, then $\eps_0$ so small that $C_3\eps_0\ell+\varpi(C\eps_0\ell)\le\frac12\eta$. Then an interval of length $\ell$ contributes at most the factor $\exp(\int\beta+\eta\ell)$. Divide $[\sigma,\tau]$ into intervals of length $\ell$ and one shorter one, which contributes an additional factor $C_2$. The product is at most $C_2\exp\int_\sigma^\tau(\beta+\eta)$.
+\end{proof}
+
+\subsection{The growing solution}\label{sec:growing}
+Let $n=1$, and let $\omega$ be the solution of
+\begin{equation}\label{eq:lin}
+\partial_\tau\omega=L_\eps(q(\tau))\,\omega,\qquad\omega(0)=\phi_{q_0},
+\end{equation}
+where $\phi_{q_0}$ is the eigenfunction of $L_0(q_0)$ with $\norm{\phi_{q_0}}=1$. By \eqref{eq:ray} $\phi_{q_0}$ is the stream function times a smooth function with the decay of a Gaussian, and the stream function decays exponentially.
+
+\begin{proposition}\label{prop:growing}
+If $\eps_0$ is small, then for $\eps\le\eps_0$ and $0\le\tau\le\tau_1$:
+\begin{enumerate}
+\item\label{gr:mu} $C^{-1}\mu(\tau)\le\norm{\omega(\tau)}\le C\mu(\tau)$, and
+\begin{equation}\label{eq:mutoG}
+C^{-1}\mu(\tau)\le\exp\Big(\frac1{2\eps}\int_{q_0}^{q(\tau)}G(q)\,dq\Big)\le C\mu(\tau) .
+\end{equation}
+\item\label{gr:H} $\norm{\omega(\tau)}_{H^j(\RR)}\le C_j\,\mu(\tau)$ for all $j\ge0$.
+\item\label{gr:local} Let $w^{(1)}$ be the velocity field on $\mathbb S$ with the vorticity $2\re(e^{iX}\omega)$. Then
+\[
+C^{-1}\mu(\tau)\le\norm{w^{(1)}(\tau)}_{L^2(\abs Y\le1)}\le\norm{w^{(1)}(\tau)}_{L^2(\mathbb S)}\le C\mu(\tau) .
+\]
+\end{enumerate}
+\end{proposition}
+
+So the error in the exponent of \eqref{eq:amp} is bounded, although the exponent itself is of order $1/\eps$.
+
+\begin{proof}
+\ref{gr:mu} Let $p=P_\eps(q)\omega$ and $g=\omega-p$. As $P_\eps$ commutes with $L_\eps$,
+\[
+\dot p=\lambda_\eps\,p+\dot q\,(\partial_qP_\eps)\omega,\qquad\dot g=L_\eps^\perp g-\dot q\,(\partial_qP_\eps)\omega ,
+\]
+and $\norm{g(0)}=\norm{(P_0-P_\eps)\phi_{q_0}}\le C\eps$, $\norm{p(0)}=1+O(\eps)$. As long as $\norm g\le\norm p$, we have $\norm\omega\le2\norm p$, so $\abs{\frac d{d\tau}\ln\norm p-\lambda_\eps}\le C\eps$. Since $\eps\tau\le\eps\tau_1\le C$, this gives $C^{-1}\mu\le\norm p\le C\mu$. By Duhamel's formula and Lemma~\ref{lem:slow}
+\[
+\norm{g(\tau)}\le C\eps\,e^{2\eta\tau}+C\eps\int_0^\tau e^{2\eta(\tau-\sigma)}\mu(\sigma)\,d\sigma\le C\eps\,\mu(\tau),
+\]
+because $\mu(\sigma)\le e^{-\lambda_-(\tau-\sigma)}\mu(\tau)$ and $2\eta\le\frac14\lambda_-$. For small $\eps_0$ this is at most $\frac12\norm{p(\tau)}$. So $\norm g\le\norm p$ remains true up to $\tau_1$. The bound \eqref{eq:mutoG} follows from \eqref{eq:exponent}, $\abs{\lambda_\eps-\lambda}\le C\eps$ and $\eps\tau_1\le C$.
+
+\ref{gr:H} Apply $\partial_Y^j$ to \eqref{eq:lin}:
+\[
+\partial_\tau\partial_Y^j\omega=\Ac_\eps\,\partial_Y^j\omega+[\partial_Y^j,\Ac_\eps]\,\omega+\partial_Y^j\Cc\,\omega .
+\]
+The commutator contains only derivatives of $\omega$ of order at most $j-1$, and $\Cc$ gains two derivatives. So the last two terms are at most $C_j\norm\omega_{H^{j-1}}$ for $j\ge1$. $\Ac_\eps$ generates contractions; for the evolution with $q=q(\tau)$ this also holds, since each $\Ac_\eps(q)$ is dissipative. As $\int_0^\tau\mu\le\mu(\tau)/\lambda_-$, the claim follows by induction on $j$.
+
+\ref{gr:local} The component $w_2^{(1)}$ is $2\re(ie^{iX}\psi)$ with $\psi=(\partial_Y^2-1)^{-1}\omega$, and its $L^2$ norm squared over $\abs Y\le1$ is $4\pi\int_{-1}^1\abs\psi^2dY$. Let $\psi_q$ be the stream function of $\phi_q$. It does not vanish identically on $[-1,1]$, since it solves a linear differential equation of second order. The number $\int_{-1}^1\abs{\psi_q}^2$ depends only on the range of $P_0(q)$ and is continuous in $q$, so it is bounded below by a positive constant on $I$. By \ref{gr:mu} and Lemma~\ref{lem:projection} $\omega$ differs from $P_0p$, a multiple of $\phi_q$ with a norm between $C^{-1}\mu$ and $C\mu$, by at most $C\eps\mu$. So the lower bound holds for small $\eps_0$. The upper bounds are clear.
+\end{proof}

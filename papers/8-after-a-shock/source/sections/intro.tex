@@ -1,0 +1,119 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}
+Smooth data for Einstein's equations with a perfect fluid have a unique maximal smooth development \cite{FouresBruhat1958,ChoquetBruhatGeroch1969}. It can end after a finite time because a shock forms, see \cite{Paper2}. Beyond that one needs weaker solutions, and then the data need not determine the future: in \cite{Paper2,Companion} it is shown that there are $C^\infty$ data with a continuum of developments after the shock, among them sets of spherically symmetric data that are open if the data are fixed outside a shell. All of them have $C^{1,1}$ metrics, satisfy Einstein's equations almost everywhere, conserve energy and momentum, and obey the second law. One of them is the ordinary solution with a smooth shock front. The others contain regions in which the velocity of the fluid is continuous, but oscillates on arbitrarily small scales.
+
+A perfect fluid is an idealisation. Real matter has a finer structure that the equations of the perfect fluid leave out, and one expects that it selects the future. So we ask: \emph{which properties of a finer theory select the future of the perfect fluid after a shock?} We examine four candidates: the general principles, exact symmetry, maximal entropy production, and ordinary viscosity.
+
+\subsection{Results}
+\emph{With gravity.} A \emph{finer theory} in this paper is the theory $\Mod_C$ of Section~\ref{sec:models}: the perfect fluid with its exact law, together with $75$ massless scalar fields $\psi$ that are damped by the fluid with a friction matrix $C(\psi)\ge0$. It is covariant, causal and local, it conserves energy and momentum, the energy of the additional fields is positive, the second law holds at every state of the theory, and smooth data with values of $\psi$ at which $C$ is smooth have a unique maximal smooth development. If $|p|\le\eps$, as for radiation, the whole matter satisfies the dominant energy condition. For constant $\psi$ it is the perfect fluid.
+
+\begin{mainthm}[the general principles do not select]\label{thm:A}
+Consider either of the following families of futures of fixed $C^\infty$ data for Einstein's equations with a perfect fluid.
+\begin{itemize}
+\item Radiation, $p=\frac13\eps$, and the spherically symmetric data of \cite[Theorem~A]{Paper2}, which are open among the spherically symmetric data that are equal to a background outside a shell; the ordinary solution with its shock, and a continuum of the futures constructed there, which is described in Corollary~\textup{\ref{cor:application}(i)}.
+\item A smooth law with $0<p'<1$ and $(\eps+p)p''+2p'(1-p')>0$, and data for it of one of two kinds: those of \cite[Theorem~5.6]{Paper2} on a $C^\infty$ background with positive density, which are open in the same sense, or those of \cite[Theorem~5.3]{Paper2} on a shell $r_1\le r\le r_2$, which are open among all $C^\infty$ spherically symmetric data that are given as functions of the area radius $r$ on this shell and satisfy $2m<r$, where $m$ is the mass function, and which exist for every such law; here the initial surface is the smaller open shell of that theorem; the ordinary solution with its shock, and the continuum of futures of \cite[Corollary~3.20]{Companion}.
+\end{itemize}
+There is \textbf{one} finer theory $\Mod_C$, $C\in C^\infty(\RR^{75}\setminus\{0\})$, such that every future of the family is the limit of smooth solutions of $\Mod_C$ on neighbourhoods of larger and larger compact sets, with data on compact parts of the initial surface. Each of them is, up to isometry, the only smooth solution in the domain of dependence of its data, and every compact set after the initial surface lies in these domains from some index on. All these data converge, with all derivatives on compact sets, to the given data and $\psi=0$. On every compact set after the initial surface the metrics converge in $C^1$ and the currents in $L^1$, and the stress of $\psi$ tends to $0$ in $L^1$.
+
+For finitely many futures in the class $\Ff$ of Definition~\textup{\ref{def:F}} the initial data of the metric are exactly the given ones, the data that lead to different futures differ only by small constants added to $\psi$, and the fluid converges locally uniformly off a singular set of measure zero, also inside the rough regions.
+\end{mainthm}
+
+This is contained in Theorems~\ref{thm:many} and~\ref{thm:onetheory} and Corollary~\ref{cor:application}. So covariance, causality, the conservation laws, positive energy of the additional fields, the second law and a well-posed smooth initial value problem, for the fluid and for a finer theory, do not decide between the shock and the rough futures. The theories $\Mod_C$ are made for this purpose, and they are not proposed as physics. Nevertheless the principles that they obey are not empty.
+
+\begin{mainthm}[before the shock they do select]\label{thm:B}
+As long as the solution of the perfect fluid is $C^1$, with a $C^2$ metric, it is the only limit of finer theories with additional stress of positive energy and with the second law, provided that the data converge, the approximations are bounded, with metrics bounded in $C^1$, and all of them satisfy one common gauge condition. The friction may be unbounded, and $T^\psi\to0$ need not be assumed after the initial surface.
+\end{mainthm}
+
+The exact statement is Theorem~\ref{thm:before}. The next result shows what the finer theories of Theorem~\ref{thm:A} must violate: the symmetry of the data.
+
+\begin{mainthm}[exact symmetry excludes the rough futures]\label{thm:C}
+Let data for Einstein's equations with a perfect fluid be spherically symmetric, and consider a covariant theory, with any matter, with at most one maximal solution for given data up to isometries that fix the initial surface. If its data, those of all fields included, are spherically symmetric, its solutions do not converge, uniformly with bounded first derivatives of the metrics on compact sets, to any of the following futures:
+\begin{enumerate}
+\item the futures with bursts behind a radiation shock of \cite[Theorem~3.7]{Paper2} with cells in a small region;
+\item the futures of \cite[Corollary~3.20]{Companion}, if in their construction the approximation is fine enough.
+\end{enumerate}
+The same holds for every future that is close enough in $C^1$ to a symmetric metric with a larger pressure along the orbits \textup{(}Theorem~\textup{\ref{thm:symmetry})}.
+\end{mainthm}
+
+\emph{In flat space.} Here we examine two principles that are used for shocks.
+
+\begin{mainthm}[entropy production]\label{thm:D}
+Consider a plane shock, or two plane shocks that leave a state at rest between them, in flat space. \emph{Averaged futures} of the same data are defined in Section~\textup{\ref{sec:averaged}}: they obey the conservation laws, the second law and an inequality that leaves room for irregular motion on small scales. Exact solutions with the second law that are periodic along the front, with values in a compact set of states, belong to them.
+\begin{enumerate}
+\item For every law with $0<c_s<1$ the ordinary solution produces at least as much entropy as every averaged future that does not overtake its fronts, at every time and for every observer that moves along the normal of the shock, and strictly more at almost every time at which the two are different.
+\item For radiation and a shock of \emph{any} strength there are infinitely many bounded exact solutions with the same data that satisfy the second law and produce more entropy than the ordinary solution, by a fixed amount per area and time and for all these observers with velocities in a given compact set. They vary along the front, and their fronts are faster than the shock by an amount that can be as small as one likes.
+\end{enumerate}
+\end{mainthm}
+
+So for a radiation fluid the rule \emph{the future produces as much entropy as possible} never gives an ordinary plane shock, if it is applied to all bounded solutions. The solutions in (ii) depend on a space variable along the front. About the flows that depend only on $t$ and $x$ we prove nothing beyond (i), and among them the rule may be right.
+
+\begin{mainthm}[viscosity]\label{thm:E}
+In flat space, in three space dimensions, let a law with $0<p'<1$ and $(\eps+p)p''+2p'(1-p')>0$ be given, and consider the covariant viscous theory \eqref{eq:D}, in which nothing propagates faster than light. The viscous profiles of sufficiently weak plane shocks are stable for all times under perturbations that depend on all three variables, and the size of the admitted perturbations does not depend on the strength of the shock. If the viscosity $\nu$ tends to $0$ and the data are the viscous profile with noise of size $\nu^a$, $a>\frac52$, on a scale not smaller than $\nu$, then the solutions tend to the ordinary shock.
+\end{mainthm}
+
+The precise statements are Theorems~\ref{thm:keep}, \ref{thm:lose}, \ref{thm:stable} and~\ref{thm:select}. For weak radiation shocks Theorems~\ref{thm:D} and~\ref{thm:E} contradict each other as rules of selection: the limit of small viscosity is not the solution that makes the most entropy (Corollary~\ref{cor:contradict}).
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Principle&What is proved&Where\\
+\midrule
+conservation laws, causality, positive energy,&do not select after the shock&with gravity\\
+second law, unique smooth developments&do select before it, in a common gauge&with gravity\\[2pt]
+exact symmetry and uniqueness&exclude the known rough futures$^*$&with gravity\\[2pt]
+most entropy, front not overtaken&selects the shock&flat space\\
+most entropy, without this condition&rejects every plane shock in radiation$^\dagger$&flat space\\[2pt]
+viscosity \eqref{eq:D}, small noise&selects weak plane shocks&flat space\\
+\bottomrule
+\end{tabular}
+\vspace{7pt}
+\caption{The results of this paper. No principle is shown here to select the ordinary shock with gravity. $^*$If they are constructed finely enough, see Theorem~\ref{thm:C}; for bursts in a small region this is not needed. $^\dagger$The better solutions vary along the front.}\label{tab:results}
+\end{table}
+
+\subsection{What should be known at once}\label{sec:caveats}
+\begin{itemize}
+\item \emph{The finer theories of Theorem~\ref{thm:A} are made for the purpose.} The $75$ fields label the events, so that the friction can be prescribed event by event. The function $C$ is unbounded near $\psi=0$, and this cannot be avoided for theories $\Mod_C$ if the approximating states stay in compact sets (Proposition~\ref{prop:limits}). Nothing is claimed about a theory with finitely many constants or a bounded coupling.
+\item \emph{The approximating solutions are not complete in space.} In Theorem~\ref{thm:A} they are constructed near compact sets that exhaust the spacetime after the initial surface, with data on compact parts of this surface. We do not extend these data to the whole initial surface, and nothing is claimed about solutions of $\Mod_C$ with complete data. Uniqueness means uniqueness up to isometry in the domain of dependence. The given futures themselves are known only for a time after the formation of the shock that may be short.
+\item \emph{At the limit data themselves the finer theories decide nothing.} The uniqueness in Theorem~\ref{thm:A} is uniqueness for the approximating data. $\Mod_C$ is singular at $\psi=0$, and at every constant $\psi$ at which $C$ is smooth it has all the futures of the perfect fluid (Remark~\ref{rem:limitdata}).
+\item \emph{Theorem~\ref{thm:B} does not cover ordinary viscosity}, because viscous stress has no sign, and it assumes a common gauge.
+\item \emph{Symmetry excludes, and it does not select.} Theorem~\ref{thm:C} does not say that a limit exists or that it is the ordinary solution. It concerns theories whose data are exactly symmetric, and does not apply if the data of any field contain noise, however small.
+\item \emph{There is no positive criterion with gravity in this paper.} Theorems~\ref{thm:D} and~\ref{thm:E} are theorems on flat space. We expect that ordinary viscosity selects the ordinary shock also with gravity, but we do not prove it.
+\item \emph{Theorem~\ref{thm:E} is limited} to weak plane shocks, to one viscous theory, to data near the viscous profile, and to noise below a power of the viscosity. For $c_s^2>\frac13$ this theory has a negative bulk viscosity and is only a regularisation.
+\item \emph{The condition on the front in Theorem~\ref{thm:D}(i) is circular as a criterion}, since it uses the solution that is to be selected.
+\item \emph{We do not claim that nature does not select}, or that the rough futures occur.
+\item \emph{The proofs were developed with an AI system, and no human expert has checked them.} The application of Theorem~\ref{thm:A} to the Einstein--Euler equations and Theorem~\ref{thm:C} for the known futures depend on the preprints \cite{Paper1,Paper2,Companion}, which have not been refereed (Section~\ref{sec:ai}). Theorems~\ref{thm:many}, \ref{thm:onetheory}, \ref{thm:before}, \ref{thm:symmetry} and everything on flat space do not depend on them.
+\end{itemize}
+
+\subsection{Ideas of the proofs}
+\emph{Theorem \ref{thm:A}.} A tensor of the form $\sum_kd\psi_k\,d\psi_k$ is an arbitrary positive semidefinite tensor, by the theorem of Nash on isometric embeddings. In the form $\frac1{8\pi}\Ric-(\Tf-\frac12g\tr\Tf)=\sum_kd\psi_k\,d\psi_k$ Einstein's equations of $\Mod_C$ therefore ask for one sign only. We average a given future over diffeomorphisms. Then the metric and the current are smooth, the second law still holds, and the left side is bounded and small away from the shocks, but it has no sign. Two corrections give it the sign: we take away a small part of the fluid everywhere, and we add thin sheets of dust along the shocks. The friction $C$ is then read off from the solution: a positive matrix can give every force that produces entropy. For the data not to depend on the target we need that the embedding is free in the sense of Nash, and for a single theory we use that $\Mod_C$ depends on the position in the $\psi$-space, which is free of energy: different targets, and larger and larger compact sets, have their places at different points that tend to $0$.
+
+\emph{Theorem \ref{thm:B}} uses a relative entropy, in which the positive energy of the additional stress has the right sign, together with the energy estimate for the metric in a wave gauge.
+
+\emph{Theorem \ref{thm:C}.} With gravity solutions are unique only up to isometry, and the isometries of the approximations might degenerate in the limit. They do not, because an isometry satisfies an ordinary differential equation along curves. The limit then has local rotations, and by Brouwer's theorem almost every point is fixed by one of them. At a fixed point the energy tensor is invariant under a rotation, so the fluid cannot move along the orbits. But without this motion a rough future does not have the energy tensor that it needs.
+
+\emph{Theorem \ref{thm:D}.} The first part is a pointwise inequality for the relative entropy current. For the second part the front is split into two fronts with almost the same speed, and the state between them has more entropy than the mean by convexity. The conservation laws are restored in a wide wedge behind the front, at a cost of second order. The averaged solution is replaced by exact ones with a lemma of Chiodaroli, De Lellis and Kreml \cite{ChiodaroliDeLellisKreml2015}.
+
+\emph{Theorem \ref{thm:E}} is proved with an energy in $\dot H^{-1}$, whose weight uses that a shock compresses the sound wave by which it is carried.
+
+\subsection{Relation to earlier work, and what is new}\label{sec:earlier}
+\emph{Non-uniqueness after shocks.} De Lellis and Sz\'ekelyhidi \cite{DeLellisSzekelyhidi2009,DeLellisSzekelyhidi2010} showed by convex integration that bounded solutions of the Euler equations are not unique, even with entropy conditions, and Chiodaroli, De Lellis and Kreml \cite{ChiodaroliDeLellisKreml2015} that this happens for the isentropic Euler equations in two dimensions with data that consist of two constant states. For Einstein's equations the method was developed by the author in \cite{Paper1}, and applied to shocks in \cite{Paper2,Companion}.
+
+\emph{Selection by regularisation.} For ordinary differential equations and for passive scalars it is known that a regularisation may select, or may have several limits \cite{CiampaCrippaSpirito2020,DeLellisGiri2020,ColomboCrippaSorella2022,HuysmansTiti2023}, and that for systems with finitely many degrees of freedom every non-trivial probability measure on the solutions can be reached by a suitable regularisation \cite{RuffenachSimonnetValade2025}. That one fixed deterministic law can follow every target, which sits in the initial value, is known for polynomial differential equations \cite{BournezPouly2020}. That additional fields can make every law covariant is an old remark of Kretschmann \cite{Kretschmann1918}. In Theorem~\ref{thm:A} the regularisation itself has to satisfy Einstein's equations, positive energy and the second law.
+
+\emph{Entropy.} The criterion is due to Dafermos \cite{Dafermos1973}, and relative entropy to Dafermos \cite{Dafermos1979} and DiPerna \cite{DiPerna1979}. For the isentropic Euler equations Chiodaroli and Kreml \cite{ChiodaroliKreml2014} found solutions that dissipate more than two shocks, for a range of exponents. Chiodaroli, Feireisl, Kreml and Markfelder \cite{ChiodaroliFeireislKremlMarkfelder2026} show that maximal entropy production can rule out a one-dimensional self-similar solution. Criteria of least action were examined in \cite{GimperleinEtAl2025,MarkfelderPellhammer2026,MarkfelderPellhammer2026b}.
+
+\emph{Viscosity.} That plane shocks are selected by vanishing Navier--Stokes viscosity was proved in \cite{ChenChengVasseurWang2026} in two dimensions, under a smallness of the transversal noise that is not explicit, and in \cite{WangYujie2026} for weak shocks in three dimensions; for the Burgers equation in several dimensions see \cite{ChenChengVasseurWang2026b}. The stability theorem of Huang and Xu \cite{HuangXu2026} is the source of our method. These fluids are not relativistic. LeFloch and Pascual-de-Zulueta \cite{LeFlochPascual2026} study a Lorentz invariant viscosity in one space dimension. Causal viscous theories of first order are due to Freist\"uhler and Temple \cite{FreistuehlerTemple2014,FreistuehlerTemple2017,FreistuehlerTemple2018} and to Bemfica, Disconzi, Noronha and Kovtun \cite{BemficaDisconziNoronha2022,Kovtun2019}; the stability of small profiles is proved in \cite{SroczinskiZumbrun2025} under a spectral assumption.
+
+To our knowledge the following is new.
+\begin{enumerate}
+\item Let a perfect fluid be coupled to additional fields of positive energy, such that the conservation laws and the second law hold and smooth data determine the smooth solution in their domain of dependence. Solutions of Einstein's equations with this matter can converge, on every compact set after the initial surface, to every one of a continuum of futures of the same data for the perfect fluid, and one theory suffices for all of them (Theorem~\ref{thm:A}).
+\item With the same signs the limit is unique before the shock, whatever the friction is (Theorem~\ref{thm:B}).
+\item For self-gravitating fluids exact symmetry excludes the known rough futures of symmetric data, if these are constructed finely enough, although solutions are determined only up to isometry (Theorem~\ref{thm:C}).
+\item For every barotropic law with $0<c_s<1$ a plane shock is optimal in entropy production among the averaged futures that do not overtake it. For a radiation fluid every plane shock, weak or strong, is beaten by exact solutions that vary along the front and overtake it by as little as one likes (Theorem~\ref{thm:D}).
+\item A covariant viscous theory in which nothing is faster than light selects weak plane shocks in three space dimensions, without a spectral assumption (Theorem~\ref{thm:E}).
+\end{enumerate}
+We searched the literature until 1 January 2027. Apart from the texts of the author named above we found nothing of this kind. This is a statement about our search.
+
+\emph{Order of the paper.} Section~\ref{sec:setting} contains the setting and the relative entropy. Theorem~\ref{thm:A} is proved in Section~\ref{sec:principles}, Theorem~\ref{thm:B} in Section~\ref{sec:before} and Theorem~\ref{thm:C} in Section~\ref{sec:symmetry}. Sections~\ref{sec:entropy} and~\ref{sec:viscosity} treat flat space. Section~\ref{sec:questions} lists open questions, and Section~\ref{sec:ai} says how the text was made and checked.

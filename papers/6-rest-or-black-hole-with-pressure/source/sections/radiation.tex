@@ -1,0 +1,74 @@
+\section{Radiation and other laws with \texorpdfstring{$p\ge\kappa\eps$}{p >= kappa epsilon}}\label{sec:radiation}
+
+In this section the law is any law with $p(0)=0$ and $0<dp/d\eps$, $\eps>0$ for positive density, and $n$ is its particle density, $\frac{dn}n=\frac{d\eps}{\eps+p}$. So $p$, $\eps$ and $w$ increase with $n$. We ask whether a body can rest on average, as in Section~\ref{sec:rest}, and end in vacuum.
+
+A \emph{static average next to vacuum} is a static, spherically symmetric metric $g_0$ for $r_1<r<\infty$ with the following properties. It is vacuum for $r>r_2$, and $C^1$ across $r_2$, which excludes a surface layer. For $r_1<r<r_2$ its energy tensor is $\diag(E,P,Q,Q)$ in the static frame, with continuous $E,Q$ and $P\in C^1$. There is a static current $J_0$ without flux through $r=r_2$, and a density $n>0$, such that \eqref{eq:sub1} and \eqref{eq:sub2} hold for $r_1<r<r_2$. Let $m$ be the mass function.
+
+\begin{theorem}\label{thm:rad}
+\begin{enumerate}
+\item\label{rad:smooth} Let $dp/d\eps\ge\kappa>0$ for small densities. Let a spherically symmetric solution of \eqref{eq:gas} with $n>0$ and $u$ of class $C^1$ fill a region with a timelike boundary at which $n\to0$, let $g$ be $C^1$ up to the boundary, and let $u$ stay in a compact set of timelike directions. Then the acceleration of the gas is unbounded at the boundary.
+\item\label{rad:bd} Let $\int_0\frac{dp}{\eps+p}=\infty$; this says that the enthalpy per particle tends to $0$ for $n\to0$. Then there is no static average next to vacuum that satisfies \eqref{eq:bdcond} near $r_2$ with some constant $K_0$.
+\item\label{rad:no} Let $p\ge\kappa\eps$ with $\kappa>0$ for small densities. Then there is no static average next to vacuum with $r_2>3m(r_2)$, whether \eqref{eq:bdcond} holds or not.
+\item\label{rad:yes} Let $p=\frac13\eps$. For small $\ell>0$ there are static averages with vacuum on both sides of the shell $1<r<1+\ell$, flat inside and a Schwarzschild metric outside, and $r_2/m(r_2)\to\frac94$ for $\ell\to0$. In each neighbourhood of them there are exact solutions: a $C^1$ metric $g$ that is equal to $g_0$ outside the shell, and a radiation fluid $T=p\,(4uu+\ginv)$, $p>0$, that fills the shell for all times, such that Einstein's equations and $\nabla_a(nu^a)=0$ hold on the whole spacetime in the sense of distributions.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\ref{rad:smooth} The acceleration is $-\frac{dp}{d\eps}\,e(\ln n)$ with the unit vector $e$ of Section~\ref{sec:system}. If it were bounded, $\ln n$ would be Lipschitz continuous along the curves in the direction of $e$, which reach the boundary after a finite length. But $\ln n\to-\infty$ there.
+
+\emph{Preparation for \ref{rad:bd} and \ref{rad:no}.} With the static potential $\Phi$
+\begin{equation}\label{eq:TOV}
+P'=-(E+P)\,\Phi'-\frac2r(P-Q),\qquad\Phi'=\frac{m+4\pi r^3P}{r(r-2m)} .
+\end{equation}
+As the metric is $C^1$ across $r_2$, $m$ and $\Phi'$ are continuous there, so $P\to0$ for $r\to r_2$. The flux of $J_0$ through the spheres is constant, hence $0$, and $J_0$ is a multiple of $e_0$. So \eqref{eq:sub2} contains $0<p(n)<P$ and $p(n)<Q$. In particular $n\to0$ at $r_2$.
+
+\ref{rad:bd} By \eqref{eq:bdcond} $|T|\le|A_0|+Cp+\frac w{n^2}|J_0|^2\le Cw(n)$. So $P'\ge-Cw(n)$ near $r_2$. Let $\hat w(P)$ be the value of $w$ at the density at which the pressure is $P$. As $p(n)<P$, $w(n)\le\hat w(P)$, and for a fixed small $P_1$
+\[
+\frac d{dr}\int_P^{P_1}\frac{dp}{\hat w(p)}=-\frac{P'}{\hat w(P)}\le C\qquad\text{near }r_2 .
+\]
+For $r\to r_2$ the integral tends to $\int_0^{P_1}\frac{dp}{\eps+p}=\infty$, but the length is finite. This is a contradiction. Since $d\ln\frac wn=\frac{dp}w$, the hypothesis says $\frac wn\to0$.
+
+\ref{rad:no} Now $\eps(n)\le p(n)/\kappa<P/\kappa$ near $r_2$. The first equation in \eqref{eq:sub1} is $E-P-2Q=\eps-3p$, so $E=2Q+O(P)$ and
+\[
+P'=2Q\Big(\frac1r-\Phi'\Big)+O(P).
+\]
+At $r_2$ we have $\Phi'=\frac m{r(r-2m)}$, and this is less than $\frac1r$ exactly if $r>3m$. So near $r_2$ the first term is positive, $P'\ge-CP$, and $P(r)\ge P(r')\,e^{-C(r-r')}$ for $r'<r<r_2$. Hence $P$ does not tend to $0$, a contradiction.
+
+\ref{rad:yes} \emph{The average.} Let $r=1+\ell z$ and $\chi_0(z)=c_0e^{-1/z-1/(1-z)}$ on $(0,1)$ with $\int_0^1\chi_0=1$. Put $m_z=\mathsf a\,\chi_0$, $m(0)=0$, that is, $E=\frac{\mathsf a\chi_0}{4\pi r^2\ell}$, and $Q=\frac12(E-P)$. With $\mathsf y=4\pi P$ the first equation of \eqref{eq:TOV} is
+\begin{equation}\label{eq:shellode}
+\mathsf y_z=\frac{\mathsf a\chi_0}{r^2}\Big(\frac1r-\Phi'\Big)-\ell\,\mathsf y\Big(\frac3r+\Phi'\Big),\qquad\mathsf y(0)=0,\qquad\Phi'=\frac{m+r^3\mathsf y}{r(r-2m)} .
+\end{equation}
+The value $\mathsf y(1)$ is a smooth function $\mathsf Y(\mathsf a,\ell)$, also at $\ell=0$. There $\mathsf y$ is a function of $m$ with $\frac{d\mathsf y}{dm}=1-\frac{m+\mathsf y}{1-2m}$, and the solution with $\mathsf y=0$ at $m=0$ is
+\[
+\mathsf y=\tfrac32(1-W)\big(W-\tfrac13\big),\qquad W=\sqrt{1-2m},\qquad\frac{d\mathsf y}{dm}=3-\frac2W .
+\]
+It is positive for $\frac13<W<1$. At $W=\frac13$, that is $m=\frac49$, it vanishes with the derivative $-3$. So $\mathsf Y(\frac49,0)=0$ and $\partial_{\mathsf a}\mathsf Y(\frac49,0)=-3$, and there is a smooth function $\mathsf a(\ell)$ with $\mathsf a(0)=\frac49$ and $\mathsf Y(\mathsf a(\ell),\ell)=0$. The mass of the shell is $\mathsf a$, and $r_2/\mathsf a=(1+\ell)/\mathsf a\to\frac94$.
+
+\emph{Signs.} At $\ell=0$ the bracket $\frac1r-\Phi'=3-\frac2W$ is $1$ at $z=0$ and $-3$ at $z=1$, and $\mathsf y\ge c$ between neighbourhoods of the ends. So for small $\ell$ integration of \eqref{eq:shellode} from both ends gives $0<\mathsf y\le C\min(\int_0^z\chi_0,\int_z^1\chi_0)\le C\chi_0$. Hence $0<P\le C\ell E$ and $Q>0$. $E$ and $P$ are flat at both ends, so the metric is smooth across them.
+
+\emph{Strictness.} Let $p=\frac{PQ}{2(P+Q)}$. It is smooth and positive in the shell and less than $\frac12P$ and $\frac12Q$. Let $n=c\,p^{3/4}$ be the particle density of radiation and $J_0=\frac{\sqrt5}2\,n\,e_0$. Then $\nabla_aJ_0^a=0$, $|J_0|>n$, $E-P-2Q=0=\eps-3p$, and $A_0$ is diagonal with the entries $E-4p$, $P-p$, $Q-p$, $Q-p$. All are positive, because $4p<P+Q<E$.
+
+\emph{The fluid.} In the coordinates $(t,x)\in\RR\times\RR^3$ let $\Omega$ be the shell and $d$ the distance from its complement. Theorem~\ref{thm:flex} with $\eta_0\le\eta\min(1,d^2)$ gives $g$ and $u$ on $\Omega$. Extended by $g_0$, $g$ is $C^1$. The following lemma gives the last statement. Its hypotheses hold, because $n^2/w$ is a multiple of $p^{1/2}$ and $J_0$ is bounded and tangent to the boundary.
+\end{proof}
+
+Without \eqref{eq:bdcond} we have no bound for the second derivatives of $g$ at the boundary, so a further argument is needed to exclude a surface layer.
+
+\begin{lemma}\label{lem:nolayer2}
+Let $g_0$ be a smooth metric on $\RR^4$ and $g$ a $C^1$ metric with $g=g_0$ outside an open set $\Omega$, $g\in C^2(\Omega)$ and $|g-g_0|+|\partial(g-g_0)|\le Cd^2$ locally, $d$ the distance from $\RR^4\setminus\Omega$. Let $T[g]=wuu+p\ginv$ in $\Omega$ with continuous $p\ge0$, $4p\le w$, $n^2\le Cw$, and $\sg nu^a=\sgo J_0^a+\partial_b\beta^{ab}$ with $|\beta|\le Cd^2$, $\beta$ antisymmetric and continuous, and $J_0$ bounded with $\partial_a(1_\Omega\sgo J_0^a)=0$. Then $T[g]$ and $nu$ are integrable near every boundary point. In the sense of distributions on $\RR^4$ the energy tensor of $g$ is $T[g]$ in $\Omega$ and $T[g_0]$ outside, without a further part, and $1_\Omega nu$ is conserved.
+\end{lemma}
+\begin{proof}
+The Einstein tensor is the sum of the divergence of an expression that is linear in $\partial g$ and a quadratic expression in $\partial g$, both with coefficients that depend smoothly on $g$. This defines it as a distribution for $C^1$ metrics. So $T[g]-T[g_0]=\partial_cV^c+Z$ on $\RR^4$ with continuous $V$, $Z$ that vanish outside $\Omega$ and are $O(d^2)$ locally. Let $\chi_s$ be the cut-off functions in the proof of Lemma~\ref{lem:nolayer}. For a test function $\varphi$ we have $\int|V|\,|\partial((1-\chi_s)\varphi)|=O(s)$, hence
+\[
+\langle T[g]-T[g_0],\varphi\rangle=\lim_{s\to0}\int_\Omega\chi_s\varphi\,(T[g]-T[g_0])\,dx .
+\]
+So $\lim_s\int_\Omega\chi_s\varphi\,T[g]\,dx$ exists. Let $\xi$ be a smooth covector field that is timelike for $g$ near the support of $\varphi\ge0$. Since $4p\le w$ and $u(\xi)^2\ge|\xi|^2$,
+\[
+T[g](\xi,\xi)=w\,u(\xi)^2-p\,|\xi|^2\ge\tfrac34w\,u(\xi)^2\ge c\,w|u|^2\ge c\,|T[g]| .
+\]
+By Fatou's lemma $\varphi\,T[g](\xi,\xi)$ is integrable over $\Omega$, and so is $\varphi\,|T[g]|$. By dominated convergence the limit above is $\int_\Omega\varphi\,(T[g]-T[g_0])\,dx$. This is the statement on $T[g]$. As $n^2|u|^2\le Cw|u|^2$, $nu$ is locally square integrable. For a test function $\varphi$
+\begin{align*}
+\int_\Omega\sg nu^a\partial_a\varphi\,dx&=\lim_{s\to0}\int_\Omega\chi_s\big(\sgo J_0^a+\partial_b\beta^{ab}\big)\partial_a\varphi\,dx\\
+&=\int_\Omega\sgo J_0^a\partial_a\varphi\,dx-\lim_{s\to0}\int_\Omega\beta^{ab}\,\partial_b\chi_s\,\partial_a\varphi\,dx=0 .\qedhere
+\end{align*}
+\end{proof}
+
+\emph{What this means.} The bodies of Theorem~\ref{thm:A}, at rest at $r_0\ge20M$, have no analogue for laws with $p\ge\kappa\eps$ at low density, and no choice of the edges helps. The surface of a body of such matter that rests on average and ends in vacuum lies at $r\le3m$. By \ref{rad:smooth} data in which the gas itself borders on vacuum do not fit to a solution with a $C^1$ velocity up to the edge either. Two bodies of radiation can meet in smooth data at positive density, but whether all of it can then stay at rest for ever, inside an atmosphere of radiation, is open. Scaling does not help here, since it leaves $p/\eps$ unchanged. For the shells in \ref{rad:yes} the values of $r_2/m(r_2)$ are $2.265$, $2.286$ and $2.321$ for $\ell=0.02$, $0.05$ and $0.1$ (computed). Condition \eqref{eq:bdcond} fails for them, as it must by \ref{rad:bd}.

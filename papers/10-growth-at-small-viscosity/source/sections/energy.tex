@@ -1,0 +1,124 @@
+\section{Disturbances, and upper bounds for their growth}\label{sec:energy}
+
+\subsection{Definitions}
+Let $\Omega=\TT'\times\RR$, where $\TT'$ is a circle ($d=2$) or a flat torus of dimension two ($d=3$) with any periods; the points are $(x,y)$ or $(x,z,y)$. For functions on $\Omega$ let $\mean{f}$ be the mean over $\TT'$ and the integral over $y\in\RR$, and
+\[
+\norm f=\mean{\abs f^2}^{1/2} .
+\]
+The layer $\ub$ is given by \eqref{eq:layer}. We also write $\ub$ for its component in the direction $x$. It satisfies $\partial_t\ub=\nu\partial_y^2\ub$ and
+\begin{equation}\label{eq:slope}
+0<\partial_y\ub(t,y)\le\frac U{\sqrt{\pi\nu t}} .
+\end{equation}
+If $u=\ub\,e_x+w$ is a solution of \eqref{eq:NS}, then $\diver w=0$ and
+\begin{equation}\label{eq:dist}
+\partial_tw+\ub\,\partial_xw+w_y\,\partial_y\ub\;e_x+w\cdot\nabla w+\nabla\pi=\nu\Delta w .
+\end{equation}
+
+\begin{definition}\label{def:dist}
+A \emph{disturbance} on $[t_0,t_1]$, $0<t_0<t_1$, is a divergence-free field $w\in L^\infty(t_0,t_1;L^2(\Omega))\cap L^2(t_0,t_1;H^1(\Omega))$, weakly continuous in time with values in $L^2(\Omega)$, that satisfies \eqref{eq:dist} in the sense of distributions, with some distribution $\pi$ that is periodic along the layer, and for all $t\in[t_0,t_1]$ the energy inequality
+\begin{equation}\label{eq:energy}
+\tfrac12\norm{w(t)}^2+\nu\int_{t_0}^t\norm{\nabla w}^2ds\ \le\ \tfrac12\norm{w(t_0)}^2-\int_{t_0}^t\mean{w_xw_y\,\partial_y\ub}\,ds .
+\end{equation}
+\end{definition}
+
+Smooth solutions whose derivatives are in $L^2(\Omega)$ satisfy \eqref{eq:energy} with equality: multiply \eqref{eq:dist} by $w$. In three dimensions the definition contains the weak solutions of Leray's type. The number $\Nr_w$ and the time $T$ are defined by \eqref{eq:N} and \eqref{eq:T}.
+
+\subsection{The lower bound for the time}
+
+\begin{proposition}\label{prop:energy}
+Every disturbance satisfies, for $t_0\le t\le t_1$,
+\begin{equation}\label{eq:growth}
+\norm{w(t)}\ \le\ \norm{w(t_0)}\,\exp\Big(\frac U{\sqrt{\pi\nu}}\big(\sqrt t-\sqrt{t_0}\big)\Big).
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+By $\abs{w_xw_y}\le\frac12\abs w^2$ and \eqref{eq:slope}, the inequality \eqref{eq:energy} gives
+\[
+\norm{w(t)}^2\le\norm{w(t_0)}^2+\int_{t_0}^t\frac U{\sqrt{\pi\nu s}}\,\norm{w(s)}^2\,ds .
+\]
+Gronwall's lemma in integrated form yields $\norm{w(t)}^2\le\norm{w(t_0)}^2\exp\int_{t_0}^tU(\pi\nu s)^{-1/2}ds$, which is \eqref{eq:growth}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}\ref{A:lower}]
+Let $w$ be a disturbance on $[t_0,t]$ with $\Nr_w(t_0)\le\delta$ and $\Nr_w(t)\ge c_0$. By \eqref{eq:growth} $w(t_0)\ne0$, and
+\[
+\frac{c_0}\delta\ \le\ \frac{\Nr_w(t)}{\Nr_w(t_0)}\ \le\ \Big(\frac{t_0}t\Big)^{1/4}\exp\Big(\frac{U(\sqrt t-\sqrt{t_0})}{\sqrt{\pi\nu}}\Big)\ \le\ \exp\Big(U\sqrt{\frac t{\pi\nu}}\Big) .
+\]
+As $c_0/\delta>1$, we may take logarithms and squares: $t\ge\pi\frac\nu{U^2}\ln^2\frac{c_0}\delta$.
+\end{proof}
+
+\begin{remark}[the supremum norm]\label{rem:sup}
+If $\abs{w(t_0)}\le\delta U$ and $w(t_0)=0$ outside a strip $\abs y\le R\sqrt{\nu t_0}$, then $\norm{w(t_0)}^2\le\delta^2U^2\cdot2R\sqrt{\nu t_0}$, so $\Nr_w(t_0)\le\sqrt{2R}\,\delta$. Hence the lower bound holds with $\sqrt{2R}\,\delta$ in place of $\delta$, if the initial size is measured by the supremum and the final one by $\Nr_w$. For $R=\delta^{-2a}$ with $a<1$ the constant $\pi$ changes into $\pi(1-a)^2$ for $\delta\to0$. We do not know whether there is a bound of this form for all disturbances with $\abs{w(t_0)}\le\delta U$, however far they extend.
+\end{remark}
+
+\begin{remark}[local differences]\label{rem:local}
+Let $d=2$, let the period $P$ in $x$ be at least $2\sqrt{\nu t}$, and suppose that $\abs{w(t)}\ge cU$ on a disc of radius $\sqrt{\nu t}$. Then $\norm{w(t)}^2\ge\frac1P\,c^2U^2\,\pi\nu t$, so $\Nr_w(t)\ge c\,(\pi\sqrt{\nu t}/P)^{1/2}$. Let $\Nr_w(t_0)\le\delta$. If $P\le\delta^{-2a}\sqrt{\nu t}$ with $0<a<1$, Theorem~\ref{thm:A}\ref{A:lower} with $c_0=c\sqrt\pi\,\delta^a$ gives
+\[
+t\ \ge\ \pi\,\frac\nu{U^2}\,\ln^2\big(c\sqrt\pi\,\delta^{a-1}\big)
+\]
+for all sufficiently small $\delta$, so the constant $\pi$ changes into $\pi(1-a)^2$ for $\delta\to0$. If $P\ge C\delta^{-2}\sqrt{\nu t}$ with a large constant $C$, nothing follows. Then a difference of order $U$ in one spot of the size of the layer is compatible with $\Nr_w\le\delta$, also at the time $t_0$.
+\end{remark}
+
+\begin{remark}[other flows]\label{rem:other}
+Let $v$ and $v+w$ be two smooth solutions of \eqref{eq:NS}, $w$ with its derivatives in $L^2$, and let $\abs{v-v_\infty}\le M$ with a constant vector $v_\infty$. Then $\frac12\frac d{dt}\norm w^2+\nu\norm{\nabla w}^2=-\mean{w\cdot\nabla v\cdot w}$, and after an integration by parts the right side is at most $M\norm w\norm{\nabla w}\le\nu\norm{\nabla w}^2+\frac{M^2}{4\nu}\norm w^2$. So
+\[
+\norm{w(t)}\le\norm{w(t_0)}\,e^{M^2(t-t_0)/4\nu} .
+\]
+For any flow with bounded speed an amplification by $1/\delta$ therefore needs at least the time $\frac{4\nu}{M^2}\ln\frac1\delta$. The square of the logarithm in Theorem~\ref{thm:A} is a property of the spreading layer, whose growth rates fall like $t^{-1/2}$.
+\end{remark}
+
+\subsection{No fast growth on a macroscopic scale}
+The bound \eqref{eq:growth} is useless when $U^2t/\nu$ is large. Then the following holds, for all disturbances, small or large. It says that the energy of the difference is at most of the order of the energy in a layer of thickness $Ut$.
+
+\begin{proposition}\label{prop:macro}
+Every disturbance satisfies, for $t_0\le t\le t_1$ and $t\ge\nu/U^2$,
+\[
+\norm{w(t)}\ \le\ 2e^{1/2}\big(\norm{w(t_0)}+3\,U^{3/2}t^{1/2}\big).
+\]
+\end{proposition}
+
+\begin{corollary}\label{cor:macro}
+Let $L,\mathsf e>0$ and $\mathsf e_0=\mathsf e/(64e)$. If a disturbance satisfies $\norm{w(t_0)}^2\le\mathsf e_0\,U^2L$ and $\norm{w(t)}^2\ge\mathsf e\,U^2L$, then $t\ge\mathsf e_0\,L/U$.
+\end{corollary}
+\begin{proof}
+Let $s=(\mathsf e_0U^2L)^{1/2}$ and suppose $t<\mathsf e_0L/U$, that is $U^{3/2}t^{1/2}<s$. If $t\ge\nu/U^2$, Proposition~\ref{prop:macro} gives $\norm{w(t)}<2e^{1/2}(s+3s)=(\mathsf eU^2L)^{1/2}$. If $t<\nu/U^2$, \eqref{eq:growth} gives $\norm{w(t)}\le e^{1/\sqrt\pi}s<8e^{1/2}s=(\mathsf eU^2L)^{1/2}$. Both contradict the assumption.
+\end{proof}
+
+For positive vorticity in two dimensions better constants, asymptotically for large times, are proved in \cite{KalininMenonWu2025}.
+
+\begin{proof}[Proof of Proposition~\ref{prop:macro}]
+We compare the solution with a steady ramp. Let $\ell>0$, $V(y)=Uy/\ell$ for $\abs y\le\ell$ and $V(y)=U\sgn(y)$ for $\abs y\ge\ell$. Put $h=\ub-V$, a function of $t$ and $y$, and
+\[
+r=u-Ve_x=w+h\,e_x .
+\]
+\step{Step 1: an energy inequality for $r$.} We claim
+\begin{equation}\label{eq:ramp}
+\tfrac12\norm{r(t)}^2-\tfrac12\norm{r(t_0)}^2\ \le\ \int_{t_0}^t\Big(-\mean{r_xr_yV'}-\nu\norm{\nabla r}^2-\nu\mean{V'\partial_yr_x}\Big)ds .
+\end{equation}
+The function $h$ decays like a Gaussian, it is Lipschitz continuous in $y$, and $\partial_th=\nu\partial_y^2\ub=\nu\partial_y(h'+V')$ is bounded and decays. So $he_x$ may be used as a test function in \eqref{eq:dist}. The mean of $w_y$ over $\TT'$ is a function of $y$ alone; it is constant since $\diver w=0$, and it is in $L^2(\RR)$, so it vanishes. Therefore the terms with $\ub\,\partial_xw$, $w_y\partial_y\ub$ and $\pi$ do not contribute, and
+\[
+\frac d{dt}\mean{w_xh}=\mean{w_x\partial_th}+\mean{w_xw_yh'}-\nu\mean{\partial_yw_x\,h'}
+=\mean{w_xw_yh'}-\nu\mean{\partial_yw_x(2h'+V')}
+\]
+in integrated form. Moreover $\frac12\frac d{dt}\norm h^2=\mean{h\,\partial_th}=-\nu\mean{h'(h'+V')}$. Add both to \eqref{eq:energy}. As $\frac12\norm r^2=\frac12\norm w^2+\mean{w_xh}+\frac12\norm h^2$, the right side becomes the time integral of
+\[
+-\mean{w_xw_y(\partial_y\ub-h')}-\nu\big(\norm{\nabla w}^2+2\mean{\partial_yw_xh'}+\norm{h'}^2\big)-\nu\mean{V'(\partial_yw_x+h')} .
+\]
+Here $\partial_y\ub-h'=V'$; the bracket is $\norm{\nabla r}^2$; $r_y=w_y$ and $\mean{h\,w_yV'}=0$. This is \eqref{eq:ramp}.
+
+\step{Step 2: integration.} $0\le V'\le U/\ell$ and $\norm{V'}^2=2U^2/\ell$. So the integrand in \eqref{eq:ramp} is at most $\frac U{2\ell}\norm r^2+\frac\nu4\norm{V'}^2=\frac U{2\ell}\norm r^2+\frac{\nu U^2}{2\ell}$, and Gronwall's lemma gives
+\[
+\norm{r(t)}^2\ \le\ e^{U(t-t_0)/\ell}\big(\norm{r(t_0)}^2+\nu U\big).
+\]
+
+\step{Step 3: conclusion.} We have $\norm{U\sgn-V}^2=2U^2\int_0^\ell(1-\frac y\ell)^2dy=\frac23U^2\ell$ and
+\begin{equation}\label{eq:erfc}
+\norm{\ub(t_0)-U\sgn}^2=4U^2\sqrt{\nu t_0}\int_0^\infty(1-\erf s)^2ds=\frac{4(2-\sqrt2)}{\sqrt\pi}\,U^2\sqrt{\nu t_0}\ \le\ \big(1.15\,U(\nu t_0)^{1/4}\big)^2 .
+\end{equation}
+Take $\ell=Ut$. Since $t_0\le t$ and $\nu\le U^2t$, both $\nu U\le U^3t$ and $U(\nu t_0)^{1/4}\le U^{3/2}t^{1/2}$ hold. So
+\[
+\norm{r(t)}\le e^{1/2}\big(\norm{r(t_0)}+(\nu U)^{1/2}\big)\le e^{1/2}\big(\norm{w(t_0)}+(1.15+0.82+1)\,U^{3/2}t^{1/2}\big).
+\]
+The same bound with $w(t_0)=0$ holds for the undisturbed layer, that is for $h$ in place of $r$. As $w=r-he_x$, the sum of the two bounds is the claim.
+\end{proof}

@@ -1,0 +1,51 @@
+\section{The constant}\label{sec:constant}
+
+From now on $B=\erf$. Then $K=2YB'/B$ with $B'=\frac2{\sqrt\pi}e^{-Y^2}$, and all conditions in \eqref{eq:profile} hold. We recall $G(\kappa)=\kappa\,\Gamma(\kappa)$ and \eqref{eq:kappa1}.
+
+\begin{proposition}\label{prop:K}
+There is $q\in(0,k_s)$ with $\frac1q\int_0^qG(s)\,ds>0.1658$. So $\kappa_1>0.1658$ and $1/\kappa_1^2<36.38$.
+\end{proposition}
+
+The proof uses a computer program in ball arithmetic. The program \texttt{certificate.py} and its output are supplied with this paper as ancillary files. The points $p_j$ below are called \texttt{kappa\_j} there.
+
+\begin{proof}
+Let
+\[
+p_j=0.02+6\cdot10^{-5}\,j,\qquad0\le j\le m:=12116,\qquad p_m=0.74696 .
+\]
+For every $j$ the program determines a rational number $\gamma_j=n_j\cdot10^{-8}$ and proves the existence of a pair $f,g$ as in Lemma~\ref{lem:test} with $\Fc(f,g)<0$ for $\kappa=p_j$ and $\gamma=\gamma_j$. So $p_j<k_s$ and $\Gamma(p_j)>\gamma_j$. By Theorem~\ref{thm:C}\ref{C:mono} $\Gamma(\kappa)\ge\Gamma(p_j)>\gamma_j$ for $\kappa\le p_j$. With $p_{-1}=0$ and $q=p_m$ we get
+\begin{equation}\label{eq:sumbound}
+\frac1q\int_0^qG(\kappa)\,d\kappa=\frac1q\sum_{j=0}^m\int_{p_{j-1}}^{p_j}\kappa\,\Gamma(\kappa)\,d\kappa\ \ge\ \frac1{2q}\sum_{j=0}^m\gamma_j\big(p_j^2-p_{j-1}^2\big).
+\end{equation}
+The right side is a rational number. It is computed exactly, and it is larger than $0.165803$. Finally $0.1658^{-2}<36.38$.
+\end{proof}
+
+\subsection*{What the program does}
+\emph{Choice of the test functions, in floating point.} For given $\kappa$ the equation \eqref{eq:ray} is integrated numerically from $Y=6$ to $0$, an approximate value of $\Gamma(\kappa)$ is found, and $\gamma_j$ is this value, lowered by about $3\cdot10^{-6}$. The real and the imaginary part of the approximate eigenfunction, with their first three derivatives at the $27$ nodes $0=y_0<y_1<\dots<y_{26}=6$, are taken as data, with two exceptions: $g(0)$ is set to $0$, and at $Y=6$ only the values $a$ and $b$ of $f$ and $g$ are taken. These numbers are dyadic rational numbers and are used exactly. For $Y\ge6$
+\[
+f=a\,e^{-\kappa(Y-6)},\qquad g=b\,e^{-\kappa(Y-6)},
+\]
+and the derivatives at $Y=6$ are those of these exponentials, that is $-\kappa a$, $\kappa^2a$, $-\kappa^3a$ for $f$ and the same with $b$ for $g$, computed in ball arithmetic. On each interval $[y_{i-1},y_i]$ the functions $f$ and $g$ are the polynomials of degree $7$ with these values and derivatives at the two ends. So $f$ and $g$ are of class $C^3$ on $[0,\infty)$; the even extension of $f$ is in $H^1(\RR)$, and the odd extension of $g$ is in $H^2(\RR)$. Nothing has to be proved about this step. Every choice is allowed in Lemma~\ref{lem:test}, and a bad choice has the consequence that the next step fails.
+
+\emph{Enclosure of $\Fc(f,g)$, in ball arithmetic.} A real number is represented by an interval with a midpoint and a radius, and every operation returns an interval that contains all possible results. We use the library Arb \cite{Johansson2017} through its Python interface. The integral over $[0,6]$ is enclosed on each of the $26$ intervals with the rigorous quadrature of this library \cite{Johansson2018}; the integrand is a meromorphic function of $Y$, composed of polynomials, $e^{-Y^2}$ and $\erf$. For $Y\ge6$ the terms in \eqref{eq:F} without $K_r$ and $K_i$ give exactly $\kappa(a^2-b^2)$. There $\rho=K_rg+K_if$. With $s=\abs a+\abs b$ the other terms are bounded by
+\[
+s^2\int_6^\infty K\,dY+\kappa^{-2}s^2\sup_{[6,\infty)}K\int_6^\infty K\,dY\ \le\ s^2I+12\,\kappa^{-2}s^2I^2,\qquad I=\frac{2\,e^{-36}}{\sqrt\pi\,\erf(6)} ,
+\]
+because $0\le K_r,\abs{K_i}\le K\le\frac4{\sqrt\pi\,\erf(6)}\,Ye^{-Y^2}$ for $Y\ge6$. The program accepts $\gamma_j$ only if the whole interval that contains $\Fc(f,g)$ is negative. This is the case for all $12117$ values of $j$.
+
+\emph{The sum.} The numbers $n_j$ are stored. The right side of \eqref{eq:sumbound} is computed from them in exact rational arithmetic; a second short program, \texttt{check\_sum.py}, repeats this from the stored numbers with the standard library of Python only. The value is $0.1658033\ldots$.
+
+The complete run takes less than a minute with four processes. As a test the program is also given false claims, with $\gamma$ larger than $\Gamma(\kappa)$ by about $3\cdot10^{-6}$ or $10^{-5}$; none of them is accepted. Table~\ref{tab:values} shows some of the values.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}lccccc@{}}
+$\kappa$ & $0.02$ & $0.2$ & $0.35$ & $0.5$ & $0.74696$\\[2pt]
+proved: $\Gamma(\kappa)>$ & $0.971018$ & $0.738878$ & $0.575787$ & $0.431831$ & $0.222200$\\
+floating point: $\Gamma(\kappa)\approx$ & $0.971022$ & $0.738881$ & $0.575791$ & $0.431834$ & $0.222203$
+\end{tabular}
+\medskip
+\caption{Some values of the growth rate per wave number for $B=\erf$.}\label{tab:values}
+\end{table}
+
+What one has to trust is the criterion, Lemma~\ref{lem:test}, which is proved by hand, the few lines of the program that set up $f$, $g$ and the integrand, and the library. In floating point one finds $k_s=1.0366$, the largest growth rate $\max G=0.2161$ at $q=0.485$, and $\kappa_1=0.16582$, attained at $q=0.747$.

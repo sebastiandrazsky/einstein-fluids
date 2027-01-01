@@ -1,0 +1,183 @@
+\section{Rayleigh's equation for layer profiles}\label{sec:rayleigh}
+
+In this section $B$ is a layer profile, see \eqref{eq:profile}. We write $K=-B''/B$. This function is even, continuous, positive and bounded, with $K(0)=-B'''(0)/B'(0)$, and it decays exponentially. The norm and the scalar product of $L^2(\RR)$ are $\norm\cdot$ and $\langle f,g\rangle=\int f\bar g$.
+
+\subsection{The operator}\label{sec:operator}
+Let $\psi$ be the stream function and $\omega=\Delta\psi$ the vorticity of a planar disturbance, $w_1=-\partial_Y\psi$, $w_2=\partial_X\psi$. The vorticity of the flow $B(Y)e_X$ is $-B'$. So for $\omega=e^{i\kappa X}\omega(Y)$ the linearised Euler equation is $\partial_\tau\omega=L_\kappa\omega$ with
+\begin{equation}\label{eq:Lk}
+L_\kappa\omega=-i\kappa\big(B\,\omega-B''\psi\big),\qquad\psi=(\partial_Y^2-\kappa^2)^{-1}\omega .
+\end{equation}
+$L_\kappa$ is a bounded operator on $L^2(\RR)$. Multiplication by $-i\kappa B$ has its spectrum on the imaginary axis, and $\omega\mapsto i\kappa B''\psi$ is compact, since $\psi\in H^2(\RR)$ and $B''$ decays. So in $\re z>0$ the spectrum of $L_\kappa$ consists of isolated eigenvalues of finite algebraic multiplicity.
+
+Let $z=\kappa\gamma$ with $\re\gamma>0$. The equation $L_\kappa\omega=z\omega$ says $(B-i\gamma)\omega=B''\psi$, so $z$ is an eigenvalue if and only if
+\begin{equation}\label{eq:ray}
+\psi''=(\kappa^2+W)\psi,\qquad W=W_\gamma=\frac{B''}{B-i\gamma},
+\end{equation}
+has a solution $\psi\ne0$ in $H^2(\RR)$.
+
+The antilinear map $(\Pc f)(Y)=\overline{f(-Y)}$ commutes with $L_\kappa$, because $B$ and $B''$ are odd. Hence the spectrum of $L_\kappa$ is symmetric under complex conjugation.
+
+\begin{lemma}\label{lem:ks}
+The operator $-\partial_Y^2-K$ has exactly one negative eigenvalue $-k_s^2$. It is non-negative on odd functions: $\int\abs{g'}^2\ge\int K\abs g^2$ for all odd $g\in H^1(\RR)$.
+\end{lemma}
+\begin{proof}
+There is a negative eigenvalue, because $K\ge0$ and $\int K>0$ in one dimension. Suppose that the operator is not non-negative on odd functions. Since $K$ decays, its restriction to odd functions then has a lowest eigenvalue $-m^2<0$, and the eigenfunction $\varphi$ can be chosen positive on $(0,\infty)$. As $B''=-KB$, we have $(\varphi'B-\varphi B')'=m^2\varphi B>0$ on $(0,\infty)$. But $\varphi'B-\varphi B'$ vanishes at $0$ and at $\infty$. This is a contradiction, so the operator is non-negative on odd functions. Eigenvalues in one dimension are simple, so each eigenfunction is even or odd. If there were two negative eigenvalues, the eigenfunction of the second one would have exactly one zero by Sturm's theorem; by symmetry the zero is at $0$, and the function is odd, since an even one would satisfy $\varphi(0)=\varphi'(0)=0$. This is excluded.
+\end{proof}
+
+\subsection{At most one unstable mode}\label{sec:atmost}
+Let $E\subset L^2(\RR)$ be a finite-dimensional subspace that is invariant under $L_\kappa$ and on which all eigenvalues have positive real part. Let $X=L^2(\RR,dY/K)$. As $K$ is bounded, $X\subset L^2(\RR)$.
+
+\step{$E$ is contained in $X$.} $E$ is spanned by Jordan chains, $(L_\kappa-z)\omega_j=\omega_{j-1}$, $\omega_0=0$. This says $\omega_j=(z+i\kappa B)^{-1}(i\kappa B''\psi_j-\omega_{j-1})$. By induction each $\omega_j$ is $B''$ times a bounded function, and $\int B''^2/K=-\int BB''<\infty$.
+
+\step{A conserved form.} For $\omega,\tilde\omega\in X$ with stream functions $\psi,\tilde\psi$ let
+\[
+\Qc(\omega,\tilde\omega)=\int\Big(\frac\omega K+\psi\Big)\,\overline{\tilde\omega}\,dY .
+\]
+This is a bounded Hermitian form on $X$, since $(\partial_Y^2-\kappa^2)^{-1}$ is self-adjoint. With $g=\omega/K+\psi$ and $\tilde g=\tilde\omega/K+\tilde\psi$ we have $L_\kappa\omega=-i\kappa BK\,g$. So
+\[
+\Qc(L_\kappa\omega,\tilde\omega)+\Qc(\omega,L_\kappa\tilde\omega)=-i\kappa\int BK\,g\,\overline{\tilde g}+i\kappa\int BK\,g\,\overline{\tilde g}=0 .
+\]
+Hence $\Qc(e^{\tau L_\kappa}\omega,e^{\tau L_\kappa}\tilde\omega)$ is constant for $\omega,\tilde\omega\in E$. It tends to $0$ for $\tau\to-\infty$. So $\Qc=0$ on $E\times E$.
+
+\step{The sign of $\Qc$.} From $\int\abs{K^{-1/2}\omega+K^{1/2}\psi}^2\ge0$ and $-\int\omega\bar\psi=\int\abs{\psi'}^2+\kappa^2\abs\psi^2$ we get $\int\abs\omega^2/K\ge2\int(\abs{\psi'}^2+\kappa^2\abs\psi^2)-\int K\abs\psi^2$ and
+\[
+\Qc(\omega,\omega)\ \ge\ \int\abs{\psi'}^2+\kappa^2\abs\psi^2-K\abs\psi^2 .
+\]
+By Lemma~\ref{lem:ks} the right side is non-negative for all $\omega\in X$ if $\kappa\ge k_s$. If $\kappa<k_s$, it is non-negative on the closed subspace $\Hc\subset X$ of codimension one in which $\psi$ is orthogonal to the ground state of $-\partial_Y^2-K$.
+
+\step{Conclusion.} If $\kappa\ge k_s$, put $\Hc=X$ and suppose $E\ne0$. If $\kappa<k_s$, suppose $\dim E\ge2$. In both cases we look for $\omega\in E$, $\omega\ne0$, with $\Qc(\omega,\cdot)=0$ on $X$. Take $0\ne\omega\in E\cap\Hc$. Then $\Qc(\omega,\omega)=0$, and since $\Qc\ge0$ on $\Hc$, the Cauchy--Schwarz inequality gives $\Qc(\omega,\cdot)=0$ on $\Hc$; it also vanishes on $E$. If $\Hc+E=X$, we are done. Otherwise $E\subset\Hc\ne X$. Then the same argument applies to every element of $E$, so the map $\omega\mapsto\Qc(\omega,\cdot)$ sends $E$ into the one-dimensional space of functionals that vanish on $\Hc$, and it has a kernel because $\dim E\ge2$. Now $\Qc(\omega,\cdot)=0$ on $X$ means $g=0$, so $L_\kappa\omega=0$. But $L_\kappa$ is injective on $E$. This contradiction shows: $E=0$ if $\kappa\ge k_s$, and $\dim E\le1$ if $\kappa<k_s$. So for $\kappa<k_s$ there is at most one eigenvalue in $\re z>0$, and it is algebraically simple. As the spectrum is symmetric under conjugation, it is real.
+
+\subsection{Existence and continuity}\label{sec:existence}
+Let $0<\kappa<k_s$. For $\gamma>0$ we have $-W_\gamma=K\,\mathsf m_\gamma$ with
+\[
+\mathsf m_\gamma=\frac{B^2+i\gamma B}{B^2+\gamma^2},\qquad\abs{\mathsf m_\gamma}\le1 .
+\]
+Let $R=(\kappa^2-\partial_Y^2)^{-1}$ and $S=\sqrt K\,R\,\sqrt K$. Since $K\in L^1(\RR)$, the operators $\sqrt KR^{1/2}$ and $R^{1/2}\sqrt K$ are Hilbert--Schmidt, so $S$ is of trace class and
+\[
+\Dt(\gamma)=\det(1-S\,\mathsf m_\gamma)
+\]
+is defined \cite{Simon2005}. By dominated convergence in the Hilbert--Schmidt kernels $S\mathsf m_\gamma$ depends continuously on $\gamma\in(0,\infty)$ in trace norm, it tends to $0$ for $\gamma\to\infty$, and to $S$ for $\gamma\to0$, since $\mathsf m_\gamma(Y)\to1$ for $Y\ne0$. So $\Dt$ is continuous, $\Dt(\infty)=1$ and $\Dt(0+)=\prod_j(1-s_j)$, where $s_j>0$ are the eigenvalues of $S$. By the Birman--Schwinger principle \cite{Simon2005} the number of $s_j>1$ is the number of eigenvalues of $-\partial_Y^2-K$ below $-\kappa^2$, which is $1$, and no $s_j$ is equal to $1$. So $\Dt(0+)<0$. The map $\Pc$ commutes with $S$ and with multiplication by $\mathsf m_\gamma$. So $\Dt$ is real. Hence $\Dt(\gamma)=0$ for some $\gamma>0$. Then there is $f\ne0$ with $f=S\mathsf m_\gamma f$, and $\psi=R\sqrt K\,\mathsf m_\gamma f\in H^2(\RR)$ satisfies $\sqrt K\psi=f$ and $(\kappa^2-\partial_Y^2)\psi=K\mathsf m_\gamma\psi$, which is \eqref{eq:ray}. So $\kappa\gamma$ is an eigenvalue of $L_\kappa$.
+
+This proves Theorem~\ref{thm:C}\ref{C:one}. We write $\Gamma(\kappa)=\gamma$ and $G(\kappa)=\kappa\Gamma(\kappa)$ for $0<\kappa<k_s$, and $\Gamma(\kappa)=G(\kappa)=0$ for $\kappa\ge k_s$. Since $L_\kappa$ depends on $\kappa>0$ continuously in the operator norm and the eigenvalue is simple, isolated and the only one in $\re z>0$, $\Gamma$ is continuous on $(0,k_s)$.
+
+\subsection{The phase of the eigenfunction}\label{sec:phase}
+Let $0<\kappa<k_s$, $\gamma=\Gamma(\kappa)$, and let $\psi\in H^2(\RR)$ be the eigenfunction. $\Pc\psi$ solves the same equation, and the eigenvalue is simple. So $\Pc\psi=e^{ia}\psi$ with a real $a$, and after multiplication of $\psi$ by a constant
+\begin{equation}\label{eq:sym}
+\psi(-Y)=\overline{\psi(Y)} .
+\end{equation}
+$W$ decays exponentially, so for $Y\to\infty$
+\begin{equation}\label{eq:asym}
+\psi=Ce^{-\kappa Y}(1+o(1)),\qquad\psi'=-\kappa Ce^{-\kappa Y}(1+o(1)),\qquad C\ne0 .
+\end{equation}
+
+\begin{lemma}\label{lem:phase}
+We have $\psi(0)\ne0$. Normalise $\psi$ such that $\psi(0)>0$; this is compatible with \eqref{eq:sym}. Then $\psi$ has no zero, and its continuous argument $\vartheta$ with $\vartheta(0)=0$ satisfies
+\[
+0\le\vartheta(Y)<\frac\pi4\qquad\text{for all }Y\ge0 .
+\]
+Moreover $\gamma<1$.
+\end{lemma}
+
+\begin{proof}
+\step{A first-order system.} On $[0,\infty)$ write
+\[
+b=B-i\gamma=\varrho\,e^{-i\alpha},\qquad\varrho=\sqrt{B^2+\gamma^2} .
+\]
+$\varrho$ increases, and $\alpha$ decreases strictly from $\alpha(0)=\frac\pi2$ to $\alpha_\infty=\arctan\gamma>0$. Put $\varphi=\psi/b$ and $h=-b^2\varphi'=-(b\psi'-B'\psi)$. As $b\,W=B''$, we get $(b\psi'-B'\psi)'=\kappa^2b\psi$, so
+\begin{equation}\label{eq:system}
+\varphi'=-\frac h{b^2},\qquad h'=-\kappa^2b^2\varphi .
+\end{equation}
+Hence $(h\bar\varphi)'=-b^2(\abs{\varphi'}^2+\kappa^2\abs\varphi^2)$, and since $h\bar\varphi\to0$ at infinity by \eqref{eq:asym},
+\begin{equation}\label{eq:hphi}
+(h\bar\varphi)(Y)=\int_Y^\infty b^2\big(\abs{\varphi'}^2+\kappa^2\abs\varphi^2\big)\,ds .
+\end{equation}
+For $s>Y$ the argument $-2\alpha(s)$ of $b(s)^2$ lies in the interval $(-2\alpha(Y),-2\alpha_\infty)$, which is shorter than $\pi$. The weight in \eqref{eq:hphi} is positive almost everywhere. So the integral is not zero and has an argument in the same interval. In particular $\varphi$ and $h$ have no zero on $[0,\infty)$; nor has $\psi$, and by \eqref{eq:sym} $\psi$ has no zero at all. Let $\xi$ and $\chi$ be continuous arguments of $\varphi$ and $h$, chosen such that $\chi-\xi\in(-2\alpha,-2\alpha_\infty)$, and let
+\[
+\sigma=\chi-\xi+2\alpha\in(0,\pi),\qquad\varpi=\frac{\kappa\varrho^2\abs\varphi}{\abs h}>0 .
+\]
+Then \eqref{eq:system} says $\varphi'/\varphi=-\frac\kappa\varpi e^{i\sigma}$ and $h'/h=-\kappa\varpi e^{-i\sigma}$. The imaginary parts, and the difference of the real parts, are
+\begin{equation}\label{eq:phases}
+\xi'=-\frac\kappa\varpi\sin\sigma,\qquad\chi'=\kappa\varpi\sin\sigma,\qquad\frac{\varpi'}\varpi=\frac{2\varrho'}\varrho+\kappa\Big(\varpi-\frac1\varpi\Big)\cos\sigma .
+\end{equation}
+For $Y\to\infty$ we have $h=\kappa\,b\,Ce^{-\kappa Y}(1+o(1))$ by \eqref{eq:asym}, so $\varpi\to1$; and $0<\sigma<2\alpha-2\alpha_\infty\to0$.
+
+\step{$\varpi<1$ on $[0,\infty)$.} The function $v=\varpi-1$ satisfies
+\[
+v'=2\varpi\,\frac{\varrho'}\varrho+\kappa(\varpi+1)\cos\sigma\;v ,
+\]
+and $\varrho'=BB'/\varrho>0$ on $(0,\infty)$. Suppose $v(Y_0)\ge0$ for some $Y_0\ge0$. With $e(Y)=\exp\int_{Y_0}^Y\kappa(\varpi+1)\cos\sigma$,
+\[
+v(Y)=e(Y)\Big(v(Y_0)+\int_{Y_0}^Ye^{-1}\,2\varpi\,\frac{\varrho'}\varrho\,ds\Big).
+\]
+For $Y>Y_0$ the bracket is positive and does not decrease. Since $\kappa(\varpi+1)\cos\sigma\to2\kappa$, $e(Y)\to\infty$. So $v\to\infty$, but $v\to0$. This is a contradiction.
+
+\step{A monotone sum of phases.} By \eqref{eq:phases} and $\varpi<1$
+\begin{equation}\label{eq:sum}
+(\xi+\chi)'=\kappa\Big(\varpi-\frac1\varpi\Big)\sin\sigma<0 .
+\end{equation}
+By \eqref{eq:sym} $\psi(0)$ is real and $\psi'(0)$ is imaginary, and $\psi(0)=b(0)\varphi(0)\ne0$. Let $\psi(0)>0$. As $b(0)=-i\gamma$, $\varphi(0)=\frac i\gamma\psi(0)$, so we may take $\xi(0)=\frac\pi2$. Moreover $h(0)=i\gamma\psi'(0)+B'(0)\psi(0)$ is real. So $\chi(0)$ is a multiple of $\pi$, and it lies in the interval $\xi(0)+(-2\alpha(0),-2\alpha_\infty)=(-\frac\pi2,\frac\pi2-2\alpha_\infty)$. The only possibility is $\chi(0)=0$, and this requires $2\alpha_\infty<\frac\pi2$, that is $\gamma<1$.
+
+The argument of $\psi=b\varphi$ is $\vartheta=\xi-\alpha$, and $\vartheta(0)=0$. By \eqref{eq:asym} $\vartheta$ has a limit at infinity, hence so has $\xi$. As $\chi-\xi\to-2\alpha_\infty$,
+\[
+2\vartheta(\infty)=2\xi(\infty)-2\alpha_\infty=\xi(\infty)+\chi(\infty)<\xi(0)+\chi(0)=\frac\pi2 .
+\]
+
+\step{$\vartheta$ increases.} Let $j=\im(\bar\psi\psi')=\abs\psi^2\vartheta'$. By \eqref{eq:ray} $j'=\abs\psi^2\im W=\abs\psi^2\,\gamma B''/\varrho^2<0$ on $(0,\infty)$, and $j\to0$ at infinity. So $j>0$ and $\vartheta'>0$ on $[0,\infty)$. Hence $0\le\vartheta(Y)<\vartheta(\infty)<\frac\pi4$.
+\end{proof}
+
+\subsection{The growth rate per wave number decreases}\label{sec:mono}
+
+\begin{proof}[Proof of Theorem~\ref{thm:C}\ref{C:mono}]
+\step{$\Gamma$ is injective on $(0,k_s)$.} Suppose $\kappa_a\ne\kappa_b$ and $\Gamma(\kappa_a)=\Gamma(\kappa_b)=\gamma$. Then the eigenfunctions $\psi_a,\psi_b$ satisfy \eqref{eq:ray} with the same $W$, so
+\[
+(\psi_a'\psi_b-\psi_a\psi_b')'=(\kappa_a^2-\kappa_b^2)\,\psi_a\psi_b\qquad\text{and}\qquad\int_\RR\psi_a\psi_b\,dY=0 .
+\]
+Normalise both as in Lemma~\ref{lem:phase}. By \eqref{eq:sym} the values of $\psi_a\psi_b$ at $Y$ and $-Y$ are conjugate. So
+\[
+\int_\RR\psi_a\psi_b\,dY=2\int_0^\infty\abs{\psi_a}\abs{\psi_b}\cos(\vartheta_a+\vartheta_b)\,dY>0 ,
+\]
+because $0\le\vartheta_a+\vartheta_b<\frac\pi2$. This is a contradiction.
+
+\step{Conclusion.} $\Gamma$ is continuous and injective on $(0,k_s)$, so it is strictly monotone; and $0<\Gamma<1$ by Lemma~\ref{lem:phase}. Let $l\in[0,1]$ be its limit at $k_s$. The operators $\kappa^{-1}L_\kappa$ depend continuously on $\kappa$ in the operator norm and have the eigenvalue $\Gamma(\kappa)$ for $\kappa<k_s$. So $l$ is in the spectrum of $k_s^{-1}L_{k_s}$. By part~\ref{C:one} this spectrum contains no number with positive real part. So $l=0$, and since $\Gamma>0$, $\Gamma$ decreases.
+\end{proof}
+
+With $\Gamma=0$ on $[k_s,\infty)$ the function $\Gamma$ is continuous on $(0,\infty)$, and for $0<q<k_s$ and all integers $n\ge2$
+\begin{equation}\label{eq:harm}
+\Gamma(nq)<\Gamma(q) .
+\end{equation}
+
+\subsection{Lower bounds for the growth rate from test functions}\label{sec:test}
+For $\gamma>0$ let
+\begin{equation}\label{eq:KrKi}
+K_r=\frac{KB^2}{B^2+\gamma^2},\qquad K_i=\frac{K\gamma B}{B^2+\gamma^2},\qquad\text{so that }-W_\gamma=K_r+iK_i .
+\end{equation}
+$K_r$ is even, $K_i$ is odd, and $0\le K_r\le K$, $\abs{K_i}\le K$.
+
+\begin{lemma}\label{lem:test}
+Let $\kappa,\gamma>0$. Let $f\in H^1(\RR)$ be even and $g\in H^2(\RR)$ odd, both real. Put $\rho=g''-(\kappa^2-K_r)g+K_if$ and
+\begin{equation}\label{eq:F}
+\Fc(f,g)=\int_0^\infty f'^2+(\kappa^2-K_r)f^2+2K_ifg-g'^2-(\kappa^2-K_r)g^2+\kappa^{-2}\rho^2\;dY .
+\end{equation}
+If $\Fc(f,g)<0$, then $\kappa<k_s$ and $\Gamma(\kappa)>\gamma$.
+\end{lemma}
+
+\begin{proof}
+Let $\Mop_\gamma=-\partial_Y^2-K_r+\kappa^2$. Since $K_r\le K$, Lemma~\ref{lem:ks} gives $\Mop_\gamma\ge\kappa^2$ on odd functions. Multiplication by $K_i$ maps even functions to odd ones and vice versa. So
+\[
+\Tc_\gamma=-\partial_Y^2-K_r+\kappa^2+K_i\,\Mop_\gamma^{-1}K_i
+\]
+is a self-adjoint operator on the even functions in $L^2(\RR)$, bounded below. Its essential spectrum is $[\kappa^2,\infty)$, because $K_r$ and $K_i$ decay.
+
+By definition $\rho=K_if-\Mop_\gamma g$. We insert $K_if=\Mop_\gamma g+\rho$:
+\begin{align*}
+\langle\Mop_\gamma^{-1}K_if,K_if\rangle&=\langle\Mop_\gamma g,g\rangle+2\langle g,\rho\rangle+\langle\Mop_\gamma^{-1}\rho,\rho\rangle\\
+&=2\langle K_if,g\rangle-\langle\Mop_\gamma g,g\rangle+\langle\Mop_\gamma^{-1}\rho,\rho\rangle\ \le\ 2\langle K_if,g\rangle-\langle\Mop_\gamma g,g\rangle+\kappa^{-2}\norm\rho^2 .
+\end{align*}
+All integrands are even, so the quadratic form of $\Tc_\gamma$ satisfies $\langle\Tc_\gamma f,f\rangle\le2\Fc(f,g)<0$. Hence the lowest point $\mathsf t(\gamma)$ of the spectrum of $\Tc_\gamma$ is negative. $K_r$ and $K_i$ are continuous in $\gamma\in(0,\infty)$ in the supremum norm, and they tend to $0$ for $\gamma\to\infty$. So $\mathsf t$ is continuous and tends to $\kappa^2>0$, and there is $\gamma'>\gamma$ with $\mathsf t(\gamma')=0$. As $0$ is below the essential spectrum, it is an eigenvalue of $\Tc_{\gamma'}$: there is an even function $a\ne0$ with $\Tc_{\gamma'}a=0$, and we may take it real. Put $a'=\Mop_{\gamma'}^{-1}K_ia$, an odd function, and $\psi=a+ia'$. With $K_r,K_i$ for $\gamma'$,
+\[
+(-\partial_Y^2-K_r+\kappa^2)\,a=-K_ia',\qquad(-\partial_Y^2-K_r+\kappa^2)\,a'=K_ia ,
+\]
+so $\psi''=(\kappa^2-K_r-iK_i)\psi=(\kappa^2+W_{\gamma'})\psi$. Hence $\kappa\gamma'$ is an eigenvalue of $L_\kappa$. By Theorem~\ref{thm:C}\ref{C:one} $\kappa<k_s$ and $\gamma'=\Gamma(\kappa)$.
+\end{proof}
+
+The criterion is also necessary. By the proof, every zero of $\mathsf t$ is equal to $\Gamma(\kappa)$. Let $\kappa<k_s$, and let $\varphi$ be the ground state of $-\partial_Y^2-K$ with $\norm\varphi=1$, an even function. For $\gamma\to0$ we have $K_r\to K$ and $K_i\to0$ at every $Y\ne0$, and both are bounded by $K$. So by dominated convergence $\int K_r\varphi^2\to\int K\varphi^2$ and $\norm{K_i\varphi}\to0$, and $\langle\Tc_\gamma\varphi,\varphi\rangle\to\kappa^2-k_s^2<0$. Hence $\mathsf t(\gamma)<0$ for small $\gamma$, and then for all $\gamma<\Gamma(\kappa)$. Then a function $f$ with $\langle\Tc_\gamma f,f\rangle<0$ and $g=\Mop_\gamma^{-1}K_if$, for which $\rho=0$, satisfy $\Fc(f,g)<0$. This is how the test functions are found below; the proofs do not use it.

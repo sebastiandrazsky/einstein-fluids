@@ -1,0 +1,109 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\hypersetup{pdftitle={The future of dust is unique up to the first contact: weak-strong uniqueness for Einstein's equations with C\textasciicircum\{1,1\} metrics},pdfauthor={Sebastian Drazsky}}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\Sing}{\operatorname{Sing}}
+\newcommand{\sg}{\sqrt{|g|}}
+\newcommand{\Ac}{\mathcal{A}}
+\newcommand{\Bc}{\mathcal{B}}
+\newcommand{\Cc}{\mathcal{C}}
+\newcommand{\Dc}{\mathcal{D}}
+\newcommand{\Ec}{\mathcal{E}}
+\newcommand{\Kc}{\mathcal{K}}
+\newcommand{\Lc}{\mathcal{L}}
+\newcommand{\Nc}{\mathcal{N}}
+\newcommand{\Oc}{\mathcal{O}}
+\newcommand{\Qc}{\mathcal{Q}}
+\newcommand{\Uc}{\mathcal{U}}
+\newcommand{\Vc}{\mathcal{V}}
+\newcommand{\Wc}{\mathcal{W}}
+\newcommand{\Xc}{\mathcal{X}}
+\newcommand{\Mh}{\hat M}
+\newcommand{\Df}{\mathfrak{D}}
+\newcommand{\BB}{\mathsf{B}}
+\newcommand{\nn}{\mathsf{n}}
+\newcommand{\vv}{\mathsf{v}}
+\newcommand{\ee}{\mathsf{e}}
+\newcommand{\aaa}{\mathsf{a}}
+\newcommand{\ww}{\mathsf{w}}
+\newcommand{\jj}{\mathsf{j}}
+\newcommand{\ff}{\mathsf{f}}
+\newcommand{\qq}{\mathsf{q}}
+\newcommand{\DD}{\mathsf{D}}
+\newcommand{\EE}{\mathsf{E}}
+\newcommand{\JJ}{\mathsf{J}}
+\newcommand{\Ss}{\mathsf{S}}
+\newcommand{\norm}[1]{\|#1\|}
+\newcommand{\step}[1]{\par\addvspace{4pt plus 1.5pt}\noindent\emph{#1}\ }
+\newcommand{\responsibility}[1]{#1}
+
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em,itemsep=2pt,topsep=3pt}
+\setlist[enumerate,2]{label=\textup{(\alph*)},leftmargin=1.9em,itemsep=2pt,topsep=2pt}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[1]
+\emergencystretch=1.2em
+\raggedbottom
+\predisplaypenalty=800
+
+\begin{document}
+\abovedisplayshortskip=4pt plus 2pt
+\setbox0\hbox{\normalfont\tiny$a_{a_a}$\scriptsize$a_{a_a}$\footnotesize$a_{a_a}$\small$a_{a_a}$}
+
+\title[The future of dust is unique up to the first contact]{The future of dust is unique\\ up to the first contact: weak--strong uniqueness\\ for Einstein's equations with $C^{1,1}$ metrics}
+\author{Sebastian Drazsky}
+\address{Independent researcher}
+\urladdr{https://sebastiandrazsky.com}
+\date{1 January 2027}
+\subjclass[2020]{Primary 83C05; Secondary 35Q76, 35A02, 35D30, 83C75}
+\keywords{Einstein's equations, dust, weak--strong uniqueness, initial value problem, maximal globally hyperbolic development, separate bodies}
+
+\begin{abstract}
+We prove weak--strong uniqueness for Einstein's equations with dust. The class consists of globally hyperbolic solutions with a $C^{1,1}$ metric, a locally bounded measurable density and a measurable velocity, in which rest mass is not destroyed. Every maximal solution of this class contains every solution with the same data whose velocity is Lipschitz where there is matter; its density need only be bounded and measurable, so vacuum, edges of bodies and jumps are allowed. No symmetry and no common gauge are assumed, and the second solution may even be an average over several streams. In this class the future is not always unique: in a separate preprint we found an open set, among smooth data that consist of separate bodies, with a continuum of maximal futures after two bodies touch. For these data we obtain the exact boundary of uniqueness inside the spacetimes constructed there, which reach a little beyond the contact. Every maximal future contains the smooth solution outside the causal future of the contact, no region that contains its own past and reaches into this causal future is common to all, and no maximal future with one velocity at each point has a continuous energy tensor or a $C^2$ metric. For dust the relative energy controls the velocity but not the density, and the estimate for the metric seems to lose a derivative. It is regained by an energy formed along the flow of the matter. Limits: one of the two solutions must have a Lipschitz velocity; the solutions end where the density becomes infinite, as at a caustic; metrics with surface layers are not treated; and the statements on what happens after the contact rest on two preprints that have not been refereed. The proofs were developed with an AI system and have not been checked by a human expert.
+\end{abstract}
+
+\maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\input{sections/intro}
+\input{sections/setting}
+\input{sections/gauge}
+\input{sections/matter}
+\input{sections/metric}
+\input{sections/global}
+\input{sections/contact}
+\input{sections/questions}
+\input{sections/ai}
+
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

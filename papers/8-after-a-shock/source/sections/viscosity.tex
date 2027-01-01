@@ -1,0 +1,287 @@
+\section{Flat space: small viscosity selects weak shocks}\label{sec:viscosity}
+
+\subsection{The theory}\label{sec:visc}
+Space is flat and three-dimensional. It is convenient to use the temperature $\mu$ and the covector $\beta_a=u_a/\mu$ as unknowns. Let $\alpha=w\mu=n\mu^2$ and $c=c_s$. From $\frac{dp}{d\mu}=n$ and $\frac{dn}{d\mu}=\frac n{c^2\mu}$ we get
+\begin{equation}\label{eq:M}
+M^{abc}:=\frac{\partial T^{\mathrm{fl}\,ab}}{\partial\beta_c}=\alpha\big[g^{ab}u^c+g^{ac}u^b+g^{bc}u^a+(3+c^{-2})\,u^au^bu^c\big].
+\end{equation}
+This is totally symmetric. We write $M^a$ for the matrix $(M^{abc})_{bc}$. For the fluid at rest
+\[
+M^0=\alpha\diag(c^{-2},1,1,1),\qquad M^j=\alpha\,(E_{0j}+E_{j0}).
+\]
+Let $\ell=(c,1,0,0)$. At rest $(M^1-cM^0)\ell=0$ and $\ell\cdot M^0\ell=2\alpha$: $\ell$ is the sound wave in the direction $x_1$. Let $\lambda_+(\beta)$ be the larger sound speed in the direction $x_1$, and $G:=\ell\cdot\nabla_\beta\lambda_+$ at rest. From $\lambda_+=\frac{v+c}{1+vc}$ we get
+\begin{equation}\label{eq:G}
+G=\mu\Big(1-c^2+c\,\mu\frac{dc}{d\mu}\Big)=\frac\mu{2p'}\big((\eps+p)\,p''+2p'(1-p')\big),\qquad '=\frac d{d\eps}.
+\end{equation}
+We assume $G>0$ at the temperature $\mu_*$ considered. This is the usual convexity condition, which is also used in \cite{Paper2}. For radiation $G=\frac23\mu_*$. Let $\ell(\beta)$ be the eigenvector with $(M^1-\lambda_+M^0)\ell(\beta)=0$ near the state at rest. If we differentiate this along $\ell$ and multiply by $\ell$, we see that
+\begin{equation}\label{eq:GM}
+\ell\cdot(\partial_\ell M^1-c\,\partial_\ell M^0)\,\ell=2\alpha G .
+\end{equation}
+
+The viscous theory has the equations $\partial_a(T^{\mathrm{fl}\,ab}-\nu D^{ab})=0$ with the viscosity $\nu>0$ and
+\begin{equation}\label{eq:D}
+D^{ab}=\lambda\Big[\partial^a\beta^b+\partial^b\beta^a-g^{ab}\,\partial_c\beta^c+(1+c^{-2})\big(u^aX^b+u^bX^a-g^{ab}u^cX_c\big)\Big],\qquad X_a=u^c\partial_a\beta_c ,
+\end{equation}
+where $\lambda>0$ is a smooth function of $\mu$. This theory is covariant. In the divergence of \eqref{eq:D} the second derivatives combine to
+\begin{equation}\label{eq:divD}
+\partial_aD^{ab}=\Nn^{bd}\,\Box\beta_d+\mathsf b^b(\beta)[\partial\beta,\partial\beta],\qquad\Nn^{bd}=\lambda\big(g^{bd}+(1+c^{-2})\,u^bu^d\big),
+\end{equation}
+since $\partial^b\partial_a\beta^a$ and $u^a\partial_a\partial^b(u^c\beta_c)$ cancel up to terms with first derivatives. $\Nn$ is positive definite, and at rest $\Nn=\frac\lambda\alpha M^0$. So all characteristic speeds of the viscous theory are equal to the speed of light. It is of the type introduced by Freist\"uhler and Temple \cite{FreistuehlerTemple2014,FreistuehlerTemple2018}. Other causal theories of first order are those of Bemfica, Disconzi, Noronha and Kovtun \cite{BemficaDisconziNoronha2022,Kovtun2019}.
+
+At rest, with $\dot\beta=\partial_t\beta$ and $\vec\beta=(\beta_1,\beta_2,\beta_3)$, \eqref{eq:D} reads
+\begin{equation}\label{eq:Drest}
+\begin{gathered}
+D^{00}=-\lambda\big(c^{-2}\dot\beta_0-\dvg\vec\beta\big),\qquad D^{0i}=D^{i0}=\lambda\big(c^{-2}\partial_i\beta_0-\dot\beta_i\big),\\
+D^{ij}=\lambda\big(\partial_i\beta_j+\partial_j\beta_i\big)-\lambda\,\delta_{ij}\big(c^{-2}\dot\beta_0+\dvg\vec\beta\big).
+\end{gathered}
+\end{equation}
+On solutions of the ideal equations we have $\dot\beta_0=-c^2\dvg\vec\beta$ and $\dot\beta_i=-\partial_i\beta_0$ at a point where the fluid is at rest. There
+\begin{equation}\label{eq:Dideal}
+D^{00}=2\lambda\dvg\vec\beta,\qquad D^{0i}=\lambda(1+c^{-2})\,\partial_i\beta_0,\qquad D^{ij}=\lambda(\partial_i\beta_j+\partial_j\beta_i).
+\end{equation}
+
+\emph{Is this ordinary viscosity?} In $D^{ab}\partial_a\beta_b$ the terms with $D^{0i}$ cancel, and \eqref{eq:Dideal} gives
+\begin{equation}\label{eq:dissip}
+D^{ab}\partial_a\beta_b=\tfrac\lambda2\sum_{i,j}\big(\partial_i\beta_j+\partial_j\beta_i-\tfrac23\delta_{ij}\dvg\vec\beta\big)^2+2\lambda\big(\tfrac13-c^2\big)(\dvg\vec\beta)^2 .
+\end{equation}
+This is the entropy production of Navier and Stokes, with a bulk viscosity that is zero for radiation and nonnegative if and only if $c^2\le\frac13$. As in every causal theory of first order, the second law holds up to terms of higher order in the gradients. For $c^2>\frac13$ the theorems below remain true, but the theory is then only a regularisation. The damping coefficient of sound is $\Gamma=2\lambda(1-c^2)$.
+
+\subsection{Results}
+A plane shock moves with the speed $\sigma>c$ in the direction $x_1$ into fluid at rest with $\beta=\beta_*$ and the temperature $\mu_*$. By Lorentz transformations and reflections this covers all weak plane shocks. A star means the value at $\beta_*$. Coordinates $x=(x_1,x_2,x_3)$ move with the front, $x_1=x_1^{\mathrm{rest}}-\sigma t$, and $\dt:=\partial_t-\sigma\partial_1$ is the time derivative of the rest frame of the fluid ahead. $\nabla$ contains the derivatives in space, $\partial=(\dt,\nabla)$, $\|\cdot\|$ is the norm of $L^2(\RR^3)$, and $\|f\|_{\dot H^{-1}}=\inf\{\|\mathcal G\|:f=\partial_j\mathcal G^j\}$. By Lemma~\ref{lem:profile} below there is for $\nu=1$ a smooth travelling wave $\bar\beta(x_1)$, the \emph{profile}, which connects the two states of the shock; $\delta$ denotes the strength defined there. For a solution $\beta$ let $\phi=\beta-\bar\beta$, and let
+\[
+f^b=(T^{\mathrm{fl}\,0b}-D^{0b})[\beta]-(T^{\mathrm{fl}\,0b}-D^{0b})[\bar\beta]
+\]
+be the perturbation of the conserved densities.
+
+\begin{theorem}[stability for all times]\label{thm:stable}
+Let $\nu=1$. There are $\delta_0,N_*,C>0$, which depend only on the theory and on $\mu_*$, with the following property. Let $0<\delta<\delta_0$, and let the data satisfy
+\[
+\mm_0:=\|\phi(0)\|_{H^3}+\|\dt\phi(0)\|_{H^2}+\|f(0)\|_{\dot H^{-1}}\le N_* .
+\]
+There is a unique solution for all $t\ge0$ with
+\[
+\sup_t\big(\|\phi\|_{H^3}^2+\|\dt\phi\|_{H^2}^2+\|f\|_{\dot H^{-1}}^2\big)+\int_0^\infty\big(\|\phi\|^2+\|\partial\phi\|_{H^2}^2\big)\,dt\le C\mm_0^2,
+\]
+and $\|\phi(t)\|_{L^\infty}\to0$ for $t\to\infty$. The bound $N_*$ for the noise does not depend on the strength of the shock.
+\end{theorem}
+
+\begin{theorem}[selection]\label{thm:select}
+Let $0<\delta<\delta_0$ and $\bar\beta^\nu(x)=\bar\beta(x_1/\nu)$. At $t=0$ let the data for the viscosity $\nu$ be $\beta=\bar\beta^\nu+\eta^\nu$, $\dt\beta=-\sigma\partial_1\bar\beta^\nu+\dot\eta^\nu$. Put, with norms in $L^2(B_R)$,
+\[
+\mathsf Q_{\nu,R}=\nu^{-5/2}\big(\|\eta^\nu\|+\nu\|\nabla\eta^\nu\|+\nu\|\dot\eta^\nu\|\big)+\sum_{k=2}^3\nu^{k-\frac32}\|\nabla^k\eta^\nu\|+\sum_{k=1}^2\nu^{k-\frac12}\|\nabla^k\dot\eta^\nu\| .
+\]
+Let $\mathsf Q_{\nu,R}\to0$ for every $R$ as $\nu\to0$. Then for all $R,\mathcal T>0$ and small $\nu$ the solution $\beta^\nu$ exists in $[0,\mathcal T]\times B_R$, in the rest frame of the fluid ahead, and
+\[
+\sup_{t\le\mathcal T}\big\|\beta^\nu(t)-\bar\beta^\nu(\,\cdot-\sigma te_1)\big\|_{L^2(B_R)}=o(\nu^{3/2}),\qquad\sup_{t\le\mathcal T}\big\|\beta^\nu(t)-\bar\beta^\nu(\,\cdot-\sigma te_1)\big\|_{L^\infty(B_R)}\to0 .
+\]
+So $\beta^\nu$ tends to the ordinary shock for every $t$ in $L^q_{loc}$, $q<\infty$, uniformly away from the front, and at a distance of at most $C(\delta\nu)^{1/2}$ in $L^2$ per area of the front. The entropy production tends to that of the shock in the sense of distributions.
+\end{theorem}
+
+For example, $\eta^\nu=\nu^a\,\Theta(x/\nu^b)$ with $0\le b\le1$, a smooth function $\Theta$ with bounded derivatives, and $\dot\eta^\nu=0$ is allowed for every $a>\frac52$. So the noise may have any shape and need not decay, but it has to be smaller than a power of the viscosity, and the data are close to the viscous profile.
+
+\begin{corollary}\label{cor:contradict}
+For a weak plane shock in a radiation fluid, the limit of vanishing viscosity in Theorem~\textup{\ref{thm:select}} is the ordinary shock. It is not a solution with the largest entropy production: by Theorem~\textup{\ref{thm:lose}} there are infinitely many exact solutions with the same data that satisfy the second law and produce more entropy, at every time and for all observers in a given compact set. None of them is a limit as in Theorem~\textup{\ref{thm:select}}.
+\end{corollary}
+
+\begin{proof}
+For $\nu\to0$ the limit in Theorem~\ref{thm:select} is unique.
+\end{proof}
+
+The rest of this section contains the proofs. $C$ and $c_0,c_1,\dots$ are positive constants that depend only on the theory, on $\mu_*$ and on a number $k$ that is fixed in Lemma~\ref{lem:compress}, and not on $\delta\le1$, $\phi$ and $t$.
+
+\subsection{Profiles}
+
+\begin{lemma}\label{lem:profile}
+For small $\sigma-c>0$ there is, up to translation, exactly one solution $\beta=\bar\beta(x_1)\ne\mathrm{const}$ for $\nu=1$ that stays near $\beta_*$ and has $\bar\beta(+\infty)=\beta_*$ and a limit $\bar\beta(-\infty)$. This limit is the state behind the shock. There is a function $y(x_1)>0$ with $y(+\infty)=0$, $y(-\infty)=:\delta=\frac2G(\sigma-c)(1+O(\delta))$, such that with $\mathsf m:=-y'$
+\[
+\bar\beta=\beta_*+O(\delta),\quad\bar\beta'=-\mathsf m\,(\ell+O(\delta)),\quad0<\mathsf m\le C\delta^2,\quad\int\mathsf m=\delta,\quad|\partial_1^j\bar\beta'|\le C\delta^j\mathsf m\ \ (j\le6).
+\]
+\end{lemma}
+
+\begin{proof}
+For a function of $k_ax^a$ with $k=(-\sigma,1,0,0)$, \eqref{eq:D} gives exactly $k_aD^{ab}=(k\cdot k)\,\Nn^{bd}\beta_d'$. So after one integration the equation is
+\[
+(1-\sigma^2)\,\Nn(\beta)\,\beta'=\mathcal F(\beta,\sigma):=k_a\big(T^{\mathrm{fl}\,a\cdot}(\beta)-T^{\mathrm{fl}\,a\cdot}(\beta_*)\big).
+\]
+At $(\beta_*,c)$ the linearisation is $(1-c^2)^{-1}\Nn^{-1}H_*$ with $H_*=M_*^1-cM_*^0$. As $\Nn>0$ and $H_*$ is symmetric, it is diagonalisable with real eigenvalues; $0$ is a simple eigenvalue with the eigenvector $\ell$, and the three others are not zero. The centre manifold of the system with $\sigma'=0$ added is $\beta=\beta_*+y\ell+\psi(y,\sigma)$ with $\ell\cdot\Nn_*\psi=0$ and $\psi=O(y^2+|y||\sigma-c|)$. It contains all rest points and all orbits that stay near $(\beta_*,c)$. Multiply the equation by $\ell$. As $\ell\cdot H_*\psi=0$ and $\ell\cdot\Nn_*\ell=2\lambda$, \eqref{eq:GM} gives
+\[
+\Gamma\,y'=2\alpha\,y\,\big[-(\sigma-c)+\tfrac12Gy+O\big((|y|+|\sigma-c|)^2\big)\big].
+\]
+The bracket has exactly one small zero $y=\delta>0$, and $y'<0$ between $0$ and $\delta$. The zeros of $\mathcal F$ are the states that the jump conditions of the shock allow. The other statements follow, since $|y'|\le C\delta^2$, $y''=O(\delta)\,y'$, and so on.
+\end{proof}
+
+\subsection{The front compresses}
+Bars denote quantities at $\bar\beta(x_1)$: $\bar M^a$, $\bar u=(\bar u^0,\bar u^1,0,0)$, $\bar v=\bar u^1/\bar u^0$. Let $\Mcal^j:=\bar M^j-\sigma\delta_{j1}\bar M^0$, a symmetric matrix. For $h:\RR^3\to\RR^4$ let
+\begin{gather*}
+(\Jj h)_i=h_i+2\bar u_i\,\bar u^ch_c\quad(i=1,2,3),\qquad\Omega=\curl(\Jj h),\qquad\omega=e^{ky},\\
+Ah=-\sum_i\partial_i\big(\omega\bar M^0\partial_ih\big)+\Jj^{\mathsf T}\curl(\omega\alpha_*\Omega),
+\end{gather*}
+with a number $k\ge1$. We have $\omega'=-k\mathsf m\,\omega$ and $1\le\omega\le e^{k\delta}$. Only the component $(\Jj h)_1$ has a coefficient that is not constant, and the curl never takes $\partial_1$ of this component. So $\Omega$ contains only first derivatives of $h$ and no derivative of a coefficient. $A$ is self-adjoint, and
+\begin{equation}\label{eq:coercive}
+\langle Ah,h\rangle=\int\omega\Big(\sum_i\partial_ih\cdot\bar M^0\partial_ih+\alpha_*|\Omega|^2\Big)\ge c_1\|\nabla h\|^2 .
+\end{equation}
+
+\begin{lemma}\label{lem:compress}
+There are $k,\delta_1,c_2>0$ such that for $\delta<\delta_1$ and all $h$ with $\nabla h\in H^1$, with $Y:=(\bar M^0)^{-1}\Mcal^j\partial_jh$,
+\[
+\langle Ah,Y\rangle\le-2c_2\int\mathsf m\,|\nabla h|^2 .
+\]
+\end{lemma}
+
+\begin{proof}
+$\langle Ah,Y\rangle=Q_M+Q_\Omega$ with $Q_M=\sum_i\int\omega\,\partial_ih\cdot\bar M^0\partial_iY$ and $Q_\Omega=\int\omega\alpha_*\,\Omega\cdot\curl(\Jj Y)$.
+
+\emph{$Q_M$.} We have $\bar M^0\partial_iY=\Mcal^j\partial_j\partial_ih+\delta_{i1}\big[(\Mcal^j)'-(\bar M^0)'(\bar M^0)^{-1}\Mcal^j\big]\partial_jh$. As $\Mcal^j$ is symmetric,
+\begin{equation}\label{eq:QM}
+Q_M=-\tfrac12\sum_i\int\partial_ih\cdot(\omega\Mcal^1)'\,\partial_ih+\int\omega\,\partial_1h\cdot\big[(\Mcal^j)'-(\bar M^0)'(\bar M^0)^{-1}\Mcal^j\big]\partial_jh .
+\end{equation}
+
+\emph{$Q_\Omega$.} Let $u$ be constant, $\xi$ a covector and $Y=(M^0)^{-1}M^a\xi_ah$. By \eqref{eq:M} $M^{0bd}Y_d=M^{abd}\xi_ah_d$ says
+\[
+u^0Y^b+g^{0b}(u\cdot Y)=\xi^b(u\cdot h)+(u\cdot\xi)\,h^b+\varkappa\,u^b
+\]
+with a number $\varkappa$. Contraction with $u_b$ gives $\varkappa=2(u\cdot\xi)(u\cdot h)-2u^0(u\cdot Y)$, and then the components $b=i$ are
+\begin{equation}\label{eq:JY}
+(\Jj Y)_i=\frac1{u^0}\big[\xi_i\,(u\cdot h)+(u\cdot\xi)\,(\Jj h)_i\big],\qquad i=1,2,3 .
+\end{equation}
+With $\xi_0=-\sigma\xi_1$ and derivatives that act on $h$ only, this is $(\Jj Y)_i=\frac{\bar u^c}{\bar u^0}\,\partial_ih_c+(\bar v-\sigma)(\Jj\partial_1h)_i$. In the curl the second derivatives of the first term cancel. $\partial_1$ falls only on the components $i=2,3$, so all terms in which it meets a coefficient are $O(\mathsf m)|\nabla h|$, and so is the difference between $\partial_1\Omega$ and $\curl(\Jj\partial_1h)$. Hence $\curl(\Jj Y)=(\bar v-\sigma)\,\partial_1\Omega+O(\mathsf m)|\nabla h|$ and
+\begin{equation}\label{eq:QO}
+Q_\Omega=-\tfrac12\int\alpha_*\big(\omega(\bar v-\sigma)\big)'\,|\Omega|^2+\int O(\omega\mathsf m)\,|\Omega|\,|\nabla h| .
+\end{equation}
+
+\emph{Terms with $k$.} They come from $\omega'$. With an error $O(k\delta)\,\mathsf m\omega|\nabla h|^2$ they are $-\frac12k\,\mathsf m\,\omega\,\mathsf q$ with
+\[
+\mathsf q=\sum_i\partial_ih\cdot(cM^0_*-M^1_*)\,\partial_ih+c\,\alpha_*|\curl h_{\mathsf s}|^2,\qquad h_{\mathsf s}=(h_1,h_2,h_3).
+\]
+$cM_*^0-M_*^1\ge0$ has the kernel $\RR\ell$. If $\mathsf q=0$, then $\partial_ih=a_i\ell$ and $\curl h_{\mathsf s}=(0,a_3,-a_2)=0$. So the kernel of $\mathsf q$ is $\{\partial_1h=a\ell,\ \partial_2h=\partial_3h=0\}$. Write $\nabla h=a\,e_1\otimes\ell+\mathsf X$ with $\mathsf X$ orthogonal to $e_1\otimes\ell$. Then $\mathsf q\ge c_3|\mathsf X|^2$.
+
+\emph{The other terms on the kernel.} For $\nabla h=a\,e_1\otimes\ell$ we have $\Omega=O(\delta)a$ and $\Mcal^1\ell=O(\delta)$. So \eqref{eq:QM} without $\omega'$ gives $\frac12a^2\omega\,\ell\cdot(\Mcal^1)'\ell+O(\delta\mathsf m)a^2$, and by $\bar\beta'=-\mathsf m(\ell+O(\delta))$ and \eqref{eq:GM} this is $-\alpha_*G\,\mathsf m\,\omega\,a^2+O(\delta\mathsf m)a^2$. Everything else is $O(\mathsf m)(|a||\mathsf X|+|\mathsf X|^2)$. Together, with $C_1$ independent of $k$,
+\[
+\langle Ah,Y\rangle\le\int\omega\,\mathsf m\,\big[-\alpha_*Ga^2-\tfrac12kc_3|\mathsf X|^2+C_1(|a||\mathsf X|+|\mathsf X|^2)+C_1(1+k)\delta\,|\nabla h|^2\big].
+\]
+Choose first $k$ large and then $\delta$ small.
+\end{proof}
+
+This is where the shock enters. The front compresses the sound wave that carries it, as $G>0$. All other waves cross the front, and the weight $\omega$ makes them lose. From now on $k$ is fixed.
+
+\subsection{The estimate in $\dot H^{-1}$}
+Let $q^{jb}$ be the perturbation of $T^{\mathrm{fl}\,jb}-D^{jb}$, so that $\dt f+\partial_jq^j=0$. In this theory the flux of energy is the density of momentum, so energy does not diffuse by itself. We therefore change the potentials: with $e=\Gamma/2c^2$ let
+\[
+g^0=f^0,\quad g^i=f^i+e\,\partial_i\phi_0,\qquad\mathsf p^{j0}=q^{j0},\quad\mathsf p^{ji}=q^{ji}-e\,\delta_{ij}\,\dt\phi_0 .
+\]
+What has been added is conserved identically, so
+\begin{equation}\label{eq:cons}
+\partial_tg+\partial_j\big(\mathsf p^j-\sigma\delta_{j1}g\big)=0 .
+\end{equation}
+Expand
+\begin{equation}\label{eq:expand}
+g=\bar M^0\phi-\mathfrak d^0+r^0,\qquad\mathsf p^j=\bar M^j\phi-\mathfrak d^j+r^j,
+\end{equation}
+where $\mathfrak d^a=\mathfrak d^a[\partial\phi]$ is linear with constant coefficients, those at $\beta_*$ with the contribution of $e$ included, and $r^a=\rho(x_1)\,\partial\phi+O(\mathsf m)|\phi|+O(|\phi|^2+|\phi||\partial\phi|)$ with $|\rho|\le C\delta$, $|\rho'|\le C\mathsf m$, as long as $|\phi|$ is small.
+
+We have $g(0)\in\dot H^{-1}$, and by \eqref{eq:cons} this persists. By \eqref{eq:coercive} and the theorem of Lax and Milgram there is exactly one $h$ in the completion of $C_c^\infty(\RR^3)$ in the norm $\|\nabla h\|$ with $Ah=g$. Let $E:=\frac12\langle g,h\rangle$; then $\frac{c_1}2\|\nabla h\|^2\le E\le C\|g\|^2_{\dot H^{-1}}$. Put
+\[
+\mathsf D:=\int\mathsf m\,|\nabla h|^2,\qquad\mm:=\|\nabla h\|+\|\phi\|_{H^3}+\|\dt\phi\|_{H^2}.
+\]
+Let $A_*$ be the operator with the constant coefficients at $\beta_*$ and $\omega=1$. Then $\|D^2h\|\le C\|A_*h\|$. The coefficients of $A-A_*$ are $O(\delta)$ and their derivatives $O(\mathsf m)$, and $\mathsf m^2\le C\delta^2\mathsf m$. So
+\begin{equation}\label{eq:elliptic}
+\|D^2h\|\le C\big(\|g\|+\delta\mathsf D^{1/2}\big),\qquad\|g\|\le C\big(\|D^2h\|+\delta\mathsf D^{1/2}\big),\qquad\|\nabla h\|_{L^\infty}\le C\mm ,
+\end{equation}
+the last one by $\|\nabla h\|_{H^2}\le C(\|\nabla h\|+\|g\|_{H^1})$ and $H^2(\RR^3)\subset L^\infty$.
+
+\begin{lemma}\label{lem:hminus}
+There is $c_0>0$, and for every $\varepsilon_1>0$ a constant $C(\varepsilon_1)$, such that for small $\delta$ and $\mm$, with a function $\mathcal I(t)$ of size $|\mathcal I|\le C\|\nabla h\|\,(\|\partial\phi\|+(\delta+\mm)\|\phi\|)$,
+\[
+\frac d{dt}(E+\mathcal I)+c_0\big(\|D^2h\|^2+\mathsf D\big)\le\varepsilon_1\|\phi\|^2+C(\varepsilon_1)\big(\|\partial\phi\|^2+(\delta+\mm)\|\phi\|^2\big).
+\]
+\end{lemma}
+
+\begin{proof}
+$A$ does not depend on $t$. With \eqref{eq:cons}, \eqref{eq:expand} and $\phi=(\bar M^0)^{-1}(g+\mathfrak d^0-r^0)$ we get
+\begin{align*}
+\frac{dE}{dt}&=\big\langle\mathsf p^j-\sigma\delta_{j1}g,\partial_jh\big\rangle\\
+&=\langle g,Y\rangle+\big\langle\bar M^j(\bar M^0)^{-1}\mathfrak d^0-\mathfrak d^j,\partial_jh\big\rangle+\big\langle r^j-\bar M^j(\bar M^0)^{-1}r^0,\partial_jh\big\rangle .
+\end{align*}
+
+(a) $\langle g,Y\rangle=\langle Ah,Y\rangle\le-2c_2\mathsf D$ by Lemma~\ref{lem:compress}.
+
+(b) The quadratic part of $r$ and the part $O(\mathsf m)|\phi|$ contribute at most
+\[
+C\|\nabla h\|_{L^\infty}\big(\|\phi\|^2+\|\partial\phi\|^2\big)+C\int\mathsf m|\phi||\nabla h|\le C(\mm+\delta)\big(\|\phi\|^2+\|\partial\phi\|^2\big)+\delta\,\mathsf D .
+\]
+
+(c) What remains is a sum of terms $\langle\mathsf a\,\partial_a\phi,\partial_jh\rangle$, $\partial_a\in\{\dt,\partial_1,\partial_2,\partial_3\}$, with matrices $\mathsf a(x_1)=\mathsf a_*+O(\delta)$, $|\mathsf a'|\le C\mathsf m$. \emph{We remove $\dt\phi$.} Let $\Kc=(M_*^0)^{-1}M_*^k\partial_k$, so $\Kc\phi=(c^2\dvg\phi_{\mathsf s},\nabla\phi_0)$, and $\dt\phi=-\Kc\phi+\mathsf z$. With $s^0:=f-M_*^0\phi$ and $s^k:=q^k-M_*^k\phi$ the conservation law is $M_*^0\mathsf z=-\dt s^0-\partial_ks^k$, and $\|s\|\le C(\|\partial\phi\|+(\delta+\mm)\|\phi\|)$. So with $\tilde{\mathsf a}=\mathsf a(M_*^0)^{-1}$
+\[
+\langle\mathsf a\mathsf z,\partial_jh\rangle=-\frac d{dt}\langle\tilde{\mathsf a}s^0,\partial_jh\rangle+\langle\tilde{\mathsf a}s^0,\partial_j\partial_th\rangle-\sigma\langle s^0,\partial_1(\tilde{\mathsf a}^{\mathsf T}\partial_jh)\rangle+\langle s^k,\partial_k(\tilde{\mathsf a}^{\mathsf T}\partial_jh)\rangle .
+\]
+$\mathcal I$ is the sum of the first brackets. From $A\,\partial_th=\partial_tg$ and \eqref{eq:cons} we have $\|\nabla\partial_th\|\le C\|\mathsf p-\sigma g\|\le C(\|\phi\|+\|\partial\phi\|)$. So the other terms are at most $C\|s\|\,(\|\phi\|+\|\partial\phi\|+\|D^2h\|+\delta\mathsf D^{1/2})$, and this is at most $\varepsilon_2(\|\phi\|^2+\|D^2h\|^2+\mathsf D)+C(\varepsilon_2)(\|\partial\phi\|^2+(\delta+\mm)\|\phi\|^2)$ for every $\varepsilon_2>0$.
+
+(d) \emph{Derivatives in space.} After integration by parts $\langle(\mathsf a-\mathsf a_*)\partial_k\phi,\partial_jh\rangle\le C\delta(\|\phi\|^2+\|D^2h\|^2+\mathsf D)$. In the terms with $\mathsf a_*$ replace $\phi$ by $\tilde\phi:=(M_*^0)^{-1}g$. By \eqref{eq:expand} $|\phi-\tilde\phi|\le C(|\partial\phi|+(\delta+|\phi|)|\phi|)$, so the error is at most $C\|D^2h\|(\|\partial\phi\|+(\delta+\mm)\|\phi\|)$. What is left is
+\[
+\mathsf H:=\langle\Ec[\tilde\phi],h\rangle,\qquad\Ec[\phi]:=\partial_j\big(\mathfrak d^j-M_*^j(M_*^0)^{-1}\mathfrak d^0\big)\big|_{\dt\phi=-\Kc\phi},
+\]
+where two derivatives are moved to $h$. With $\dt\phi=-\Kc\phi$ we have \eqref{eq:Dideal} with $\phi$ in place of $\beta$. Together with the terms that contain $e$ this gives
+\begin{gather*}
+\mathfrak d^{00}=2\lambda\dvg\phi_{\mathsf s},\qquad\mathfrak d^{0i}=\lambda(1+c^{-2})\,\partial_i\phi_0-e\,\partial_i\phi_0,\\
+\mathfrak d^{j0}=\lambda(1+c^{-2})\,\partial_j\phi_0,\qquad\mathfrak d^{ji}=\lambda(\partial_i\phi_j+\partial_j\phi_i)-c^2e\,\delta_{ij}\dvg\phi_{\mathsf s}.
+\end{gather*}
+The matrix $M_*^j(M_*^0)^{-1}$ maps $(a_0,a_1,a_2,a_3)$ to the vector with the components $a_j$ in the place $0$ and $c^2a_0$ in the place $j$. So
+\begin{equation}\label{eq:E}
+\begin{aligned}
+\Ec[\phi]_0&=e\,\Delta\phi_0,\\
+\Ec[\phi]_{\mathsf s}&=\lambda(\nabla\dvg\phi_{\mathsf s}+\Delta\phi_{\mathsf s})-c^2e\,\nabla\dvg\phi_{\mathsf s}-2\lambda c^2\,\nabla\dvg\phi_{\mathsf s}\\
+&=(\Gamma-c^2e)\,\nabla\dvg\phi_{\mathsf s}-\lambda\curl\curl\phi_{\mathsf s}.
+\end{aligned}
+\end{equation}
+Up to $O(\delta)(\|D^2h\|+\mathsf D^{1/2})$ in $L^2$ we have $g=A_*h$, so $\tilde\phi_0=-\Delta h_0$ and $\tilde\phi_{\mathsf s}=-\Delta h_{\mathsf s}+\curl\curl h_{\mathsf s}=-\nabla\dvg h_{\mathsf s}+2\curl\curl h_{\mathsf s}$. Hence, up to $C\delta(\|D^2h\|^2+\mathsf D)$,
+\[
+\mathsf H=-e\,\|\Delta h_0\|^2-(\Gamma-c^2e)\,\|\nabla\dvg h_{\mathsf s}\|^2-2\lambda\,\|\curl\curl h_{\mathsf s}\|^2\le-2c_0\|D^2h\|^2,
+\]
+because $\Gamma-c^2e=\frac12\Gamma>0$ and $\|D^2h_{\mathsf s}\|^2=\|\nabla\dvg h_{\mathsf s}\|^2+\|\curl\curl h_{\mathsf s}\|^2$. Collect (a)--(d), with small $\varepsilon_2$ and $\delta$.
+\end{proof}
+
+\subsection{The energy estimate}
+
+\begin{lemma}\label{lem:energy}
+There are a function $S(t)$ and $c_4>0$ with $C^{-1}S\le\|\phi\|_{H^3}^2+\|\dt\phi\|_{H^2}^2\le CS$ and $S'+c_4\|\partial\phi\|_{H^2}^2\le C(\delta+\mm)\|\phi\|^2$.
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:divD} the equations are the semilinear system
+\begin{equation}\label{eq:semilinear}
+-\Box\beta+\mathcal A^a(\beta)\,\partial_a\beta=\Nn^{-1}\mathsf b(\beta)[\partial\beta,\partial\beta],\qquad\mathcal A^a=\Nn^{-1}M^a,
+\end{equation}
+and at rest $\mathcal A^0=\varrho\,\id$ with $\varrho=\alpha_*/\lambda_*$, and $\mathcal A^j\partial_j=\varrho\,\Kc$. Subtract the equation of $\bar\beta$ and apply $\partial_x^\gamma$, $|\gamma|\le2$. For $\psi=\partial_x^\gamma\phi$
+\[
+\dt^2\psi-\Delta\psi+\varrho\,\dt\psi+\varrho\,\Kc\psi=\partial^\gamma\mathsf R,\qquad\|\mathsf R\|_{H^2}\le C(\delta+\mm)\big(\|\phi\|+\|\partial\phi\|_{H^2}\big),
+\]
+since $\mathsf R$ consists of products of $\phi$ or $\partial\phi$ with at least one factor $\bar\beta-\beta_*$, $\partial\bar\beta$, $\phi$ or $\partial\phi$, and $H^2$ is an algebra. Use the inner product $\langle a,b\rangle_*=\int a\cdot M_*^0b$. $\Kc$ is antisymmetric in it, and by the Fourier transform $\|\Kc\psi\|_*\le c\|\nabla\psi\|_*$, because $(M_*^0)^{-1}M_*^j\xi_j$ has the eigenvalues $0,0,\pm c|\xi|$. Multiply by $\dt\psi+\frac\varrho2\psi$. As $\int\dt(\cdot)\,dx=\frac d{dt}\int(\cdot)\,dx$, we get with
+\[
+S_\gamma=\tfrac12\|\dt\psi\|_*^2+\tfrac12\|\nabla\psi\|_*^2+\tfrac\varrho2\langle\dt\psi,\psi\rangle_*+\tfrac{\varrho^2}4\|\psi\|_*^2,
+\]
+which is positive definite,
+\[
+S_\gamma'+\tfrac\varrho2\big(\|\dt\psi\|_*^2+\|\nabla\psi\|_*^2\big)+\varrho\,\langle\Kc\psi,\dt\psi\rangle_*=\big\langle\partial^\gamma\mathsf R,\dt\psi+\tfrac\varrho2\psi\big\rangle_* .
+\]
+The left side is at least $S_\gamma'+\frac\varrho2(1-c)(\|\dt\psi\|_*^2+\|\nabla\psi\|_*^2)$: sound is slower than light. Sum over $\gamma$.
+\end{proof}
+
+\subsection{End of the proofs}
+
+\begin{proof}[Proof of Theorem \textup{\ref{thm:stable}}]
+By \eqref{eq:expand} and \eqref{eq:elliptic} $\|\phi\|^2\le C_2(\|D^2h\|^2+\delta^2\mathsf D+\|\partial\phi\|^2)$ for small $\delta$ and $\mm$. In Lemma~\ref{lem:hminus} take $\varepsilon_1=c_0/4C_2$. For large $L$, and then small $\delta+\mm$, the function $\mathsf L=E+\mathcal I+LS$ is comparable with $E+S$ and with $\mm^2$, and
+\begin{equation}\label{eq:lyapunov}
+\mathsf L'+c_5\big(\|D^2h\|^2+\mathsf D+\|\phi\|^2+\|\partial\phi\|_{H^2}^2\big)\le0 .
+\end{equation}
+Local existence and uniqueness with $(\phi,\dt\phi)\in H^3\times H^2$ is standard for semilinear wave equations \eqref{eq:semilinear}, and the solution continues as long as $\mm$ is small. By \eqref{eq:lyapunov} $\mm\le C\mm_0$ as long as it exists, since $\|f\|_{\dot H^{-1}}$ and $\|g\|_{\dot H^{-1}}$ differ by at most $C\|\phi\|$. So it is global, and the estimate holds. As $\int_0^\infty\|\phi\|^2dt<\infty$ and $\frac d{dt}\|\phi\|^2$ is bounded, $\|\phi(t)\|\to0$, and by interpolation with $H^2$ $\|\phi(t)\|_{L^\infty}\to0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \textup{\ref{thm:select}}]
+We use the rest frame of the fluid ahead. If $\beta$ is a solution for $\nu=1$, $\beta(t/\nu,x/\nu)$ is one for $\nu$. A function $F(x)=F_1(x/\nu)$ on $\RR^3$ has $\|\nabla^kF_1\|=\nu^{k-\frac32}\|\nabla^kF\|$ and $\|F_1\|_{\dot H^{-1}}=\nu^{-\frac52}\|F\|_{\dot H^{-1}}$. Let $R_1=R+\mathcal T$, and let $\zeta$ be a cut-off function with $\zeta=1$ on $B_{R_1}$ and $\zeta=0$ outside $B_{2R_1}$. Replace $\eta^\nu,\dot\eta^\nu$ by $\zeta\eta^\nu,\zeta\dot\eta^\nu$. The perturbation $F$ of the conserved densities then has its support in $B_{2R_1}$, and $|F|\le C(|\zeta\eta^\nu|+\nu|\nabla(\zeta\eta^\nu)|+\nu|\zeta\dot\eta^\nu|)$, as $\nu\,\partial\bar\beta^\nu$ is bounded. By the inequalities of Sobolev and Hölder $\|F\|_{\dot H^{-1}}\le C\|F\|_{L^{6/5}}\le CR_1\|F\|$. So for the rescaled problem $\mm_0\le C(R_1)\,\mathsf Q_{\nu,2R_1}\to0$. Theorem~\ref{thm:stable} gives a solution for all times whose distance from $\bar\beta^\nu(\cdot-\sigma te_1)$ is at most $C\nu^{3/2}\mm_0$ in $L^2$ and at most $C\mm_0$ in the supremum norm. The system \eqref{eq:semilinear} is semilinear with the principal part $\Box$, so no signal is faster than light, and in $\{|x|<R_1-t\}$ this solution is the one with the original data. Finally
+\[
+\int|\bar\beta^\nu-\beta_{\mathrm{shock}}|^2\,dx_1=\nu\int|\bar\beta-\beta_{\mathrm{shock}}|^2\,dx_1\le C\nu\delta ,
+\]
+as the profile has the height $\delta$ and, by the equation for $y$, tends to its limits like $e^{-c\delta|x_1|}$. The entropy current is a continuous function of $\beta$, so its divergence converges as a distribution.
+\end{proof}
+
+\emph{Relation to other work.} Stability of planar viscous shocks for all times goes back, in the scalar case and for systems in one dimension, to Goodman \cite{Goodman1986,Goodman1989}. For the Navier--Stokes--Fourier system in $\RR^3$ Huang and Xu \cite{HuangXu2026} proved the stability of weak planar shocks without a spectral assumption; their scalar product in $\dot H^{-1}$ contains a curl. Wang \cite{WangYujie2026} treated the limit of vanishing dissipation. We use this method; the scalar product and the change of the potentials are adapted to relativistic fluids. For causal relativistic theories of first order Sroczinski and Zumbrun \cite{SroczinskiZumbrun2025} proved the stability of small profiles under the assumption of spectral stability, which is not needed here for the theory \eqref{eq:D}.

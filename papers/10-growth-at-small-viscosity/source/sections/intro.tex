@@ -1,0 +1,156 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}
+Two streams of the same fluid slide along each other, one with the velocity $U$ and the other one with the velocity $-U$. For an ideal fluid this is an exact solution, and it is strongly unstable: a wave of length $\ell$ on the slip surface grows at a rate proportional to $U/\ell$, and there is no bound for $\ell\to0$. This is the instability of Helmholtz and Kelvin \cite{DrazinReid2004}. A viscosity $\nu>0$ changes the situation, however small it is. It turns the surface into a layer of thickness $\sqrt{4\nu t}$, and waves that are much shorter than the layer do not grow. So a small difference between two flows needs some time until it is large. We ask how long this time is, if the initial difference has the relative size $\delta$, and what becomes of it for $\nu\to0$.
+
+The equations are those of Navier and Stokes,
+\begin{equation}\label{eq:NS}
+\partial_tu+u\cdot\nabla u+\nabla p=\nu\Delta u,\qquad\diver u=0,
+\end{equation}
+in $d=2$ or $3$ dimensions. Let $y\in\RR$ be the coordinate across the layer; in the other directions, $x$ and for $d=3$ also $z$, all functions are periodic, with any periods. There is no boundary and no force. The \emph{viscous slip layer}
+\begin{equation}\label{eq:layer}
+\ub(t,y)=U\erf\Big(\frac y{\sqrt{4\nu t}}\Big)\,e_x ,\qquad t>0 ,
+\end{equation}
+is an exact solution, and for $t\to0$ it tends to the sharp slip surface $U\sgn(y)\,e_x$. Time is always counted from the moment when the surface was sharp. Let $\norm{\cdot}$ be the $L^2$ norm in which one takes the \emph{mean} over the periodic directions and the integral over $y$. Since $\norm{\ub(t)-U\sgn(y)e_x}=c\,U(\nu t)^{1/4}$ with $c\approx1.15$ (see \eqref{eq:erfc}), the number
+\begin{equation}\label{eq:N}
+\Nr_w(t)=\frac{\norm{w(t)}}{U(\nu t)^{1/4}}
+\end{equation}
+measures a difference $w=u-\ub$ relative to the layer.
+
+\subsection{Results}\label{sec:results}
+A \emph{disturbance} of the layer on $[t_0,t_1]$, $0<t_0<t_1$, is a difference $w=u-\ub$ of finite energy, where $u$ is a solution of \eqref{eq:NS} on $[t_0,t_1]$: a smooth one, or for $d=3$ any weak solution with the energy inequality. The exact definition is in Section~\ref{sec:energy}. Nothing else is assumed; the disturbance may be large, and it may extend far from the layer. For $c_0>\delta>0$ let
+\begin{equation}\label{eq:T}
+T=T(\nu,U,\delta,c_0)
+\end{equation}
+be the infimum of all times $t$ for which there are a time $t_0\in(0,t)$, periods, and a disturbance $w$ on $[t_0,t]$ with $\Nr_w(t_0)\le\delta$ and $\Nr_w(t)\ge c_0$.
+
+\begin{mainthm}[two-sided law]\label{thm:A}
+Let $d=2$ or $d=3$.
+\begin{enumerate}
+\item\label{A:lower} For all $\nu,U>0$ and $0<\delta<c_0$,
+\[
+T\ \ge\ \pi\,\frac\nu{U^2}\,\ln^2\frac{c_0}\delta .
+\]
+\item\label{A:upper} There are absolute constants $c_*,\delta_*>0$ such that for all $\nu,U>0$, $0<\delta\le\delta_*$ and $\delta<c_0\le c_*$
+\[
+T\ \le\ 36.4\,\frac\nu{U^2}\,\ln^2\frac1\delta .
+\]
+The bound is proved with smooth solutions that depend on $x$ and $y$ only and start, at a time $t_0>0$, with a disturbance of a single wave length. At some time before the bound the velocities $u$ and $\ub$ also differ by at least $c_*U$ at some point.
+\end{enumerate}
+\end{mainthm}
+
+For fixed $U$ and $\delta$ both bounds tend to zero with $\nu$, and they depend on $\delta$ only through its logarithm. In the units $\nu/U$ of length and $\nu/U^2$ of time the equations contain no parameter, so $T=\frac\nu{U^2}F(\delta,c_0,d)$ with a function $F$ of numbers alone. That $T$ is proportional to $\nu$ is therefore a matter of units. The content of Theorem~\ref{thm:A} is the behaviour of $F$ for $\delta\to0$: it grows like $\ln^2\frac1\delta$, up to a constant factor. For example, an amplification by the factor $10^{30}$ is impossible before the time $1.49\cdot10^4\,\nu/U^2$. The solutions that prove~\ref{A:upper} also satisfy $\abs{w(t_0)}\le\delta U$ everywhere. So the upper bound remains true if the size of a difference is measured by $\frac1U\sup\abs w$; for the lower bound this is open (Remark~\ref{rem:sup}). The number $36.4$ is obtained with a computer program in ball arithmetic (Proposition~\ref{prop:K}); without it the theorem holds with a constant that is not explicit.
+
+The square of the logarithm has a simple reason. At the time $t$ the largest growth rate in a layer of thickness $\sqrt{4\nu t}$ is of order $U/\sqrt{\nu t}$, and the integral of this is of order $U\sqrt{t/\nu}$. Setting it equal to $\ln\frac1\delta$ gives the law. For a layer whose thickness does not change much there is only the first power of the logarithm (Corollary~\ref{cor:fixed}).
+
+The second theorem describes the solutions in Theorem~\ref{thm:A}\ref{A:upper}. Their size is known up to a constant factor during the whole growth, although the layer and the wave evolve on the same time scale. Let $B=\erf$, and let $G(q)$ be the growth rate of a wave with wave number $q$ on the frozen profile $B$ for an ideal fluid: the linearised Euler equation at the flow $B(Y)e_X$ has a solution $e^{iqX+G(q)\tau}$ times a function of $Y$. Such a growing wave exists exactly for $0<q<k_s$, where $k_s\approx1.0366$ is defined by the lowest eigenvalue $-k_s^2$ of the operator $-\partial_Y^2+B''/B$ (Theorem~\ref{thm:C}). On the layer \eqref{eq:layer} a wave $e^{ikx}$ has at the time $t$ the wave number
+\[
+q(t)=k\sqrt{4\nu t}
+\]
+in units of the thickness.
+
+\begin{mainthm}[one wave on the spreading layer]\label{thm:B}
+Let $0<q_0<q_1<k_s$. There are numbers $\eps_0,\theta\in(0,1)$ and $c,C_0,C_1,\ldots>0$ that depend only on $q_0$ and $q_1$, with the following property. Let $\nu,k,U>0$ with $\eps:=\nu k/U\le\eps_0$ and let $0<\delta<\theta$. Put $t_i=q_i^2/(4\nu k^2)$, so that $q(t_i)=q_i$, and
+\begin{equation}\label{eq:amp}
+A(t)=\delta\,\exp\Big(\frac U{2\nu k}\int_{q_0}^{q(t)}G(q)\,dq\Big).
+\end{equation}
+There is a smooth divergence-free field $w_0$ on $(\RR/\frac{2\pi}k\ZZ)\times\RR$, a sum of $e^{\pm ikx}$ times functions that decay exponentially in $ky$, with $\sup\abs{\partial^jw_0}\le C_j\,\delta Uk^j$ for all $j\ge0$ and $\norm{w_0}\le C_0\,\delta Uk^{-1/2}$, such that the solution $u$ of \eqref{eq:NS} with $u(t_0)=\ub(t_0)+w_0$ satisfies
+\begin{equation}\label{eq:wave}
+c\,A(t)\ \le\ \tfrac1U\sup\abs{u(t)-\ub(t)},\ \ \tfrac{k^{1/2}}U\norm{u(t)-\ub(t)}\ \le\ C_0\,A(t)
+\end{equation}
+as long as $t_0\le t\le t_1$ and $A(t)\le\theta$.
+\end{mainthm}
+
+If $A(t_*)=\theta$ at some time $t_*\le t_1$, then the velocities differ by at least $c\,\theta\,U$ at $t_*$, and this number does not depend on $\nu$, $\delta$ or $k$. The best constant that Theorem~\ref{thm:B} can give in Theorem~\ref{thm:A}\ref{A:upper} is $1/\kappa_1^2$ with
+\begin{equation}\label{eq:kappa1}
+\kappa_1=\sup_{0<q<k_s}\ \frac1q\int_0^qG(s)\,ds .
+\end{equation}
+We prove $\kappa_1>0.1658$; a computation in floating point gives $\kappa_1=0.16582$ and $1/\kappa_1^2=36.37$ (Figure~\ref{fig:rates}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.96\textwidth]{figure/rates.pdf}
+\caption{The layer $B=\erf$, computed in floating point. Left: the growth rate per wave number, $\Gamma(\kappa)=G(\kappa)/\kappa$. By Theorem~\ref{thm:C} it strictly decreases and vanishes at $k_s$. Right: the growth rate $G$, and its mean over $[0,q]$. The maximum $\kappa_1$ of this mean determines the constant in Theorem~\ref{thm:A}\ref{A:upper}.}\label{fig:rates}
+\end{figure}
+
+For the nonlinear part of Theorem~\ref{thm:B} one has to know that the $n$-th harmonic of the wave, if it grows at all, grows more slowly than the $n$-th power of the wave. This is a statement on Rayleigh's equation that may be of use elsewhere. We prove it for a class of layers. An odd function $B\in C^3(\RR)$ is called a \emph{layer profile} if
+\begin{equation}\label{eq:profile}
+B(\infty)=1,\quad B'>0\ \text{on }\RR,\quad B''<0\ \text{on }(0,\infty),\quad B'''(0)<0,\quad\abs{B''(Y)}\le Ce^{-c\abs Y}
+\end{equation}
+with some constants $c,C>0$. Examples are $\erf$ and $\tanh$.
+
+\begin{mainthm}[Rayleigh's equation for layer profiles]\label{thm:C}
+Let $B$ be a layer profile. The operator $-\partial_Y^2+B''/B$ on $L^2(\RR)$ has exactly one negative eigenvalue; call it $-k_s^2$, $k_s>0$. For $\kappa>0$ consider the linearised Euler equation at the flow $B(Y)e_X$, in the space of vorticities $e^{i\kappa X}\omega(Y)$, $\omega\in L^2(\RR)$.
+\begin{enumerate}
+\item\label{C:one} For $\kappa\ge k_s$ it has no eigenvalue with positive real part. For $0<\kappa<k_s$ it has exactly one. This eigenvalue is real and algebraically simple. We write it as $G(\kappa)=\kappa\,\Gamma(\kappa)$.
+\item\label{C:mono} The function $\Gamma$ is continuous and strictly decreasing on $(0,k_s)$, $0<\Gamma<1$, and $\Gamma(\kappa)\to0$ for $\kappa\to k_s$.
+\end{enumerate}
+\end{mainthm}
+
+Part~\ref{C:one} is known in similar settings (see Section~\ref{sec:earlier}); we give a short proof. Part~\ref{C:mono} is new, to our knowledge. It implies $G(n\kappa)<n\,G(\kappa)$ for all integers $n\ge2$ with $n\kappa<k_s$.
+
+Theorem~\ref{thm:A} can be read as a statement on the noise that matters for a given time. Put $\Nr_w^{\Tm}(t)=\norm{w(t)}/(U(\nu\Tm)^{1/4})$.
+
+\begin{corollary}[critical size of a difference]\label{cor:critical}
+Fix $U>0$ and a time $\Tm>0$, and let $\nu\to0$.
+\begin{enumerate}
+\item\label{crit:below} Let $w_\nu$ be disturbances on $[t_\nu,\Tm]$, $0<t_\nu<\Tm$, such that $\Nr^{\Tm}_{w_\nu}(t_\nu)\exp\big(\frac1{\sqrt\pi}\,U\sqrt{\Tm/\nu}\big)\to0$. Then $\sup_{[t_\nu,\Tm]}\Nr^{\Tm}_{w_\nu}\to0$.
+\item\label{crit:above} Let $0<\kappa<\kappa_1$, for example $\kappa=0.1658$, and $\delta_\nu=\exp\big(-\kappa\,U\sqrt{\Tm/\nu}\big)$. For all sufficiently small $\nu$ there are smooth disturbances with $\Nr_w(t_0)\le\delta_\nu$ at some $t_0\in(0,\Tm)$ and $\Nr_w(t)\ge c_\kappa$ at some $t\in(t_0,\Tm)$, where $c_\kappa>0$ depends only on $\kappa$.
+\end{enumerate}
+\end{corollary}
+
+So a difference that is small compared with $\exp(-\kappa\,U\sqrt{\Tm/\nu})$ stays small up to the time $\Tm$ if $\kappa=1/\sqrt\pi=0.564\ldots$, and for $\kappa=0.1658$ some differences of this size become of order one. Whether one number $\kappa$ separates the two cases is not known. In particular a difference that vanishes with the viscosity like $\exp(-\nu^{-a})$, $a<\frac12$, can become of order one in the layer after a time that tends to zero.
+
+\subsection{What should be known at once}\label{sec:caveats}
+\begin{itemize}
+\item \emph{The difference is of order one in the thin layer, not on a macroscopic scale.} When the solutions that prove Theorem~\ref{thm:A}\ref{A:upper} have grown, the layer has the thickness of order $\frac\nu U\ln\frac1\delta$. So their energy $\norm w^2$ tends to zero with $\nu$. To reach an energy of order $U^2L$ with a fixed length $L$, a disturbance needs at least a time of order $L/U$, for every $\nu$, if its initial energy is small compared with $U^2L$ (Corollary~\ref{cor:macro}; for large times there are better constants in a class of planar flows \cite{KalininMenonWu2025}). That a thin layer does reach a macroscopic thickness in a time $C L/U$ is not proved here. We do not prove that solutions stay random or non-unique in the limit $\nu\to0$.
+\item \emph{The disturbance in the upper bound is chosen.} It is one wave, and its length is adapted to $\delta$. It is introduced at a time $t_0>0$, a fixed fraction of the bound. We do not prove that there are such solutions on the whole interval $(0,t]$; the lower bound holds for them, too. That generic small noise does the same is expected, and it is not proved. The lower bound holds for all disturbances.
+\item \emph{The norm is a mean along the layer.} The initial and the final size are measured in the energy norm $\norm\cdot$, in which the mean is taken along the layer. So the lower bound concerns the mean. If the periods are very long, it does not exclude a difference of order $U$ in a small part of the layer at an earlier time, or even from the beginning. In the plane a lower bound of the same form, with a smaller constant, holds for such local differences if the period is at most $\delta^{-2a}$ times the thickness of the layer with some $a<1$ (Remark~\ref{rem:local}).
+\item \emph{The supremum.} The upper bound holds also for the supremum of the velocity. A lower bound for $T$ for all disturbances with $\abs{w(t_0)}\le\delta U$ is open, if they extend over a width of order $\delta^{-2}$ times the thickness of the layer or more (Remark~\ref{rem:sup}).
+\item \emph{Sufficiently small is not explicit.} The constants $\eps_0$, $\theta$ and $c$ in Theorem~\ref{thm:B}, and so $c_*$ and $\delta_*$ in Theorem~\ref{thm:A}, come from compactness. The upper bound says nothing about one given number such as $\delta=10^{-30}$; the lower bound does.
+\item \emph{The constant is not known.} For $c_0\le c_*$ the lower and the upper limit of $T\,U^2/(\nu\ln^2\frac1\delta)$ for $\delta\to0$ lie between $\pi$ and $36.4$. It is not known whether they agree.
+\item \emph{These are statements on the equations \eqref{eq:NS}.} In a real fluid thermal motion disturbs the layer all the time, and a difference of $10^{-30}$ plays no role there.
+\item \emph{A computer is used for one number.} The constant $36.4$ depends on a program and on a library for ball arithmetic. Everything else is proved by hand.
+\item \emph{The proofs were developed with an AI system, and no human expert has checked them} (Section~\ref{sec:ai}).
+\end{itemize}
+
+\subsection{Idea of the proof}\label{sec:idea}
+\emph{Lower bound.} The energy of a disturbance grows at most with the rate $\max\partial_y\ub=U/\sqrt{\pi\nu t}$, and this is integrated.
+
+\emph{Upper bound.} In units of the wave number the equation for the disturbance has the viscosity $\eps=\nu k/U$, and the thickness $q$ of the layer changes with the speed $\dot q=2\eps/q$. To grow from $\delta$ to order one the wave needs the time $\tau\sim\ln\frac1\delta$, so $\eps\ln\frac1\delta$ must be of order one: then $q$ changes by a finite factor, and the growth is $\exp\big(\frac1{2\eps}\int G\,dq\big)$. Three points need care.
+
+First, the error in the exponent has to be bounded, not only small compared with $1/\eps$. For this we need the eigenvalue and the spectral projection of the viscous operator up to an error $O(\eps)$. The resolvent of the transport operator $-iB+\eps\partial_Y^2$ does not converge in norm for $\eps\to0$. But it always appears together with the compact part of the linearised Euler operator, and the products do converge, with the rate $\eps$ (Lemma~\ref{lem:resolvent}).
+
+Second, the nonlinear terms. We follow the scheme of Grenier \cite{Grenier2000}: an expansion in powers of $\delta$ up to a high order $m$, and then an energy estimate for the rest, whose possible growth rate is smaller than the rate of the $(m+1)$-st power of the wave. The harmonics $2,\dots,m$ must not grow faster than the corresponding powers. This is where Theorem~\ref{thm:C}\ref{C:mono} enters.
+
+Third, the proof of Theorem~\ref{thm:C}\ref{C:mono}. If two wave numbers had the same value of $\Gamma$, then the two eigenfunctions would solve equations that differ only by a constant, so $\int\psi_a\psi_b=0$ without complex conjugation. We show that the phase of each eigenfunction stays in $[0,\frac\pi4)$ on the half line, if it is $0$ at $Y=0$. Then the integral is positive, a contradiction. The bound $\frac\pi4$ comes from a monotone quantity, the sum of the phases of two functions that form a first-order system.
+
+For the constant we need lower bounds for $G$. Rayleigh's equation is not self-adjoint, so a test function does not directly give a bound for an eigenvalue. Known criteria with test functions decide whether there is a growing wave, but not how fast it grows (Section~\ref{sec:earlier}). We derive a criterion for the growth rate (Lemma~\ref{lem:test}): if a certain quadratic expression is negative for some pair of functions, then $\Gamma(\kappa)>\gamma$. The program checks this for $12117$ values of $\kappa$, and because $\Gamma$ decreases they give a lower bound for the integral of $G$.
+
+\subsection{Relation to earlier work, and what is new}\label{sec:earlier}
+\emph{What is standard.} The layer \eqref{eq:layer} is the classical viscous layer. The stability of shear layers for an ideal fluid goes back to Rayleigh \cite{Rayleigh1880}; see \cite{DrazinReid2004}. Howard's semicircle theorem \cite{Howard1961} contains the bound $\Gamma<1$. The growth rates for the profile $\tanh$ were computed by Michalke \cite{Michalke1964}, and with viscosity by Betchov and Szewczyk \cite{BetchovSzewczyk1963}. For odd profiles Lin \cite{Lin2003} proved the existence of growing modes with a family of infinite determinants, as we do in Section~\ref{sec:existence}, for more general flows; a simpler proof near the neutral mode, with an application to vortex sheets, is in \cite{KumarOzanski2025}. Howard \cite{Howard1964} gave bounds for the number of unstable modes. That this number is bounded by the number of negative directions of a conserved quadratic form is a general fact on Hamiltonian systems \cite{LinZeng2021}; our proof of Theorem~\ref{thm:C}\ref{C:one} uses it in an elementary form. That linear instability implies nonlinear instability was proved for ideal fluids in \cite{FriedlanderStraussVishik1997,Grenier2000,BardosGuoStrauss2002}. The step from bounds on resolvents to bounds on semigroups is the theorem of Gearhart and Pr\"uss \cite{Pruess1984} in a quantitative form \cite{HelfferSjoestrand2010}. Computer-assisted proofs of instability exist for the viscous equation of Orr and Sommerfeld at a wall and in a channel \cite{LahmannPlum2004,BrownEtAl2010}.
+
+\emph{Test functions for Rayleigh's equation.} That one test function can prove instability is known. Hirota, Morrison and Hattori \cite{HirotaMorrisonHattori2014} consider monotone analytic profiles between two walls and prove that there is a growing wave if and only if a certain self-adjoint quadratic form takes a positive value. The form is one of the constants of motion found by Barston \cite{Barston1991}. For the same class of profiles Balmforth and Morrison \cite{BalmforthMorrison1999} had derived a necessary and sufficient condition with the method of Nyquist; a sufficient condition for more general flows is in \cite{DeguchiHirotaDowling2024}. These criteria concern the existence of a growing wave, and the authors of \cite{HirotaMorrisonHattori2014} remark that the maximum of their form is not related quantitatively to the largest growth rate. Lemma~\ref{lem:test} also uses a self-adjoint form, but the form depends on a number $\gamma$, and the conclusion is the lower bound $\Gamma(\kappa)>\gamma$. It is proved for odd profiles on the whole line. Rigorous lower bounds for growth rates were obtained before in another way, with orthogonal polynomials, by Casper \cite{Casper2017} for the periodic profile $\cos$ in the quasi-geostrophic equation.
+
+\emph{Shear layers with small viscosity.} Grenier and Nguyen \cite{GrenierNguyen2019} proved for layers at a wall that an analytic initial profile that is unstable for the Euler equations, and then spreads by the heat equation, is nonlinearly unstable for small viscosity, in a time $O(\ln\frac1\delta)$ and with a small force. Bian and Grenier \cite{BianGrenier2024} prove the nonlinear instability of generic shear layers at a wall and describe the first instability accurately. There the profile has a fixed thickness for $\nu\to0$, after scaling, and it spreads slowly. In the situation of Theorem~\ref{thm:A} the layer starts from a sharp surface and changes its thickness by a finite factor while the disturbance grows. We found no nonlinear theorem for this case.
+
+\emph{Layers that change with time.} Dhanak \cite{Dhanak1994} derived an approximate equation of motion for a thin layer that spreads by viscosity, and used it to study the growth of long waves on the layer \eqref{eq:layer}. The linear stability of layers that change with time was studied by Greenspan and Benney \cite{GreenspanBenney1963}, by Arratia, Caulfield and Chomaz \cite{ArratiaCaulfieldChomaz2013}, who compute optimal disturbances, and by Nixon and Vieweg \cite{NixonVieweg2026}. The last paper treats a layer that spreads by diffusion, with stratification, in the similarity variable $y/\sqrt t$, and compares with simulations in three dimensions. It finds that the spreading first delays the growth and then prolongs it. To our knowledge these papers contain neither a theorem of the kind considered here nor a law in $\ln^2\frac1\delta$.
+
+\emph{Bounds that do not depend on the viscosity.} Kalinin, Menon and Wu \cite{KalininMenonWu2025} prove for planar flows with positive vorticity that asymptotically for large times the mixing layer grows at most linearly, with explicit constants. Our Proposition~\ref{prop:macro} is of the same kind. It is weaker in the constants, and it holds for all times and for all disturbances in two and three dimensions.
+
+\emph{Loss of predictability, and spontaneous stochasticity.} Lorenz \cite{Lorenz1969} found in a model that flows with many scales may be predictable for a finite time only, a time that stays bounded when the initial error tends to zero. Ruelle \cite{Ruelle1979} considered the effect of microscopic fluctuations on turbulence. In the theory of spontaneous stochasticity one asks whether solutions stay random when noise and viscosity tend to zero together. This is understood for transport by rough velocity fields \cite{BernardGawedzkiKupiainen1998}, for the Burgers equation \cite{EyinkDrivas2015} and for classes of ordinary differential equations with a singularity \cite{EyinkBandak2020,DrivasMailybaevRaibekas2024}. Bandak, Mailybaev, Eyink and Goldenfeld \cite{BandakEtAl2024} argue, with estimates and a shell model, that thermal noise is sufficient in turbulence. For the slip surface Thalabard, Bec and Mailybaev \cite{ThalabardBecMailybaev2020} computed two-dimensional flows with small viscosity and small noise. They found that two solutions that start very close separate explosively, and that the thickness of the mixing layer then grows like $0.029\cdot2U\,t$, independently of the regularisation. Our theorems concern the first stage of this process, in which the difference is still small, and give the time it takes. They do not treat the second stage, and they do not prove spontaneous stochasticity.
+
+\emph{Ideal fluids.} For the sharp slip surface as initial datum of the Euler equations there are infinitely many weak solutions with a mixing zone that grows linearly in time \cite{Szekelyhidi2011,MengualSzekelyhidi2023}. In two preprints of the author \cite{Paper2,Companion}, not yet checked by human experts, it is proved that in general relativity smooth data for an ideal fluid can have many futures after a shock has formed, in the class of weak solutions with a metric of class $C^{1,1}$, a bounded fluid and entropy that does not decrease. This raises the question how well the future is determined when the fluid has a small viscosity; here we study it for the simplest flow in which small differences grow. Nothing from \cite{Paper2,Companion} is used.
+
+\emph{Sheets that persist.} A vortex sheet with analytic data stays analytic for some time \cite{SulemEtAl1981}, and for ideal fluids suitable thin vortex layers keep their structure for a time that does not depend on their thickness \cite{CaflischLombardoSammartino2020}. This is no contradiction. In a fixed analytic datum the short waves are present with an exponentially small size only. In Theorem~\ref{thm:A} the infimum over all disturbances of size $\delta$ is taken.
+
+\emph{What is new.} To our knowledge the following is new.
+\begin{enumerate}
+\item The two-sided law of Theorem~\ref{thm:A} for the nonlinear equations: the shortest time in which a difference $\delta$ grows to order one along a slip surface is of order $\frac\nu{U^2}\ln^2\frac1\delta$, with explicit constants $\pi$ and $36.4$. The lower bound alone is a short energy estimate.
+\item The description of one wave on the spreading layer up to a constant factor, from the size $\delta$ to order one, in Theorem~\ref{thm:B}.
+\item The strict monotonicity of the growth rate per wave number for all layer profiles, Theorem~\ref{thm:C}\ref{C:mono}. It is visible in computed growth rates; we found no proof.
+\item A criterion with test functions that gives lower bounds for the growth rate, and not only the existence of a growing wave, Lemma~\ref{lem:test}, and with it the certified bound $\kappa_1>0.1658$.
+\end{enumerate}
+We searched the literature until 1 January 2027. This is a statement about our search.
+
+\emph{Order of the paper.} Section~\ref{sec:energy} contains the definition of disturbances and the upper bounds for their growth. Section~\ref{sec:rayleigh} proves Theorem~\ref{thm:C}, and Section~\ref{sec:constant} the bound for $\kappa_1$. In Section~\ref{sec:linear} the growing solution of the linear equation is constructed on the spreading layer, and in Section~\ref{sec:nonlinear} the solution of the nonlinear equation; this proves Theorem~\ref{thm:B}. Section~\ref{sec:law} contains the proof of Theorem~\ref{thm:A} and its consequences. Section~\ref{sec:questions} lists open questions, and Section~\ref{sec:ai} says how the text was made and checked.

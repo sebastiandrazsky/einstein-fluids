@@ -1,0 +1,108 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\usepackage{mathrsfs}
+\hypersetup{pdftitle={Rest for ever or a black hole: the same smooth data for a dilute gas with pressure},pdfauthor={Sebastian Drazsky}}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\artanh}{\operatorname{artanh}}
+\newcommand{\ginv}{g^{-1}}
+\newcommand{\sg}{\sqrt{|g|}}
+\newcommand{\sgo}{\sqrt{|g_0|}}
+\newcommand{\Cc}{\mathcal{C}}
+\newcommand{\Dc}{\mathcal{D}}
+\newcommand{\Fc}{\mathcal{F}}
+\newcommand{\Mcal}{\mathcal{M}}
+\newcommand{\Minf}{\mathcal{M}_\infty}
+\newcommand{\Ms}{\mathcal{M}_\sigma}
+\newcommand{\Mfin}{\mathcal{M}^R}
+\newcommand{\Nc}{\mathcal{N}}
+\newcommand{\Uc}{\mathcal{U}}
+\newcommand{\Zc}{\mathcal{Z}}
+\newcommand{\scri}{\mathscr{I}^+}
+\newcommand{\sw}{\mathsf{s}}
+\newcommand{\sst}{\mathsf{s}_*}
+\newcommand{\sh}{\hat{\mathsf{s}}}
+\newcommand{\hh}{\mathsf{h}}
+\newcommand{\ef}{\mathfrak{e}}
+\newcommand{\nf}{\mathfrak{n}}
+\newcommand{\qg}{\mathsf{q}}
+\newcommand{\Hg}{\mathsf{H}}
+\newcommand{\cs}{\mathsf{c}}
+\newcommand{\That}{\hat T}
+\newcommand{\gin}{g_{\mathrm{in}}}
+\newcommand{\Tin}{T_{\mathrm{in}}}
+\newcommand{\responsibility}[1]{#1}
+
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em,itemsep=2pt,topsep=3pt}
+\setlist[enumerate,2]{label=\textup{(\alph*)},leftmargin=1.9em,itemsep=2pt,topsep=2pt}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[1]
+\emergencystretch=1.2em
+\raggedbottom
+\predisplaypenalty=800
+
+\begin{document}
+\abovedisplayshortskip=4pt plus 2pt
+\setbox0\hbox{\normalfont\tiny$a_{a_a}$\scriptsize$a_{a_a}$\footnotesize$a_{a_a}$\small$a_{a_a}$}
+
+\title[Rest for ever or a black hole]{Rest for ever or a black hole:\\ the same smooth data for a dilute gas with pressure}
+\author{Sebastian Drazsky}
+\address{Independent researcher}
+\urladdr{https://sebastiandrazsky.com}
+\date{1 January 2027}
+\subjclass[2020]{Primary 83C05; Secondary 83C57, 83C55, 35Q76, 35L67}
+\keywords{Einstein--Euler equations, polytropes, black holes, non-uniqueness, convex integration}
+
+\begin{abstract}
+We consider gases (barotropic perfect fluids) whose pressure has a power law expansion at low density, $p=\rho^\Gamma f(\rho^{\beta_1},\dots,\rho^{\beta_j})$ with $\Gamma>1$, $\beta_i>0$, $f$ smooth and $f(0)>0$: all polytropes, the ideal gas at constant entropy, the cold Fermi gas. At higher densities the law is arbitrary. For every such law and every sufficiently large mass $M$ there are smooth, complete, asymptotically flat, spherically symmetric data for Einstein's equations, without trapped surfaces, that do not decide the fate of the gas. Two shells move towards each other through vacuum, and up to their contact the solution is classical. Afterwards there are globally hyperbolic futures with exactly this law, exactly conserved energy, momentum and particle number, and constant entropy. In one of them the whole mass stays for ever in a hollow shell of fixed radius, at least $20M$, and spacetime is future geodesically complete. In others it rests for any chosen time and then collapses completely to a black hole. The metrics are $C^{1,1}$, without surface layers, and exactly Schwarzschild outside the gas. If entropy may be produced where the gas is stopped, the data do not determine its final value either. What limits this: the mass is large and not estimated, so the gas is dilute and its pressure a small perturbation of dust; after the contact the velocity is only continuous, it jumps where the gas is stopped, and the gas does not obey the equation of motion of a smooth flow. Radiation and all laws with $p\ge\kappa\varepsilon$ at low density are not covered, and we prove that bodies of this kind outside $3M$ do not exist for them. The proof uses the main theorem of a separate preprint.
+\end{abstract}
+
+\maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\input{sections/intro}
+\input{sections/setting}
+\input{sections/averages}
+\input{sections/arrival}
+\input{sections/body}
+\input{sections/shells}
+\input{sections/spacetimes}
+\input{sections/global}
+\input{sections/fine}
+\input{sections/before}
+\input{sections/radiation}
+\input{sections/questions}
+\input{sections/ai}
+
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

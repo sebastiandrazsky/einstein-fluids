@@ -1,0 +1,215 @@
+\section{The shells before they arrive}\label{sec:shells}
+
+We construct the gas outside the body from the walls backwards in time, by solving Einstein's equations in the spatial direction. Upper signs refer to the outer shell, which is to the right of the wall $x_+$, lower signs to the inner one, to the left of $x_-$.
+
+\subsection{The state of the gas at the wall}\label{sec:wallstate}
+Let $V=\ell\varsigma'e^{-\psi}/\sqrt F$. This is the speed of the wall, directed away from the body, relative to $e_0$; it is $O(\ell)$. The gas arrives with the velocity
+\[
+u=\gamma\,(e_0\mp v\,e_1),\qquad\gamma=(1-v^2)^{-1/2} .
+\]
+Let $\nu$ be the unit normal of the wall away from the body, $\nu=\gamma_V(Ve_0\pm e_1)$ with $\gamma_V=(1-V^2)^{-1/2}$. The conditions $\Tin(\nu,\cdot)=T(\nu,\cdot)$ and $J_0(\nu)=\rho u(\nu)$ for the energy tensor $T$ of the gas are, written out in the frame $e_0,e_1$ and divided by $\gamma_V$,
+\begin{equation}\label{eq:jump}
+\begin{gathered}
+\mathsf e:=VE\mp j=w\gamma^2(V+v)-pV,\qquad\mathsf p:=P\mp Vj=w\gamma^2v(V+v)+p,\\
+n_\pm'=\pm4\pi r^2e^\psi\rho\gamma(V+v).
+\end{gathered}
+\end{equation}
+By \eqref{eq:polarT} $\frac d{dt}m(t,x_\pm)=\pm4\pi r^2\sqrt Fe^\psi\,\mathsf e$. So \eqref{eq:walls} gives
+\begin{equation}\label{eq:fluxes}
+\mathsf e=\frac{\sw_\pm\,ka}{4\pi r^2\sqrt Fe^\psi v_0},\qquad4\pi r^2e^\psi P=ka,\qquad m_t=\pm\frac{\sw_\pm\,ka\,\kappa_b}{v_0}\ \text{ at the wall},
+\end{equation}
+where $\kappa_b(t)=\kappa(b(t))$ is a smooth function of $t$, constant for $t$ near $0$ and, by continuation, for $t\le0$.
+
+\emph{Dust} ($\varpi=0$). Here $v=\mathsf p/\mathsf e$, that is,
+\begin{equation}\label{eq:walldust}
+v=v_0\frac{\sqrt F}{\sw_\pm}+V\kappa_b=v_0\,(1+O(\ell)),\qquad\rho=\frac{\mathsf e}{\gamma^2(V+v)}=a(t)\,\tilde\rho(t),\quad\tilde\rho>0\text{ smooth}.
+\end{equation}
+
+\emph{Gas.} We put $\rho=a\tilde\rho$ and divide the first two equations in \eqref{eq:jump} by $a$. By \eqref{eq:scaled}
+\[
+\frac pa=\delta^2\tilde\rho\,(a\tilde\rho)^{\Gamma-1}f\big(\delta_i(a\tilde\rho)^{\beta_i}\big)
+\]
+and $w/a$ are smooth functions of $(t,\tilde\rho,\varpi)$ for $\tilde\rho$ in a compact part of $(0,\infty)$: every power $a^\beta$, $\beta>0$, extended by $0$, is smooth in $t$, because near the ends $a$ is a constant multiple of $\hh(s)/s^2$. At $\varpi=0$ the two equations determine $(v,\tilde\rho)$ uniquely, with an invertible derivative. By the implicit function theorem they have for small $\varpi$ smooth solutions
+\begin{equation}\label{eq:wallgas}
+v(t),\ \tilde\rho(t),\quad\text{which depend smoothly on }(t,\varpi)\text{ and are equal to \eqref{eq:walldust} at }\varpi=0 .
+\end{equation}
+We use them for $t\in[-N,t_1+\epsilon]$ with a number $N$ that is chosen in Section~\ref{sec:dust}. For $t\le0$ and for $t\ge t_1$ we have $a=\rho=0$. There, and in particular at $t=0$ and $t=t_1$, $v$ is the value for dust. The functions $\rho$, $q=\rho^{(\Gamma-1)/2}$ and $q_i=\rho^{\beta_i}$ are smooth in $t$.
+
+\emph{The flux of particles.} At $\ell=\varpi=0$ \eqref{eq:jump} and \eqref{eq:fluxes} give
+\[
+n_\pm'=\pm4\pi r^2\frac{\mathsf e}\gamma=\pm\frac{y_0ka}{v_0}=\frac d{dt}\Big[\frac{y_0}k(1-\sw_\pm)\Big].
+\]
+In general $D_\pm'$, the difference of the two sides, is $a$ times a smooth function of $(t,\ell,\varpi)$ that vanishes at $\ell=\varpi=0$. So
+\begin{equation}\label{eq:Dpm}
+|D_\pm'|\le C(\ell+|\varpi|)\,a ,
+\end{equation}
+which was used in Section~\ref{sec:current}.
+
+\subsection{A diagonal system that contains vacuum and dust}\label{sec:system}
+Let the metric of the shell be $\qg+r^2d\Omega^2$ with $\qg=e^{2\lambda}(-d\eta^2+d\zeta^2)$. The wall is $\zeta=0$, $\zeta>0$ is the side away from the body, and $\eta$ is the proper time on the wall, so $\lambda=0$ there. In this section $e$ is the unit vector orthogonal to $u$ in the plane of $\partial_\eta,\partial_\zeta$:
+\[
+u=e^{-\lambda}(\cosh\upsilon\,\partial_\eta+\sinh\upsilon\,\partial_\zeta),\qquad e=e^{-\lambda}(\sinh\upsilon\,\partial_\eta+\cosh\upsilon\,\partial_\zeta),\qquad\partial_\pm=\partial_\eta\pm\partial_\zeta .
+\]
+For a function $h$ we write $u(h)$ and $e(h)$ for the derivatives. The unknowns are
+\[
+\Uc=(r,\lambda,f_\pm,h_\pm,\upsilon,\rho,q,q_i,Z_\pm),\qquad Z_\pm=\Theta\pm\omega .
+\]
+They stand for $f_\pm=\partial_\pm r$, $h_\pm=\partial_\pm\lambda$, the divergence $\Theta$ of $u$ in the metric $\qg$, and
+\begin{equation}\label{eq:omega}
+\omega=c_s\,e(\ln\rho)=\frac{2\delta}{\Gamma-1}\,\cs\,e(q),
+\end{equation}
+see \eqref{eq:sound}. The acceleration of the gas is $-c_s\omega$. In this form nothing is singular in vacuum. With $c_s'=dc_s/d\ln\rho$ and
+\[
+\Xi=\Theta+\frac{2u(r)}r,\qquad\mathsf K=\frac{1+e^{-2\lambda}f_+f_-}{r^2}-4\pi(\eps+p),
+\]
+the system is
+\begin{align}
+&\partial_\zeta r=\tfrac12(f_+-f_-),\qquad\partial_\zeta\lambda=\tfrac12(h_+-h_-),\notag\\
+&\partial_\mp f_\pm=-e^{2\lambda}\Big[\frac{1+e^{-2\lambda}f_+f_-}r-4\pi r(\eps-p)\Big],\qquad\partial_\mp h_\pm=e^{2\lambda}\mathsf K,\notag\\
+&u(\upsilon)=-e(\lambda)-c_s\omega,\qquad u(\rho)=-\rho\,\Xi,\qquad u(q)=-\tfrac{\Gamma-1}2q\,\Xi,\qquad u(q_i)=-\beta_iq_i\,\Xi,\label{eq:system}\\
+&u(\Theta)+c_s\,e(\omega)=-\Theta^2+\mathsf K-\frac{c_s'}{c_s}\omega^2+c_s^2\omega^2,\notag\\
+&u(\omega)+c_s\,e(\Theta)=-\frac{c_s'}{c_s}\Xi\,\omega-\frac{2c_s}r\Big(\Theta\,e(r)-\frac{u(r)\,e(r)}r\Big)+c_s^2\,\omega\,\Xi-\Theta\,\omega .\notag
+\end{align}
+In $e(\lambda),e(r),u(r)$ the derivatives are expressed by $f_\pm,h_\pm$; the functions $\eps,p,c_s$ and $c_s'/c_s$ are smooth functions of $\rho,q,q_i$ and $\varpi$ by \eqref{eq:scaled} and \eqref{eq:sound}. The sum and the difference of the last two lines are equations for $(u\pm c_se)Z_\pm$. So \eqref{eq:system} is a diagonal system: each unknown is differentiated in one direction only, namely $\partial_\zeta$, $\partial_\mp$, $u$ or $u\pm c_se$. All coefficients and right sides are smooth functions of $\Uc$ and $\varpi$ \emph{down to $\varpi=0$ and down to $\rho=0$}.
+
+\emph{Derivation.} The following identities hold for every unit timelike field $u$ on the surface, with $\mathcal A:=u(\upsilon)+e(\lambda)$ and $\hat\Theta:=e(\upsilon)+u(\lambda)$, which is the divergence of $u$:
+\begin{equation}\label{eq:identities}
+\begin{gathered}
+\nabla_uu=\mathcal A\,e,\qquad[u,e]=\mathcal A\,u-\hat\Theta\,e,\qquad e(u(r))=\nabla\nabla r(u,e)+\hat\Theta\,e(r),\\
+u(\hat\Theta)=-\hat\Theta^2+\tfrac12R[\qg]+e(\mathcal A)+\mathcal A^2 .
+\end{gathered}
+\end{equation}
+The last one is Raychaudhuri's equation in dimension two. Einstein's equations for the gas are $\Hg=0$ and \eqref{eq:gauss} with $Q=p$ and $\tr_\qg T=p-\eps$, where $1-\frac{2m}r=-e^{-2\lambda}f_+f_-$ and $\frac12R[\qg]=e^{-2\lambda}\partial_+\partial_-\lambda$. So \eqref{eq:gauss} says $\frac12R[\qg]=\mathsf K$. This and the trace of $\Hg=0$ are the equations for $h_\pm$ and $f_\pm$. The gas satisfies $u(\ln\rho)=-(\hat\Theta+2u(r)/r)$ and $\mathcal A=-\frac{e(p)}{\eps+p}=-c_s^2e(\ln\rho)=-c_s\omega$. If this is inserted in \eqref{eq:identities}, with $e(c_s)=\frac{c_s'}{c_s}\omega$ and $\nabla\nabla r(u,e)=-4\pi rT(u,e)=0$, the last two lines of \eqref{eq:system} follow.
+
+\begin{lemma}[from the system to Einstein's equations]\label{lem:constraints}
+Let $\Uc$ be a smooth solution of \eqref{eq:system} with $\rho\ge0$ on a set $\mathcal L$ that contains, with each point, the curves in the directions $\partial_\zeta,\partial_\pm,u,u\pm c_se$ from it to a part of the wall. Let at the wall $f_\pm=\partial_\pm r$, $h_\pm=\partial_\pm\lambda$, $q=\rho^{(\Gamma-1)/2}$, $q_i=\rho^{\beta_i}$ and
+\begin{equation}\label{eq:constraints}
+\begin{gathered}
+\Dc_1:=\Theta-\hat\Theta=0,\qquad\Dc_2:=\omega-\hat\omega=0\quad\text{with }\ \hat\omega:=\tfrac{2\delta}{\Gamma-1}\,\cs\,e(q),\\
+\Zc_\pm:=\Hg(\partial_\pm,\partial_\pm)=\partial_\pm f_\pm-2h_\pm f_\pm+4\pi r\,T(\partial_\pm,\partial_\pm)=0 .
+\end{gathered}
+\end{equation}
+Then on $\mathcal L$ the metric $\qg+r^2d\Omega^2$ with $(\rho,u)$ is a solution of \eqref{eq:gas}.
+\end{lemma}
+\begin{proof}
+\emph{$f_\pm$ and $h_\pm$.} The equation for $\partial_\zeta r$ says that $f_+-\partial_+r=f_--\partial_-r=:d$. From $\partial_-f_+=\partial_+f_-$ we get $\partial_-d=\partial_+d$, so $\partial_\zeta d=0$ and $d=0$. The same argument holds for $h_\pm$.
+
+\emph{$q$ and $q_i$.} $q-\rho^{(\Gamma-1)/2}$ satisfies $u(z)=-\frac{\Gamma-1}2\Xi z$ along lines with $\rho>0$ and is $0$ at the wall; on lines with $\rho=0$ we have $q=0$. So $q=\rho^{(\Gamma-1)/2}$, and in the same way $q_i=\rho^{\beta_i}$.
+
+\emph{$\Dc_1$ and $\Dc_2$.} By the equation for $\upsilon$ now $\mathcal A=-c_s\omega$, and by that for $h_\pm$ $\frac12R[\qg]=\mathsf K$. As $c_s$ is a function of $\rho$, $e(c_s)=\frac{c_s'}{c_s}\hat\omega$ where $\rho>0$. So \eqref{eq:identities} gives
+\begin{align*}
+u(\hat\Theta)&=-\hat\Theta^2+\mathsf K-c_s\,e(\omega)-\frac{c_s'}{c_s}\hat\omega\,\omega+c_s^2\omega^2,\\
+u(\hat\omega)&=-\frac{c_s'}{c_s}\Xi\,\hat\omega-c_s\,e(\Theta)-\frac{2c_s}r\Big(\nabla\nabla r(u,e)+\hat\Theta\,e(r)-\frac{u(r)\,e(r)}r\Big)+c_s^2\,\omega\,\Xi-\hat\Theta\,\hat\omega .
+\end{align*}
+These are derived where $\rho>0$. They are also true in the interior of $\{\rho=0\}$, where $c_s=\hat\omega=0$, and so everywhere by continuity. We subtract them from the last two lines of \eqref{eq:system}:
+\begin{align*}
+u(\Dc_1)&=-(\Theta+\hat\Theta)\,\Dc_1-\frac{c_s'}{c_s}\,\omega\,\Dc_2,\\
+u(\Dc_2)&=-\frac{c_s'}{c_s}\Xi\,\Dc_2+\frac{2c_s}r\big(\nabla\nabla r(u,e)-e(r)\,\Dc_1\big)-\Theta\,\Dc_2-\hat\omega\,\Dc_1 .
+\end{align*}
+As $T(u,e)=0$ and the trace of $\Hg$ vanishes, $\nabla\nabla r(u,e)=\Hg(u,e)$ is a linear combination of $\Zc_+$ and $\Zc_-$ with smooth coefficients.
+
+\emph{$\Zc_\pm$.} Since the trace of $\Hg$ vanishes and \eqref{eq:gauss} holds, $G_{AB}-8\pi T_{AB}=-\frac2r\Hg_{AB}$, and the angular components of $G$ and $8\pi T$ agree. So the Bianchi identity gives $\nabla^A(r\Hg_{AB})=4\pi r^2\,\nabla^aT_{aB}$ on the surface. Since $u(\rho)=-\rho\Xi$ and $e(p)=c_s\hat\omega\,w$,
+\[
+u_b\nabla_aT^{ab}=w\,\Dc_1,\qquad e_b\nabla_aT^{ab}=w\,(\mathcal A+c_s\hat\omega)=-w\,c_s\,\Dc_2 .
+\]
+For the trace-free tensor $r\Hg$ the component of $\nabla^A(r\Hg_{AB})$ along $\partial_\pm$ is a constant multiple of $e^{-2\lambda}\partial_\mp(r\Zc_\pm)$.
+
+Hence $(\Dc_1,\Dc_2,\Zc_+,\Zc_-)$ satisfies a linear homogeneous diagonal system with the directions $u,u,\partial_-,\partial_+$, and it vanishes at the wall. So it vanishes on $\mathcal L$. Then $\Hg=0$, \eqref{eq:gauss} holds, and $\nabla_a(\rho u^a)=u(\rho)+\rho(\hat\Theta+2u(r)/r)=0$.
+\end{proof}
+
+\subsection{Data at the wall}\label{sec:walldata}
+On the wall we take $r$ and $\partial_\zeta r=\nu(r)$ from $\gin$, and $\partial_\zeta\lambda=\gin(\nabla_{\mathfrak t}\mathfrak t,\nu)$ with the unit tangent $\mathfrak t=\partial_\eta$; further $\lambda=0$, $\upsilon=-\artanh v-\artanh V$, and $\rho,q,q_i$ from \eqref{eq:wallgas}. $\Theta$ and $\omega$ are defined by $\Dc_1=\Dc_2=0$. This contains the unknown derivatives $\upsilon_\zeta$ and $q_\zeta$ at the wall. The equations for $u(\upsilon)$ and $u(q)$ in \eqref{eq:system} are two linear equations for them with the determinant
+\[
+\sinh^2\upsilon-c_s^2\cosh^2\upsilon\ne0,
+\]
+because $|\tanh\upsilon|\ge v>c_s$ for small $\varpi$. So all data are smooth functions of $t\in[-N,t_1+\epsilon]$ and depend smoothly on $\varpi$.
+
+\begin{lemma}\label{lem:walldata}
+With these data $\Zc_\pm=0$ at the wall. If the solution of \eqref{eq:system} with these data is joined to $\gin$ along the wall, the first and second fundamental forms agree, and so do $T(\nu,\cdot)$ and the flux of particles.
+\end{lemma}
+\begin{proof}
+The last statement is \eqref{eq:jump}. As the trace of $\Hg$ vanishes, we need $\Hg(\mathfrak t,\mathfrak t)=\Hg(\nu,\mathfrak t)=0$. By \eqref{eq:curve} both contain only $r$, $\nu(r)$, the acceleration $\partial_\zeta\lambda$, $m$ and $T(\nu,\cdot)$ on the wall. All these are the same for the gas and for $\gin$, for which $\Hg=0$ holds with $\Tin$. The fundamental forms are $-d\eta^2+r^2d\Omega^2$ and, up to the sign, $\partial_\zeta\lambda\,d\eta^2$ and $r\nu(r)d\Omega^2$.
+\end{proof}
+
+\subsection{The dust solution}\label{sec:dust}
+For $\varpi=0$ the solution is explicit. We label the particles by the time $t$ at which they arrive at the wall. On the wall let
+\[
+W(t)=\gamma\sqrt F,\qquad m(t)=m(t,x_\pm(t)),\qquad\tau_w(t)=\int_0^t\gamma\,(1+vV)\,e^\psi dt,
+\]
+and let $r(t,\tau)$ solve
+\begin{equation}\label{eq:LTB}
+\begin{gathered}
+r_\tau=\mp\sqrt{W^2-1+2m/r},\qquad r(t,\tau_w(t))=r|_{\mathrm{wall}},\\
+g=-d\tau^2+\Big(\frac{r_t}W\Big)^2dt^2+r^2d\Omega^2,\qquad\rho=\frac{m'(t)}{4\pi r^2r_t} .
+\end{gathered}
+\end{equation}
+This is the solution of Lema\^\i tre, Tolman and Bondi \cite{Tolman1934,Bondi1947} for dust, valid where $\mathsf z:=\pm r_t>0$.
+
+\emph{It is the solution with the data of Section~\textup{\ref{sec:walldata}}.} On the wall $W^2-r_\tau^2=F$, so $r_\tau=\mp\gamma v\sqrt F$, and $\nabla r$ has in the frame of the particles the same components as for $\gin$. Further
+\[
+\pm r_t=\pm\frac{d}{dt}r|_{\mathrm{wall}}\mp r_\tau\tau_w'=\sqrt Fe^\psi\big[V+\gamma^2v(1+vV)\big]=\gamma^2\sqrt Fe^\psi(V+v).
+\]
+So $\pm r_t/W=\gamma(V+v)e^\psi$, the proper time on the wall is the right one, and $\rho=\mathsf e/(\gamma^2(V+v))$ as in \eqref{eq:walldust}. By Lemma~\ref{lem:match} the acceleration of the wall agrees as well. Where $\rho=0$ the field $u=\partial_\tau$ is geodesic, so \eqref{eq:identities} gives \eqref{eq:system} with $\omega=0$ and $c_s=0$ for all labels.
+
+\begin{lemma}\label{lem:dust}
+Let $\theta=\tau_w(t)-\tau\ge0$ be the proper time before the arrival, and $\theta_{\max}=1.8\,v_0/k$. Then $\tau_w(t_1)<\theta_{\max}$. For given $N$ and for small $\ell$ and $\epsilon$ we have, for all labels $t\in[-N,t_1+\epsilon]$ and all $0\le\theta\le\theta_{\max}$,
+\[
+\mathsf z\ge\tfrac12v_0>0,\qquad\frac{\mathsf z}W\le\tau_w'-\tfrac12,\qquad0.9\,r_0\le r\le1.1\,r_0 .
+\]
+\end{lemma}
+\begin{proof}
+It is enough to show this with better constants for $\ell=0$. Then $V=\psi=0$, $v=v_0$, $\gamma=1/y_0$, $\tau_w'=\gamma$, $W=\gamma\sw$, $m=\frac{1-\sw^2}{2k}$ with $\sw=\sw_\pm(t)$, and $r=r_0$ on the wall. We write $v$ for $v_0$. For $k\le\frac1{20}$
+\[
+\gamma^2\le1.0467,\qquad0.8898k\le v^2\le0.9k,\qquad\gamma^2v^2=\gamma^2-1\le0.942k,\qquad\sqrt{f_0}\ge0.9486,
+\]
+and $\tau_w(t_1)=1.75\,\gamma v/k\le1.791\,v/k$. Let $\mathsf G=r_\tau^2=\gamma^2\sw^2-1+(1-\sw^2)\frac{r_0}r$. Differentiate this with respect to $t$. As $WW'+\frac{m'}r=\sw\sw'(\gamma^2-\frac{r_0}r)$ and $\sw'=\mp k^2a/v$,
+\begin{equation}\label{eq:zeq}
+\partial_\theta\mathsf z=\mp\frac1{\sqrt{\mathsf G}}\Big[\frac{k^2a}v\,\sw\Big(\gamma^2-\frac{r_0}r\Big)+\frac{m\,\mathsf z}{r^2}\Big],\qquad\mathsf z|_{\theta=0}=\gamma^2v\sw .
+\end{equation}
+
+\emph{Outer shell.} Here $\sw\in[\sqrt{f_0},\sst]$ and $r\ge r_0$, and $\mathsf G\le\gamma^2v^2\sw^2$, the value at $r=r_0$. So $r-r_0\le\theta_{\max}\gamma v\le1.658$ and $1-\frac{r_0}r\le1.658k$. With $1-\sw^2\le2k$ we get $\mathsf G\ge v^2f_0-3.32k^2\ge0.634k$, hence $\sqrt{\mathsf G}\ge0.839v$. By \eqref{eq:zeq} $\mathsf z$ decreases with $\theta$. So $\mathsf z\le\gamma^2v\sw$ and $\mathsf z/W\le\gamma v<\gamma-\frac34$. With $m\le1$ the total decrease is at most
+\[
+\frac{\theta_{\max}}{0.839\,v}\Big[\frac{0.3k^2}v\cdot2.6k+1.0467k^2v\Big]\le4.13\,kv\le0.21\,v,
+\]
+where $k\le v^2/0.8898$ was used in the first term. So $\mathsf z\ge(\sqrt{f_0}-0.21)v\ge0.73v$.
+
+\emph{Inner shell.} Here $\sw\in[\sst,1]$, $r\le r_0$ and $1-\sw^2\le1-\sst^2=k\frac{1+\sst}{2\sst}\le1.014k$, so $m\le0.507$. Let $\mathsf r=1-r/r_0$. As long as $\mathsf r\le0.09$ we have $\mathsf G=\gamma^2v^2\sw^2+(1-\sw^2)\frac{\mathsf r}{1-\mathsf r}\le1.043k$, so $\mathsf r\le k\theta_{\max}\sqrt{1.043k}\le1.75k\le0.0875$. By continuity this holds for all $\theta\le\theta_{\max}$. Further $\sqrt{\mathsf G}\ge v\sst\ge0.974v$ and $|\gamma^2-\frac{r_0}r|\le1.92k$. So the first term of \eqref{eq:zeq} changes $\mathsf z$ by at most $\frac{\theta_{\max}}{0.974v}\cdot\frac{0.3k^2}v\cdot1.92k\le1.2kv\le0.06v$, and the second one increases it, by a factor of at most $\exp\big(\frac{\theta_{\max}}{0.974v}\cdot\frac{0.507k^2}{0.91^2}\big)\le1.06$. So $0.91v\le\mathsf z\le1.18v$ and $\mathsf z/W\le1.22v\le0.26<\gamma-\frac12$.
+
+For labels outside $[0,t_1]$ we have $a=0$, and the same bounds hold. The bounds for $r$ have been shown on the way.
+\end{proof}
+
+On a radial light ray $d\tau=\pm\frac{\mathsf z}Wdt$ with one of the two signs, so $d\theta=\tau_w'dt-d\tau=(\tau_w'\mp\frac{\mathsf z}W)\,dt$ with a factor that is at least $\frac12$. So \emph{towards the wall both the label $t$ and $\theta$ decrease, along both light rays}, with
+\begin{equation}\label{eq:slopes}
+0<\frac{dt}{d\theta}\le2 .
+\end{equation}
+Along the particles only $\theta$ changes. We take $N=4\theta_{\max}+4$. On
+\[
+\mathcal L_0=\{0\le\theta\le\theta_{\max},\ -N+2\theta\le t\le t_1+\epsilon\}
+\]
+the two light rays from each point meet the wall at times in $[-N,t_1+\epsilon]$. The two proper times on the wall at which they meet it define $\eta-\zeta$ and $\eta+\zeta$. So $(\eta,\zeta)$ are smooth coordinates on $\mathcal L_0$ of the kind used in Section~\ref{sec:system}, and the dust solution is a smooth solution $\Uc_0$ of \eqref{eq:system} with $\varpi=0$; here $q=\rho^{(\Gamma-1)/2}$ and $q_i$ are smooth, because $\rho=a(t)$ times a smooth positive function.
+
+\subsection{The gas}\label{sec:gas}
+\begin{lemma}\label{lem:gas}
+For some $\epsilon'>0$ and all small $\varpi$ there is a smooth solution $\Uc_\varpi$ of \eqref{eq:system} with the data of Section~\textup{\ref{sec:walldata}} on $\mathcal L_1=\{0\le\theta\le\theta_{\max},\ -\epsilon'\le t\le t_1+\epsilon'\}$. It satisfies the hypotheses of Lemma~\textup{\ref{lem:constraints}} there, and $\Uc_\varpi\to\Uc_0$ in every $C^i$ for $\varpi\to0$.
+\end{lemma}
+\begin{proof}
+We use the functions $(\theta,t)$ of the dust solution as coordinates; $\partial_\pm$ are fixed vector fields. By the consequences of Lemma~\ref{lem:dust} $\partial_+\theta>0>\partial_-\theta$, so $\partial_\zeta\theta>0$, and $u(\theta)=-1$ at $\Uc_0$. So for $\Uc$ near $\Uc_0$ and small $\varpi$ each of the directions in \eqref{eq:system} is transversal to the lines $\theta=\mathrm{const}$. We divide by the coefficients of $\partial_\theta$ and write the system as
+\[
+\partial_\theta\Uc_i+\alpha_i(\theta,t,\Uc,\varpi)\,\partial_t\Uc_i=\mathsf b_i(\theta,t,\Uc,\varpi).
+\]
+By \eqref{eq:slopes} the slopes $\alpha_i=dt/d\theta$ lie between $-C|\varpi|$ and $2+C|\varpi|$ if $|\Uc-\Uc_0|\le C|\varpi|$: for $\partial_\zeta=\frac12(\partial_+-\partial_-)$ the slope is a mean of those of $\partial_+$ and $\partial_-$ with positive weights, and $u$ and $u\pm c_se$ are close to the direction of the particles of the dust.
+
+\emph{Extension to all $t$.} Let $\varphi:\RR\to[-2\theta_{\max}-2,\,t_1+\frac\epsilon2]$ be smooth, periodic, and the identity on $I=[-2\theta_{\max}-1,\,t_1+\frac\epsilon4]$. By the choice of $N$ the points $(\theta,\varphi(t))$ lie in $\mathcal L_0$. We replace $t$ by $\varphi(t)$ in $\alpha_i,\mathsf b_i$, in the data and in $\Uc_0$, and add to the right side the function of $(\theta,t)$ that makes the new $\Uc_0$ a solution for $\varpi=0$. This function vanishes for $t\in I$. The result is a periodic diagonal quasilinear system with smooth coefficients. For the difference $\mathcal V=\Uc-\Uc_0$ the standard energy estimate of order $i\ge2$ gives
+\[
+\frac d{d\theta}\|\mathcal V\|_{H^i}\le C_i\big(\|\mathcal V\|_{H^i}+|\varpi|\big)\quad\text{as long as }\|\mathcal V\|_{H^i}\le1,
+\]
+and $\|\mathcal V\|_{H^i}\le C_i|\varpi|$ at $\theta=0$. So for small $\varpi$ the solution exists for $0\le\theta\le\theta_{\max}$, and $\|\mathcal V\|_{H^i}\le C_i|\varpi|$. It is smooth, since higher regularity persists as long as the $C^1$ norm is bounded. As the equations express $\partial_\theta$ by $\partial_t$, the convergence holds in every $C^i$ in both variables.
+
+\emph{Back to the true system.} Let $C_*$ be the constant in the bound for the slopes, and
+\[
+\mathcal L_2=\big\{0\le\theta\le\theta_{\max},\ -\epsilon'-(2+C_*|\varpi|)(\theta_{\max}-\theta)\le t\le t_1+\epsilon'+C_*|\varpi|(\theta_{\max}-\theta)\big\}.
+\]
+This set contains $\mathcal L_1$ and, with each point, all characteristic curves from it to the wall. For small $\epsilon'$ and $\varpi$ we have $t\in I$ on it. So there $\Uc_\varpi$ solves \eqref{eq:system} with the true data, and by Section~\ref{sec:walldata} and Lemma~\ref{lem:walldata} the hypotheses of Lemma~\ref{lem:constraints} are satisfied with $\mathcal L=\mathcal L_2$.
+\end{proof}
+
+By Lemmas~\ref{lem:constraints} and~\ref{lem:gas} we have a smooth solution of Einstein's equations with the gas. Here $\rho>0$ exactly on the particle lines that arrive at the wall for $0<t<t_1$. On the others there is vacuum, so the metric is a Schwarzschild metric: of mass $m_*$ next to the lines that arrive for $t\le0$, and next to those that arrive for $t\ge t_1$ of mass $1$ (outer shell) or $0$ (inner shell). In the coordinates $(\eta,\zeta)$ the radial light cones are those of the dust solution.

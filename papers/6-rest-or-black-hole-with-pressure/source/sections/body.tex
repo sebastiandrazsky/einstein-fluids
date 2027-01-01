@@ -1,0 +1,147 @@
+\section{The body afterwards: rest, slow motion, collapse}\label{sec:body}
+
+\subsection{Bodies with constant velocity in space}\label{sec:bodyeq}
+Let $m_0(x)$ and $F_0(x)$ be the functions $m$ and $F$ of Section~\ref{sec:gbar} for $t\ge t_1$. Put
+\[
+\zeta_0=F_0^{-1/2},\qquad\hat\nu=y_0F_0^{-1/2}m_0' .
+\]
+$\hat\nu$ is positive in $(0,1)$ and $0$ outside. We look for metrics of the comoving form \eqref{eq:comoving} on $x\in(-\epsilon,1+\epsilon)$ in which $U=U(\tau)$ does not depend on $x$. With a further function $y=y(\tau)$ let
+\begin{equation}\label{eq:body1}
+\begin{gathered}
+r_x=\ell\zeta_0W,\qquad m_x=\frac{\hat\nu W}y,\qquad W^2=1+U^2-\frac{2m}r,\\
+r(\tau,0)=R(\tau),\qquad m(\tau,0)=0,\qquad m(\tau,1)=1 .
+\end{gathered}
+\end{equation}
+The stress is controlled by a function $\bar X(\tau)$. With $\alpha:=U'$ let
+\begin{equation}\label{eq:body2}
+\begin{gathered}
+Y_x=\frac{\hat\nu W}y\Big(\frac{\bar X}R-\phi\Big),\qquad\phi=\frac1{W^2}\Big(\alpha+\frac Yr+\frac{e^\Phi m}{r^2}\Big),\qquad\Phi_x=\ell\zeta_0We^{-\Phi}\phi,\\
+\Phi(\tau,0)=0,\qquad Y(\tau,0)=Y(\tau,1)=0 .
+\end{gathered}
+\end{equation}
+
+\begin{lemma}\label{lem:body}
+\begin{enumerate}
+\item\label{body:solve} Let $(R,U)$ lie in a compact subset of $\{R>0,\ 1+U^2-\frac2R>0\}$, and let $\ell$ be small. Then \eqref{eq:body1} determines $r,m,W,y$ as smooth functions of $(x,R,U,\ell)$. For given $\bar X$, or for given $\alpha$, in a compact set, \eqref{eq:body2} determines $\alpha$, or $\bar X$, and $Y,\Phi$ as smooth functions of all variables.
+\item\label{body:kin} If $R'=U$ and $U'=\alpha$, the metric \eqref{eq:comoving} with these functions has $T^{01}=0$ and
+\begin{equation}\label{eq:bodyT}
+E=\frac{\hat\nu}{4\pi r^2\ell\zeta_0y},\qquad P=\frac{e^{-\Phi}Y}{4\pi r^2},\qquad2Q=\bar X\,\frac rR\,e^{-\Phi}E,\qquad\frac{y'}y=\frac{U\bar X}R .
+\end{equation}
+It is flat for $x\le0$ and the Schwarzschild metric of mass $1$ for $x\ge1$.
+\item\label{body:limit} At $\ell=0$, with $W_-=\sqrt{1+U^2}$, $W_+=\sqrt{1+U^2-\frac2R}$ and $\mu:=y_0/\sst$,
+\begin{equation}\label{eq:thin}
+\begin{gathered}
+y=\tfrac\mu2(W_-+W_+),\qquad Y=(\bar X+\tfrac12)(W_--W)(W-W_+),\\
+R\alpha=(\bar X+\tfrac12)W_-W_+-\tfrac12W_-^2 .
+\end{gathered}
+\end{equation}
+\item\label{body:edge} For $\bar X\ge0$ and small $\ell$: $E\le C(\ell)$, $P\le C\ell E$, $P\ge c(\ell)E^{\Gamma_1}$ and $X=\bar X+O(\ell)$ on $0<x<1$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\ref{body:limit} At $\ell=0$ we have $r=R$, $\Phi=0$ and $m_x=-RWW_x$, so $-RW_x=\hat\nu/y$ and $R(W_--W_+)=\frac1y\int_0^1\hat\nu\,dx$. With $R(W_-^2-W_+^2)=2$ this gives $y=\frac12(W_-+W_+)\int_0^1\hat\nu\,dx$, and
+\[
+\int_0^1\hat\nu\,dx=y_0\int\frac{dm_0}\sw=\frac{y_0}k\big(1-\sqrt{f_0}\,\big)=\frac{2y_0(1-\sst)}k=\mu .
+\]
+If $W$ is used as the variable in place of $x$, the first equation of \eqref{eq:body2} becomes
+\begin{equation}\label{eq:YW}
+Y_W=-W\bar X+\frac1W\Big(R\alpha+\tfrac12W_-^2-\tfrac12W^2+Y\Big).
+\end{equation}
+For the functions in \eqref{eq:thin} both sides are $(\bar X+\frac12)(W_-+W_+-2W)$. The linear equation \eqref{eq:YW} with $Y=0$ at $W=W_-$ has one solution. Its value at $W_+$ is an affine function of $(\bar X,\alpha)$, and both coefficients are different from $0$, because the inhomogeneous terms $-W\bar X$ and $R\alpha/W$ have a fixed sign. So $Y(1)=0$ is equivalent to the last relation in \eqref{eq:thin}.
+
+\ref{body:solve} At $\ell=0$ this is \ref{body:limit}. The derivative of $m(1)$ with respect to $y$ is not $0$, and neither are those of $Y(1)$ with respect to $\alpha$ and to $\bar X$. So the implicit function theorem applies for small $\ell$, in $C^i([-\epsilon,1+\epsilon])$ for every $i$.
+
+\ref{body:kin} Consider the ordinary differential equation
+\[
+r_\tau=e^\Phi U,\qquad m_\tau=-UY,\qquad y'=U\bar Xy/R,\qquad R'=U,\qquad U'=\alpha
+\]
+for $(r,m,y,R,U)$ in the space $C^i\times C^i\times\RR^3$, with $W:=(1+U^2-2m/r)^{1/2}$ and with $(Y,\Phi,\alpha)$ determined by \eqref{eq:body2}. It has a local solution for initial values that satisfy \eqref{eq:body1}. From the definition of $W$
+\begin{equation}\label{eq:Wtau}
+WW_\tau=U\alpha+\frac{UY}r+\frac{e^\Phi Um}{r^2}=UW^2\phi .
+\end{equation}
+Therefore $\partial_\tau(r_x-\ell\zeta_0W)=Ue^\Phi\Phi_x-\ell\zeta_0UW\phi=0$ and
+\[
+\partial_\tau\Big(m_x-\frac{\hat\nu W}y\Big)=-UY_x-\frac{\hat\nu W}yU\phi+\frac{\hat\nu W}y\,\frac{U\bar X}R=0 .
+\]
+The values $m(\cdot,0)$ and $m(\cdot,1)$ are constant, because $Y=0$ there, and so is $r(\cdot,0)-R$. So \eqref{eq:body1} is preserved, and by \ref{body:solve} the solution is the family of \ref{body:solve} along the curve $(R(\tau),U(\tau))$; it exists as long as this curve stays in the compact set. Now \eqref{eq:Wtau} says $T^{01}=0$ by Lemma~\ref{lem:comoving}. The first equation in \eqref{eq:comT} gives $E$. The third one, compared with the definition of $\phi$, gives $4\pi r^2e^\Phi P=Y$. In \eqref{eq:comQ} we insert $Y_x$ with $\frac{\hat\nu W}y=4\pi r^2r_xE$ and $\Phi_x=r_xe^{-\Phi}\phi$; the terms with $\phi$ cancel, and $2Q$ is as stated. For $x\le0$ and for $x\ge1$ we have $E=P=Q=0$, and Birkhoff's theorem applies.
+
+\ref{body:edge} Let $\mathsf m(x)=\min\big(\int_0^x\hat\nu,\int_x^1\hat\nu\big)$. At $\ell=0$ we have $W_--W=\frac1{Ry}\int_0^x\hat\nu$ and $W-W_+=\frac1{Ry}\int_x^1\hat\nu$, so $c\,\mathsf m\le Y\le C\mathsf m$ by \eqref{eq:thin}. For small $\ell$ the derivative $Y_x$ changes by $\hat\nu\,O(\ell)$, and $Y$ vanishes at both ends, so $Y$ changes by $O(\ell)\,\mathsf m$. Let $\xi'=1-|2x-1|$. By the choice of $B$, near the ends $\hat\nu$ is comparable with $\hh(\xi')/\xi'^2$ and $\mathsf m$ with $\hh(\xi')$. So $c\,\hat\nu^{\Gamma_1}\le\mathsf m\le C\hat\nu$. With \eqref{eq:bodyT} this gives the first three statements, and $X=\frac{2Q}E+\frac PE=\bar X+O(\ell)$.
+\end{proof}
+
+\emph{The current} in the body is $J_0=Ne_0$ with $4\pi r^2\frac{r_x}WN=\nf_x(t_1,x)$. It is conserved, since the right side does not depend on $\tau$. By \eqref{eq:current} at $t=t_1$, $\nf_x=\frac{m_0'}\sw(y_0-k\mathsf q)$, so
+\[
+\frac NE=\frac{\nf_x}{\hat\nu}\,y=y\,\big(1+O(\ell+|\varpi|)\big).
+\]
+Together with Lemma~\ref{lem:body}\ref{body:edge} we have obtained: \emph{the conditions \eqref{eq:window} and \eqref{eq:edgecond} hold with the number $y(\tau)$, for small $\ell$ and $\varpi$, if}
+\begin{equation}\label{eq:barX}
+1-y(\tau)+c\le\bar X(\tau)\le1-y(\tau)^2-c .
+\end{equation}
+
+\subsection{Rest}\label{sec:rest}
+For $R=r_0$ and $U=\alpha=0$ the functions $r=r_0+\ell x$, $m=m_0$, $W=\sqrt{F_0}$, $y=y_0$ satisfy \eqref{eq:body1} exactly, for every $\ell$. Let
+\begin{equation}\label{eq:Xrest}
+\bar X_\ell,\ Y_\ell\ \ \text{be the }\bar X,\,Y\text{ that belong to }R=r_0,\ U=\alpha=0;\qquad\bar X_0=\tfrac12\big(f_0^{-1/2}-1\big).
+\end{equation}
+The last value follows from \eqref{eq:thin}, and it is $X_0(t_1)$ in \eqref{eq:X0}. So \eqref{eq:barX} holds by \eqref{eq:X0}, and the body can stay at rest for ever. Its metric is static; it has also the polar form \eqref{eq:polar} with $\psi=\Phi$, $m=m_0$ and $Y=Y_\ell$.
+
+\emph{From the arrival to the rest.} The function $Y$ in \eqref{eq:gbar} for $t\ge t_1$ is $Y_0$, because $(1-\sw)(\sw-\sqrt{f_0})=(1-\sst)^2-(\sw-\sst)^2$ and $\sqrt{f_0}=\sst^2-(1-\sst)^2$. It differs from $Y_\ell$ by $O(\ell)\mathsf m$, and $\partial_xY_0$ from $\partial_xY_\ell$ by $O(\ell)\hat\nu$, as we have just seen. Let
+\[
+t_2:=t_1+1,
+\]
+and let $\chi$ be a smooth function with $\chi(s)=0$ for $s\le0$, $\chi=1$ for $s\ge1$ and $\chi'>0$ between. For $t\ge t_1$ we replace the function $Y$ of \eqref{eq:gbar} by $Y_0+\chi(t-t_1)(Y_\ell-Y_0)$ and leave $m$ unchanged. Then $j=J^1=0$ for $t\ge t_1$, and \eqref{eq:window}, \eqref{eq:edgecond} continue to hold with $y=y_0$: $Y$ remains between positive multiples of $\mathsf m$, and the formula for $X$ in the proof of Lemma~\ref{lem:sweep} changes by $O(\ell)$. At $t=t_2$ the body has reached the static state. In all that follows the metric $\gin$ contains this change.
+
+\subsection{Slow motion}\label{sec:slow}
+\begin{lemma}\label{lem:slow}
+There is $c_1(k)>0$ such that \eqref{eq:barX} holds, with uniform constants and for small $\ell$, for all smooth $R(\tau)\in[\frac{10}3,\frac5{2k}]$ with $|R'|,|R''|\le c_1$, where $\bar X$ is determined by $\alpha=R''$.
+\end{lemma}
+\begin{proof}
+By compactness it is enough to have the strict inequalities at $\ell=0$, $U=\alpha=0$. Let $z=1/R\in[0.4k,0.3]$ and $\mathsf w=\sqrt{1-2z}$. By \eqref{eq:thin} $y=\frac\mu2(1+\mathsf w)$ and $\bar X=\frac{1-\mathsf w}{2\mathsf w}$.
+
+\emph{Lower bound.} We have $\mu>1$, because $y_0-\sst=\frac12(1-\sqrt{1-2k})-0.45k\ge0.05k$. So
+\[
+\bar X-(1-y)>\frac{1-\mathsf w}{2\mathsf w}-\frac{1-\mathsf w}2=\frac{(1-\mathsf w)^2}{2\mathsf w}>0 .
+\]
+
+\emph{Upper bound.} With $\mathsf v=\frac12(1+\mathsf w)\le1$, $y=\mu\mathsf v$, we have $1-y^2-\bar X=L(\mathsf w)-(\mu^2-1)\mathsf v^2$, where
+\[
+L(\mathsf w)=1-\mathsf v^2-\bar X=\tfrac14(1-\mathsf w)\Big(\mathsf w+3-\frac2{\mathsf w}\Big),\qquad L''=-\tfrac12-\mathsf w^{-3}<0 .
+\]
+\emph{Bound for $\mu$.} $1/\sst=(1-\sqrt{1-2k})/k=1+\frac k2+\frac{k^2}2+\dots$ is a power series with positive coefficients, and its value at $k=\frac1{20}$ is less than $1.02635$. So $1/\sst\le1+\frac k2+0.54k^2$ for $k\le\frac1{20}$, hence $\mu\le(1-0.45k)(1+\frac k2+0.54k^2)\le1+0.05k+0.32k^2\le1+0.066k$, and $\mu^2-1\le0.14k\le0.007$.
+
+\emph{Ends of the interval.} For $z=0.3$ we have $L\ge0.043$. For $z=0.4k$ we have $1-\mathsf w\ge0.4k$, $\mathsf w\ge0.9797$ and $\frac14(\mathsf w+3-\frac2{\mathsf w})\ge0.484$, so $L\ge0.19k$. Both values exceed $0.14k$, and $L$ is concave. So $L>(\mu^2-1)\mathsf v^2$ on the whole interval.
+\end{proof}
+
+\emph{How slow is slow.} At $\ell=U=0$ \eqref{eq:thin} gives $\bar X=(\frac12+R\alpha)/\mathsf w-\frac12$. At $R=\frac52r_0$ the distance between $\bar X$ and $1-y$ for $\alpha=0$ is about $0.05k$. So $M|R''|$ has to stay below about $0.02k^2$ there; for $k=\frac1{20}$ below $7\cdot10^{-5}$.
+
+\subsection{Collapse}\label{sec:collapse}
+Let the body be at rest until the time $\tau_s$. For $\vartheta_1,\vartheta_2>0$ let it then be driven by
+\begin{equation}\label{eq:drive}
+\bar X=\bar X_\ell+\chi\Big(\frac{\tau-\tau_s}{\vartheta_2}\Big)\big[(1-y)(1+\vartheta_1y)-\bar X_\ell\big].
+\end{equation}
+
+\begin{lemma}\label{lem:fall}
+For small $\vartheta_1,\vartheta_2$ and then small $\ell$ the solution of $R'=U$, $U'=\alpha$ with \eqref{eq:drive} satisfies \eqref{eq:barX} until $R=1.4$. This value is reached after a finite time that does not depend on $\tau_s$; until then $1+U^2-\frac2R\ge c>0$. After $\tau_s$ the radius $R$ is strictly decreasing, and the body needs at least the proper time $\frac4k$ to fall from $R=r_0$ to $R=\frac12r_0$.
+\end{lemma}
+\begin{proof}
+We have $(1-y)(1+\vartheta_1y)-(1-y)=\vartheta_1y(1-y)$ and $1-y^2-(1-y)(1+\vartheta_1y)=(1-\vartheta_1)y(1-y)$, and $\bar X_\ell$ satisfies \eqref{eq:barX} for $y$ near $y_0$. So \eqref{eq:barX} holds as long as $y$ stays in a compact part of $(0,1)$ and close to $y_0$ during the short time $\vartheta_2$. By continuous dependence on parameters we study the limit $\ell=\vartheta_1=\vartheta_2=0$, in which $\bar X=1-y$.
+
+\emph{The limit.} By \eqref{eq:bodyT} $\frac{dy}{d\ln R}=y(1-y)$. With $z=1/R$ this gives
+\begin{equation}\label{eq:fall}
+y=\frac1{1+\beta_0z},\quad\beta_0=\frac{1/y_0-1}k=\frac{0.45}{y_0},\qquad W_-=\frac y\mu+\frac{\mu z}{2y}=\frac1{\mu(1+\beta_0z)}+\frac\mu2z(1+\beta_0z),
+\end{equation}
+because $W_-+W_+=2y/\mu$ and $W_-^2-W_+^2=2z$. $W_-$ is a convex function of $z$. At $z=k$ it is $1$, and its derivative there is
+\[
+-\frac{\beta_0y_0^2}\mu+\frac\mu2\Big(\frac2{y_0}-1\Big)=-0.45\,\sst+\frac{2-y_0}{2\sst}>0.05 .
+\]
+So $U^2=W_-^2-1>0$ for $z>k$. At the start $R\alpha=(\frac12+0.45k)\sqrt{1-2k}-\frac12\le(\frac12+0.45k)(1-k)-\frac12<0$. So the body begins to fall, it falls monotonically, $|U|$ is bounded below away from the start, and $R=1.4$ is reached. For $R\ge1.4$ we have $W_+=\frac y\mu-\frac{\mu z}{2y}>0$, because $\mu^2(1+\beta_0z)^2z\le1.01\cdot1.77\cdot0.72<2$.
+
+\emph{Small parameters.} By Lemma~\ref{lem:body} $\alpha$ is a smooth function of $(R,U,\bar X,\ell)$ that increases with $\bar X$ and vanishes at $(r_0,0,\bar X_\ell,\ell)$. During the switch the square bracket in \eqref{eq:drive} is at most $-c$, by \eqref{eq:X0}. So $\alpha\le-c\chi+C(|R-r_0|+|U|)$ and $|R-r_0|+|U|\le C\int\chi\,d\tau\le C\vartheta_2\chi$, as $\chi$ is nondecreasing. Hence $\alpha<0$ and $U<0$ during the switch, for small $\vartheta_2$. Afterwards $\alpha\le-c$ for a short fixed time, because this is so in the limit, and then $U$ is close to the limit, where it is at most $-c$.
+
+\emph{Speed of the fall.} Let $z=2k$ and $\mathsf x=\beta_0z=\frac{0.9k}{y_0}$. Then $0.9k+0.405k^2\le\mathsf x\le0.921k$. From $1/\sst\ge1+\frac k2+\frac{k^2}2$ we get $\mu\ge1+0.05k+0.26k^2$, and $\mu\le1+0.066k$ was shown above. So $\mu(1+\mathsf x)\ge1+0.95k+0.71k^2$ and
+\[
+W_-=\frac1{\mu(1+\mathsf x)}+\mu k(1+\mathsf x)\le(1-0.95k+0.27k^2)+(k+k^2)\le1+0.12k .
+\]
+As $W_-$ is convex and equal to $1$ at $z=k$, we have $W_-\le1+0.12k$ and $U^2=W_-^2-1\le\frac k4$ for $\frac12r_0\le R\le r_0$. So the time is at least $\frac{r_0}2\cdot\frac2{\sqrt k}=k^{-3/2}\ge\frac{4.4}k$ in the limit, and at least $\frac4k$ for small parameters.
+\end{proof}
+
+The parameters $\vartheta_1,\vartheta_2$ are now fixed. The states $(R,U,\alpha)$ that occur in rest, slow motion and collapse lie in one compact set, which depends only on $k$. So $\ell$ and $\varpi_0(\ell)$ can be chosen once for all of them.

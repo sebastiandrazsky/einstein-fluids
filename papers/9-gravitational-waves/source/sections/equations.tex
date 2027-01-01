@@ -1,0 +1,203 @@
+\section{The class and its equations}\label{sec:equations}
+
+\subsection{Conventions}\label{sec:conventions}
+We use units with $G=c=1$ and the signature $(-+++)$. The equation of state is a function $p=p(\eps)$ that is $C^\infty$ for $\eps>0$ with $0<p'<1$ and $\eps+p>0$; $w=\eps+p$ is the enthalpy density, and the entropy density $n(\eps)$ is defined by $dn/n=d\eps/w$ up to a constant factor. \emph{Solutions} and \emph{developments} are understood as in \cite[Definitions~2.1 and~2.7]{Paper2}. A solution has a metric of class $C^{1,1}$ on a smooth $4$-manifold, and $\eps$, $u$ are measurable and bounded on compact sets; \eqref{eq:EE} holds almost everywhere, and $\nabla_a(nu^a)\ge0$ holds in the sense of distributions. A development of data $(\bar g,k,\eps,u)$ on a $3$-manifold $S$ is a solution in which $S$ is a smooth spacelike Cauchy surface with these data. We also consider the part of a development in the future of $S$, which is a manifold with boundary $S$ (\cite[Remark~2.13]{Paper2}). Since $g\in C^{1,1}$, \eqref{eq:EE} implies $\nabla_aT^{ab}=0$ in the sense of distributions \cite[Lemma~2.2]{Paper2}.
+
+\subsection{The class}\label{sec:class}
+Let $H$ be the torus $T^2$ or the plane $\RR^2$. We consider space-times $M=\mathcal Q\times H$, where $\mathcal Q$ is a surface, on which $H$ acts by translations in the second factor. This action preserves the metric and the fluid, and its orbits are spacelike. Let $\vartheta^1,\vartheta^2$ be the linear coordinates on $H$; $\partial_{\vartheta^1},\partial_{\vartheta^2}$ are commuting Killing fields. The class $\Gc$ consists of these space-times with $\eps>0$ and with the \emph{fluid velocity orthogonal to the orbits}.
+
+Locally there are null coordinates $x^\pm$ on $\mathcal Q$, both increasing to the future. With $t=\frac12(x^++x^-)$ and $x=\frac12(x^+-x^-)$ we write
+\begin{equation}\label{eq:metric}
+g=-e^{2\varpi}dx^+dx^-+\lambda_{AB}(d\vartheta^A+\mathcal A^A)(d\vartheta^B+\mathcal A^B),\qquad r=\sqrt{\det\lambda},\quad\lb=\lambda/r .
+\end{equation}
+All functions depend on $x^\pm$ only, and $f_\pm:=\partial_{x^\pm}f$. The function $r$ is the area of the orbits, up to a constant factor. The matrix $\lb$ has determinant $1$; it carries the gravitational waves. It is a map into the hyperbolic plane, and no smallness of any kind is assumed for it. The twist is
+\begin{equation}\label{eq:twist}
+\kappa_A=2re^{-2\varpi}\lambda_{AB}\big(\partial_+\mathcal A^B_--\partial_-\mathcal A^B_+\big),\qquad|\kappa|^2=\lambda^{AB}\kappa_A\kappa_B .
+\end{equation}
+Moreover $\sigma_\pm:=\lambda^{-1}\lambda_\pm-\frac{r_\pm}r=\lb^{-1}\lb_\pm$. For the fluid let
+\[
+c=\sqrt{p'}=\tanh\theta,\qquad\ell=\int\frac{c\,d\eps}w,\qquad N=\frac12\Big(\frac1c-c+\frac{c_\ell}c\Big),
+\]
+where $c_\ell=dc/d\ell$. Since $c_\ell=wp''/(2c^2)$, the condition \eqref{eq:G} of genuine nonlinearity is $N>0$. In the orbit space we use the unit vectors
+\[
+\ts(z)=e^{-\varpi}(e^z\partial_++e^{-z}\partial_-)
+\]
+of rapidity $z$ in the frame $e_0,e_1=e^{-\varpi}(\partial_+\pm\partial_-)$; they stand for horizontal vectors, that is, for vectors orthogonal to the orbits. The velocity is $u=\ts(\psi)$. Let $\nn=e^{-\varpi}(e^\psi\partial_+-e^{-\psi}\partial_-)$ be the unit vector orthogonal to it, and
+\[
+R_\pm=\psi\pm\ell,\qquad L_\pm=u\pm c\,\nn=\frac{\ts(\psi\pm\theta)}{\cosh\theta}.
+\]
+
+\begin{lemma}[reduced equations]\label{lem:reduced}
+\begin{enumerate}
+\item\label{red:eqs} For $u$ orthogonal to the orbits the Einstein--Euler equations are equivalent to the following: $\kappa_A$ is constant,
+\begin{gather}
+(r\lambda^{-1}\lambda_+)_-+(r\lambda^{-1}\lambda_-)_+=re^{2\varpi}\Big[4\pi(\eps-p)+\frac1{2r^2}\lambda^{-1}\kappa\kappa^{T}\Big],\label{eq:wave}\\
+8\varpi_{+-}+\frac{4r_{+-}}r-\frac{2r_+r_-}{r^2}+\tr(\sigma_+\sigma_-)+\frac{e^{2\varpi}|\kappa|^2}{r^2}=-16\pi p\,e^{2\varpi},\label{eq:conf}\\
+L_+R_+=F_+,\qquad L_-R_-=F_-,\qquad F_\pm=-\nn(\varpi)\mp c\,u(\varpi+\ln r),\label{eq:euler}
+\end{gather}
+and the constraints $E_{++}=E_{--}=0$, where with $T_{\pm\pm}=\frac14we^{2\varpi\mp2\psi}$
+\begin{equation}\label{eq:Epp}
+E_{\pm\pm}=-\frac{r_{\pm\pm}-2\varpi_\pm r_\pm}r+\frac{r_\pm^2}{2r^2}-\frac14\tr(\sigma_\pm^2)-8\pi T_{\pm\pm}.
+\end{equation}
+\item\label{red:tracefree} The trace of \eqref{eq:wave} is $4r_{+-}=re^{2\varpi}\big[8\pi(\eps-p)+\frac{|\kappa|^2}{2r^2}\big]$, and the trace-free part is
+\begin{equation}\label{eq:lb}
+(r\lb^{-1}\lb_+)_-+(r\lb^{-1}\lb_-)_+=\frac{e^{2\varpi}}{2r}\big[\lambda^{-1}\kappa\kappa^T-\tfrac12|\kappa|^2\big].
+\end{equation}
+It contains no fluid variable.
+\item\label{red:prop} If \eqref{eq:wave} to \eqref{eq:euler} hold and $\kappa_A$ is constant, then $\partial_-(rE_{++})=0=\partial_+(rE_{--})$. This is also true, in the sense of distributions, if metric and fluid are smooth on both sides of a smooth timelike curve up to this curve, $\varpi,\lambda\in C^{1,1}$, and $[T^{ab}]\nu_b=0$ holds on the curve.
+\item\label{red:twist} Let $\eps>0$ in a solution with the symmetry $H$, not necessarily with $u$ orthogonal to the orbits. Then $u$ is orthogonal to the orbits if and only if $\kappa_A$ is constant. In particular, all Gowdy space-times on $T^3$ with $\eps>0$, whose twist is zero, belong to $\Gc$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\ref{red:eqs} Let $h=-e^{2\varpi}dx^+dx^-$, let $D$ be its Levi-Civita connection and $\mathcal F^A_{ab}=\partial_a\mathcal A^A_b-\partial_b\mathcal A^A_a$. The standard formulas for the Ricci tensor of \eqref{eq:metric} (Kaluza--Klein reduction; compare \cite{Geroch1972}) are, for horizontal and vertical components,
+\begin{align*}
+\Ric_{AB}&=-\frac1{2r}\lambda_{AC}D_a\big(r\,(\lambda^{-1}D^a\lambda)^C{}_B\big)+\tfrac14\lambda_{AC}\lambda_{BD}\mathcal F^C_{ab}\mathcal F^{D\,ab},\\
+\Ric_{ab}&=\tfrac12\mathrm R_hh_{ab}-\tfrac12\lambda^{AB}D_aD_b\lambda_{AB}+\tfrac14\tr(\lambda^{-1}D_a\lambda\,\lambda^{-1}D_b\lambda)-\tfrac12\lambda_{AB}\mathcal F^A_{ac}\mathcal F^B_b{}^c,\\
+\Ric_{\pm A}&=\mp\frac{\partial_\pm\kappa_A}{2r},
+\end{align*}
+where $\mathrm R_h=8e^{-2\varpi}\varpi_{+-}$ is the scalar curvature of $h$. With $h^{+-}=-2e^{-2\varpi}$, $\tr\lambda^{-1}\lambda_\pm=2r_\pm/r$ and $\mathcal F_{+-}=\frac{e^{2\varpi}}{2r}\lambda^{-1}\kappa$ one obtains the following. $\Ric_{AB}$ is $\lambda$ times $e^{-2\varpi}r^{-1}$ times the left side of \eqref{eq:wave}, minus $\frac1{2r^2}\kappa\kappa^T$. The trace $h^{ab}\Ric_{ab}$ is $e^{-2\varpi}$ times the left side of \eqref{eq:conf}. And $\Ric_{\pm\pm}$ is the part of \eqref{eq:Epp} without $T$. The fluid part $T_{\pm A}$ is $0$. Now \eqref{eq:EE} is $\Ric=8\pi(T-\frac12g\tr T)$ with $\tr T=3p-\eps$, and this gives the right sides. The Euler equations are $u(\psi)+\nn(\varpi)=-c\,\nn(\ell)$ and $u(\ell)=-c\diver u$ with $\diver u=\nn(\psi)+u(\varpi+\ln r)$; sum and difference are \eqref{eq:euler}.
+
+\ref{red:tracefree} follows from $\tr\lambda^{-1}\lambda_\pm=2r_\pm/r$.
+
+\ref{red:prop} Let $\mathcal E=\Ric-8\pi(T-\frac12g\tr T)$. By \eqref{eq:wave}, \eqref{eq:conf} only $\mathcal E_{\pm\pm}=E_{\pm\pm}$ are not $0$. So $\tr\mathcal E=0$, and $\mathcal E=G-8\pi T$ is divergence-free by the Bianchi identity and $\nabla_aT^{ab}=0$. For an invariant horizontal tensor this is $D_a(r\mathcal E^a{}_b)=0$. With $\mathcal E^-{}_+=-2e^{-2\varpi}E_{++}$ the component $b=+$ is $\partial_-(rE_{++})=0$, and in the same way for $E_{--}$. If $g\in C^{1,1}$, the Bianchi identity holds in the sense of distributions, as one sees by approximating $g$; $\mathcal E$ is bounded; and $\nabla_aT^{ab}=0$ in the sense of distributions consists of the Euler equations on both sides and the jump conditions.
+
+\ref{red:twist} The equation for $\Ric_{\pm A}$ holds for every metric \eqref{eq:metric}, and $T_{\pm A}=w\,u_\pm u_A$. The horizontal part of $u$ is timelike, so $u_\pm\ne0$. Hence $\partial_\pm\kappa_A=0$ if and only if $u_A=0$.
+\end{proof}
+
+Let $G=(\varpi,\lambda_{AB})$, $P=G_+$ and $Q=G_-$. Equations \eqref{eq:wave} and \eqref{eq:conf} can be solved for $G_{+-}$:
+\begin{equation}\label{eq:S}
+G_{+-}=\Sc(G,P,Q,\ell)
+\end{equation}
+with a $C^\infty$ function $\Sc$ that is quadratic in $(P,Q)$. In the same way $F_\pm=f^\pm_P\cdot P+f^\pm_Q\cdot Q$ with smooth functions $f^\pm_P,f^\pm_Q$ of $(\psi,\ell,G)$. The constants $\kappa_A$ enter as parameters.
+
+\subsection{Sonic labels}\label{sec:labels}
+We use the two families of sound rays as coordinates. Let $\partial_a=AL_-$ and $\partial_b=BL_+$, so $a$ is constant along the integral curves of $L_+$ and $b$ along those of $L_-$. The functions $A,B$ are unknowns. With
+\[
+\Xi=e^{\psi-\varpi}(1-c),\quad\Xi'=e^{\psi-\varpi}(1+c),\quad\Upsilon=e^{-\psi-\varpi}(1+c),\quad\Upsilon'=e^{-\psi-\varpi}(1-c)
+\]
+we have
+\begin{equation}\label{eq:xab}
+x^+_a=A\Xi,\quad x^+_b=B\Xi',\quad x^-_a=A\Upsilon,\quad x^-_b=B\Upsilon',\qquad\Xi'\Upsilon-\Xi\Upsilon'=4ce^{-2\varpi}.
+\end{equation}
+
+\emph{Light rays in labels.} Let
+\begin{equation}\label{eq:gammapm}
+\gamma_-=\frac{1-c}{B(1+c)}=\frac{\Xi}{B\Xi'},\qquad\gamma_+=\frac{1+c}{B(1-c)}=\frac{\Upsilon}{B\Upsilon'},\qquad\xi_\mp=\partial_a-A\gamma_\mp\partial_b .
+\end{equation}
+Then $\xi_-x^+=0$, $\xi_-x^-=Ag_-$ and $\xi_+x^-=0$, $\xi_+x^+=-Ag_+$ with $g_-=\frac{4ce^{-\psi-\varpi}}{1+c}$ and $g_+=\frac{4ce^{\psi-\varpi}}{1-c}$. So for $A>0$ the field $\xi_-$ is tangent to the light rays that go to the left and points to the future, and $\xi_+$ is tangent to those that go to the right and points \emph{to the past}. Moreover $0<\gamma_-<\gamma_+$. Equation \eqref{eq:S} becomes
+\begin{equation}\label{eq:PQ}
+\xi_-P=A\Pi_P,\quad\Pi_P=g_-\Sc,\qquad\xi_+Q=A\Pi_Q,\quad\Pi_Q=-g_+\Sc .
+\end{equation}
+
+\emph{New unknowns.} Let $X=\partial_aR_+$, $Y=\partial_bR_-$ and
+\begin{alignat*}{3}
+\tilde X&=X-A(K_PP+K_QQ),&\qquad K_P&=B\gamma_-f^+_P,&\quad K_Q&=B\gamma_+f^+_Q,\\
+\tilde Y&=Y-(M_PP+M_QQ),&\qquad M_P&=f^-_P/\gamma_-,&\quad M_Q&=f^-_Q/\gamma_+ .
+\end{alignat*}
+The products $B\gamma_\pm$ depend only on $\ell$. So $K_P,K_Q$ are functions of $(\psi,\ell,G)$, and $M_P,M_Q$ are $B$ times such functions. Let
+\[
+V=(A,R_+,\tilde X,G,x^\pm),\qquad W=(B,R_-,\tilde Y),\qquad U=(V,W,P,Q).
+\]
+
+\begin{lemma}[equations in labels]\label{lem:labels}
+\begin{enumerate}
+\item\label{lab:a} A smooth solution of \eqref{eq:wave} to \eqref{eq:euler} with labels satisfies
+\begin{equation}\label{eq:VW}
+V_b=\Phi(U),\qquad W_a=\Psi(U),\qquad\xi_-P=A\Pi_P(U),\qquad\xi_+Q=A\Pi_Q(U)
+\end{equation}
+with functions $\Phi,\Psi,\Pi_P,\Pi_Q$ of $U$ that are $C^\infty$ for $B>0$, $\eps>0$, $\lambda>0$ and all real $A$. They contain no derivatives of $U$ and no division by $A$. Explicitly $R_{+b}=BF_+$, $R_{-a}=AF_-$, $G_b=B(\Xi'P+\Upsilon'Q)$, $x^+_b=B\Xi'$, $x^-_b=B\Upsilon'$, and
+\begin{equation}\label{eq:Ab}
+A_b=-\tfrac12NB\tilde X+A\cdot(\text{a smooth function of }U).
+\end{equation}
+\item\label{lab:b} Conversely let \eqref{eq:VW} hold on an open set of the $(a,b)$-plane with $A,B>0$. Let
+\[
+\Zs=\big(R_{+a}-X,\ G_a-A(\Xi P+\Upsilon Q),\ x^+_a-A\Xi,\ x^-_a-A\Upsilon\big),\qquad\Ys=R_{-b}-Y .
+\]
+Then
+\begin{equation}\label{eq:defect}
+\partial_b\Zs=O(1)\Zs+O(A)\Ys,\qquad\partial_a\Ys=O(1)\Ys+O(1)\Zs
+\end{equation}
+with right sides that are linear in $(\Zs,\Ys)$ and have smooth functions of $U$ as coefficients. If $\Zs=\Ys=0$, then \eqref{eq:wave} to \eqref{eq:euler} hold in the coordinates $x^\pm$, and $dG=P\,dx^++Q\,dx^-$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\ref{lab:a} The formulas for $R_{+b}$, $R_{-a}$, $G_b$, $x^\pm_b$ are \eqref{eq:euler} and \eqref{eq:xab}. They give
+\[
+\psi_a=\tfrac12(X+AF_-),\quad\ell_a=\tfrac12(X-AF_-),\quad\psi_b=\tfrac12(BF_++Y),\quad\ell_b=\tfrac12(BF_+-Y).
+\]
+The equations $x^\pm_{ab}=x^\pm_{ba}$ are two linear equations for $A_b$ and $B_a$,
+\begin{equation}\label{eq:AbBa}
+A_b\Xi+A\Xi_b=B_a\Xi'+B\Xi'_a,\qquad A_b\Upsilon+A\Upsilon_b=B_a\Upsilon'+B\Upsilon'_a ,
+\end{equation}
+with determinant $\pm4ce^{-2\varpi}\ne0$. So
+\[
+A_b=\frac{B(\Upsilon'\Xi'_a-\Xi'\Upsilon'_a)-A(\Upsilon'\Xi_b-\Xi'\Upsilon_b)}{\Xi\Upsilon'-\Xi'\Upsilon}.
+\]
+Here $Y$ occurs only with the factor $A$, and $X$ occurs with the coefficient $-\frac{B\Xi'\Upsilon'}{4ce^{-2\varpi}}\,\partial_{R_+}\!\ln\frac{\Xi'}{\Upsilon'}$. We have $\Xi'\Upsilon'=e^{-2\varpi}(1-c^2)$, $\ln\frac{\Xi'}{\Upsilon'}=2(\psi+\theta)$ and $\partial_{R_+}(\psi+\theta)=\frac12\big(1+\frac{c_\ell}{1-c^2}\big)=\frac{Nc}{1-c^2}$. So this coefficient is $-\frac12NB$. With $X=\tilde X+O(A)$ this is \eqref{eq:Ab}. In the same way $B_a$ is a smooth function of $U$.
+
+\emph{The equation for $\tilde X$.} We have
+\[
+\partial_bX=\partial_a(BF_+)=B_aF_++B\big[(\partial_af^+_P)P+(\partial_af^+_Q)Q\big]+B\big[f^+_PP_a+f^+_QQ_a\big],
+\]
+where $\partial_af^+$ is computed from $\psi_a,\ell_a,G_a$. By \eqref{eq:PQ} $P_a=A\gamma_-P_b+A\Pi_P$ and $Q_a=A\gamma_+Q_b+A\Pi_Q$. So the only terms with derivatives of $P,Q$ are $AB\gamma_-f_P^+P_b+AB\gamma_+f^+_QQ_b=AK_PP_b+AK_QQ_b$, and they cancel in $\partial_b\tilde X$.
+
+\emph{The equation for $\tilde Y$.} $\partial_aY=\partial_b(AF_-)$ contains $Af^-_PP_b+Af^-_QQ_b=M_P(P_a-A\Pi_P)+M_Q(Q_a-A\Pi_Q)$, and the derivatives of $P,Q$ cancel in $\partial_a\tilde Y$.
+
+\ref{lab:b} We repeat these computations with $\partial_aR_+=X+\Zs_1$, $\partial_bR_-=Y+\Ys$, and so on. All equations used for $\partial_a$ of $R_-,B,\tilde Y$, for $\partial_b$ of $V$, and \eqref{eq:PQ} hold exactly. The derivative $\partial_a$ of a function of $(\psi,\ell,G)$ differs from the expression used in $\Phi,\Psi$ by $O(\Zs)$, and $\partial_b$ of it by $O(\Ys)$. So $\partial_b(R_{+a}-X)=\partial_a(BF_+)-\partial_bX=O(\Zs)+O(A)\Ys$, because in $\partial_bX$ only $\partial_b(AK_PP+AK_QQ)$ contains $\Ys$. In the same way $\partial_a\Ys=\partial_b(AF_-)-\partial_aY=O(\Ys)+O(\Zs)$. By \eqref{eq:AbBa} $\partial_b(x^+_a-A\Xi)=\partial_a(B\Xi')-\partial_b(A\Xi)=O(\Zs)+O(A)\Ys$, and so for $x^-$. Finally
+\[
+\partial_b\big(G_a-A(\Xi P+\Upsilon Q)\big)=O(\Zs)+O(A)\Ys+B\Xi'\,\xi_-P+B\Upsilon'\,\xi_+Q ,
+\]
+because $B\Xi'P_a-A\Xi P_b=B\Xi'\xi_-P$ and $B\Upsilon'Q_a-A\Upsilon Q_b=B\Upsilon'\xi_+Q$; and the last two terms are $AB(\Xi'g_--\Upsilon'g_+)\Sc=0$, since $\Xi'g_-=\Upsilon'g_+=4ce^{-2\varpi}$. If $\Zs=\Ys=0$, then $x^\pm$ are local coordinates, because the Jacobian is $\mp4ce^{-2\varpi}AB$, and $dG=P\,dx^++Q\,dx^-$; then \eqref{eq:PQ} and \eqref{eq:VW} are \eqref{eq:S} and \eqref{eq:euler}.
+\end{proof}
+
+\subsection{Data}\label{sec:data}
+Let data of the class $\Gc$ be given on $S=\mathcal L\times H$, where $\mathcal L$ is a circle or an interval with coordinate $x$. That is, $(\bar g,k,\eps,u)$ are $C^\infty$ and invariant under $H$, $\eps>0$, $u$ is orthogonal to the orbits, and the constraint equations hold. We choose the null coordinates so that $x^\pm=\pm x$ on $S$, which is then given by $t=0$. Then $\bar g_{xx}=e^{2\varpi}+\lambda(\mathcal A_x,\mathcal A_x)$, the unit normal of $S$ is the horizontal lift of $e^{-\varpi}\partial_t$, and the data consist of $\varpi,\lambda,\varpi_t,\lambda_t,\eps,\psi$ as functions of $x$, of the constants $\kappa_A$, and of the shift $\mathcal A_x$. All these quantities are smooth functions of $(\bar g,k,\eps,u)$, without derivatives. The momentum constraint in the directions of the orbits says that $\kappa_A$ is constant. Sum and difference of $E_{++}=0$ and $E_{--}=0$ are, with \eqref{eq:wave} for $r_{+-}$,
+\begin{equation}\label{eq:constraints}
+\begin{aligned}
+r_{xx}&=\varpi_xr_x+\varpi_tr_t+\frac{r_x^2+r_t^2}{4r}-\frac r8\tr(\bar\sigma_x^2+\bar\sigma_t^2)-\frac{e^{2\varpi}|\kappa|^2}{4r}-8\pi re^{2\varpi}\,\mathsf e,\\
+r_{tx}&=\varpi_tr_x+\varpi_xr_t+\frac{r_xr_t}{2r}-\frac r4\tr(\bar\sigma_x\bar\sigma_t)+8\pi re^{2\varpi}\,\mathsf j ,
+\end{aligned}
+\end{equation}
+where $\mathsf e=w\cosh^2\psi-p$ and $\mathsf j=w\sinh\psi\cosh\psi$ are the densities of energy and momentum and $\bar\sigma_x=\lb^{-1}\lb_x$, $\bar\sigma_t=\lb^{-1}\lb_t$. So $\varpi,\lb,\varpi_t,\lb_t$ can be chosen freely. The map $(\eps,\psi)\mapsto(\mathsf e,\mathsf j)$ is a diffeomorphism onto an open set: with $v=\tanh\psi$ we have $\eps=\mathsf e-\mathsf jv$ and $v\,(\mathsf e+p(\mathsf e-\mathsf jv))=\mathsf j$. Here $\mathsf jv=w\sinh^2\psi\ge0$, and for $0\le\mathsf jv<\mathsf e$ the left side has the derivative $\mathsf e+p-p'\mathsf jv=w+(1-p')\mathsf jv>0$ in $v$. So \eqref{eq:constraints} can also be read as the definition of the fluid.
+
+\emph{Labels on $S$.} We take $b=x$ and $a=-x$ on $S$. From $\partial_x=\partial_b-\partial_a$ and \eqref{eq:xab}
+\begin{equation}\label{eq:initlabels}
+A=\frac{\Xi'+\Upsilon'}{4ce^{-2\varpi}}>0,\quad B=\frac{\Xi+\Upsilon}{4ce^{-2\varpi}}>0,\quad X=BF_+-\partial_xR_+,\quad Y=\partial_xR_-+AF_- ,
+\end{equation}
+and $\Zs=\Ys=0$ there. If the data are bounded in $C^4\times C^3\times C^4\times C^4$, then $U$ is bounded in $C^3$ on this line.
+
+\subsection{Weak shocks and matching}\label{sec:matching}
+The shocks in this paper move to the right. The fluid on the right is \emph{ahead} of the shock and is marked by hats; the fluid on the left is \emph{behind}. It enters from ahead. Let $z$ be the rapidity of the shock, so that its unit tangent vector is $\ts(z)$. Since $u$ is orthogonal to the orbits, the equation $[T^{ab}]\nu_b=0$ concerns only the plane spanned by $e_0,e_1$, and it reads
+\begin{equation}\label{eq:RH}
+[\mathsf j]=\tanh z\,[\mathsf e],\qquad[\mathsf s]=\tanh z\,[\mathsf j],\qquad\mathsf s=w\sinh^2\psi+p .
+\end{equation}
+This is the same condition as in spherical symmetry, and the following lemma of \cite{Paper2}, which is a statement about the fluid in this plane, applies.
+
+\begin{lemma}[{weak shocks, \cite[Lemma~4.5]{Paper2}}]\label{lem:weak}
+Let \eqref{eq:G} hold for all $\hat\eps$ in a compact set $\mathsf C$. There are $\delta_0>0$ and $C^\infty$ functions $E_0,E_1,E_2,E_3$ on $(-\delta_0,\delta_0)\times\mathsf C$ such that for every state $(\hat\psi,\hat\eps)$, $\hat\eps\in\mathsf C$, and every $\delta\in(0,\delta_0)$ there are a state $(\psi,\eps)$ with $\eps>\hat\eps$ and a $z$ that satisfy \eqref{eq:RH} and
+\begin{gather}
+R_+=\hat R_++\delta,\qquad R_-=\hat R_-+\delta^3E_0(\delta,\hat\eps),\label{eq:jumpR}\\
+\frac{\sinh(\psi+\theta-z)}{\sinh(z-\psi+\theta)}=\delta E_1,\qquad\frac{\sinh(z-\hat\psi-\hat\theta)}{\sinh(z-\hat\psi+\hat\theta)}=\delta E_2,\qquad\frac{\sinh\hat\theta\,\sinh(z-\psi+\theta)}{\sinh\theta\,\sinh(z-\hat\psi+\hat\theta)}=E_3,\label{eq:E123}
+\end{gather}
+with $E_1=E_2=\frac N4$ and $E_3=1$ at $\delta=0$. The shock is supersonic relative to the fluid ahead and subsonic relative to the fluid behind, $z-\hat\psi>\hat\theta$ and $0<z-\psi<\theta$, and it produces entropy: the flux $j$ of $nu$ through the shock satisfies $\Lambda:=j/\hat\jmath>1$.
+\end{lemma}
+
+\begin{lemma}[matching]\label{lem:match}
+Let two solutions of \eqref{eq:VW} with $\Zs=\Ys=0$ and $A,B>0$ be given, one behind and one ahead. Consider for $0<y\le y_1$ the curve $y\mapsto(y,y^2)$ in the label plane behind and a curve in the label plane ahead with tangent vector $\sigma'(y)\hat\partial_a+2y\chi_b(y)\hat\partial_b$, $\chi_b>0$. Let the states at corresponding points be related by \eqref{eq:jumpR} with $\delta\in(0,\delta_0)$, and let
+\begin{equation}\label{eq:M}
+A=2yB\,\delta E_1,\qquad\sigma'\hat A=-2y\chi_b\hat B\,\delta E_2,\qquad B=\chi_b\hat BE_3 .
+\end{equation}
+Then the two tangent vectors are $\tau_\Sigma\,\ts(z)$ with the same $\tau_\Sigma>0$ and the same $z$. If in addition $P=\hat P$ and $Q=\hat Q$ on the curve, $\tau_\Sigma$ is bounded, and $(G,x^\pm)-(\hat G,\hat x^\pm)\to0$ for $y\to0$, then $(G,x^\pm)=(\hat G,\hat x^\pm)$ on the whole curve.
+\end{lemma}
+
+\begin{proof}
+In each of the two frames $L_\pm=\ts(\psi\pm\theta)/\cosh\theta$ and $\ts(z_1)\wedge\ts(z_2)=\sinh(z_2-z_1)\,e_0\wedge e_1$. The vector behind is $AL_-+2yBL_+$, the one ahead is $\sigma'\hat A\hat L_-+2y\chi_b\hat B\hat L_+$. The first two conditions say that they are parallel to $\ts(z)$. The wedge products with $\ts(\psi-\theta)$ and $\ts(\hat\psi-\hat\theta)$ give the lengths $4yB\sinh\theta/\sinh(z-\psi+\theta)$ and $4y\chi_b\hat B\sinh\hat\theta/\sinh(z-\hat\psi+\hat\theta)$, which are equal by the third condition. So on both sides
+\begin{equation}\label{eq:transport}
+\frac{dG}{dy}=\tau_\Sigma e^{-\varpi}(e^zP+e^{-z}Q),\qquad\frac{dx^\pm}{dy}=\tau_\Sigma e^{-\varpi\pm z}
+\end{equation}
+with the same $\tau_\Sigma,z,P,Q$, where $\varpi$ is a component of $G$. This is one ordinary differential equation with one initial value.
+\end{proof}
+
+So the metric needs no matching condition of its own: $P$ and $Q$ are carried across the shock with the speed of light.

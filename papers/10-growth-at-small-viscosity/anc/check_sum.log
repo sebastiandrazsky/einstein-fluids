@@ -1,0 +1,4 @@
+points: 12117  gamma_j decreasing: True
+m = 12116, q = kappa_m = 9337/12500, bound = 0.165803329
+bound > 0.1658: True
+1/bound^2 < 36.38: True

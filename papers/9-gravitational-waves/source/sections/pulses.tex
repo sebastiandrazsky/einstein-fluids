@@ -1,0 +1,56 @@
+\section{Pulses, and proof of Theorem~\ref{thm:A}}\label{sec:pulses}
+
+\subsection{Short pulses}\label{sec:shortpulses}
+
+\begin{theorem}[pulses]\label{thm:pulse}
+Let $\mathbf d^b$ be $C^\infty$ data of the class $\Gc$ on $I$, with twist $\kappa_A$, and let $x_*$ be an interior point of $I$ with \eqref{eq:G} at $\eps^b(x_*)$. For all $\nu,\delta_1>0$ there are $C^\infty$ data $\mathbf d$ of the class $\Gc$ with the same $\kappa_A$, $\varpi$, $\lb$, $\varpi_t$, $\lb_t$ that satisfy the constraints and \textup{(C)} with $t_*\le\nu$ and a cusp at a distance at most $\nu$ from $x_*$, are equal to $\mathbf d^b$ for $|x-x_*|\ge\delta_1$, and satisfy
+\begin{equation}\label{eq:pulseclose}
+\|r-r^b\|_{C^2}+\|r_t-r_t^b\|_{C^1}+\|\eps-\eps^b\|_{C^0}+\|\psi-\psi^b\|_{C^0}\le\nu .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+\step{The data.} Let $\varphi(\xi)=e^{-1/(1-\xi^2)}$ for $|\xi|<1$ and $\varphi=0$ otherwise. As $\varphi''=\frac{6\xi^4-2}{(1-\xi^2)^4}\varphi$, the minimum of $\varphi'$ is attained only at $\xi_0=3^{-1/4}$, and $\varphi'''(\xi_0)>0$. By \eqref{eq:G} $\tanh(\psi+\theta)$ is strictly increasing in $R_+$, since $\partial_{R_+}(\psi+\theta)=\frac{Nc}{1-c^2}$. So for small $\alpha>0$ there is a unique small $\Theta\in C^\infty_c([-1,1])$, $|\Theta|\le C\alpha$, such that for $R_+=R_+^b(x_*)+\Theta(\xi)$ and $R_-=R_-^b(x_*)$
+\begin{equation}\label{eq:Theta}
+\tanh(\psi+\theta)=\mathsf s_0+\alpha\varphi(\xi),\qquad\mathsf s_0=\tanh(\psi+\theta)^b(x_*) .
+\end{equation}
+Let $\mu>0$ be small compared with $\alpha$ and $\delta_1$. For $x\le x_*-\mu$ we take the background. For $x_*-\mu\le x\le x_*+\frac13\delta_1$ let
+\[
+R_-=R_-^b,\qquad R_+=R_+^b+\Theta\Big(\frac{x-x_*}\mu\Big),
+\]
+let $\varpi,\lb,\varpi_t,\lb_t$ be as in the background, and let $(r,r_x,r_t)$ solve the ordinary differential equation \eqref{eq:constraints} with the background values at $x_*-\mu$. The right sides differ from those of the background by $O(\alpha)$ on an interval of length $2\mu$. So
+\begin{equation}\label{eq:rclose}
+|r-r^b|+|r_x-r_x^b|+|r_t-r_t^b|\le C\alpha\mu,\qquad|r_{xx}-r_{xx}^b|+|r_{tx}-r^b_{tx}|\le C\alpha,
+\end{equation}
+and for $x\ge x_*+\mu$ the difference is $O(\alpha\mu)$ in every $C^k$, because the equation has the same smooth coefficients there. Let $(\tilde r,\tilde r_t)$ be this solution, continued with the background fluid to $x_*+\delta_1$. For $x\ge x_*+\frac13\delta_1$ let $(r,r_t)=(r^b,r_t^b)+\chi_1(x)\,(\tilde r-r^b,\tilde r_t-r_t^b)$ with a cut-off function $\chi_1$ that is $1$ near $x_*+\frac13\delta_1$ and $0$ for $x\ge x_*+\frac23\delta_1$, and let the fluid be \emph{defined} by \eqref{eq:constraints}. Then $(\mathsf e,\mathsf j)$ is $O(\alpha\mu)$-close to the background in $C^k$, and so is $(\eps,\psi)$ (Section~\ref{sec:data}). The data are $C^\infty$, satisfy the constraints, and satisfy \eqref{eq:pulseclose} for small $\alpha$ and $\mu$.
+
+\step{Near the pulse.} Let $x=x_*+\mu x_1$ and $t=\mu t_1$. With $P_1=\mu P$, $Q_1=\mu Q$ and the same $G,\psi,\eps$ the equations are the same, with the constants $\mathbf c=(8\pi\mu^2,\mu\kappa_A)$. Let $T_1=1/(\alpha|\varphi'(\xi_0)|)$ and $\mathsf X=2T_1+5$. For $\mu\to0$ the data on $|x_1|\le\mathsf X$ converge in $C^\infty$. Indeed, derivatives of the background with respect to $x_1$ have a factor $\mu$; $\partial_{x_1}r=\mu r_x$ and $\partial_{x_1}^2r=\mu^2r_{xx}$, where $r_{xx}$ is bounded with all derivatives with respect to $x_1$; and the same holds for $\mu r_t$. The limit is
+\[
+G=G^b(x_*),\quad P_1=Q_1=0,\quad R_+=R_+^b(x_*)+\Theta(x_1),\quad R_-=R_-^b(x_*),\quad\mathbf c=(0,0) .
+\]
+In the solution of this limit problem $G$ stays constant, $P_1=Q_1=0$ and $F_\pm=0$. $R_-$ is constant, and $R_+$ is constant on the lines of $L_+$, which are straight: $x_1=\xi+(\mathsf s_0+\alpha\varphi(\xi))\,t_1$, with the label $a=-\xi$. Let $\mathsf j_1=1+\alpha\varphi'(\xi)t_1$, the derivative of $x_1$ with respect to $\xi$. On lines $b=\mathrm{const}$ we have $\frac{dx_1}{dt_1}=\mathsf s_-:=\tanh(\psi-\theta)$, so $\mathsf j_1d\xi=-(\mathsf s_0+\alpha\varphi-\mathsf s_-)dt_1$, and with $t_{1,a}=\frac12A(\Xi+\Upsilon)$
+\begin{equation}\label{eq:limitA}
+t_{1,a}=\frac{\mathsf j_1}{\mathsf s_0+\alpha\varphi-\mathsf s_-},\qquad A=\mathsf j_1\cdot\mathsf J(a),\quad\mathsf J>0\text{ smooth}.
+\end{equation}
+By \eqref{eq:AbBa} with $\Xi_b=\Upsilon_b=0$, $B_a$ is a bounded multiple of $B$, so $B$ and $1/B$ are bounded. For $t_1\le T_1$ we have $\mathsf j_1\ge0$, with $0$ only at $\xi=\xi_0$, $t_1=T_1$. At this point $t_{1,a}=0$, so $\partial_a\mathsf j_1=-\alpha\varphi''t_1=0$. Then $t_{1,aa}=0$, so $\partial_a^2\mathsf j_1=\alpha\varphi'''(\xi_0)T_1>0$. And $\partial_b\mathsf j_1=\alpha\varphi'(\xi_0)t_{1,b}<0$. So $A=A_a=0$, $A_{aa}>0$ and $A_b<0$. The limit satisfies (C) on $\Delta([-\mathsf X,\mathsf X])$, with the cusp at $t_1=T_1$, $|x_1|\le1+T_1$. By Theorem~\ref{thm:open} the data of the pulse satisfy (C) there for small $\mu$, with a cusp at a time $t_1\le T_1+1$.
+
+\step{Far from the pulse.} On $|x-x_*|\ge2\mu$ the data are bounded in every $C^k$, uniformly in $\mu$, and $A\ge c_0$. So there is $T_0>0$, independent of $\mu$, such that in the domains of dependence of the components of this set the solution is $C^\infty$ with $A\ge\frac12c_0$ for $t\le T_0$. Let $\mu(T_1+1)<T_0$. For $t\le\mu(T_1+1)$ these domains, $|x-x_*|\ge2\mu+t$, and the domain $|x-x_*|\le\mu\mathsf X-t$ near the pulse cover everything, by the choice of $\mathsf X$. So (C) holds on $\Delta(I)$, with $t_*\le\mu(T_1+1)$.
+\end{proof}
+
+The pulse has the width $\mu$ and breaks after a time of the order $\mu/\alpha$. In this time the gravitational waves, however strong they are, change it only a little.
+
+\subsection{Proof of Theorem~\ref{thm:A}}\label{sec:proofA}
+Let $\Oc$ be the set of all data in $\Gc_S$ that satisfy (C) on $\Delta(S^1)$, or whose mirror images do.
+
+\emph{(i)} is Theorem~\ref{thm:open} with $I=S^1$, $\mathbf c_0=8\pi$. The quantities $\varpi,\lambda,\eps,\psi$, $\varpi_t,\lambda_t$ and $\kappa_A$ are smooth functions of $(\bar g,k,\eps,u)$ (Section~\ref{sec:data}), so closeness of $(\bar g,k,\eps,u)$ in $C^4\times C^3\times C^4\times C^4$ implies the closeness that is assumed there.
+
+\emph{(ii)} is Theorem~\ref{thm:pulse}. $\bar g$ and $k$ are smooth functions of $\varpi,\lambda,\varpi_t,\lambda_t,\kappa_A$ and the shift on $t=0$, which is kept. So \eqref{eq:pulseclose} is closeness in $C^2\times C^1\times C^0\times C^0$.
+
+\emph{(iii), (iv).} By Lemma~\ref{lem:outside} and Theorem~\ref{thm:cusp} the solution exists for $0\le t<t_*+\tau$ with a small $\tau>0$. It is $C^\infty$ outside the future light cone of $p_*$, and inside this cone near $p_*$ it is as described in Theorem~\ref{thm:cusp} and Proposition~\ref{prop:spacetime}. Since the data are smooth, it exists also for $-\tau\le t\le0$. Let $M=(-\tau,t_*+\tau)\times S$, where the shift is continued from $S$ with $\mathcal A_t=0$. By Proposition~\ref{prop:spacetime}\ref{st:gauge} $g\in C^{1,1}$, and the coordinates can be chosen so that metric and fluid are $C^\infty$ on both sides up to $\Sigma$ near a given compact part of $\Sigma\setminus X$, $X=\{p_*\}\times H$. The shift is $C^\infty$ outside $J^+(X)$, because there its curvature is $C^\infty$ and the lines $x=\mathrm{const}$ do not leave this set to the past. Einstein's equations hold almost everywhere, and $\nabla_a(nu^a)\ge0$ by Remark~\ref{rem:entropy}.
+
+\emph{$S$ is a Cauchy surface.} Along future directed causal curves $\lambda_{AB}(d\vartheta^A+\mathcal A^A)(d\vartheta^B+\mathcal A^B)\le e^{2\varpi}(dt^2-dx^2)$. So $|dx|\le dt$, and $|d\vartheta^A|\le C\,dt$ on compact intervals of $t$, where $\lambda$ is bounded from below. So a causal curve on which $t$ stays in a compact subinterval of $(-\tau,t_*+\tau)$ has end points, and an inextendible one meets $t=0$, exactly once.\qed
+
+\subsection{Local form}\label{sec:localform}
+Let $I$ be a compact interval, and let data of the class $\Gc$ on $I\times H$ satisfy (C) on $\Delta(I)$. Then all close data of the class do so, by Theorem~\ref{thm:open}, and the solution with the shock exists on $\Delta(I)\cap\{t<t_*+\tau\}$ for a small $\tau>0$. Times $H$, this set is globally hyperbolic, and the interior of $I$, times $H$, is a Cauchy surface of its interior, continued a little to the past. Nothing is assumed about the data outside $I$. In this form the result applies to space-times with two commuting Killing fields that have axes, such as Gowdy space-times on $S^3$ and $S^2\times S^1$, away from the axes, as long as the fluid is orthogonal to the orbits.
+
+For $x\in\RR$ there is a variant of Theorem~\ref{thm:A}. Let a given solution be $C^\infty$ on $0\le t\le T_0$ with $U$ in a compact set and $A\ge c_0>0$. Then the statements hold for data on $\RR\times H$ that agree with it outside a fixed compact interval, with cusps at times $t_*<T_0$: the cusps of Theorem~\ref{thm:pulse} are as early as we like, and for $t\le T_0$ the solution is the given one outside a compact set.

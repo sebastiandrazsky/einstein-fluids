@@ -1,0 +1,138 @@
+\section{Definitions and tools}\label{sec:setting}
+
+\subsection{Solutions}
+The conventions are those of \cite{Bodies}. The signature is $(-,+,+,+)$ and $G=c=1$. For a metric $g$ let $T^{ab}[g]=G^{ab}[g]/8\pi$ and $\tr T=g_{ab}T^{ab}$. A symmetric tensor $A^{ab}$ is a quadratic form on covectors, and $A\ge0$ refers to this form. Manifolds have dimension $4$, are Hausdorff, have a countable base and are of class $C^{2,1}$; such a manifold has a $C^\infty$ atlas inside its structure. A metric is $C^{1,1}$ if its first derivatives are locally Lipschitz continuous. Then its second derivatives are locally bounded functions, and they are also its distributional derivatives. An \emph{isometric map} is a $C^2$ map between manifolds of equal dimension that preserves the metrics, and an \emph{isometry} is a bijective one.
+
+\begin{definition}[{\cite[Definition~2.1]{Bodies}}]\label{def:sol}
+Let $M$ be a time-oriented manifold with a $C^{1,1}$ metric $g$.
+\begin{itemize}[leftmargin=2.7em]
+\item[(W)] A \emph{weak solution} consists of $g$, a measurable $\rho\ge0$ and, where $\rho>0$, a measurable future unit timelike $u$, such that $G^{ab}[g]=8\pi\rho u^au^b$ almost everywhere and $\nabla_a(\rho u^a)\ge0$ as a distribution.
+\item[(R)] It \emph{conserves rest mass} if $\nabla_a(\rho u^a)=0$.
+\item[(A)] An \emph{averaged solution} consists of $g$ and a measurable vector field $J$ such that, with $n:=-\tr T[g]$,
+\begin{equation}\label{eq:averaged}
+n\ge0,\quad T[g]\ge0,\quad n\,T[g]-JJ\ge0\ \ \text{almost everywhere,}\quad\nabla_aJ^a\ge0\ \ \text{as a distribution.}
+\end{equation}
+\end{itemize}
+\end{definition}
+
+A weak solution is an averaged one with $J=\rho u$ and $n=\rho$. We use the letter $J$ for $\rho u$ in all classes. $T$ is locally bounded, and $J(\xi)^2\le n\,T(\xi,\xi)$ for covectors $\xi$, so $J$ is locally bounded. $\nabla_aT^{ab}=0$ as a distribution: mollified metrics converge in $C^1$, their second derivatives are bounded and converge almost everywhere, and the Bianchi identity passes to the limit.
+
+The vector $J$ stands for the current of rest mass. Averaged solutions contain the following.
+\begin{itemize}
+\item \emph{Streams and collisionless matter.} $T=\int pp\,d\mu_x(p)$ and $J=\int c\,p\,d\mu_x(p)$ with finite measures $\mu_x$ on the unit hyperboloid and a measurable $0\le c(x,p)\le1$. Here $n=\mu_x(1)$, and $nT\ge JJ$ is Cauchy's inequality. So several streams that pass through each other or scatter are included, if the rest mass that is counted in $J$ is not destroyed.
+\item \emph{Dust with other matter.} $T=T_1+T_2$, where $(T_1,J)$ satisfies the pointwise conditions in \eqref{eq:averaged} with $n_1=-\tr T_1$, and $T_2\ge0$, $\tr T_2\le0$. Then $n\ge n_1$ and $nT-JJ\ge n_1T_1-JJ\ge0$. For instance $T_2$ can be a perfect fluid with $0\le3p\le\eps$, such as radiation.
+\item \emph{Gases.} $T=(\eps+p)\,uu+p\,g^{-1}$ and $J=mu$ with $m\ge0$, $\eps\ge3p\ge0$ and $\eps(\eps-3p)\ge m^2$. In the rest frame $nT-JJ=\diag(n\eps-m^2,np,np,np)$ with $n=\eps-3p$. Gases of kinetic theory satisfy these conditions, by the first item with $c=1$. \emph{Not every gas does.} For the law $p=(\Gamma-1)e$, $e:=\eps-m>0$, $\Gamma>1$, we have
+\[
+\eps(\eps-3p)-m^2=e\,\big[(5-3\Gamma)\,m+(4-3\Gamma)\,e\big].
+\]
+So this law is included at all temperatures if $\Gamma\le\frac43$ and at none if $\Gamma\ge\frac53$; for $\frac43<\Gamma<\frac53$ it is included as long as $(3\Gamma-4)\,e\le(5-3\Gamma)\,m$.
+\end{itemize}
+Limits of averaged solutions are averaged solutions, too.
+
+\begin{lemma}\label{lem:limits}
+Let $(g_\nu,J_\nu)$, $\nu\in\NN$, be averaged solutions on one manifold, and let $g_\nu\to g$ locally uniformly with the first derivatives, with locally bounded second derivatives, where $g$ is a Lorentz metric. Then a subsequence of $J_\nu$ converges weakly$^*$ in $L^\infty_{loc}$ to some $J$, and $(g,J)$ is an averaged solution.
+\end{lemma}
+\begin{proof}
+$g$ is $C^{1,1}$, and $T_\nu\to T$ weakly$^*$, because $T$ is linear in the second derivatives of the metric with coefficients that converge locally uniformly. So $n_\nu\to n$ weakly$^*$. The $J_\nu$ are locally bounded by the remark above, so a subsequence converges. In a chart let $\xi$ be a constant covector. $n_\nu\ge0$ and $T_\nu(\xi,\xi)\ge0$ pass to the limit. So does $T_\nu(\xi,\xi)-J_\nu(\xi)^2/n_\nu\ge0$, where the quotient is read as $0$ if $n_\nu=J_\nu(\xi)=0$: the function $(n,j)\mapsto j^2/n$ is convex and lower semicontinuous on $\{n\ge0\}$, with the value $\infty$ for $n=0\ne j$, so integrals of it against non-negative functions are weakly$^*$ lower semicontinuous. Take a countable dense set of $\xi$. The condition on the divergence is linear.
+\end{proof}
+
+\begin{definition}[strong solutions]\label{def:strong}
+An averaged solution is \emph{strong near a point} $z$ if there are a neighbourhood $U$ of $z$, a Lipschitz field $\tilde u$ of future unit timelike vectors on $U$ and a measurable $\rho\ge0$ such that $T=\rho\,\tilde u\tilde u$ and $J=\rho\,\tilde u$ almost everywhere on $U$. It is \emph{strong} if it is strong near every point.
+\end{definition}
+
+So the velocity has to be Lipschitz, in a neighbourhood of every point, on the set where there is matter. Nothing but local boundedness is required of the density. The following are strong: vacuum; $C^\infty$ dust with $\rho>0$; separate bodies whose velocity is Lipschitz up to their surfaces, however the density behaves there, because a Lipschitz map on a subset of a ball can be extended; the collapsing homogeneous ball of Oppenheimer and Snyder \cite{OppenheimerSnyder1939}, whose density jumps at the surface. In the last example the metric is $C^{1,1}$ in Gaussian coordinates of the surface, because both sides induce the same metric and the same second fundamental form there. A solution is not strong near a point at which two streams with different velocities touch.
+
+In the vacuum between the bodies $\tilde u$ has no meaning. We now choose it well.
+
+\begin{lemma}[the flow through the vacuum]\label{lem:flow}
+Let $(M,g,J)$ be strong near $z$.
+\begin{enumerate}
+\item\label{flow:mass} $\nabla_aJ^a=0$ near $z$.
+\item\label{flow:geo} There are a neighbourhood of $z$ and on it a Lipschitz field $\bar u$ of future unit timelike vectors with $\bar u^a\nabla_a\bar u^b=0$ almost everywhere, such that $T=\rho\,\bar u\bar u$ and $J=\rho\,\bar u$ almost everywhere.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) The product rule holds for the Lipschitz field $\tilde u$: $0=\nabla_a(\rho\tilde u^a\tilde u^b)=\tilde u^b\nabla_a(\rho\tilde u^a)+\rho\,\tilde u^a\nabla_a\tilde u^b$. We contract with $\tilde u_b$ and use $\tilde u_b\nabla_a\tilde u^b=0$. So $\nabla_a(\rho\tilde u^a)=0$, and $\rho\,\tilde u^a\nabla_a\tilde u^b=0$ almost everywhere.
+
+(ii) Take coordinates in which $z=0$ and a neighbourhood of $z$ in the coordinate plane $\{x^0=0\}$ is spacelike. Points of this plane are denoted by $p$. Let $\Phi(\tau,p)$ be the flow of $\tilde u$ with $\Phi(0,p)=p$, let $\Xi(\cdot,p)$ be the geodesic with $\Xi(0,p)=p$ and $\partial_\tau\Xi(0,p)=\tilde u(p)$, and $L(\tau,p)=p+\tau\,\tilde u(0)$, an invertible linear map. On $\{|\tau|,|p|\le r\}$ the maps $\Phi-L$ and $\Xi-L$ have a Lipschitz constant $Cr$: their derivatives in $\tau$ are $O(r)$, and $\Phi(\tau,p)-p$ and $\Xi(\tau,p)-p$ have the Lipschitz constant $C|\tau|$ in $p$, because $\tilde u$ and the Christoffel symbols are Lipschitz. So for small $r$ $\Phi$ and $\Xi$ are bi-Lipschitz maps onto neighbourhoods of $z$.
+
+In the coordinates $(\tau,p)$ of $\Phi$ (i) says that $\partial_\tau(\rho\,\mathcal J)=0$ with a measurable function $\mathcal J$ that is bounded above and below by positive constants. So $\rho\,\mathcal J=m(p)$ almost everywhere with a measurable $m$: up to a null set, $\{\rho>0\}$ consists of flow lines. For almost every $p$ with $m(p)>0$ the curve $x=\Phi(\cdot,p)$ satisfies $\ddot x^b=-\Gamma^b_{ac}\dot x^a\dot x^c$ for almost every $\tau$. Since $\dot x=\tilde u(x)$ is Lipschitz, $x$ is a geodesic, and $\Phi(\cdot,p)=\Xi(\cdot,p)$. Let $\bar u=\partial_\tau\Xi\circ\Xi^{-1}$. This field is Lipschitz, unit, future directed and geodesic, and it is equal to $\tilde u$ at almost all points with $\rho>0$.
+\end{proof}
+
+So the velocity of the matter is continued into the vacuum by geodesics, as in \cite{ChoquetBruhatFriedrich2006}. In the vacuum $\bar u$ is a choice and not a prediction. What matters is that it is Lipschitz together with its derivative along itself.
+
+\subsection{Data and futures}\label{sec:futures}
+\emph{Strong data} are given by a strong solution $P$ that is globally hyperbolic with a connected spacelike Cauchy surface $\Sigma$ of class $C^{2,1}$. We keep the past side $P^-:=J^-(\Sigma)\subset P$ fixed, metric and matter included. A \emph{future} of the data is an averaged solution $N$ that is globally hyperbolic with Cauchy surface $\Sigma$ and has $J^-(\Sigma)=P^-$, metric and $J$ included. The set $\Sigma^-:=P^-\setminus\Sigma=I^-(\Sigma)$ is the same open set in all futures. Futures are connected, because $\Sigma$ is.
+
+\begin{definition}\label{def:class}
+A class $\Kc$ of averaged solutions is \emph{admissible} if
+\begin{enumerate}
+\item\label{class:local} an averaged solution that is covered by open sets on which it is in $\Kc$ is itself in $\Kc$;
+\item\label{class:iso} isometries that preserve the direction of time and carry $J$ to $J$ do not lead out of $\Kc$;
+\item\label{class:strong} every strong solution is in $\Kc$.
+\end{enumerate}
+A future in $\Kc$ is \emph{maximal in $\Kc$} if each embedding of it into another future in $\Kc$ is surjective.
+\end{definition}
+
+For a future $N$ let $\Sing(N)$ be the set of all points near which $N$ is not strong, a closed set, and
+\begin{equation}\label{eq:Df}
+\Df(N)=N\setminus J^+(\Sing(N)).
+\end{equation}
+
+The classes (W), (R) and (A) are admissible, by Lemma~\ref{lem:flow}\ref{flow:mass} for (R). So is, for instance, the class of averaged solutions with $\nabla_aJ^a=0$. So are the two subclasses of (W) and (R) that consist of the solutions with a \emph{locally bounded velocity}: near every point the components of $u$ in a chart are bounded where $\rho>0$. This is a local property that isometries preserve, and a strong solution has it. A future that is maximal in $\Kc$ can have a proper extension in a larger class; therefore the class has to be named.
+
+An open part $W$ of a future $M$ \emph{embeds} in a future $M'$ if there is an injective isometric map $W\to M'$ that preserves the direction of time, carries $J$ to $J$ and is the identity on $W\cap P^-$. We say that $M'$ \emph{contains} $M$ if $M$ embeds in $M'$. An open $W\subset M$ \emph{contains its own past} if $J^-(W)\cap J^+(\Sigma)\subset W$. A subset $W$ is a \emph{past set} if $J^-(W)\subset W$.
+
+\begin{remark}[initial data instead of a past side]\label{rem:past}
+Let $N^+$ be an averaged solution with a boundary $\Sigma$ to the past, with a $C^{1,1}$ metric and a bounded $J$ up to the boundary, that induces on $\Sigma$ the metric and the second fundamental form of $P$, and let every causal curve of $N^+$ that is inextendible to the past meet $\Sigma$. Then the metrics of $P^-$ and $N^+$ fit together to a $C^{1,1}$ metric on $P^-\cup N^+$ for which $\Sigma$ is a Cauchy surface \cite[Lemma~2.6]{Companion}; this part of the proof there does not depend on the kind of matter. By the proof of Lemma~\ref{lem:flow} the rest mass of $P$ has a flux $m\ge0$ through $\Sigma$, a bounded measurable function. Testing with functions that are cut off near $\Sigma$ one sees that $P^-\cup N^+$ is a future if and only if
+\[
+-\int_{N^+}J^a\partial_a\varphi\,dV\ \ge\ \int_\Sigma\varphi\,m\,dS
+\]
+for all Lipschitz functions $\varphi\ge0$ with compact support in $N^+$. In words: rest mass is not destroyed, also not at $\Sigma$. So ``future'' means a solution with the given initial data and with this property. The theorems are proved for futures as defined above, and they do not depend on this remark.
+\end{remark}
+
+\subsection{Causality and isometric maps}\label{sec:causal}
+By $x\ll y$ and $x\le y$ we mean $y\in I^+(x)$ and $y\in J^+(x)$. We quote causality theory for $C^{1,1}$ metrics.
+\begin{enumerate}[label=\textup{(K\arabic*)},leftmargin=2.9em]
+\item\label{K1} $x\le y\ll z$ and $x\ll y\le z$ imply $x\ll z$; the relation $\ll$ is open; $J^\pm(A)\subset\overline{I^\pm(A)}$ \cite[Proposition~3.6, Corollaries~3.12 and~3.16]{KunzingerEtAl2014}.
+\item\label{K2} A spacetime with a Cauchy surface is globally hyperbolic and strongly causal; the relation $\le$ is closed; $J^+(K_1)\cap J^-(K_2)$ is compact for compact $K_1,K_2$; an inextendible causal curve leaves every compact set; there is a smooth time function \cite[Theorem~5.7, Propositions~5.6, 3.3 and~3.5, Corollaries~3.4 and~5.8]{Saemann2016}.
+\item\label{K3} If $\Sigma$ is a spacelike Cauchy surface of $M$, then $M$ is the disjoint union of $I^-(\Sigma)$, $\Sigma$ and $I^+(\Sigma)$ \cite[Lemmas~5.4 and~5.5]{Saemann2016}, and $J^-(x)\cap J^+(\Sigma)$ is compact for every $x$. If $F\subset J^+(\Sigma)$ is closed, $J^+(F)$ is closed.
+\item\label{K4} Every point has arbitrarily small convex neighbourhoods. In them the exponential maps $\exp_y$ are bi-Lipschitz homeomorphisms \cite[Theorem~4.1]{KunzingerSteinbauerStojkovic2014}, \cite[Theorem~4]{Minguzzi2015}.
+\item\label{K5} In a convex neighbourhood the function $x\mapsto g(\exp_q^{-1}x,\exp_q^{-1}x)$ is of class $C^{1,1}$, and its differential is $2g(\xi,\cdot)$ with the end velocity $\xi$ at $x$ of the geodesic from $q$ to $x$ with parameter in $[0,1]$. If there is a causal curve from $q$ to $x$ in this neighbourhood, this geodesic is causal, and up to the parametrisation it is the only longest causal curve from $q$ to $x$ in it \cite[Theorems~5 and~6]{Minguzzi2015}.
+\end{enumerate}
+We prove the last two statements in \ref{K3}, as in \cite[Section~2.3]{Bodies}. $J^-(x)\cap J^+(\Sigma)$ is closed. If it contained points $y_j$ without a limit point, causal curves from $x$ to $y_j$ would have a limit curve from $x$ that is inextendible to the past and stays in $J^+(\Sigma)$ \cite[Theorem~1.5]{Saemann2016}; but such a curve has to enter $I^-(\Sigma)$. Now let $F$ be closed, $x_j\to x$, $x_j\ge y_j\in F$ and $\hat x\gg x$. For large $j$ the points $y_j$ lie in the compact set $J^-(\hat x)\cap J^+(\Sigma)$; a limit point $y$ is in $F$, and $y\le x$.
+
+An isometric map $\psi$ from $g$ to $g'$ satisfies
+\begin{equation}\label{eq:isom}
+\partial_a\partial_b\psi^c=\Gamma^d_{ab}\,\partial_d\psi^c-\Gamma'^c_{de}(\psi)\,\partial_a\psi^d\,\partial_b\psi^e .
+\end{equation}
+Along curves this is an ordinary differential equation for $(\psi,\partial\psi)$ with a Lipschitz right side. Hence:
+\begin{itemize}[leftmargin=2.7em]
+\item[(U)] \emph{Two isometric maps from a connected manifold with a $C^{1,1}$ metric into another one are equal if they agree at one point together with their differentials.}
+\end{itemize}
+A map of class $C^{1,1}$ that preserves the metrics satisfies \eqref{eq:isom} almost everywhere, so it is of class $C^{2,1}$.
+
+\subsection{An inequality for averaged matter}\label{sec:algebra}
+
+\begin{lemma}\label{lem:algebra}
+Let $T$ and $J$ satisfy at a point the first three conditions in \eqref{eq:averaged}, and let $v$ be a future unit timelike vector. Write
+\begin{equation}\label{eq:split}
+T=\ee\,vv+vP+Pv+\Pi,\qquad P,\Pi\perp v,\qquad\varsigma:=\tr\Pi=\ee-n,
+\end{equation}
+\[
+Q^a:=-T^{ab}v_b-J^a,\qquad\Qc:=-v_aQ^a .
+\]
+Then $\Pi\ge0$, $|P|^2\le\ee\,\varsigma$, $|\Pi|\le\varsigma$, $\Qc\ge\frac12\varsigma$, and $Q$ is future causal or $0$.
+\end{lemma}
+
+For one stream, $T=\rho uu$, $J=\rho u$ and $u=\cosh\vartheta\,v+y$ with $y\perp v$, we have $\varsigma=\rho\sinh^2\vartheta$, $\Qc=\rho\cosh\vartheta\,(\cosh\vartheta-1)$ and $Q=\rho(\cosh\vartheta-1)\,u$. So $\Qc$ is the relative energy of the matter with respect to $v$.
+
+\begin{proof}
+The first three statements follow from $T\ge0$, and $\tr T=-\ee+\varsigma$. Let $j=-v\cdot J$. By $nT\ge JJ$ we have $j^2\le n\ee$, so $j\le\frac12(n+\ee)$ and $\Qc=\ee-j\ge\frac12(\ee-n)$.
+
+\emph{Causality.} We show that $-Q\cdot m=T(v,m)+J\cdot m\ge0$ for every future unit timelike vector $m$. Choose an orthonormal frame with $v=\cosh s\,e_0+\sinh s\,e_1$ and $m=\cosh s\,e_0-\sinh s\,e_1$, $s\ge0$. Then $T(v,m)=T^{00}\cosh^2s-T^{11}\sinh^2s$. From $T\ge0$ and $\tr T=-n$ we have $T^{11}\le T^{00}-n$. If $n=0$, then $J=0$ and $T(v,m)\ge T^{00}\ge0$. If $n>0$, then $T^{00}\ge n$. We write $T^{00}=n\cosh^2\vartheta$ with $\vartheta\ge0$, so $T^{11}\le n\sinh^2\vartheta$ and
+\[
+T(v,m)\ge T^{00}+n\sinh^2s=n\cosh(\vartheta+s)\cosh(\vartheta-s)\ge n\cosh(\vartheta+s).
+\]
+By $nT\ge JJ$ we have $|J^0|\le n\cosh\vartheta$ and $|J^1|\le n\sinh\vartheta$. So $-J\cdot m=J^0\cosh s+J^1\sinh s\le n\cosh(\vartheta+s)\le T(v,m)$.
+\end{proof}

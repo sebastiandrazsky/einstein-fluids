@@ -1,0 +1,76 @@
+\section{The two-sided law and its consequences}\label{sec:law}
+
+\subsection{Proof of Theorem~\ref{thm:A}\ref{A:upper}}
+For an interval $I=[q_0,q_1]\subset(0,k_s)$ let $J(I)=\int_{q_0}^{q_1}G(q)\,dq$.
+
+\begin{proposition}\label{prop:upper}
+Let $I=[q_0,q_1]\subset(0,k_s)$. There are $c_I>0$, $C_I\ge1$ and $\delta_0\in(0,1)$ that depend only on $I$, such that for all $\nu,U>0$ and $0<\delta\le\delta_0$ there is a smooth planar disturbance $w$ with the following property. At some time $t_0>0$ it satisfies $\Nr_w(t_0)\le C_I\,\delta$ and $\sup\abs{w(t_0)}\le C_I\,\delta U$, and at some time $t_*>t_0$ with
+\[
+t_*\ \le\ \frac{q_1^2}{J(I)^2}\;\frac\nu{U^2}\,\ln^2\frac1\delta
+\]
+it satisfies $\Nr_w(t_*)\ge c_I$ and $\sup\abs{w(t_*)}\ge c_I\,U$. Moreover $t_0$ is equal to $(q_0/q_1)^2$ times the bound for $t_*$.
+\end{proposition}
+
+\begin{proof}
+Let $\eps_0,\theta,c,C_0$ be the constants of Theorem~\ref{thm:B}. Choose $k$ by
+\[
+\eps=\frac{\nu k}U=\frac{J(I)}{2\ln(1/\delta)} ,
+\]
+which is at most $\eps_0$ for small $\delta$; let also $\delta<\theta$. In Theorem~\ref{thm:B} $\ln\frac{A(t_1)}\delta=\frac{J(I)}{2\eps}=\ln\frac1\delta>\ln\frac\theta\delta$, because $\theta<1$. $A$ increases continuously from $\delta<\theta$, so there is $t_*<t_1$ with $A(t_*)=\theta$, and
+\[
+t_1=\frac{q_1^2}{4\nu k^2}=\frac{q_1^2}{4\eps^2}\,\frac\nu{U^2}=\frac{q_1^2}{J(I)^2}\,\frac\nu{U^2}\,\ln^2\frac1\delta .
+\]
+Also $t_0=(q_0/q_1)^2t_1$. By \eqref{eq:wave} $\sup\abs{w(t_0)}\le C_0\,\delta U$ and $\sup\abs{w(t_*)}\ge c\,\theta\,U$. For the norm we use $q(t)=k\sqrt{4\nu t}$, so $(\nu t)^{1/4}=(q(t)/2)^{1/2}k^{-1/2}$. Hence $\Nr_w(t_0)\le(2/q_0)^{1/2}C_0\,\delta$, and $\Nr_w(t_*)\ge(2/q_1)^{1/2}c\,\theta$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}\ref{A:upper}]
+By Proposition~\ref{prop:K} there is $q_1<k_s$ with $q_1^2\big/\big(\int_0^{q_1}G\big)^2<36.38$. So we can fix $q_0>0$ so small that
+\[
+\mathsf c:=\frac{q_1^2}{J(I)^2}<36.4 .
+\]
+Let $c_*=c_I$. Apply Proposition~\ref{prop:upper} with $\delta/C_I$ in place of $\delta$. The disturbance satisfies $\Nr_w(t_0)\le\delta$, $\sup\abs{w(t_0)}\le\delta U$ and $\Nr_w(t_*)\ge c_*\ge c_0$, so $T\le t_*\le\mathsf c\,\frac\nu{U^2}\ln^2\frac{C_I}\delta$. Since $\mathsf c<36.4$, this is at most $36.4\,\frac\nu{U^2}\ln^2\frac1\delta$ for all $\delta\le\delta_*$ with a suitable $\delta_*$. All constants are absolute, because $I$ has been fixed. For $d=3$ take the same solutions, constant in $z$.
+\end{proof}
+
+The same argument with any $I$ shows that every number larger than $1/\kappa_1^2$ may replace $36.4$, with other $c_*$ and $\delta_*$.
+
+\emph{The growing wave.} In floating point the maximum in \eqref{eq:kappa1} is at $q=0.747$. So the wave that is best at the time $t_*$ has the wave length $2\pi/k=\frac{2\pi}{0.747}\sqrt{4\nu t_*}$, which is $8.4$ times the thickness $\sqrt{4\nu t_*}$ of the layer at the end. With $t_*=36.4\,\frac\nu{U^2}\ln^2\frac1\delta$ this is about $100\,\frac\nu U\ln\frac1\delta$. For a smaller $\delta$ the best wave is longer, and it has to wait longer.
+
+\subsection{The critical size of a difference}
+
+\begin{proof}[Proof of Corollary~\ref{cor:critical}]
+\ref{crit:below} By Proposition~\ref{prop:energy}, for $t_\nu\le t\le\Tm$,
+\[
+\Nr_{w_\nu}^{\Tm}(t)\le\Nr_{w_\nu}^{\Tm}(t_\nu)\,\exp\Big(\frac{U\sqrt\Tm}{\sqrt{\pi\nu}}\Big)\to0 .
+\]
+\ref{crit:above} As $\kappa<\kappa_1$, there is an interval $I=[q_0,q_1]$ with $J(I)/q_1>\kappa$. It depends only on $\kappa$. Apply Proposition~\ref{prop:upper} with $\delta_\nu/C_I$ in place of $\delta$. Then $\Nr_w(t_0)\le\delta_\nu$, $\Nr_w(t_*)\ge c_I$ and
+\[
+t_*\le\Big(\frac{q_1}{J(I)}\Big)^2\frac\nu{U^2}\Big(\kappa\,U\sqrt{\frac\Tm\nu}+\ln C_I\Big)^2 .
+\]
+For $\nu\to0$ the right side tends to $\big(\kappa q_1/J(I)\big)^2\,\Tm<\Tm$.
+\end{proof}
+
+\subsection{Layers of fixed thickness}
+If the disturbance starts when the layer already has a thickness $d$ that is large compared with $\nu/U$, then the spreading is slow, and the time contains only the first power of the logarithm. In the next statement $t_0=d^2/(4\nu)$, so that $\sqrt{4\nu t_0}=d$, and $\mathrm{Re}=Ud/\nu$.
+
+\begin{corollary}\label{cor:fixed}
+\begin{enumerate}
+\item\label{fix:low} If a disturbance satisfies $\norm{w(t)}\ge\frac1\delta\norm{w(t_0)}>0$, $0<\delta<1$, $t>t_0$, then $t-t_0\ge\sqrt\pi\,\frac dU\ln\frac1\delta$.
+\item\label{fix:up} There are absolute constants $C,c>0$ and $\delta_0>0$ such that for $0<\delta\le\delta_0$ and $\mathrm{Re}\ge C\ln\frac1\delta$ there is a smooth planar disturbance with $\abs{w(t_0)}\le C\,\delta\,U$, $\norm{w(t_0)}\le C\,\delta\,Ud^{1/2}$, and $\sup\abs{w(t)}\ge c\,U$, $\norm{w(t)}\ge c\,Ud^{1/2}$ at some time $t$ with $t-t_0\le C\,\frac dU\ln\frac1\delta$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\ref{fix:low} Since $\sqrt t-\sqrt{t_0}\le\frac{t-t_0}{2\sqrt{t_0}}$, \eqref{eq:growth} gives $\ln\frac1\delta\le\frac U{\sqrt{\pi\nu}}\cdot\frac{t-t_0}{2\sqrt{t_0}}=\frac{U(t-t_0)}{\sqrt\pi\,d}$.
+
+\ref{fix:up} Fix an interval $I=[q_0,q_1]\subset(0,k_s)$ and put $k=q_0/d$. Then $q(t_0)=q_0$ and $\eps=\nu k/U=q_0/\mathrm{Re}$. If $\mathrm{Re}\ge C\ln\frac1\delta$ with a large $C$, then $\eps\le\eps_0$ and $\frac{J(I)}{2\eps}\ge\ln\frac1\delta$. So $A(t_*)=\theta$ for some $t_*\le t_1$. With $G_-=\min_IG$
+\[
+\ln\frac1\delta\ge\ln\frac\theta\delta=\frac1{2\eps}\int_{q_0}^{q(t_*)}G\,dq\ge\frac{G_-}{2\eps}\,\big(q(t_*)-q_0\big),
+\]
+so
+\[
+t_*-t_0=\frac{q(t_*)^2-q_0^2}{4\nu k^2}\le\frac{2q_1}{4\nu k^2}\cdot\frac{2\eps}{G_-}\ln\frac1\delta=\frac{q_1}{G_-}\,\frac1{kU}\ln\frac1\delta=\frac{q_1}{q_0G_-}\,\frac dU\,\ln\frac1\delta .
+\]
+The other statements are \eqref{eq:wave} and the bounds for $w_0$, with $k^{-1}=d/q_0$.
+\end{proof}
+
+In this case the difference is of order one on the scale $d$, which is fixed when $\nu\to0$. So if the layer is thick from the beginning, a macroscopic difference arises after the time $C\,\frac dU\ln\frac1\delta$, for all sufficiently small $\nu$. This is the classical picture of an instability with a fixed rate; for layers at a wall it is a theorem of Grenier and Nguyen \cite{GrenierNguyen2019}.

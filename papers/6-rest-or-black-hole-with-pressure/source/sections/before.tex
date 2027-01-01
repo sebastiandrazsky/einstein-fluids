@@ -1,0 +1,49 @@
+\section{Unique before the contact, and a continuum of maximal futures}\label{sec:before}
+
+In this section the law satisfies \eqref{eq:law} with $1<\Gamma\le2$; moreover $p$ is a $C^{1,1}_{loc}$ function of $\eps>0$, and $0<c_s^2\le1$ at every density. For $1<\Gamma\le2$ the first example in Section~\ref{sec:laws} has these properties. We use the class of solutions of \cite[Section~2]{Companion}.
+
+By Section~\ref{sec:data} the classical solution is smooth on both sides of $\Sigma$. Fix a neighbourhood $P$ of $\Sigma$ in it that has $\Sigma$ as a Cauchy surface, and let $P^-$ be the part of $P$ to the past of $\Sigma$, with $\Sigma$ included. A \emph{weak development} of the data is a globally hyperbolic spacetime with the Cauchy surface $\Sigma$ and a $C^{1,1}$ metric, with a measurable, locally bounded $\rho\ge0$ and, where $\rho>0$, a measurable future unit timelike field $u$, such that
+\begin{equation}\label{eq:weak}
+G^{ab}=8\pi\big[(\eps+p)u^au^b+pg^{ab}\big]\ \text{ almost everywhere},\qquad\nabla_a(\rho u^a)\ge0\ \text{ as a distribution},
+\end{equation}
+and such that the causal past of $\Sigma$ is $P^-$, gas included. So rest mass is not destroyed, and it may be created. A weak development is \emph{contained} in another one if there is an injective isometric $C^2$ map into it that carries gas to gas and is the identity on $P^-$, and it is \emph{maximal} if every such map from it is surjective. By \cite[Theorem~2.7(i)]{Companion} every weak development is contained in a maximal one.
+
+\begin{theorem}\label{thm:max}
+Let the law and the data be as in Theorem~\textup{\ref{thm:A}}, with the additional assumptions of this section.
+\begin{enumerate}
+\item\label{max:unique} Every maximal weak development contains the classical solution outside $J^+(\Cc)$, that is, the common part in Theorem~\textup{\ref{thm:A}\ref{A:past}}.
+\item\label{max:many} $\Minf$ and every $\Mfin$ with finally constant $R$, together with $P^-$, are maximal weak developments. So there is a continuum of maximal weak developments, no two of them isometric.
+\item\label{max:hole} Every maximal weak development that contains $\Ms$ for some $\sigma\ge0$ has the black hole described in Theorem~\textup{\ref{thm:A}\ref{A:hole}} and is future null incomplete.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+\ref{max:unique} Let $\mathfrak D$ be $P^-$ together with the common part. It is open and contains the causal past of each of its points. So it is globally hyperbolic with the Cauchy surface $\Sigma$, and it is a weak development. By \cite[Theorem~2.7(i)]{Companion} every \emph{strong} development is contained in every maximal weak development. By \cite[Definition~2.3]{Companion} $\mathfrak D$ is strong if each of its points has a neighbourhood of one of the following kinds: gas with $\rho>0$ and $(\eps,u)$ Lipschitz; vacuum; or a \emph{regular surface}. The first two hold in the interior of the gas and away from it. We show that the edges of the shells are regular surfaces. This means the following.
+
+\emph{The law.} For $\rho\to0$ the enthalpy per particle $h=w/\rho$ tends to a positive limit, and $\frac{dh}{d\rho}=\rho^{\varsigma_0-1}b_0(\rho)$ with $0<\varsigma_0\le1$ and bounded functions $b_0$, $1/b_0$, $\rho\,b_0'$. Here $h\to1$ and $\frac{dh}{d\rho}=\frac1\rho\frac{dp}{d\rho}=\rho^{\Gamma-2}b_0$ with $b_0=\Gamma f+\sum_i\beta_iz_i\partial_{z_i}f$ at $z_i=\rho^{\beta_i}$. So $\varsigma_0=\Gamma-1\le1$, and the bounds hold.
+
+\emph{The fields.} There are a Lipschitz function $\bar h>0$ and a Lipschitz field $\bar u$ of future unit timelike vectors with $\bar h=h$, $\bar u=u$ in the gas and $\bar h\le1$ in the vacuum, such that
+\[
+\bar h\,\bar u^a\nabla_a\bar u_b+\partial_b\bar h+\bar u_b\,\bar u^a\partial_a\bar h\qquad\text{and}\qquad\bar u^a\partial_a\bar h+\bar h\,c_s^2\,\nabla_a\bar u^a
+\]
+are bounded by a multiple of $(1-\bar h)_+$ almost everywhere, with $c_s:=0$ in the vacuum. Let $\bar h=h(\rho)$, which is $1$ in the vacuum, and let $\bar u$ be the field $u$ of the solution of \eqref{eq:system}, which is defined and smooth across the edges. $h-1$ is a smooth function of $\delta^2q^2$ and the $\delta_iq_i$, and these are smooth across the edges. So $\bar h$ and $\bar u$ are smooth there. Both expressions vanish: in the gas by \eqref{eq:euler} and the conservation of particles, in the vacuum because $\bar h=1$, $c_s=0$, and $\bar u$ is geodesic there, as $\mathcal A=-c_s\omega=0$.
+
+\ref{max:many} Let $\Nc$ be a weak development in which $\Mfin$, with $P^-$, is contained as a proper part. There is a point $z\in\Nc\setminus\Mfin$, and it lies after $\Sigma$. A timelike geodesic of $\Nc$ from $z$ into the past meets $\Sigma\subset\Mfin$. Followed from there into the future it is at first a geodesic of $\Mfin$. As geodesics are unique and $\Mfin$ is future complete by Proposition~\ref{prop:complete}, it never leaves $\Mfin$. This contradicts $z\notin\Mfin$. For $0<\lambda\le1$ let $R_\lambda=r_0+\lambda c_0\varphi(\tau)$ with a fixed $\varphi\ge0$, $\varphi\not\equiv0$, in $C_c^\infty((0,\infty))$ and a small $c_0>0$. By Lemma~\ref{lem:slow} they are admissible, and by Proposition~\ref{prop:iso} no two of the spacetimes $\Mcal^{R_\lambda}$ are isometric. The proof of this proposition applies also with $P^-$ attached, although an isometry need not map $\Sigma$ to itself. In $P^-$ the flat region $\Fc$ continues into the past, and its edge is there still the last layer of the inner shell, that is, the same straight line $\mathsf b=r_0+v_0t_F$. So the sphere $t_F=0$ remains the only place where the edge of $\Fc$ is not $C^1$, and the rest of the proof is unchanged.
+
+\ref{max:hole} For a weak development $\Ric(\xi,\xi)=8\pi w\,g(u,\xi)^2\ge0$ for null $\xi$ almost everywhere. So this is Proposition~\ref{prop:bh}\ref{bh:ext}.
+\end{proof}
+
+So in one and the same class the future is unique up to the contact and not after it, and among the maximal futures there are complete ones without a black hole and incomplete ones with a black hole of the whole mass. Part \ref{max:unique} needs $\Gamma\le2$, because for $\Gamma>2$ the edges are not regular surfaces in the sense above. For $\Gamma>2$, and for laws that are less regular or have $c_s>1$ at high densities, we claim nothing of this kind.
+
+\section{Other laws in the body: uniformity and entropy}\label{sec:entropy}
+
+\subsection{Uniformity in the law}\label{sec:uniform}
+The law enters the construction of the averages only through \eqref{eq:smallp}, through \eqref{eq:wallgas}, and through the coefficients of \eqref{eq:system}, always in the combination \eqref{eq:scaled}. The constants depend on $\Gamma$, on the $\beta_i$, on bounds for finitely many derivatives of $f$ near $0$, and on a positive lower bound for $f(0)$; the powers $a^\beta$ are bounded in every $C^i$ for $\beta$ in a compact part of $(0,\infty)$. Finitely many derivatives are enough, because one order $i\ge2$ in the energy estimate of Lemma~\ref{lem:gas} decides how small $\varpi$ has to be. The exponent $\Gamma_1$ can be kept fixed for all $\Gamma$ in a neighbourhood of a given one. So $\ell$ and $\varpi_0$ can be chosen the same for all laws near a given one, and $M_0$ as well, because $\varpi$ is small for $M\ge M_0$ uniformly in such $\Gamma$ and $\beta_i$. This completes the proof of Theorem~\ref{thm:A}. \qed
+
+\subsection{Proof of Theorem~\ref{thm:B}}\label{sec:proofB}
+We use the law at the entropy $S_0$ in Section~\ref{sec:shells} and the law at $S_1$ in Lemma~\ref{lem:strict} and Theorem~\ref{thm:flex}. This is possible, because the conditions \eqref{eq:jump} at the walls contain from the body only $\gin$, $\Tin$ and $J_0$, and not its law. We take $\Gamma_1>1$ not larger than $\frac12(1+\Gamma)$ for both exponents $\Gamma$. Nothing else changes. All statements of Theorem~\ref{thm:A} hold, the equations with the law at $S_0$ in the shells and the law at $S_1$ in the body.
+
+\emph{Production of entropy.} In the shells and in the body $S$ is constant, and $\rho u$ is conserved on the whole spacetime. So $\nabla_a(\rho Su^a)$ is concentrated on the two walls and equal to $S_1-S_0$ times the flux of particles into the body. This flux is, per proper time and area of the wall, $\rho\,\gamma\,\gamma_V(V+v)$ with the values of the shell at the wall. It is positive for $0<t<t_1$.
+
+\emph{The ideal gas.} For $p=(\Gamma-1)(\eps-\rho)=K(S)\rho^\Gamma$ the exponent does not depend on $S$, and we use the same $\Gamma_1$ for all $S$. The thickness $\ell$ and the functions in Section~\ref{sec:constants} were chosen before the law enters. So the data of mass $M$ depend only on $S_0$. The law of the body enters through $\delta^2f=M^{2-2\Gamma}K(S_1)$ alone, and the proof requires only that this number is below a bound $c_2$ that does not depend on $S_1$. As $K$ is continuous and increasing, the set of $S_1\ge S_0$ with $K(S_1)<c_2M^{2\Gamma-2}$ is an interval $[S_0,\bar S(M))$, and it exhausts the range of $S$ for $M\to\infty$. \qed
+
+After the contact the data therefore leave open not only the motion of the gas, but also its final temperature. The production of entropy has the sign that the second law requires, and it is $0$ in the developments of Theorem~\ref{thm:A}. So the second law does not select one of these futures.

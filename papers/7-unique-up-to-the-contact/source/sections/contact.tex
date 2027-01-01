@@ -1,0 +1,125 @@
+\section{The contact}\label{sec:contact}
+
+We apply Theorem~\ref{thm:A} to separate bodies of dust and prove Theorem~\ref{thm:B}. A datum with $N$ separate bodies, the set $\Dc_N$ of these data, $N$-stream developments and regular first contacts are defined in \cite[Section~2.2]{Bodies}. In short: the data are $C^\infty$ on a connected $3$-manifold $\Sigma$, the bodies are compact and disjoint, with smooth surfaces and smooth velocities, and the densities are $C^\infty$ and positive exactly inside the bodies. In an $N$-stream development $(M_*,g_*)$ the bodies pass freely through each other; it is a $C^\infty$ solution of
+\[
+G=8\pi\sum_a\rho_au_au_a,\qquad u_a^c\nabla_cu_a=0,\qquad\nabla_c(\rho_au_a^c)=0,
+\]
+it exists for every datum \cite[Theorem~9.1]{Bodies}, and it is chosen such that no two bodies meet in $J^-(\Sigma)$. Let $X_*$ be the set of points at which at least two of the closed bodies are present, a closed subset of $I^+(\Sigma)$. A point $p\in X_*$ is a \emph{first contact} if $J^-(p)\cap X_*=\{p\}$. It is \emph{regular} if exactly two bodies meet at $p$, if their surfaces are transversal there and intersect in a spacelike direction, and if each body moves into the other one with a positive normal velocity. $\Uc_N\subset\Dc_N$ is the set of data with a regular first contact; it is open \cite[Theorem~A(i)]{Bodies}.
+
+\subsection{Before any contact}
+This part needs no regular contact and no construction of solutions after it.
+
+\begin{proposition}\label{prop:bodies}
+Let $D\in\Dc_N$, let $M_*$ be an $N$-stream development of $D$ and $P^-=J^-(\Sigma)\subset M_*$. Every future that is maximal in an admissible class contains $M_*\setminus J^+(X_*)$.
+\end{proposition}
+\begin{proof}
+With $J=\sum_a\rho_au_a$ $M_*$ is an averaged solution with several streams, hence a future in the class (A). Near every point outside $X_*$ there is vacuum or one stream with a smooth velocity. So $M_*$ is strong outside $J^+(X_*)$, and the open past set $M_*\setminus J^+(X_*)\supset P^-$ can be taken as the strong solution $P$ in Section~\ref{sec:futures} (Lemma~\ref{lem:pastopen}). If $X_*$ is not empty, this is Proposition~\ref{prop:criterion}\ref{crit:in}. If it is empty, $M_*$ is a strong future, and it is Theorem~\ref{thm:A}\ref{A:contain}.
+\end{proof}
+
+\subsection{The region around a regular contact}
+Now let $D\in\Uc_N$ with a regular first contact $p$ of the bodies $1$ and $2$. We collect what we need from \cite{Bodies}. There a manifold $\Mh$ and an open subset $\Nc\ni p$ are constructed, which is the domain of a chart $y$ and can be chosen in any given neighbourhood of $p$, and on $\Mh$ futures of $D$ of two kinds. The first kind are the averaged solutions $(g_\lambda,J_\lambda)$, $0<\lambda\le1$; they are $C^\infty$. We fix one of them and call it $(g_0,J_0)$. The second kind are the \emph{fillings} $(g,\rho,u)$.
+
+\begin{lemma}[{\cite[Lemma~3.2, Propositions~4.2 and~6.1, and their proofs]{Bodies}}]\label{lem:facts}
+On $\Nc$ there are $C^\infty$ functions $s_i$, $\rho_i\ge0$ and $C^\infty$ future unit fields $u_i$ for $g_0$, $i=1,2$, and numbers $\alpha_1,\alpha_2>0$, such that with
+\[
+\Omega=\{s_1>0,\,s_2>0\}\cap\Nc,\qquad\Cc=\{s_1=s_2=0\}\cap\Nc\ni p
+\]
+the following holds.
+\begin{enumerate}
+\item\label{facts:two} $u_i(s_i)=0$, $u_2(s_1)>0$, $u_1(s_2)>0$, $\{\rho_i>0\}=\{s_i>0\}$, and $ds_1,ds_2$ are linearly independent. On $\Nc\setminus\Omega$ we have $T[g_0]=\sum_i\rho_iu_iu_i$ and $J_0=\sum_i\rho_iu_i$.
+\item\label{facts:fill} $(g_0,J_0)$ is a future of $D$ in the class \textup{(A)}. Every filling is a future of $D$ in each of the classes \textup{(W)}, \textup{(R)}, \textup{(A)}. Outside $\Omega$ it is equal to $(g_0,J_0)$. Near every point of $\Mh\setminus\overline\Omega$ there is vacuum or one stream with a smooth velocity.
+\item\label{facts:causal} $\Cc$ is a surface, closed in $\Mh$ and contained in $I^+(\Sigma)$. For $g_0$ and for every filling $\Cc$ is acausal, $d\theta$ with $\theta=\alpha_1s_1+\alpha_2s_2$ is timelike on $\Nc$ and increases to the future, and $\overline\Omega\cap\Mh=\{s_1\ge0,s_2\ge0\}\cap\Nc\subset J^+(\Cc)\subset\Nc$.
+\end{enumerate}
+\end{lemma}
+
+Most of this is in the statements of the two propositions. The following is in the proofs in \cite{Bodies}: that $ds_1,ds_2$ are linearly independent and that $u_2(s_1)$ and $u_1(s_2)$ are positive on all of $\Nc$ (proof of Proposition~4.2); that $d\theta$ is timelike for $g_0$ (the same proof) and for the fillings (proof of Proposition~6.1); that $(g_0,J_0)$ is an averaged solution with $\nabla_aJ_0^a=0$ (proof of Theorem~B(i)). $\Sigma$ is a Cauchy surface for $g_0$ and for the fillings by Lemma~3.2(ii) there. By the same lemma $\Mh\setminus\Nc$ lies in an open past set $M_-$ of $\Mh$, and in the notation there $M_-\cap\Nc=\Nc\cap\{t<-\frac\delta2\}$, while $t\ge0$ on $\Cc$. Hence $J^+(\Cc)$ does not meet $M_-$, and $J^+(\Cc)\subset\Nc$. So after the contact $\Mh$ contains only points close to $p$.
+
+The first kind is obtained from an existence theorem for several dusts \cite[Theorem~9.1]{Bodies}. The fillings come from convex integration, and their existence depends on the main theorem of \cite{Paper1}.
+
+\begin{lemma}\label{lem:M0}
+\begin{enumerate}
+\item\label{M0:same} $J^+(\Cc)$, and hence $M_0:=\Mh\setminus J^+(\Cc)$, is the same set for $g_0$ and for all fillings. On $M_0$ they are all equal to one $C^\infty$ solution, which is strong.
+\item\label{M0:not} Neither $(g_0,J_0)$ nor any filling is strong near a point of $\Cc$.
+\item\label{M0:tc} For $c\in\Cc$ let $t_c=\theta+|y-y(c)|^2$. Near $c$ the covector $dt_c$ is timelike for $g_0$ and for a given filling, $t_c$ increases to the future, $\overline\Omega\cap\{t_c\le0\}=\{c\}$ and $\{t_c<0\}\subset M_0$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) Let $g,\tilde g$ be two of the metrics and $x\in J^+_g(\Cc)$. If $x\in\overline\Omega$, then $x\in J^+_{\tilde g}(\Cc)$ by Lemma~\ref{lem:facts}\ref{facts:causal}. If not, take a causal curve of $g$ from $\Cc\subset\overline\Omega$ to $x$ and its last point $z$ in $\overline\Omega$. Then $z\in J^+_{\tilde g}(\Cc)$, and after $z$ the two metrics are equal. So $x\in J^+_{\tilde g}(\Cc)$. The rest is Lemma~\ref{lem:facts}\ref{facts:fill}, since $\overline\Omega\cap\Mh\subset J^+(\Cc)$.
+
+(ii) On the line of $u_1$ through $c$ we have $s_1=0$, and $s_2<0$ just before $c$. Close to these points there are open sets with $s_1>0>s_2$, and there $T=\rho_1u_1u_1\ne0$. In the same way there are open sets with $T=\rho_2u_2u_2\ne0$ arbitrarily close to $c$. All these sets lie outside $\overline\Omega$. Since $u_1(s_1)=0<u_2(s_1)$, $u_1(c)\ne u_2(c)$. So near $c$ no continuous field is equal to the velocity where there is matter.
+
+(iii) At $c$ $dt_c=d\theta$. On $\overline\Omega$ we have $\theta\ge0$. This proves the first three statements. For the last one suppose that there are $x_j\to c$ with $t_c(x_j)<0$ and $c_j\in\Cc$ with $c_j\le x_j$. Let $\hat c\gg c$. For large $j$ the points $c_j$ lie in the compact set $J^-(\hat c)\cap J^+(\Sigma)$. A limit point is in $\Cc\cap J^-(c)=\{c\}$, so $c_j\to c$. By strong causality the causal curves from $c_j$ to $x_j$ stay near $c$ for large $j$, and $t_c$ increases along them. So $t_c(x_j)\ge t_c(c_j)=|y(c_j)-y(c)|^2\ge0$, a contradiction.
+\end{proof}
+
+\subsection{No continuous continuation}
+The following proposition is \cite[Proposition~5.1]{Bodies} at a point $c$ in place of $p$. We give the proof, because it is the only reason why maximal futures are not of class $C^2$. In short: if the energy tensor is continuous, each body goes on as if the other one were not there, and then there are two velocities at one point.
+
+\begin{proposition}\label{prop:ends}
+Let $g_0$ be a $C^\infty$ metric near a point $c$ with $C^\infty$ functions $s_i$, $\rho_i\ge0$ and $C^\infty$ future unit fields $u_i$, $i=1,2$, such that $s_i(c)=0$, $u_i(s_i)=0$, $u_2(s_1)>0$, $u_1(s_2)>0$ and $\{\rho_i>0\}=\{s_i>0\}$. Let $t$ be a $C^\infty$ function near $c$ with $t(c)=0$, such that $dt$ is timelike and increases to the future, $dt=\alpha_1ds_1+\alpha_2ds_2$ at $c$ with $\alpha_1,\alpha_2>0$,
+\begin{equation}\label{eq:onlyc}
+\{s_1\ge0,\,s_2\ge0\}\cap\{t\le0\}=\{c\},
+\end{equation}
+and $T[g_0]=\sum_i\rho_iu_iu_i$ for $t<0$. Let $g$ be a $C^{1,1}$ metric near $c$ with $g=g_0$ for $t<0$. Then there are no $\rho\ge0$ and $u$ with $G^{ab}[g]=8\pi\rho u^au^b$ almost everywhere and $\nabla_a(\rho u^a)\ge0$ for which $\rho u^au^b$ has a continuous representative near $c$.
+\end{proposition}
+\begin{proof}
+Suppose that there are. Let $T$ be the continuous representative of $T[g]$. The neighbourhood of $c$ is made smaller when needed.
+
+\step{Preparation.} $\ee=-\tr T$ is continuous, and $\ee=\rho$ almost everywhere. Where $\ee>0$, $T/\ee=uu$ is continuous, and so is the future vector $u$. Let $J=\ee u$, and $J=0$ where $\ee=0$. In a Euclidean norm $|J|^2=\ee\sum_aT^{aa}$, so $J$ is continuous everywhere. At $t=0$ $g$ and $g_0$ agree with their first derivatives, and $T=\sum_i\rho_iu_iu_i$. By \eqref{eq:onlyc} $T=\rho_1u_1u_1$ and $J=\rho_1u_1$ where $t=0$ and $\rho_1>0$. Take coordinates $(t,x)$ and denote points of $\{t=0\}$ by $y$, with $y=y_c$ at $c$.
+
+\step{Step 1: each body stays intact.} Let $\Phi(y,t)$ be the point at time $t$ on the geodesic of $g$ that starts at $y$ with the velocity $u_1(y)$, $U$ the field of the unit tangent vectors of these geodesics, and
+\[
+\Bc_1=\{\Phi(y,t):\ s_1(y)>0,\ |y-y_c|<r,\ 0\le t<\delta_1\} .
+\]
+\emph{If $r$ and $\delta_1$ are small, then $\ee>0$ and $u=U$ on $\Bc_1$.}
+
+As in the proof of Lemma~\ref{lem:flow} $\Phi$ is bi-Lipschitz onto a neighbourhood of $c$ in $\{t\ge0\}$, and $U$ is Lipschitz with $U^a\nabla_aU^b=0$ almost everywhere. The function $h(\Phi(y,t))=s_1(y)\,(r^2-|y-y_c|^2)$ is Lipschitz and positive on $\Bc_1$, $U(h)=0$, and for $\eta>0$ and fixed $t$ the set $\{h\ge\eta\}\cap\Bc_1$ is compact. Let $S$ be the vector $Q$ of Lemma~\ref{lem:algebra} for $v=U$, that is,
+\[
+S^a=-T^{ab}U_b-J^a=\ee\,(-g(u,U)-1)\,u^a .
+\]
+$S$ is continuous and future causal or $0$, and $S=0$ on $\Bc_1$ at $t=0$. Because $U$ is geodesic, \eqref{eq:divQ} with $v=U$ and Lemma~\ref{lem:algebra} give
+\begin{equation}\label{eq:S}
+\nabla_aS^a\le-\Pi^{ab}\nabla_aU_b\le C\,S^t\qquad\text{as distributions.}
+\end{equation}
+
+\emph{Comparison.} Let $\eta>0$, $\mu\ge0$ and $t_1<t_2$. Let $S=0$ at the time $t_1$ where $h>\eta$, and $|S(h)|\le\mu S^t$ almost everywhere on $\{h>\eta,\ t_1<t<t_2\}$. \emph{Then $S=0$ on $\{h>\eta+\mu(t-t_1),\ t_1\le t\le t_2\}$.} To see this let $\xi\ge0$ be smooth and nondecreasing, $\xi=0$ on $(-\infty,0]$, $\xi>0$ on $(0,\infty)$, and $f=\xi(h-\eta-\mu(t-t_1))$. Then $S(f)\le0$. We test \eqref{eq:S} with $f$ times functions of $t$ and find that $E(t)=\int fS^t\sg\,dx$ satisfies $E(t)\le C\int_{t_1}^tE\,dt'$. So $E=0$.
+
+Let $m(t)$ be the infimum of all $\eta>0$ such that $S=0$ on $\Bc_1\cap\{h>\eta\}$ up to the time $t$. Then $m$ is nondecreasing and $m(0)=0$. Since $S$ is causal, the hypothesis of the comparison always holds with some constant $\mu=C$, so $m$ is Lipschitz. Let $m(t_1)=\eta_1>0$. On $\{h>\eta_1,\ t\le t_1\}$ we have $S=0$, hence $u=U$ where $\ee>0$, $T=\ee\,UU$, and
+\begin{equation}\label{eq:massS}
+0=U_b\nabla_aT^{ab}=-\nabla_a(\ee\,U^a).
+\end{equation}
+In the coordinates $(y,t)$ this says that $\ee\,U^t\sg\,\det\partial_y\Phi$ does not depend on $t$. So $\ee\ge c_1\rho_1(y)$ with a constant $c_1>0$, and $\rho_1(y)$ is bounded below by a positive constant where $h>\eta_1$. By uniform continuity there is $\zeta_0>0$ such that $\ee$ has a positive lower bound also on $\{h>\eta_1,\ t_1\le t\le t_1+\zeta_0\}$. There $u$ is uniformly continuous, and $u=U$ at $t_1$. So for $\zeta\le\zeta_0$ we have $|u-U|\le w(\zeta)$ until $t_1+\zeta$, with $w(\zeta)\to0$ for $\zeta\to0$, and $|S(h)|\le Cw(\zeta)S^t$, because $U(h)=0$. The comparison gives $m(t_1+\zeta)\le\eta_1+Cw(\zeta)\zeta$. So the right derivative of $m$ is $0$ wherever $m>0$. The Lipschitz function $m^2$ has the derivative $0$ almost everywhere, and $m\equiv0$. Hence $S=0$ on $\Bc_1$. Now \eqref{eq:massS} holds on all of $\Bc_1$, so $\ee\ge c_1\rho_1(y)>0$ and $u=U$ there.
+
+\step{Step 2: the two bodies overlap.} The same holds for the second body, with $U_2$ and $\Bc_2$; write $U_1=U$. There is a vector $Y$ at $c$ with $ds_i(Y)=1/2\alpha_i$, hence $dt(Y)=1$; indeed $ds_1,ds_2$ are linearly independent at $c$, because $u_1(s_1)=0<u_1(s_2)$ and $u_2(s_2)=0<u_2(s_1)$. Let $z_\tau=c+\tau Y$ in the coordinates. The geodesic of the family $i$ through $z_\tau$ starts at a point $y_i$ of $\{t=0\}$, and $y_i=c+\tau(Y-u_i/u_i^t)+o(\tau)$. As $u_i(s_i)=0$, $s_i(y_i)=\tau\,ds_i(Y)+o(\tau)>0$ for small $\tau>0$. So $z_\tau\in\Bc_1\cap\Bc_2$, and there $U_1=u=U_2$. But $U_i(z_\tau)\to u_i(c)$ for $\tau\to0$, and $u_1(c)\ne u_2(c)$. This is a contradiction.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:B}}
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:B}}]
+(i) $(\Mh,g_0,J_0)$ is a future of strong data: the solution $P$ in Section~\ref{sec:futures} can be taken to be $M_0$, which is open and a past set, contains $P^-$ and is strong by Lemma~\ref{lem:M0}\ref{M0:same}; it is globally hyperbolic by Lemma~\ref{lem:pastopen}. So Proposition~\ref{prop:criterion}\ref{crit:in} applies to it with $X=\Cc$. The class can be any admissible one. If $N$ is maximal and contains $(\Mh,g_0,J_0)$ or a filling, $\Df(N)\cap\Mh=M_0$ by Proposition~\ref{prop:criterion}\ref{crit:exact} and Lemma~\ref{lem:M0}\ref{M0:not}.
+
+(ii) The continuum of maximal futures is \cite[Theorem~A(iii)(c)]{Bodies}. The statement on $W\subset M$ is \cite[Theorem~A(iii)(d)]{Bodies}; by the last sentences of that theorem both hold in each of the three classes. Now let $\Mh$ carry a filling, and let $W\subset\Mh$ be open and contain its own past. If $W\subset M_0$, it embeds in every maximal future by (i). Let $W\not\subset M_0$. By Lemma~\ref{lem:zorn} there is a maximal future $M$ that contains $\Mh$ with this filling. By Lemma~\ref{lem:commonpart} $\Mh$ is a past set in $M$. So $W$ contains its own past in $M$, too, and it meets $J^+(\Cc)$. Hence there is a maximal future of the same class in which $W$ does not embed.
+
+(iii) Let $N$ be maximal in the class (W) or in the class (R), with metric $g_N$. Let $\Mh$ carry a filling, with metric $g$; it is a future in this class. Let $(U,\psi)$ be the largest common part of $\Mh$ and $N$ in the sense of Section~\ref{sec:common}. By (i) $M_0$ with its embedding is a common part. So $M_0\subset U$.
+
+\step{Step 1: there is $c\in\Cc$ that lies in $U$ or has a corresponding point in $N$.} Suppose that $\Cc\cap U=\emptyset$. As $U$ is a past set, it does not meet $J^+(\Cc)$, and $U=M_0$. If there were no corresponding boundary points, $N$ would contain $\Mh$ by Proposition~\ref{prop:union}. Then $\Mh$ would be a common part and $U=\Mh$, a contradiction. So there is $x\in\partial U$ with a corresponding point. Since $x\notin M_0$, there is $c\in\Cc$ with $c\le x$. We have $I^-(c)\subset M_0=U$: if $c_1\le y\ll c$ with $c_1\in\Cc$, then $c_1\ll c$, but $\Cc$ is acausal. So $c\in\partial U\cap J^-(x)$, and by Lemma~\ref{lem:corr}\ref{corr:below} $c$ has a corresponding point.
+
+\step{Step 2: the map near $c$.} Let $c$ be as in Step~1. If $c\in U$, let $c'=\psi(c)$ and $\tilde\psi=\psi$ near $c$. If $c\in\partial U$, let $c'$ be the corresponding point. By Lemma~\ref{lem:corr}\ref{corr:lip} $d\psi$ and $(d\psi)^{-1}$ are bounded on $U$ near $c$. By Lemma~\ref{lem:M0}\ref{M0:tc} $\{t_c<0\}\subset M_0\subset U$ near $c$. So by \eqref{eq:isom} $\psi$ is $C^{2,1}$ up to $\{t_c=0\}$, and there is a $C^{2,1}$ map $\tilde\psi$ near $c$ with an invertible differential, $\tilde\psi=\psi$ for $t_c<0$ and $\tilde\psi(c)=c'$. In both cases $g'=\tilde\psi^*g_N$ is a $C^{1,1}$ metric near $c$ and a weak solution in the class (W), and for $t_c<0$ it is equal to $g$. By Lemmas~\ref{lem:M0}\ref{M0:tc} and~\ref{lem:facts}\ref{facts:fill} $g=g_0$ for $t_c<0$.
+
+\step{Step 3: the end of the proof.} By Lemmas~\ref{lem:facts} and~\ref{lem:M0}\ref{M0:tc} the hypotheses of Proposition~\ref{prop:ends} are satisfied with $t=t_c$. So the energy tensor of $g'$ has no continuous representative near $c$, and the one of $g_N$ has none near $c'$. In particular $g_N$ is not $C^2$ near $c'$. By Lemma~\ref{lem:corr}\ref{corr:curve}, or by the continuity of $\psi$, every timelike curve in $M_0$ that ends at $c$ ends in $N$ at $c'$. Since $\Nc$ can be chosen in any neighbourhood of $p$, so can $c$.
+\end{proof}
+
+\begin{remark}[averaged futures]\label{rem:averaged}
+In the class (A) part (iii) is not true in this form. A maximal averaged future that contains $(\Mh,g_\lambda,J_\lambda)$ has a $C^\infty$ metric near every point of $\Cc$. We do not know whether there are maximal averaged futures with a $C^2$ metric everywhere.
+\end{remark}
+
+\begin{remark}[locally bounded velocities]\label{rem:bounded}
+In (W) and (R) the velocity is only measurable. One may prefer to admit only futures with a locally bounded velocity. The two classes of this kind are admissible (Section~\ref{sec:futures}), so Theorem~\ref{thm:A}, Proposition~\ref{prop:bodies} and Theorem~\ref{thm:B}\ref{B:before} hold in them. Theorem~\ref{thm:B}\ref{B:after} and~\ref{B:noC2} hold in them, too, with the same proofs. Indeed the fillings belong to these classes: in $\Omega$ their velocities are bounded in a norm that is defined by $J_0$ and is equivalent to a Euclidean norm in the chart (proofs of Propositions~4.2 and~6.1 in \cite{Bodies}), and outside $\Omega$ there is one stream with a smooth velocity. For \ref{B:after} this is enough, because the proof of \cite[Theorem~A(iii)(c),~(d)]{Bodies} uses of a class only that it is defined by a local condition that isometries preserve, and that the fillings belong to it. For \ref{B:noC2}, Proposition~\ref{prop:union} can be applied in Step~1 in the smaller class, and Steps~2 and~3 use only that $N$ is a weak solution in the class (W).
+\end{remark}
+
+\subsection{Shells of dust}
+In \cite{Paper3} the same kind of contact is used for spherically symmetric shells. The data there are $C^\infty$ data with an inner shell that moves outwards and an outer one that moves inwards. They touch in a sphere $\Kc_0$. The data have several developments: in one of them, $\Ac_0$, the matter comes to rest and there is no black hole, in others a black hole forms after an arbitrary time, and in others the matter disperses \cite[Theorems~A and~B]{Paper3}. They are constructed such that outside $J^+(\Kc_0)$ they are equal to the classical solution. We add a thin collar before $\Sigma$, on which the smooth solution exists as well. Then $\Sigma$ is a Cauchy surface, the developments are futures in our sense in all three classes, and outside $J^+(\Kc_0)$ they are strong, because each of the two streams has a smooth velocity up to its edges. At $\Kc_0$ two velocities meet, so they are not strong there. Proposition~\ref{prop:criterion} gives:
+
+\begin{corollary}\label{cor:shells}
+For the data of \cite[Theorem~B]{Paper3}, every future that is maximal in an admissible class contains the classical solution $\Ac_0\setminus J^+(\Kc_0)$. If a maximal future $N$ contains $\Ac_0$, then $\Df(N)\cap\Ac_0=\Ac_0\setminus J^+(\Kc_0)$.
+\end{corollary}
+
+So for these data the equations decide everything outside the causal future of the contact, in all maximal futures and not only in the ones constructed there. Whether a black hole forms later is not decided.

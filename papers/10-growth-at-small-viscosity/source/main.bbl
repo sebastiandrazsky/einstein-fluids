@@ -1,0 +1,223 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{ArratiaCaulfieldChomaz2013}
+C.~Arratia, C.~P. Caulfield, and J.-M. Chomaz, \emph{Transient perturbation
+  growth in time-dependent mixing layers}, J. Fluid Mech. \textbf{717} (2013),
+  90--133.
+
+\bibitem{BalmforthMorrison1999}
+N.~J. Balmforth and P.~J. Morrison, \emph{A necessary and sufficient
+  instability condition for inviscid shear flow}, Stud. Appl. Math.
+  \textbf{102} (1999), no.~3, 309--344.
+
+\bibitem{BandakEtAl2024}
+Dmytro Bandak, Alexei~A. Mailybaev, Gregory~L. Eyink, and Nigel Goldenfeld,
+  \emph{Spontaneous stochasticity amplifies even thermal noise to the largest
+  scales of turbulence in a few eddy turnover times}, Phys. Rev. Lett.
+  \textbf{132} (2024), no.~10, Paper No. 104002.
+
+\bibitem{BardosGuoStrauss2002}
+C.~Bardos, Y.~Guo, and W.~Strauss, \emph{Stable and unstable ideal plane
+  flows}, Chinese Ann. Math. Ser. B \textbf{23} (2002), no.~2, 149--164.
+
+\bibitem{Barston1991}
+E.~M. Barston, \emph{On the linear stability of inviscid incompressible plane
+  parallel flow}, J. Fluid Mech. \textbf{233} (1991), 157--163.
+
+\bibitem{BernardGawedzkiKupiainen1998}
+Denis Bernard, Krzysztof Gaw{\k{e}}dzki, and Antti Kupiainen, \emph{Slow modes
+  in passive advection}, J. Statist. Phys. \textbf{90} (1998), no.~3-4,
+  519--569.
+
+\bibitem{BetchovSzewczyk1963}
+Robert Betchov and Albin Szewczyk, \emph{Stability of a shear layer between
+  parallel streams}, Phys. Fluids \textbf{6} (1963), no.~10, 1391--1396.
+
+\bibitem{BianGrenier2024}
+Dongfen Bian and Emmanuel Grenier, \emph{Instability of shear layers and
+  {P}randtl's boundary layers}, 2024, Preprint, arXiv:2401.15679.
+
+\bibitem{BrownEtAl2010}
+B.~Malcolm Brown, Matthias Langer, Marco Marletta, Christiane Tretter, and
+  Markus Wagenhofer, \emph{Eigenvalue enclosures and exclosures for
+  non-self-adjoint problems in hydrodynamics}, LMS J. Comput. Math. \textbf{13}
+  (2010), 65--81.
+
+\bibitem{CaflischLombardoSammartino2020}
+R.~E. Caflisch, M.~C. Lombardo, and M.~M.~L. Sammartino, \emph{Vortex layers of
+  small thickness}, Comm. Pure Appl. Math. \textbf{73} (2020), no.~10,
+  2104--2179.
+
+\bibitem{Casper2017}
+William Casper, \emph{A connection between orthogonal polynomials and shear
+  instabilities in the quasi-geostrophic shallow water equations}, 2017,
+  Preprint, arXiv:1701.07048.
+
+\bibitem{DeguchiHirotaDowling2024}
+K.~Deguchi, M.~Hirota, and T.~Dowling, \emph{A sufficient condition for
+  inviscid shear instability: hurdle theorem and its application to alternating
+  jets}, J. Fluid Mech. \textbf{997} (2024), Paper No. A25.
+
+\bibitem{Dhanak1994}
+M.~R. Dhanak, \emph{Equation of motion of a diffusing vortex sheet}, J. Fluid
+  Mech. \textbf{269} (1994), 265--281.
+
+\bibitem{DrazinReid2004}
+P.~G. Drazin and W.~H. Reid, \emph{Hydrodynamic stability}, second ed.,
+  Cambridge University Press, Cambridge, 2004.
+
+\bibitem{Companion}
+Sebastian Drazsky, \emph{Smooth data, many futures {II}: uniqueness up to the
+  shock, ordinary gases, and data without symmetry}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper2}
+\bysame, \emph{Smooth data, many futures: non-uniqueness after shock formation
+  for the {E}instein--{E}uler equations}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{DrivasMailybaevRaibekas2024}
+Theodore~D. Drivas, Alexei~A. Mailybaev, and Artem Raibekas, \emph{Statistical
+  determinism in non-{L}ipschitz dynamical systems}, Ergodic Theory Dynam.
+  Systems \textbf{44} (2024), no.~7, 1856--1884.
+
+\bibitem{EyinkBandak2020}
+Gregory~L. Eyink and Dmytro Bandak, \emph{Renormalization group approach to
+  spontaneous stochasticity}, Phys. Rev. Res. \textbf{2} (2020), no.~4, Paper
+  No. 043161.
+
+\bibitem{EyinkDrivas2015}
+Gregory~L. Eyink and Theodore~D. Drivas, \emph{Spontaneous stochasticity and
+  anomalous dissipation for {B}urgers equation}, J. Stat. Phys. \textbf{158}
+  (2015), no.~2, 386--432.
+
+\bibitem{FriedlanderStraussVishik1997}
+Susan Friedlander, Walter Strauss, and Misha Vishik, \emph{Nonlinear
+  instability in an ideal fluid}, Ann. Inst. H. Poincar{\'e} C Anal. Non
+  Lin{\'e}aire \textbf{14} (1997), no.~2, 187--209.
+
+\bibitem{GreenspanBenney1963}
+H.~P. Greenspan and D.~J. Benney, \emph{On shear-layer instability, breakdown
+  and transition}, J. Fluid Mech. \textbf{15} (1963), no.~1, 133--153.
+
+\bibitem{Grenier2000}
+Emmanuel Grenier, \emph{On the nonlinear instability of {E}uler and {P}randtl
+  equations}, Comm. Pure Appl. Math. \textbf{53} (2000), no.~9, 1067--1091.
+
+\bibitem{GrenierNguyen2019}
+Emmanuel Grenier and Toan~T. Nguyen, \emph{{$L^\infty$} instability of
+  {P}randtl layers}, Ann. PDE \textbf{5} (2019), no.~2, Paper No. 18.
+
+\bibitem{HelfferSjoestrand2010}
+Bernard Helffer and Johannes Sj{\"o}strand, \emph{From resolvent bounds to
+  semigroup bounds}, 2010, Preprint, arXiv:1001.4171.
+
+\bibitem{HirotaMorrisonHattori2014}
+M.~Hirota, P.~J. Morrison, and Y.~Hattori, \emph{Variational necessary and
+  sufficient stability conditions for inviscid shear flow}, Proc. R. Soc. Lond.
+  Ser. A Math. Phys. Eng. Sci. \textbf{470} (2014), no.~2172, Paper No.
+  20140322.
+
+\bibitem{Howard1961}
+Louis~N. Howard, \emph{Note on a paper of {J}ohn {W}. {M}iles}, J. Fluid Mech.
+  \textbf{10} (1961), no.~4, 509--512.
+
+\bibitem{Howard1964}
+\bysame, \emph{The number of unstable modes in hydrodynamic stability
+  problems}, J. M{\'e}canique \textbf{3} (1964), 433--443.
+
+\bibitem{Johansson2017}
+Fredrik Johansson, \emph{Arb: efficient arbitrary-precision midpoint-radius
+  interval arithmetic}, IEEE Trans. Comput. \textbf{66} (2017), no.~8,
+  1281--1292.
+
+\bibitem{Johansson2018}
+\bysame, \emph{Numerical integration in arbitrary-precision ball arithmetic},
+  Mathematical Software -- ICMS 2018, Lecture Notes in Computer Science,
+  Springer, Cham, 2018, pp.~255--263.
+
+\bibitem{KalininMenonWu2025}
+Konstantin Kalinin, Govind Menon, and Bian Wu, \emph{Scale invariant bounds for
+  the {K}elvin--{H}elmholtz instability}, Nonlinearity \textbf{38} (2025),
+  no.~9, Paper No. 095018.
+
+\bibitem{KumarOzanski2025}
+Anuj Kumar and Wojciech~S. O{\.z}a{\'n}ski, \emph{A simple proof of linear
+  instability of shear flows with application to vortex sheets}, J. Math. Fluid
+  Mech. \textbf{27} (2025), no.~3, Paper No. 34.
+
+\bibitem{LahmannPlum2004}
+J.-R. Lahmann and M.~Plum, \emph{A computer-assisted instability proof for the
+  {O}rr--{S}ommerfeld equation with {B}lasius profile}, ZAMM Z. Angew. Math.
+  Mech. \textbf{84} (2004), no.~3, 188--204.
+
+\bibitem{Lin2003}
+Zhiwu Lin, \emph{Instability of some ideal plane flows}, SIAM J. Math. Anal.
+  \textbf{35} (2003), no.~2, 318--356.
+
+\bibitem{LinZeng2021}
+Zhiwu Lin and Chongchun Zeng, \emph{Instability, index theorem, and exponential
+  trichotomy for linear {H}amiltonian {PDE}s}, Mem. Amer. Math. Soc., vol. 275,
+  American Mathematical Society, Providence, RI, 2021, No.~1347.
+
+\bibitem{Lorenz1969}
+Edward~N. Lorenz, \emph{The predictability of a flow which possesses many
+  scales of motion}, Tellus \textbf{21} (1969), no.~3, 289--307.
+
+\bibitem{MengualSzekelyhidi2023}
+Francisco Mengual and L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr., \emph{Dissipative
+  {E}uler flows for vortex sheet initial data without distinguished sign},
+  Comm. Pure Appl. Math. \textbf{76} (2023), no.~1, 163--221.
+
+\bibitem{Michalke1964}
+A.~Michalke, \emph{On the inviscid instability of the hyperbolic-tangent
+  velocity profile}, J. Fluid Mech. \textbf{19} (1964), no.~4, 543--556.
+
+\bibitem{NixonVieweg2026}
+Stefan~S. Nixon and Philipp~P. Vieweg, \emph{Stability of diffusive shear
+  layers}, 2026, Preprint, arXiv:2604.12478.
+
+\bibitem{Pazy1983}
+A.~Pazy, \emph{Semigroups of linear operators and applications to partial
+  differential equations}, Applied Mathematical Sciences, vol.~44, Springer,
+  New York, 1983.
+
+\bibitem{Pruess1984}
+Jan Pr{\"u}ss, \emph{On the spectrum of {$C_0$}-semigroups}, Trans. Amer. Math.
+  Soc. \textbf{284} (1984), no.~2, 847--857.
+
+\bibitem{Rayleigh1880}
+Lord Rayleigh, \emph{On the stability, or instability, of certain fluid
+  motions}, Proc. London Math. Soc. \textbf{11} (1880), 57--72.
+
+\bibitem{Ruelle1979}
+David Ruelle, \emph{Microscopic fluctuations and turbulence}, Phys. Lett. A
+  \textbf{72} (1979), no.~2, 81--82.
+
+\bibitem{Simon2005}
+Barry Simon, \emph{Trace ideals and their applications}, second ed.,
+  Mathematical Surveys and Monographs, vol. 120, American Mathematical Society,
+  Providence, RI, 2005.
+
+\bibitem{SulemEtAl1981}
+C.~Sulem, P.~L. Sulem, C.~Bardos, and U.~Frisch, \emph{Finite time analyticity
+  for the two and three dimensional {K}elvin--{H}elmholtz instability}, Comm.
+  Math. Phys. \textbf{80} (1981), no.~4, 485--516.
+
+\bibitem{Szekelyhidi2011}
+L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr., \emph{Weak solutions to the incompressible
+  {E}uler equations with vortex sheet initial data}, C. R. Math. Acad. Sci.
+  Paris \textbf{349} (2011), no.~19-20, 1063--1066.
+
+\bibitem{ThalabardBecMailybaev2020}
+Simon Thalabard, J{\'e}r{\'e}mie Bec, and Alexei~A. Mailybaev, \emph{From the
+  butterfly effect to spontaneous stochasticity in singular shear flows},
+  Commun. Phys. \textbf{3} (2020), Paper No. 122.
+
+\end{thebibliography}

@@ -1,0 +1,64 @@
+\section{Completeness, signals, the black hole}\label{sec:global}
+
+\subsection{Completeness}\label{sec:complete}
+\begin{proposition}\label{prop:complete}
+For small $\eta_1$, $\Minf$ and every $\Mfin$ with finally constant $R$ are future causally geodesically complete.
+\end{proposition}
+\begin{proof}
+Let $\mathsf w$ be a smooth future timelike field, $q$ the tangent of a future causal geodesic with the affine parameter $s$, $\omega=-g(\mathsf w,q)$ and $\mathsf l$ the length in a smooth Riemannian metric. On a compact set $d\mathsf l/ds$ lies between positive multiples of $\omega$, and $|d\omega/ds|=|q^aq^b\nabla_a\mathsf w_b|\le C\omega^2$. So $|d\ln\omega/d\mathsf l|\le C$. On a part of finite length in a compact set the velocity is therefore bounded, and the geodesic can be continued, because its equation has locally Lipschitz coefficients. Hence a future inextendible geodesic has no end point, and by the remark after Proposition~\ref{prop:gh} it is finally outside any given compact set. Moreover, a geodesic that stays in a compact set with bounded velocity can be continued as long as $s$ is bounded.
+
+Let $\mathfrak c$ be a future inextendible causal geodesic. Let $t_3\ge t_2$ be a time after which the average of the body is static. Finally $\mathfrak c$ runs only in the exterior vacuum, and in the body and the ball after $t_3$. There $g_0$ has a Killing field $\xi$: it is $\partial_t$ in the body, where $t$ is the time of the static form, a constant multiple of the time translation in the ball, and a constant multiple of the static one in the exterior. Since $r\ge\frac{10}3>2$ in the exterior, $-g_0(\xi,\xi)$ lies between positive constants. Let $\mathsf E=-g(\xi,q)>0$. Outside the body it is constant. In the body, by \eqref{eq:etadecay},
+\[
+\Big|\frac{d\mathsf E}{ds}\Big|=\tfrac12\big|(\mathcal L_\xi(g-g_0))(q,q)\big|\le\frac{C\eta}{1+t^2}\,\mathsf E^2,\qquad\frac{dt}{ds}\ge c\,\mathsf E,
+\]
+so $|d\ln\mathsf E/dt|\le C\eta/(1+t^2)$. Hence $\mathsf E$ is bounded. Then the rates of $t$, of the times in the ball and in the exterior, and of $r$ along $\mathfrak c$ are bounded. If $s$ were bounded, $\mathfrak c$ would stay in a compact set, a contradiction.
+\end{proof}
+
+\begin{proposition}\label{prop:signals}
+For small $\eta_1$, every point of $\Minf$ and of every $\Mfin$ can send a signal to $\scri$. $\Minf$ and the $\Mfin$ with finally constant $R$ contain no smooth achronal closed trapped surface.
+\end{proposition}
+\begin{proof}
+From the given point follow the radial curve into the future and outwards that is a light ray outside $\Omega$ and has the speed $0.99$ relative to $e_0$ in $\Omega$; for small $\eta_1$ it is timelike for $g$ there. It passes the regions from the inside to the outside. It leaves the shells, the gap and the body before $t_2$ after a finite time. In the ball it meets the inner surface, because $R$ is bounded. In the body after $t_2$ $x$ increases along it at a rate that is bounded below, so it reaches $x=1$. There $r>3$, and from there the outgoing light ray of the Schwarzschild metric stays in the vacuum, because the surface of the body is timelike, and it reaches $\scri$.
+
+For null vectors $\xi$ we have $\Ric(\xi,\xi)=8\pi w\,g(u,\xi)^2\ge0$ almost everywhere, and $\Sigma\cong\RR^3$ is a Cauchy surface that is not compact. By Penrose's theorem \cite{Penrose1965}, which holds for $C^{1,1}$ metrics \cite[Theorem~1.1]{KunzingerSteinbauerVickers2015}, a spacetime with these properties that contains a smooth achronal closed trapped surface is not future null complete. This contradicts Proposition~\ref{prop:complete}.
+\end{proof}
+
+\subsection{The black hole}\label{sec:hole}
+\begin{proposition}\label{prop:bh}
+For small $\eta_1$ and every $\sigma\ge0$ the following holds in $\Ms$. Let $\mathcal S$ be the closed slice $t=t_2+\sigma$ of the body, at which the rest ends.
+\begin{enumerate}
+\item\label{bh:visible} Every point outside $J^+(\mathcal S)$ can send a signal to $\scri$.
+\item\label{bh:region} In the exterior the black hole region is exactly $\{r\le2\}$, and the spheres $r=\mathrm{const}<2$ are trapped. The body lies in the black hole region from the time on at which its outer surface has the radius $2$.
+\item\label{bh:ext} Let $\Nc\supset\Ms$ be a globally hyperbolic spacetime with the Cauchy surface $\Sigma$ and a $C^{1,1}$ metric. The points of $\Nc$ after $\Sigma$ that can send signals to $\scri$ are the same as in $\Ms$. If $\Ric(\xi,\xi)\ge0$ for all null vectors $\xi$, almost everywhere, $\Nc$ is not future null complete.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+\ref{bh:visible} \emph{In the exterior} such a point has $r>2$: the outgoing light ray through a point with $r\le2$, followed backwards, meets the surface of the gas where its radius is at most $2$, hence after $\mathcal S$. From a point with $r>2$ the outgoing light ray reaches $\scri$. \emph{In the shells, the gap and the body before $\mathcal S$} we follow the curve in the proof of Proposition~\ref{prop:signals}. It crosses the body within a time $O(\ell)$ and leaves it at a radius close to $r_0$, also if it is still in the body at the end of the rest.
+
+\emph{In the ball} let $t_F=0$ at the inner surface at the end of the rest. The point $(t_F,r)=(t_0,r')$ lies outside the causal future of the sphere $t_F=0$, $r=r_0$, so $t_0+r'<r_0$. The outgoing light ray from it has $t_F-r=t_0-r'<r_0$. It meets the inner surface at a time $t_F<r_0+R\le2r_0=\frac2k$, where $R\le r_0$ is the radius of the surface then. If this time is not positive, the fall has not begun. Otherwise the proper time of the surface since the end of the rest is at most $t_F<\frac2k<\frac4k$, and by Lemma~\ref{lem:fall} $R>\frac12r_0\ge10$. So the signal enters the body where $R\geq10$, crosses it within a time $O(\ell)$, and leaves it at a radius $r>9$. From there the light ray reaches $\scri$.
+
+\ref{bh:region} From a point of the exterior with $r>2$ the outgoing light ray reaches $\scri$. In the region $r\le2$ of the exterior $r$ does not increase along future causal curves. If such a curve enters the body, it does so where the outer surface has a radius $\le2$. In the body $t$ increases along causal curves of $g$, for small $\eta_1$, and a curve that goes into the ball can come back into the body only later, because the inner surface is timelike. So if the curve leaves the body outwards, it does so later and at a smaller radius. It never reaches $r>2$. The same holds for curves that start in the body when its surface has a radius $\le2$. For $r<2$ both families of light rays orthogonal to the sphere have decreasing $r$.
+
+\ref{bh:ext} Let $z\in\Ms$ be a point after $\Sigma$. A causal curve of $\Nc$ that goes from $z$ into the past stays in $\Ms$ until it meets $\Sigma$; otherwise its part in $\Ms$ would be inextendible to the past in $\Ms$ and would not meet $\Sigma$. We apply this to points $z$ near $\scri$: every causal curve of $\Nc$ that arrives at $z$ from a point after $\Sigma$ can be continued into the past to $\Sigma$, so it lies in $\Ms$. This is the first statement. A sphere $r=\mathrm{const}<2$ in the exterior is a smooth closed trapped surface. It is achronal in $\Nc$, because a timelike curve between two of its points would lie in $\Ms$, and there is none, by the remark after Proposition~\ref{prop:gh}. The second statement is again Penrose's theorem.
+\end{proof}
+
+\subsection{The spacetimes are different}\label{sec:iso}
+\begin{proposition}\label{prop:iso}
+Let $\mathcal M_1$ and $\mathcal M_2$ be two of the spacetimes $\Ms$, $\Mfin$, with $\Minf$ among them as $R\equiv r_0$. If they are isometric, they belong to the same $\sigma$ or to the same $R$.
+\end{proposition}
+\begin{proof}
+\emph{Isometries of $C^{1,1}$ metrics are $C^2$.} Let $\Psi$ be a $C^1$ diffeomorphism that maps one $C^{1,1}$ metric to another. Timelike geodesics of such metrics are locally the unique curves of greatest proper time \cite{Minguzzi2015}, so $\Psi$ maps them to timelike geodesics. In coordinates this gives $\Psi(z+h)=\Psi(z)+d\Psi_z(h)+O(|h|^2)$, locally uniformly in $z$ and in $h$ from a closed convex cone of timelike directions. We compute $\Psi(z+h+h')$ from $z$ and from $z+h$ for $h,h'$ in the cone with $|h'|=|h|$ and compare: $(d\Psi_{z+h}-d\Psi_z)(h')=O(|h|^2)$. As the cone has interior points, $d\Psi$ is locally Lipschitz continuous. So the formula that expresses $\partial^2\Psi$ by $\Psi$, $d\Psi$ and the Christoffel symbols of both metrics holds almost everywhere. Its right side is continuous, hence $\Psi\in C^2$.
+
+\emph{The flat region.} So an isometry maps the curvature to the curvature almost everywhere, and the largest open flat subset of the interior of $\mathcal M_1$ to that of $\mathcal M_2$. This subset is the region $\Fc$ inside the inner shell and later inside the body, because elsewhere $\rho>0$ or the metric is a Schwarzschild metric of mass $m_*$ or $1$. $\Fc$ is a connected part of Minkowski space around the line $r=0$. Let $t_F$ be its time, normalised to $0$ at $t=t_1$, and let $r=\mathsf b(t_F)$ be its timelike edge. On $\Fc$ the isometry is a Poincar\'e transformation $\Lambda$, and it maps edge to edge, because the edge is the boundary of $\Fc$ in the interior of the spacetime.
+
+\emph{The edge.} Before $t_1$ the edge is the last layer of the inner shell. There $\rho=0$ and $m=0$, so it is a straight line, and it arrives with the speed \eqref{eq:walldust} at $t=t_1$. This is $v_0$, because $F=\sw_-=1$ and $\kappa_b=0$ there. So $\mathsf b=r_0+v_0t_F$ for $t_F\le0$. After $t_1$ the edge is the line $x=0$. First $\mathsf b=r_0$, and after $t_2$ the edge has the radius $R(\tau)$ at its proper time $\tau$; this part is smooth. So the edge is $C^1$ except at the sphere $t_F=0$, $r=r_0$, where its slope jumps from $v_0$ to $0$.
+
+$\Lambda$ maps this sphere to itself. So it is a rotation or reflection about the centre, combined with $t_F\mapsto\pm t_F$, and the two slopes show that the sign is $+$. Hence the two functions $\mathsf b$ are equal, and so are the functions $R(\tau)$. In $\Ms$ this function is $r_0$ until $\tau=\sigma$ and then strictly decreasing down to $1.4$, while the functions $R$ in $\Mfin$ are at least $\frac{10}3$. So $R(\tau)$ determines the spacetime.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:A}}\label{sec:proofA}
+By Section~\ref{sec:scaling} it is enough to take $M=1$ and small $\varpi$. The data were constructed in Section~\ref{sec:data} and contain no trapped surface by Lemma~\ref{lem:notrapped}. Propositions~\ref{prop:solution} and~\ref{prop:gh} give \ref{A:eq}, the developments and \ref{A:past}; at $\Cc$ the shells have the speed $v_0\sqrt F/\sst=v_0(1+O(\ell))$ relative to observers at constant $r$, by \eqref{eq:walldust}. Item~\ref{A:rest} is the construction with Propositions~\ref{prop:complete} and~\ref{prop:signals}, and \ref{A:slow} follows from Lemma~\ref{lem:slow} and the same propositions; the inner surface $x=0$ is not changed in the passage from $g_0$ to $g$, its radius is $R(\tau)$, and $\tau$ is its proper time because $\Phi=0$ there. Item~\ref{A:hole} follows from Lemma~\ref{lem:fall} and Propositions~\ref{prop:solution} and~\ref{prop:bh}. For \ref{A:iso} see Proposition~\ref{prop:iso}.
+
+For \ref{A:out}, outside the outer shell and later outside $x=1$ all of them are the Schwarzschild metric of mass $1$. In $\Minf$ and $\Mfin$ the surface of the body stays at $r\ge\frac{10}3$ for an infinite proper time, so its static time tends to $\infty$. In $\Ms$ the exterior contains the whole region $r>2$ of the Schwarzschild metric outside the gas. So $\scri$ is complete in all cases. In $\Ms$ the radius of the outer surface $x=1$ stays below $r_0+\ell$ after the rest. So for $r>r_0+\ell$ both $\Minf$ and $\Ms$ consist of the same part of the outer shell and the same part of the Schwarzschild metric.
+
+The uniformity in the law is proved in Section~\ref{sec:uniform}. \qed

@@ -1,0 +1,385 @@
+\section{After the shock: the general principles do not select}\label{sec:principles}
+
+\subsection{The finer theories}\label{sec:models}
+Let $K=75$, let $\psi=(\psi_1,\dots,\psi_K)$ be real functions, and
+\[
+T^\psi_{ab}=\sum_k\big(\partial_a\psi_k\,\partial_b\psi_k-\tfrac12\,g_{ab}\,g^{cd}\partial_c\psi_k\,\partial_d\psi_k\big).
+\]
+Let $\AAA$ be the closed convex cone of all symmetric $K\times K$ matrices that are $\ge0$, and $C$ a smooth function with values in $\AAA$ on $\RR^K$, or on an open subset of $\RR^K$. The theory $\Mod_C$ has the unknowns $(g,n,u,\psi)$ and the equations, with $\dot\psi=u^a\partial_a\psi$,
+\begin{equation}\label{eq:model}
+G[g]=8\pi(\Tf+T^\psi),\qquad\Box\psi=C(\psi)\,\dot\psi,\qquad\nabla^a\Tf_{ab}=-\partial_b\psi\cdot C(\psi)\,\dot\psi .
+\end{equation}
+So it contains the perfect fluid with its exact law, and a multiplet of massless scalar fields that is damped by the fluid. The force on $\psi$ is the derivative with respect to $\dot\psi$ of the Rayleigh function $\frac12\dot\psi\cdot C(\psi)\dot\psi$, and the symmetry of $C$ is the one that Onsager's relations ask for.
+
+\begin{proposition}\label{prop:model}
+Let $C$ be as above.
+\begin{enumerate}
+\item The third equation and the conservation of the total stress are equivalent, given the second. For constant $\psi$, \eqref{eq:model} is the system of the perfect fluid.
+\item \emph{Second law at every state.} For $C^1$ states $\mu\nabla_a(nu^a)=\dot\psi\cdot C(\psi)\dot\psi\ge0$.
+\item \emph{Positive energy.} For $X,Y$ in a compact set of future timelike vectors $T^\psi(X,Y)\ge c\sum_k|\partial\psi_k|^2$ with $c>0$. So $T^\psi$ satisfies the dominant energy condition, and the total stress does if $|p|\le\eps$.
+\item \emph{Cauchy problem.} Smooth data $(h,k,n,u,\psi,\partial_\nu\psi)$ on a spacelike surface that satisfy the constraints have a maximal globally hyperbolic smooth development, and it is unique up to isometry. The characteristic speeds are $1$, $c_s<1$ and $0$. The constraints do not contain $C$.
+\item \emph{Shift.} For $x\in\RR^K$, $(g,n,u,\psi)$ solves $\Mod_{C(\,\cdot\,+x)}$ if and only if $(g,n,u,\psi+x)$ solves $\Mod_C$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) $\nabla^aT^\psi_{ab}=\Box\psi\cdot\partial_b\psi=C\dot\psi\cdot\partial_b\psi$. (ii) Contract the third equation with $u^b$ and use \eqref{eq:udiv}. (iii) Let $X=e_0$ be a unit vector and $Y=Y^0e_0+\mathbf Y$. For one scalar with $a=e_0(\psi)$ and the spatial gradient $\mathbf b$, $T^\psi(X,Y)=\frac12Y^0(a^2+|\mathbf b|^2)+a\,\mathbf b\cdot\mathbf Y\ge\frac12(Y^0-|\mathbf Y|)(a^2+|\mathbf b|^2)$. (iv) In wave coordinates with respect to a background the unknowns $g,\partial g,\psi,\partial\psi,n,u$ satisfy a quasilinear first order system. The three blocks for $g$, $\psi$ and the fluid are coupled only through terms without derivatives of the unknowns, and each block is symmetric hyperbolic. For the fluid one uses the variables $(p,u)$,
+\[
+\tfrac1{wc_s^2}\,u(p)+\nabla_au^a=\dots,\qquad w\,u(u^b)+(g^{ab}+u^au^b)\,\partial_ap=\dots,
+\]
+and $0<c_s^2<1$. By (i) the constraints and the gauge condition propagate. So the theorems on such systems apply \cite{Kato1975,HughesKatoMarsden1977,FriedrichRendall2000}, and the maximal development is that of \cite{ChoquetBruhatGeroch1969}. (v) Only $C$ contains $\psi$ without derivatives.
+\end{proof}
+
+\subsection{The futures}\label{sec:futures}
+
+\begin{definition}\label{def:F}
+Let a law be given. A \emph{future} $\tf=(M,g,n,u)$ belongs to the class $\Ff$ if it has the following properties.
+\begin{enumerate}[label=\textup{(F\arabic*)},leftmargin=3em]
+\item $M$ is a smooth connected time-oriented $4$-manifold, $g\in C^{1,1}$, and $(M,g)$ is globally hyperbolic with a smooth spacelike Cauchy surface $S_0$.
+\item $(g,n,u)$ is a solution in the sense of Section~\ref{sec:fluid}.
+\item $g,n,u$ are smooth in an open set $W\supset S_0$.
+\item There is a closed set $Z\subset M$ such that $n,u$ are continuous on $M\setminus Z$, and such that for every compact $D$ the set $Z\cap D$ is contained in a finite union of compact subsets of $C^1$ timelike hypersurfaces.
+\end{enumerate}
+\end{definition}
+
+By (F1) a future in this sense contains a part of spacetime before $S_0$, too. If only the part after $S_0$ is given, Lemma~\ref{lem:past} below joins a past to it. $Z$ contains the shocks and the boundaries of rough regions. Inside a rough region $u$ need only be continuous. This is the situation that the constructions of \cite{Paper2,Companion} produce.
+
+\emph{The common past.} Let several futures in $\Ff$ with the same law, the same $M$, $S_0$ and $W$ agree on $W$. Let $U$ be the set of all $x\in J^+(S_0)$ with $J^-(x)\cap J^+(S_0)\subset W$ and of all $x\in J^-(S_0)$ with $J^+(x)\cap J^-(S_0)\subset W$. A causal curve of one of the metrics that starts in $x$ is causal for the others as long as it stays in $W$, so it does not leave $W$ before it meets $S_0$. Hence $U$ is the same for all of them. It is the part of the past that they share for causal reasons. $U\cap J^+(S_0)$ is the complement in $J^+(S_0)$ of the causal future of the closed set $J^+(S_0)\setminus W$. By compactness of the sets $J^-(y)\cap J^+(S_0)$ this future is closed, and the other side is the same. So $U$ is an open neighbourhood of $S_0$. With $x\in U\cap J^+(S_0)$ it contains $J^-(x)\cap J^+(S_0)$, so it is globally hyperbolic with the Cauchy surface $S_0$. If $W=M\setminus J^+(\mathcal A)$ with a compact $\mathcal A\subset I^+(S_0)$, then $U=W$.
+
+\begin{theorem}[every future in $\Ff$ is a limit]\label{thm:many}
+Let $\tf^1,\dots,\tf^N\in\Ff$ have the same law, $M$, $S_0$ and $W$, and agree on $W$. Let $P\subset U$ be a closed subset of $M$ that is a neighbourhood of $S_0$, and $Q\subset J^+(S_0)$ compact. There are a compact $D'\subset M$ that contains a neighbourhood of $Q$ and of $J^-(Q)\cap J^+(S_0)$ for all $\tf^i$, and for $j=1,2,\dots$ data $\dd_j$ on $S_0\cap D'$, smooth functions $C_j^i:\RR^{75}\to\AAA$ with compact support and values of rank at most one, and smooth solutions $\sol_j^i=(g_j^i,n_j^i,u_j^i,\psi_j^i)$ of $\Mod_{C_j^i}$ on a neighbourhood of $D'$, such that for $i=1,\dots,N$:
+\begin{enumerate}
+\item \emph{Same data.} $\sol_j^i$ has the data $\dd_j$, which do not depend on $i$. For large $j$ the domain of dependence of $S_0\cap D'$ for $g_j^i$ contains $Q$, and there $\sol_j^i$ is, up to isometry, the only smooth solution of $\Mod_{C_j^i}$ with these data.
+\item \emph{The data converge.} Metric and second fundamental form of $\dd_j$ are exactly the given ones. The fluid is $((1-\delta_j)n,u)$ with constants $\delta_j\to0$, and $\psi_j$ and its normal derivative tend to $0$ in $C^\infty(S_0\cap D')$.
+\item \emph{The past does not distinguish the models.} On $P\cap D'$ the solutions $\sol_j^1,\dots,\sol_j^N$ are identical, and $C_j^1=\dots=C_j^N$ at all values that $\psi_j$ takes there.
+\item \emph{Different futures.} $g_j^i\to g^i$ in $C^1(D')$ with bounded second derivatives. $n_j^i,u_j^i$ are bounded and converge to $n^i,u^i$ uniformly on compact subsets of $D'\setminus Z^i$, so also inside the rough regions, and in $L^q(D')$ for every $q<\infty$. For every compact $Q'\subset D'$ the values of $(n_j^i,u_j^i)$ on $Q'$ lie for large $j$ in a compact set of states that depends only on $\tf^i$ and $Q'$.
+\item \emph{The extra stress disappears.} $T^\psi$ is bounded, and it tends to $0$ uniformly on compact subsets of $D'\setminus Z^i$ and in $L^q(D')$, $q<\infty$. $\psi_j^i\to0$ uniformly on the neighbourhoods of $D'$ on which the solutions are defined.
+\end{enumerate}
+\end{theorem}
+
+In this theorem the law of friction is made for the target and for the compact set $Q$. The next theorem has one law for all targets and all compact sets. The target sits in an additive constant of $\psi$, which carries no energy, does not enter the constraints, and tends to $0$. For a future in $\Ff$ the manifold $M$ is connected and $S_0$ is a Cauchy surface, so $J^+(S_0)$ is the union of $S_0$ and of one of the two components of $M\setminus S_0$. Hence it is the same set for all futures in $\Ff$ that agree on $W$. In the next theorem $J^+(S_0)$ always means this set, also for futures that do not belong to $\Ff$.
+
+\begin{theorem}[one theory, and all data converge]\label{thm:onetheory}
+Let $\mathcal F$ be a family of futures on the same $M$ with the same law, $S_0$ and $W$, which agree on $W$, and let $\mathcal F'$ be the set of all futures in $\Ff$ with this law, $M$, $S_0$ and $W$ that agree with them on $W$. Let every member of $\mathcal F$ belong to $\mathcal F'$ or be the limit of a sequence in $\mathcal F'$, in $C^1(Q)$ for the metric and in $L^1(Q)$ for $nu$, for every compact $Q\subset J^+(S_0)$.
+
+There is \textbf{one} smooth $C:\RR^{75}\setminus\{0\}\to\AAA$ such that for every $\tf=(M,g,n,u)\in\mathcal F$ there are compact sets $D_1,D_2,\dots\subset M$ and smooth solutions $\sol_k=(g_k,n_k,u_k,\psi_k)$ of the one theory $\Mod_C$ on neighbourhoods of the $D_k$ with the following properties.
+\begin{enumerate}
+\item Every compact $Q\subset J^+(S_0)$ lies for large $k$ in the interior of $D_k$ and in the domain of dependence of $S_0\cap D_k$ for $g_k$. In this domain $\sol_k$ is, up to isometry, the only smooth solution of $\Mod_C$ with its data on $S_0\cap D_k$.
+\item The data of the metric are the given ones. The other data converge in $C^\infty$ on compact subsets of $S_0$ to those of $\tf$ with $\psi=0$.
+\item On every compact $Q\subset J^+(S_0)$ we have $g_k\to g$ in $C^1(Q)$, $n_ku_k\to nu$ and $T^{\psi_k}\to0$ in $L^1(Q)$, and $\psi_k\to0$ uniformly.
+\end{enumerate}
+
+If $\mathcal F\subset\Ff$ is finite or countable, then in addition $n_k\to n$, $u_k\to u$ and $T^{\psi_k}\to0$ uniformly on compact subsets of $Q\setminus Z$ and in $L^q(Q)$, $q<\infty$, and for each $k$ the data that lead to different members differ only by constants added to $\psi$.
+
+If a member of $\mathcal F$ that belongs to $\Ff$ produces entropy in $J^+(S_0)$, then $C$ is unbounded near $0$. By Proposition~\textup{\ref{prop:limits}(ii)} this cannot be avoided as long as the states of the approximating solutions stay in compact sets.
+\end{theorem}
+
+\subsection{Tools}\label{sec:tools}
+The proof of Theorem~\ref{thm:many} needs three things: a way to read a positive tensor as the stress of scalar fields, a way to smooth a future without losing the second law, and a way to remove the errors of the smoothing that have the wrong sign.
+
+\subsubsection*{A positive tensor is a multiplet of scalars}
+For a metric $g$ and a timelike vector $J=nu$ let
+\[
+\Ee_g(J):=\Tf-\tfrac12\,g\,\tr\Tf=w\,uu+\tfrac12(\eps-p)\,g ,
+\]
+with lower indices. As $T^\psi-\frac12g\,\tr T^\psi=\sum_kd\psi_k\,d\psi_k$, Einstein's equations in \eqref{eq:model} are equivalent to
+\begin{equation}\label{eq:reduced}
+\tfrac1{8\pi}\Ric[g]-\Ee_g(J)=\sum_kd\psi_k\,d\psi_k .
+\end{equation}
+
+\begin{lemma}\label{lem:friction}
+Let $g$ be a smooth metric, $J=nu$ a smooth future timelike field with $n>n_-$ and $\nabla_aJ^a>0$, and $\psi$ a smooth $\RR^K$-valued function with \eqref{eq:reduced}. Put $a=\Box\psi$ and $b=\dot\psi$, functions with values in $\RR^K$. Then $a\cdot b>0$. With
+\begin{equation}\label{eq:c}
+\mathsf c=\frac a{\sqrt{a\cdot b}}
+\end{equation}
+we have $\Box\psi=\mathsf c\,(\mathsf c\cdot\dot\psi)$ and $\nabla^a\Tf_{ab}=-\partial_b\psi\cdot\mathsf c\,(\mathsf c\cdot\dot\psi)$. So if $\psi$ is injective and $\mathsf c=\hat{\mathsf c}\circ\psi$ with a smooth $\hat{\mathsf c}:\RR^K\to\RR^K$, then $(g,n,u,\psi)$ is a solution of $\Mod_C$ with $C=\hat{\mathsf c}\,\hat{\mathsf c}^{\mathsf T}$.
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:reduced} $G=8\pi(\Tf+T^\psi)$, so $\nabla^a\Tf_{ab}=-\nabla^aT^\psi_{ab}=-a\cdot\partial_b\psi$. Contraction with $u^b$ and \eqref{eq:udiv} give $a\cdot b=\mu\nabla_aJ^a>0$. Hence $\mathsf c\,(\mathsf c\cdot b)=a\,(a\cdot b)/(a\cdot b)=a$.
+\end{proof}
+
+A friction with a symmetric matrix $\ge0$ can give every force $a$ with $a\cdot b>0$, and no force $a\ne0$ with $a\cdot b=0$. For this reason we shall make a small amount of entropy everywhere.
+
+\begin{lemma}[less fluid makes room]\label{lem:room}
+Let $g$ stay in a compact set of Lorentzian metrics at a point and $J$ in a compact set of future timelike vectors with $|J|>n_-$. There are $c,\delta_0>0$ with $\Ee_g(J)-\Ee_g((1-\delta)J)\ge c\,\delta\,|\cdot|^2$ for $0<\delta\le\delta_0$.
+\end{lemma}
+
+\begin{proof}
+With $u$ fixed, $\Ee_g(J)=\frac12(\eps+3p)\,uu+\frac12(\eps-p)(g+uu)$ has the derivative $\frac\mu2(1+3c_s^2)\,uu+\frac\mu2(1-c_s^2)(g+uu)$ with respect to $n$. It is positive definite.
+\end{proof}
+
+\subsubsection*{Averaging over diffeomorphisms}
+Let $\tf\in\Ff$, let $D_+\subset M$ be compact, and let $P_2\subset U$ be closed in $M$ with $P\subset\intr P_2$. Let $Y_1,\dots,Y_q$ be smooth vector fields with compact support that span $T_xM$ for all $x$ near $D_+$. Let $\chi\ge0$ be smooth, positive outside $P_2$ and zero to infinite order on $P_2$. For $y\in\RR^q$ let $\Phi_y$ be the flow of the field $\chi\sum y_iY_i$ at the time $1$. Let $\eta\ge0$ be smooth on $\RR^q$ with support in the unit ball and integral $1$, and $\eta_\varrho(y)=\varrho^{-q}\eta(y/\varrho)$. Let $\Jc=\sqrt{|g|}\,nu$, a vector density. Define
+\[
+g^{(\varrho)}=\int\eta_\varrho(y)\,\Phi_y^*g\,dy,\qquad\Jc^{(\varrho)}=\int\eta_\varrho(y)\,\Phi_y^*\Jc\,dy,\qquad J^{(\varrho)}=|g^{(\varrho)}|^{-1/2}\Jc^{(\varrho)} .
+\]
+
+\begin{lemma}\label{lem:average}
+For small $\varrho$, near $D_+$ and with constants that do not depend on $\varrho$:
+\begin{enumerate}
+\item $g^{(\varrho)},J^{(\varrho)}$ are smooth, and they are equal to $g,nu$ on $P_2$; $\partial_a\Jc^{(\varrho)a}\ge0$.
+\item $|g^{(\varrho)}-g|_{C^1}\le C\varrho$ and $|\partial^2g^{(\varrho)}|\le C$. $J^{(\varrho)}$ stays in a compact set of future timelike vectors with lengths in a compact part of $(n_-,\infty)$.
+\item $\big|\frac1{8\pi}\Ric[g^{(\varrho)}]-\Ee_{g^{(\varrho)}}(J^{(\varrho)})\big|\le C$. At $x$ this quantity and $|J^{(\varrho)}(x)-nu(x)|$ are at most $C(\varrho+\omega)$ if $nu$ oscillates by at most $\omega$ on the ball with centre $x$ and radius $C\varrho$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) $\Phi_y\to\id$ in $C^\infty$ on compact sets as $y\to0$, and $\Phi_y$ is the identity to infinite order on $P_2$. Let $W_1\subset W$ be a closed neighbourhood of $P_2$. For $x\in W_1\cap D_+$ and small $|y|$ the point $\Phi_y(x)$ lies in $W$, where everything is smooth, so the averages are smooth there. For $x\in D_+\setminus W_1$ we have $\chi(x)\ge c>0$, so $y\mapsto\Phi_y(x)$ is a submersion for small $|y|$. Take $z=\Phi_y(x)$ and $q-4$ of the $y_i$ as variables of integration. Then the averages are integrals of the bounded functions $g(z)$, $\Jc(z)$ against kernels that are smooth in $x$. Exterior derivative and pull-back commute, and $\Phi_y$ is isotopic to the identity, so it preserves the sign of densities.
+
+(ii) $|\Phi_y-\id|_{C^3}\le C|y|$ and $g\in C^{1,1}$. Up to $O(\varrho)$, $\Phi_y^*\Jc$ is at each point a value of $\Jc$ near this point. The mean of vectors in a compact set $\mathcal K$ of future timelike vectors lies in the convex hull of $\mathcal K$, a compact subset of the open cone, and by the reversed triangle inequality its length is at least the least length in $\mathcal K$.
+
+(iii) $\Ric[g]=\mathsf a(g)\,\partial^2g+\mathsf b(g,\partial g)$ with smooth $\mathsf a,\mathsf b$. By (ii), applied to every $\Phi_y^*g$,
+\[
+\Ric[g^{(\varrho)}]=\int\eta_\varrho(y)\,\Ric[\Phi_y^*g]\,dy+O(\varrho)=8\pi\int\eta_\varrho(y)\,\Phi_y^*\big(\Ee_g(nu)\big)\,dy+O(\varrho).
+\]
+This is bounded, and it is $8\pi\,\Ee_{g^{(\varrho)}}(J^{(\varrho)})+O(\varrho+\omega)$ if all values of $nu$ that enter differ by at most $\omega$.
+\end{proof}
+
+Near $Z$ the error in (iii) is bounded, but it has no sign. The next two lemmas repair this.
+
+\subsubsection*{Thin layers of dust}
+
+\begin{lemma}\label{lem:dust}
+Let $g$ be a Lorentzian metric at a point, $k$ a covector with $k^2=g^{ab}k_ak_b>0$, $V$ a unit timelike covector with $g(V,k)=0$, $\gamma=g-kk/k^2$ and $L=-\frac{16\pi}{k^2}(VV+\frac12\gamma)$. Let
+\[
+\sigma_g(k)[L]=\tfrac12\big(-k^2L-kk\,\tr L+k\,(L\cdot k)+(L\cdot k)\,k\big)
+\]
+be the change of the Ricci tensor if $\partial_a\partial_bg$ changes by $k_ak_bL$. Then $\frac1{8\pi}\sigma_g(k)[L]=VV+\frac12g$, and this is positive definite.
+\end{lemma}
+
+\begin{proof}
+$L\cdot k=0$ and $\tr L=-\frac{16\pi}{k^2}(-1+\frac32)=-\frac{8\pi}{k^2}$. So $\sigma_g(k)[L]=8\pi(VV+\frac12\gamma)+4\pi kk/k^2=8\pi(VV+\frac12g)$.
+\end{proof}
+
+$VV+\frac12g$ is $T-\frac12g\,\tr T$ for dust with $T=VV$. So the layer in the next lemma is a thin sheet of dust that moves along $Z$. It exists because $Z$ is timelike.
+
+\begin{lemma}\label{lem:layer}
+Let $\tf,D_+,P_2$ be as above and $Z$ the complement of the largest open set in which $n,u$ are continuous. There are $c_2,c_3,C_3>0$ with the following property. Let $C_0,C_1\ge1$ and $m\in\NN$ be given. For all sufficiently small $r>0$ there are a smooth symmetric tensor $h$, a set $N$ and a number $\tau=\tau(r;m,C_0,C_1)$ with $\tau\to0$ for $r\to0$ such that
+\begin{enumerate}
+\item $h=0$ near $P_2$, and $|h|_{C^1}\le\tau$;
+\item $N$ contains all points of $D_+$ at distance at most $c_3r$ from $Z\cap D_+$;
+\item if $g'$ is a $C^2$ metric with $|g'-g|_{C^1}\le r$ and $|\partial^2g'|\le C_0$, then on $D_+$ the tensor $\Delta=\frac1{8\pi}(\Ric[g'+h]-\Ric[g'])$ satisfies
+\[
+\Delta\ge(C_1c_2\,1_N-\tau)\,|\cdot|^2,\qquad|\Delta|\le C_1C_3+\tau,
+\]
+and $|\Delta|\le\tau$ outside the $\frac1m$-neighbourhood of $Z\cap D_+$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By (F3) $Z\cap P_2=\emptyset$. By (F4) $Z\cap D_+$ is a finite union of compact sets $K_i$, each in a chart $O_i$ with $\overline{O_i}\cap P_2=\emptyset$ and with a function $z_i\in C^1(O_i)$ whose differential is spacelike and not $0$, and $K_i\subset\{z_i=0\}$. Let $O_i'$ be a compact neighbourhood of $K_i$ in $O_i$. On $O_i'$ choose a smooth metric $\tilde g$ and a smooth covector field $\tilde k$ close to $g$ and $dz_i$, a smooth $\tilde g$-unit timelike $\tilde V$ orthogonal to $\tilde k$, and the tensor $L_i$ of Lemma~\ref{lem:dust} for them. If they are close enough, there is $c_2>0$ with $\frac1{8\pi}\sigma_{g''}(k'')[L_i]\ge2c_2|\cdot|^2$ for all $g'',k''$ close to $g,dz_i$ on $O_i'$. The $K_i$ and $L_i$ are now fixed.
+
+Given $m$, choose $\zeta_i\in C_c^\infty(O_i')$, $0\le\zeta_i\le1$, $\zeta_i=1$ near $K_i$, with support in the $\frac1m$-neighbourhood of $K_i$. Let $z_i^r$ be the mollification of $z_i$ with an even kernel of radius $r$, and $\omega(r)$ the modulus of continuity of the $dz_i$. Then
+\[
+|z_i^r-z_i|\le Cr\omega(r),\qquad|dz_i^r-dz_i|\le C\omega(r),\qquad|\partial^2z_i^r|\le C\omega(r)/r .
+\]
+Let $\phi\in C_c^\infty(-1,1)$, $0\le\phi\le1$, $\phi=1$ on $[-\frac12,\frac12]$, and let $\lambda''=\phi$, $\lambda=0$ on $(-\infty,-1]$. Put
+\[
+h=C_1r^2\sum_i\zeta_i\,\lambda(z_i^r/r)\,L_i,\qquad N=\bigcup_i\{\zeta_i=1,\ |z_i^r|\le\tfrac r2\}.
+\]
+The function $r^2\lambda(z/r)$ and its first derivative are $O(r)$ for bounded $z$. So $|h|_{C^1}=O(r)$, with a constant that depends on $m$ and $C_1$, and
+\[
+\partial_a\partial_bh=C_1\sum_i\zeta_i\,\phi(z_i^r/r)\,\partial_az_i^r\,\partial_bz_i^r\,L_i+O(r+\omega(r)),
+\]
+because the only term with $\partial^2z_i^r$ has the factor $O(r)$. As $\Ric$ is linear in the second derivatives,
+\[
+\Delta=C_1\sum_i\zeta_i\,\phi(z_i^r/r)\,\tfrac1{8\pi}\sigma_{g'}(dz_i^r)[L_i]+O(r+\omega(r)).
+\]
+For small $r$ all terms of the sum are nonnegative, those with $\zeta_i\phi=1$ are at least $2C_1c_2|\cdot|^2$, and the number of the $i$ is fixed. This is (iii). If the distance of $x$ from $K_i$ is at most $c_3r$, then for small $r$ $\zeta_i(x)=1$ and $|z_i^r(x)|\le Cc_3r+Cr\omega(r)\le\frac r2$, if $c_3$ is small. This is (ii).
+\end{proof}
+
+\subsection{Proof of Theorem \ref{thm:many}}\label{sec:proofmany}
+
+\step{Step 0: the domain.} For each $i$ there is a smooth metric $\hat g^i$ whose light cones contain those of $g^i$ in their interior and for which $S_0$ is a Cauchy surface, because a spacelike Cauchy surface is stable \cite[Theorem~2.5]{Minguzzi2020}. The set $\hat J=\bigcup_iJ^-_{\hat g^i}(Q)\cap J^+(S_0)$ is compact. Let $D\subset M$ be a compact connected $4$-dimensional domain with smooth boundary, $D'\subset\intr D$ compact with $\hat J\subset\intr D'$, and $\vartheta\in C_c^\infty(\intr D)$, $0\le\vartheta\le1$, $\vartheta=1$ near $D'$. Let $\hat D$ be the double of $D$, a closed $4$-manifold that contains $D$, and $B_*$ a fixed Riemannian metric on $\hat D$. In Section~\ref{sec:tools} take for $D_+$ a compact neighbourhood of $D$.
+
+If metrics $g_j$ converge to $g^i$ uniformly on $D'$, then for large $j$ every past directed $g_j$-causal curve from $Q$ is $\hat g^i$-causal as long as it is in $D'$. So it stays in $\hat J$ until it meets $S_0$, and it does meet $S_0$. So $Q$ lies in the domain of dependence of $S_0\cap D'$.
+
+\step{Step 1: clocks.} We need functions that increase towards the future and that are the same for all $i$ in the common past. Let $t$ be a smooth temporal function on $U$ with range $\RR$, Cauchy level sets and $S_0=\{t=0\}$, and $t_i$ a smooth function on $M$ of the same kind for $g^i$ \cite[Theorem~2.14]{Minguzzi2020}.
+
+\emph{For each $b>0$ the set $\{|t|\le b\}$ is closed in $M$.} Let $x_k\to x$, $|t(x_k)|\le b$, and suppose that $x\notin U$, say $x\in I^+(S_0)$. Then $x_k\in I^+(S_0)$ for large $k$. If $y\in I^-(x)\cap J^+(S_0)$, then $y\in I^-(x_k)$ for large $k$, and $J^-(y)\cap J^+(S_0)\subset J^-(x_k)\cap J^+(S_0)\subset W$, so $y\in U$. Hence a future directed timelike curve from $S_0$ to $x$ stays in $U$ until it ends at $x\notin U$. In $U$ it cannot be extended to the future, so it meets all level sets $\{t=s\}$, $s>0$, and it contains a point $y$ with $t(y)>b$. For large $k$ we have $x_k\in I^+(y)$, and a causal curve from $y$ to $x_k$ stays in $U$. So $t(x_k)>b$, a contradiction.
+
+Let $|t|\le b$ on the compact set $P_2\cap D_+$, let $\xi$ be smooth and nondecreasing with $\xi=0$ on $(-\infty,b]$ and $\xi=1$ on $[b+1,\infty)$, and let $\xi(\pm t):=1$ outside $U$. Put
+\[
+q_i=\begin{cases}(1-\xi(t))\,t+\xi(t)\,(b+1+t_i)&\text{on }J^+(S_0),\\(1-\xi(-t))\,t+\xi(-t)\,(-b-1+t_i)&\text{on }J^-(S_0).\end{cases}
+\]
+As $\{|t|\le b+1\}$ is closed in $M$, $q_i$ is smooth. On $J^+(S_0)$
+\[
+dq_i=(1-\xi)\,dt+\xi\,dt_i+\xi'(t)\,(b+1+t_i-t)\,dt ,
+\]
+and where $\xi'\ne0$ we have $t\le b+1$ and $t_i\ge0$. So this is a combination with nonnegative coefficients, not all zero, of forms that are positive on future directed causal vectors. The other side is the same. So $dq_i(X)>0$ for all future directed $g^i$-causal vectors $X\ne0$, and $q_i=t$ on $\{|t|\le b\}\supset P_2\cap D_+$. By an affine change, the same for all $i$, we arrange that $\frac14\le q_i\le\frac34$ on $D_+$ and $q_i=\frac12$ on $S_0$.
+
+\step{Step 2: smooth metrics and currents.} Fix $i$ and omit it. Let $C_0$ be larger than the bounds in Lemma~\ref{lem:average}(ii), (iii), and choose $C_1$ with $C_1c_2\ge C_0+3$. These constants are fixed once for all. Let $m\in\NN$, let $r>0$ be small, how small depends on $m$, and $h,N,\tau$ as in Lemma~\ref{lem:layer}. Choose $\varrho\le r$ so small that $|g^{(\varrho)}-g|_{C^1}\le r$ and that $nu$ oscillates by at most $r$ on the ball of radius $C\varrho$ around every point of $D\setminus N$. This is possible, because these points have distance at least $c_3r$ from $Z\cap D_+$, and $nu$ is uniformly continuous on the set of points of $D_+$ whose distance from $Z$ is at least $\frac12c_3r$. Put
+\[
+g_r=g^{(\varrho)}+h,\qquad J_r=|g_r|^{-1/2}\Jc^{(\varrho)},\qquad\delta=C_2(r+\tau),\qquad J^\sharp=\big(1-\delta(1-\tfrac12q)\big)\,J_r .
+\]
+These are smooth, $\nabla_aJ_r^a\ge0$ for $g_r$, and $g_r=g$, $J_r=nu$ on $P_2$. As $J_r$ stays in a compact set of future timelike vectors, $J_r(q)\ge c>0$, and
+\begin{equation}\label{eq:clock}
+\nabla_aJ^{\sharp a}=\big(1-\delta(1-\tfrac12q)\big)\nabla_aJ_r^a+\tfrac\delta2\,J_r(q)\ge c'\delta .
+\end{equation}
+On $D_+$ the number $\delta(1-\frac12q)$ lies between $\frac12\delta$ and $\delta$. Let
+\[
+B_r=\tfrac1{8\pi}\Ric[g_r]-\Ee_{g_r}(J^\sharp).
+\]
+
+\emph{Claim. On $D$ we have $B_r\ge c\,\delta|\cdot|^2$, and $B_r$ is bounded, with constants that do not depend on $m,r$. Outside the $\frac1m$-neighbourhood of $Z\cap D_+$ we have $|B_r|\le C\delta$.} Indeed $B_r$ is the sum of $\Delta$ with $g'=g^{(\varrho)}$, of $\frac1{8\pi}\Ric[g^{(\varrho)}]-\Ee_{g^{(\varrho)}}(J^{(\varrho)})$, of $\Ee_{g^{(\varrho)}}(J^{(\varrho)})-\Ee_{g_r}(J_r)=O(\tau)$, and of $\Ee_{g_r}(J_r)-\Ee_{g_r}(J^\sharp)$, which lies between $c\delta|\cdot|^2$ and $C\delta|\cdot|^2$ by Lemma~\ref{lem:room}. On $N$ the sum is at least $C_1c_2-\tau-C_0-C\tau\ge1$. On $D\setminus N$ it is at least $c\delta-C(\tau+r)\ge\frac c2\delta$, if $C_2$ is large. The upper bounds are contained in the same formulas, since for small $r$ the set $N$ lies in the $\frac1m$-neighbourhood of $Z\cap D_+$.
+
+For every $m$ choose $r=r(m)$ so small that $r+\tau+\delta\le\frac1m$. On $\intr P_2$ we have $g_r=g$, $J_r=nu$ and $\frac1{8\pi}\Ric[g]=\Ee_g(nu)$, so there
+\begin{equation}\label{eq:Bpast}
+B_r=\delta\,\mathsf B_\delta,\qquad\mathsf B_\delta:=\tfrac1\delta\Big[\Ee_g(nu)-\Ee_g\big((1-\delta(1-\tfrac12q))\,nu\big)\Big],
+\end{equation}
+and $\mathsf B_\delta$ converges in $C^\infty$ for $\delta\to0$ to the smooth positive definite tensor $(1-\frac12q)\,n\,\partial_n\Ee_g$. On $P_2\cap D_+$ the function $q$ is the same for all $i$, so $\mathsf B_\delta$ depends only on the common past.
+
+There are finitely many futures $\tf^i$. We use for all of them the same $m$, and for $\delta$ the largest of their numbers. The claim remains true. From now on $\delta=\delta(m)$ is the same for all $i$.
+
+\step{Step 3: a Riemannian metric on $\hat D$.} The tensor
+\[
+\bar B:=\vartheta\,\delta^{-1}B_r+(1-\vartheta)\,B_*
+\]
+is a smooth Riemannian metric on $\hat D$, equal to $\delta^{-1}B_r$ near $D'$, and $\bar B\ge c_0B_*$ with $c_0\in(0,1]$ that does not depend on $m$ and $i$. The set $R=\supp\vartheta\setminus\intr P_2$ is compact, and outside $R$ the metric $\bar B$ does not depend on $i$ and converges in $C^\infty$ for $\delta\to0$, by \eqref{eq:Bpast}. The compact set $P\cap\supp\vartheta$ is disjoint from $R$. Choose smooth functions on $\hat D$ that are the same for all $m$ and $i$: $f_0\ge0$ with $f_0=0$ near $P\cap\supp\vartheta$, $f_0=\kappa$, a small positive constant, near $R$, and $df_0\,df_0+f_0^2B_*\le\frac12c_0B_*$; and $\zeta$, $0\le\zeta\le1$, with $\zeta=0$ near $R$ and $\zeta=1$ near the closure of $\{f_0\ne\kappa\}$. With $c_1=\frac12c_0$ let
+\begin{gather*}
+B^I=\zeta\,(\bar B-df_0\,df_0-f_0^2B_*)+(1-\zeta)\,c_1B_*,\\
+B^{II}=\zeta\,B_*+(1-\zeta)\,\kappa^{-2}(\bar B-c_1B_*).
+\end{gather*}
+Both are smooth Riemannian metrics on $\hat D$, and
+\[
+\bar B=B^I+df_0\,df_0+f_0^2B^{II}.
+\]
+This is clear where $\zeta=1$. Where $\zeta<1$ we have $f_0=\kappa$ and $df_0=0$, and the right side is $\zeta(\bar B-\kappa^2B_*)+(1-\zeta)c_1B_*+\kappa^2\zeta B_*+(1-\zeta)(\bar B-c_1B_*)=\bar B$. As $\zeta=0$ near $R$, the metric $B^I=B^I_\delta$ does not depend on $i$, and it converges in $C^\infty(\hat D)$ for $\delta\to0$ to a Riemannian metric $B^I_0$.
+
+\step{Step 4: isometric embeddings.} An embedding is \emph{free} if its first and second derivatives are linearly independent at each point. By Thom's transversality theorem generic smooth maps of a closed $4$-manifold into $\RR^{18}$ are free embeddings: the $2$-jets that are not free form a stratified set of codimension $18-14+1=5>4$ \cite{GromovRokhlin1970}. Every closed Riemannian $4$-manifold has a smooth isometric embedding into $\RR^{19}$ \cite{Nash1956}, with the dimension of Günther \cite{Gunther1989}.
+
+Let $e_1:\hat D\to\RR^{18}$ be a free embedding, scaled so that $B_0^I$ minus the metric that it induces is positive definite, and $e_2:\hat D\to\RR^{19}$ an isometric embedding for this difference. Then $\varphi_0=(e_1,e_2)$ is an isometric embedding of $(\hat D,B_0^I)$ into $\RR^{37}$, and it is free, because $e_1$ is. By the perturbation theorem of Nash in the form of Günther \cite{Gunther1989} there are for small $\delta$ smooth isometric embeddings $\varphi_\delta$ of $(\hat D,B_\delta^I)$ into $\RR^{37}$ with $\varphi_\delta\to\varphi_0$ in $C^\infty$. To see the convergence, note that Günther obtains $v=\varphi_\delta-\varphi_0$ as the fixed point of a map that for every $s\ge2$ is a contraction of a small ball of $C^{s,\alpha}$ into itself if $B_\delta^I-B_0^I$ is small in $C^{s,\alpha}$. The fixed point in $C^{2,\alpha}$ is unique, and the radius of the ball can be taken proportional to the norm of $B_\delta^I-B_0^I$, which tends to $0$ for every $s$.
+
+Let $E:(\hat D,B^{II})\to\RR^{19}$ be an isometric embedding, $\rho=19^{-1/2}$, and
+\[
+F=\big(\rho\cos(E_l/\rho),\ \rho\sin(E_l/\rho)\big)_{l=1,\dots,19}:\hat D\to\RR^{38}.
+\]
+Then $|F|=1$ and $\sum|dF|^2=\sum_ldE_l^2=B^{II}$. As $F\cdot dF=0$, the map $f_0F$ induces $df_0\,df_0+f_0^2B^{II}$. So
+\[
+\psi:=\sqrt\delta\,(\varphi_\delta,\ f_0F):\hat D\to\RR^{75}
+\]
+is a smooth embedding with $\sum_kd\psi_k\,d\psi_k=\delta\bar B$, and this is $B_r$ near $D'$. On $P\cap D'$ $\psi=\sqrt\delta\,(\varphi_\delta,0)$ does not depend on $i$. Everywhere $|\psi|\le C\sqrt\delta$, because $|F|=1$.
+
+\step{Step 5: the model.} Near $D'$ equation \eqref{eq:reduced} holds for $g_r$ and $J=J^\sharp$, and $\nabla_aJ^{\sharp a}>0$ by \eqref{eq:clock}. Let $\mathsf c$ be the function \eqref{eq:c} near $D'$. It is smooth. Multiply it by a smooth function on $\hat D$ with values in $[0,1]$ that is $1$ near $D'$ and has its support where $\mathsf c$ is defined. As $\psi$ is a diffeomorphism of $\hat D$ onto a compact submanifold of $\RR^{75}$, this is a smooth function on $\psi(\hat D)$. Extend it to a tubular neighbourhood as a constant along the normals and multiply by a cut-off function. The result is a smooth $\hat{\mathsf c}:\RR^{75}\to\RR^{75}$ with compact support. By Lemma~\ref{lem:friction} $(g_r,|J^\sharp|,J^\sharp/|J^\sharp|,\psi)$ is near $D'$ a solution of $\Mod_C$, $C=\hat{\mathsf c}\,\hat{\mathsf c}^{\mathsf T}$.
+
+On $P\cap D'$ we have $a=\sqrt\delta\,\Box(\varphi_\delta,0)$ and, as $nu$ has divergence $0$ there, $a\cdot b=\frac\delta2\,\mu\,J_r(q)$ with $\mu$ at the density $|J^\sharp|$. So
+\begin{equation}\label{eq:cpast}
+\hat{\mathsf c}\circ\psi=\frac{\Box(\varphi_\delta,0)}{\big(\frac12\mu\,J_r(q)\big)^{1/2}}\qquad\text{on }P\cap D'.
+\end{equation}
+This does not depend on $i$.
+
+\step{Step 6: the claims.} Let $j=m\to\infty$, $r=r(m)$, $\delta=\delta(m)$ and $\delta_j=\frac34\delta(m)$.
+(i) On $P\cap D'$ the metric $g_r=g$, the current $J^\sharp=(1-\delta(1-\frac12q))nu$ and $\psi$ do not depend on $i$, so neither do the data on $S_0\cap D'$, where $q=\frac12$. Step~0 gives $Q$, and the uniqueness is Proposition~\ref{prop:model}(iv).
+(ii) Near $S_0\cap D'$ $\psi=\sqrt\delta\,(\varphi_\delta,0)$, and $\varphi_\delta$ is bounded in every $C^k$.
+(iii) This is \eqref{eq:cpast} and the form of $J^\sharp$.
+(iv) $|g_r-g|_{C^1}\le r+\tau$, and $\partial^2g_r$ is bounded. Let $K\subset D'\setminus Z$ be compact. For large $m$ its distance from $Z\cap D_+$ is larger than $\frac2m$, and $J_r\to nu$ uniformly on $K$ by Lemma~\ref{lem:average}(iii). $J_r$ is bounded, and $Z$ has measure $0$. By the proof of Lemma~\ref{lem:average}(ii) $J_r(x)$ is, up to a term that tends to $0$, a mean of values of $nu$ at points that tend to $x$. Let $Q'\subset D'$ be compact and $\epsilon>0$. Let $\mathcal K_\epsilon$ be the set of all vectors at points $x\in Q'$ that have at most the distance $\epsilon$ from the closed convex hull of the values of $nu$ in the ball of radius $\epsilon$ about $x$, in a fixed chart near $x$. As in the proof of Lemma~\ref{lem:average}(ii), for small $\epsilon$ it is contained in a compact set of future timelike vectors with lengths in a compact part of $(n_-,\infty)$. We fix such an $\epsilon$, which depends only on $\tf^i$ and $Q'$. For large $m$ the values of $J_r$ and $J^\sharp$ on $Q'$ lie in $\mathcal K_\epsilon$, and as $g_r\to g$ uniformly, this gives the compact set of states in (iv).
+(v) $|T^\psi|\le C|\sum_kd\psi_k\,d\psi_k|=C|B_r|$. By the claim in Step~2 this is bounded, and on $K$ it is at most $C\delta$ for large $m$. $|\psi|\le C\sqrt\delta$ was shown in Step~4. \qed
+
+\medskip
+Entropy is made everywhere in the approximation, at a rate of at least $c'\delta$, but away from $Z$ its total amount is $O(\delta)$. The rest is made near the shocks and at the ends of the rough regions.
+
+\subsection{Different manifolds}
+Futures of the same data often come on different manifolds. This is no restriction.
+
+\begin{lemma}\label{lem:onemanifold}
+Let $\tf^\lambda$, $\lambda\in\mathsf\Lambda$, be any family in $\Ff$ with the same law, each on a manifold $M^\lambda$ that contains $S_0$ and one open neighbourhood $W$ of $S_0$ with the same metric and the same fluid. Let $U\subset W$ be the common past, $t$ a temporal function on $U$ as in Step~\textup{1}, and $b>0$. Then there are diffeomorphisms of $S_0\times\RR$ onto all $M^\lambda$ whose inverse maps agree on $\{|t|\le b\}$.
+\end{lemma}
+
+\begin{proof}
+Let $q_\lambda$ be the function of Step~1 on $M^\lambda$ with this $b$, before the affine change. Along an inextendible causal curve of $M^\lambda$ $t_\lambda\to\pm\infty$, so $q_\lambda$ takes every real value exactly once. Let $X^\lambda$ be a smooth future directed timelike field on $M^\lambda$ that is the same for all $\lambda$ on $\{|t|\le b\}$; it is a convex combination, with a function of $t$, of a field on $U$ and a field on $M^\lambda$. The flow of $X^\lambda/X^\lambda(q_\lambda)$ identifies $M^\lambda$ with $S_0\times\RR$, and $q_\lambda$ is the second coordinate. On $\{|t|\le b\}$ this does not depend on $\lambda$.
+\end{proof}
+
+So such a family lives on one manifold, with $\{|t|<b\}$ in place of $W$, and this set is its own common past. As every compact subset of $U$ lies in $\{|t|<b\}$ for large $b$, nothing is lost for compact parts of the past.
+
+\subsection{Limits of such theories}
+
+\begin{proposition}[what limits can be]\label{prop:limits}
+Let $(g_j,n_j,u_j,\psi_j)$ be $C^2$ solutions of theories $\Mod_{C_j}$ on an open set, $g_j\to g$ in $C^1_{loc}$, $(n_j,u_j)$ locally in fixed compact sets of states and convergent to $(n,u)$ in $L^1_{loc}$, and $\partial\psi_j\to0$ in $L^2_{loc}$.
+\begin{enumerate}
+\item $(g,n,u)$ satisfies \eqref{eq:ee}, as distributions. So it is an admissible solution for the same law.
+\item If $|C_j(\psi_j)|$ is locally bounded uniformly in $j$, then $\nabla_a(nu^a)=0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) $G[g]$ is the sum of derivatives of $\mathsf a(g)\partial g$ and of a function of $g,\partial g$, so $G[g_j]\to G[g]$ as distributions. By dominated convergence along subsequences $\Tf_j\to\Tf$ in $L^1_{loc}$, and $T^{\psi_j}\to0$ in $L^1_{loc}$. The divergences of $\sqrt{|g_j|}\,n_ju_j$ converge as distributions, and they are $\ge0$ by Proposition~\ref{prop:model}(ii). (ii) $0\le\mu\nabla_a(n_ju_j^a)=\dot\psi_j\cdot C_j(\psi_j)\dot\psi_j\le C|\partial\psi_j|^2\to0$ in $L^1_{loc}$.
+\end{proof}
+
+By (ii) every limit in this sense that contains a shock, the ordinary solution included, needs friction coefficients that tend to infinity: entropy has to be produced at a finite rate from an energy that tends to zero.
+
+\begin{proof}[Proof of Theorem \textup{\ref{thm:onetheory}}]
+\emph{The space of futures.} Let $Q_1\subset Q_2\subset\dots$ be compact subsets of $J^+(S_0)$ whose interiors, relative to $J^+(S_0)$, exhaust $J^+(S_0)$. So every compact $Q\subset J^+(S_0)$ lies in one of them. For two futures as in the theorem let
+\begin{equation}\label{eq:dist}
+\operatorname{dist}(\tf,\tilde\tf)=\sum_{m\ge1}2^{-m}\min\Big(1,\ |g-\tilde g|_{C^1(Q_m)}+\|nu-\tilde n\tilde u\|_{L^1(Q_m)}\Big).
+\end{equation}
+Convergence for this distance is convergence in $C^1(Q)$ and in $L^1(Q)$ on every compact $Q$. The metric with its first derivatives and the current embed $\mathcal F\cup\mathcal F'$ in the product of the spaces of continuous and of integrable tensor fields on the $Q_m$. These are separable, and subsets of separable metric spaces are separable. So $\mathcal F'$ has a countable subset $\{\tf^1,\tf^2,\dots\}$ that is dense in it. Its closure contains $\mathcal F$, and we may let it contain a given member of $\mathcal F\cap\Ff$. If $\mathcal F\subset\Ff$ is finite or countable, take $\mathcal F$ itself.
+
+\emph{The stages.} At stage $j$ we treat the futures $\tf^i$ with $i\le N_j$, where $N_j=j$, or the number of all $\tf^i$ if this is smaller. We apply Theorem~\ref{thm:many} to them, with $Q_j$ in place of $Q$ and with any $P$. Let $D_j$ be the compact set $D'$ of this theorem. We take one element of its sequence of solutions, so late that the following holds for the solutions $\sol_j^i$, $i\le N_j$, with the common data $\dd_j$ on $S_0\cap D_j$ and the friction matrices $C_j^i$.
+\begin{itemize}
+\item $Q_j$ lies in the domain of dependence of $S_0\cap D_j$ for $g_j^i$.
+\item $|g_j^i-g^i|_{C^1(Q_j)}\le\frac1j$. The norms of $n_j^iu_j^i-n^iu^i$, $n_j^i-n^i$, $u_j^i-u^i$ and $T^\psi$ in $L^1(Q_j)$ and in $L^j(Q_j)$ are at most $\frac1j$, and so are their absolute values at all points of $Q_j$ whose distance from $Z^i$ is at least $\frac1j$.
+\item For $m\le j$ the values of $(n_j^i,u_j^i)$ on $Q_m$ lie in the compact set of states that belongs to $\tf^i$ and $Q_m$ by Theorem~\ref{thm:many}(iv).
+\item On $S_0\cap D_j$ the norm in $C^j$ of the differences between the data of the fluid and the given ones, and that of the data of $\psi$, are at most $\frac1j$.
+\item The number $\rho_j:=\sup|\psi_j^i|$, over a neighbourhood of $D_j$ and over $i\le N_j$, is at most $2^{-j}/(16N_j)$.
+\end{itemize}
+No bound on the size of $D_j$ or of $C_j^i$ is needed. Let
+\[
+x_j^i=2^{-j}\Big(\cos\frac{2\pi i}{N_j},\ \sin\frac{2\pi i}{N_j},\ 0,\dots,0\Big),\qquad i\le N_j .
+\]
+For $i\ne i'$ we have $|x_j^i-x_j^{i'}|\ge2^{-j}\cdot4/N_j$, and points of the stages $j<j'$ have distance at least $2^{-j-1}$. So the balls with the centres $x_j^i$ and the radii $2\rho_j$ are disjoint, do not contain $0$, and accumulate only at $0$. Let $\kappa_j$ be a cut-off function with values in $[0,1]$, $\kappa_j(y)=1$ for $|y|\le\rho_j$ and $0$ for $|y|\ge\frac32\rho_j$, and
+\[
+C(y)=\sum_{j}\sum_{i\le N_j}\kappa_j(y-x_j^i)\;C_j^i(y-x_j^i).
+\]
+The sum is locally finite on $\RR^{75}\setminus\{0\}$, so $C$ is smooth there, and its values lie in the cone $\AAA$. On the ball of radius $\rho_j$ about $x_j^i$ it is equal to $C_j^i(\,\cdot\,-x_j^i)$. By Proposition~\ref{prop:model}(v) $\sol_j^i$ with $\psi_j^i+x_j^i$ in place of $\psi_j^i$ is a solution of $\Mod_C$. Its data satisfy the constraints, which contain only $\partial\psi$, and they converge to those of the futures with $\psi=0$, in $C^\infty$ on compact subsets of $S_0$, since $x_j^i\to0$ and the sets $S_0\cap D_j\supset S_0\cap Q_j$ exhaust $S_0$. By Proposition~\ref{prop:model}(iv) it is the only smooth solution of $\Mod_C$ with its data in their domain of dependence. This proves the statement for finite and countable families: for $\tf=\tf^i$ let $\sol_k$ be the solution of the stage $k$ that belongs to $\tf^i$ if $k\ge i$, and the one that belongs to $\tf^1$ for the finitely many $k<i$. So for each $k$ all data come from the same stage, and they differ only by the constants $x_k^i$.
+
+\emph{All members.} In general let $\tf\in\mathcal F$. For $k=1,2,\dots$ choose $i(k)$ with $\operatorname{dist}(\tf^{i(k)},\tf)\le\frac1k$, and then $j(k)\ge k$ with $i(k)\le N_{j(k)}$ and $j(k)>j(k-1)$. Let $\sol_k$ be the solution of $\Mod_C$ for $(i(k),j(k))$, with $D_{j(k)}$ in place of $D_k$. Let $Q$ be compact and $Q\subset Q_m$. For $k\ge m$ we have
+\[
+|g_k-g|_{C^1(Q)}\le|g^{i(k)}-g|_{C^1(Q_m)}+\tfrac1k,\qquad\|n_ku_k-nu\|_{L^1(Q)}\le\|n^{i(k)}u^{i(k)}-nu\|_{L^1(Q_m)}+\tfrac1k ,
+\]
+and both tend to $0$ by \eqref{eq:dist}. The other statements are clear from the choice of the stages.
+
+\emph{Unbounded friction.} Let $\tf^i$ produce entropy in $J^+(S_0)$. As it is smooth near $S_0$, where no entropy is produced by \eqref{eq:udiv}, it does so in the interior of some $Q_m$. On $Q_m$ the solutions for this $i$ converge, the values of $(n_j^i,u_j^i)$ stay in a fixed compact set of states, all values of $\psi$ tend to $0$, and $\partial\psi\to0$ in $L^2(Q_m)$ by Proposition~\ref{prop:model}(iii), since $T^\psi\to0$ in $L^1(Q_m)$. If $C$ were bounded near $0$, Proposition~\ref{prop:limits}(ii) would give $\nabla_a(nu^a)=0$ in the interior of $Q_m$.
+\end{proof}
+
+\begin{remark}[the limit data]\label{rem:limitdata}
+Let $\tf\in\Ff$ and let $\psi_0$ be a constant at which $C$ is smooth. Then $(\tf,\psi_0)$ satisfies \eqref{eq:model}, because $T^\psi=0$ and $\Box\psi=\dot\psi=0$. So at the limit data every $\Mod_C$ has all the futures of the perfect fluid. The theories of this section are deterministic for nearby data, not for the limit data, and the theory of Theorem~\ref{thm:onetheory} is singular exactly there.
+\end{remark}
+
+\begin{remark}[how contrived this is]\label{rem:contrived}
+The map $\psi$ is an embedding of the region into $\RR^{75}$. It labels the events, so $C(\psi)$ can be any function of the event, written in a covariant way. That fields of this kind make every law covariant and local is the old remark of Kretschmann \cite{Kretschmann1918}. What is not for free are the signs: the energy of the additional matter is positive and the second law holds at every state of the theory. The smoothing makes errors without a sign at every shock. The small deficit of fluid and the sheets of dust outweigh them, and that the data do not depend on the target needs a free embedding. And the signs have force, since with them alone the limit is unique before the shock (Section~\ref{sec:before}). In thin layers around $Z$ the stress $T^\psi$ stays bounded but does not tend to $0$.
+\end{remark}
+
+\subsection{Application to data of the Einstein--Euler equations}\label{sec:application}
+In \cite{Paper2,Companion} a development is a future of its data: a manifold with the boundary $S_0$. We join the same past to all of them.
+
+\begin{lemma}[the past side]\label{lem:past}
+Let $(M^+,g,n,u)$ be a solution on a connected time-oriented manifold with the connected boundary $S_0$, $g\in C^{1,1}$, smooth in a neighbourhood of $S_0$ and up to $S_0$. Let $S_0$ be spacelike, with $M^+$ to its future, and let every causal curve of $M^+$, followed to the past as far as this is possible in $M^+$, end on $S_0$. Let $P$ be the maximal globally hyperbolic smooth development of the data on $S_0$, and $P^-=J^-(S_0)$, formed in $P$. Then $M=P^-\cup M^+$, joined along $S_0$, is a smooth manifold with a solution on it that is smooth near $S_0$, and $S_0$ is a Cauchy surface of $M$. The part $P^-$ depends only on the data. If the data and $M^+$ are spherically symmetric, so is $M$.
+\end{lemma}
+
+\begin{proof}
+Near $S_0$ both $J^+(S_0)\subset P$ and $M^+$ are smooth solutions to the future of $S_0$ with the same data. The classical uniqueness theorem in wave coordinates \cite{FouresBruhat1958} holds also on one side of the initial surface, since its energy estimate does. So every point of $S_0$ has a neighbourhood in $J^+(S_0)\subset P$ with an isometry into $M^+$ that is the identity on $S_0$ and carries fluid to fluid. It maps the future unit normal to the future unit normal, so it maps the geodesics that start on $S_0$ in the normal direction to those of $M^+$ with the same starting points. In $P$ and in $M^+$ these geodesics form a collar of $S_0$. So near $S_0$ the isometries are restrictions of one map $\chi$ that is given by the normal geodesics, and if the collar $O\subset J^+(S_0)\subset P$ is thin enough, $\chi$ is an injective isometry of $O$ onto a neighbourhood of $S_0$ in $M^+$. We give $M$ the smooth structure of $M^+$ in the interior of $M^+$, and near $P^-$ the one for which the map $P^-\cup O\to M$, equal to the identity on $P^-$ and to $\chi$ on $O$, is a diffeomorphism onto its image. They agree where they overlap. In this structure $M$ is near $P^-$ isometric to an open part of $P$. So the metric and the fluid are smooth there, and $M$ is a solution.
+
+\emph{$S_0$ is a Cauchy surface.} $M\setminus S_0$ is the disjoint union of the open sets $P^-\setminus S_0$ and $M^+\setminus S_0$. Let $c$ be an inextendible causal curve of $M$. If it has a point in $M^+$, it reaches $S_0$ to the past by hypothesis. Otherwise it lies in $P^-\setminus S_0$. An endpoint of $c$ in $P$ would lie in the closed set $P^-\subset M$, so there is none, $c$ is inextendible in $P$, and it meets $S_0$, a contradiction. So $c$ meets $S_0$. Each time it does so it passes, directed to the future, from $P^-\setminus S_0$ to $M^+\setminus S_0$, because $S_0$ is spacelike. Between two consecutive meetings it would have to pass from $M^+\setminus S_0$ to $P^-\setminus S_0$ without meeting $S_0$. So there is only one.
+
+\emph{Symmetry.} $P$ is unique, so every isometry of $S_0$ that preserves the data extends to an isometry of $P$, in exactly one way. On $O$ it agrees through $\chi$ with the one of $M^+$, since both have the same values and the same differential on $S_0$.
+\end{proof}
+
+In the following corollary and in Section~\ref{sec:symknown} all futures taken from \cite{Paper2,Companion} are understood with the past side that Lemma~\ref{lem:past} joins to them.
+
+\begin{corollary}\label{cor:application}
+\begin{enumerate}
+\item Let $p=\eps/3$, let data as in \cite[Theorem~A]{Paper2} be given on $S_0=\RR^3$, let $M$ be their development with the shock $\Sigma$ that starts at the sphere $X$, $q\in\Sigma\setminus X$ and $\Uc\subset\intr J^+(X)$ a neighbourhood of $q$ with compact closure. Let $g_A$, $A\subset\NN$, be the continuum of futures of \cite[Theorem~3.7]{Paper2} with cells in $\Uc$ whose ends are timelike. Theorem~\textup{\ref{thm:onetheory}} applies to the family $\{g_A:A\subset\NN\}$, which contains $M=g_\emptyset$, with $W=M\setminus J^+(X)$, and Theorem~\textup{\ref{thm:many}} to every finite number of $g_A$ with finite $A$.
+\item Let $p(\eps)$ be a smooth law with $0<p'<1$ and $(\eps+p)p''+2p'(1-p')>0$, and let $M$ be the development in \cite[Theorem~5.6]{Paper2} on a $C^\infty$ background with $\eps>0$, or that in \cite[Theorem~5.3]{Paper2}, where $S_0$ is the open shell $S'$ of that theorem. Let $M_\lambda$, $\lambda\in\mathsf\Lambda$, be the continuum of developments of the same data in \cite[Corollary~3.20]{Companion}, all at one sphere of $\Sigma\setminus X$. Theorem~\textup{\ref{thm:onetheory}} applies to the family that consists of $M$ and of all $M_\lambda$, and Theorem~\textup{\ref{thm:many}} to every finite number of its members.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) By the quoted theorems $M$ is smooth outside $J^+(X)$, its metric is $C^{1,1}$ also at $X$, and $X$ lies in the future of $S_0$. For $M$ and, if the metrics are close enough, for all $g_A$ every causal curve, followed to the past, ends on $S_0$; this is what \cite[Remark~2.13]{Paper2} calls a Cauchy surface. Near $S_0$ all $g_A$ are equal to $g$. So Lemma~\ref{lem:past} joins the same past to all of them, and then $S_0$ is a Cauchy surface in the usual sense. As $\Uc$ lies in $J^+(X)$, all $g_A$ agree on $W=M\setminus J^+(X)$, which is open and contains $S_0$. Metric and fluid of $M$ are smooth on both sides up to $\Sigma\setminus X$, and apart from $\Sigma$ the fluid is continuous, also across the sound ray from $X$. The tangent of $\Sigma$ has at $X$ a timelike limit, the direction of outgoing sound, because the strength of the shock tends to $0$ there \cite[Theorem~5.6(iii) and Lemma~4.5]{Paper2}. So $\Sigma\cup X$ is a piece of a $C^1$ timelike hypersurface, and $M\in\Ff$ with $Z=\Sigma\cup X$. Let $A$ be finite. In a cell $O_j$, $j\in A$, the velocity is continuous and the density is smooth up to the boundary. The boundary consists of a piece of $\Sigma$, of streamlines of the fluid of $M$ behind the shock, which form a smooth timelike hypersurface, and of the end $E_j$. In the construction \cite[Section~3]{Paper2} $E_j$ is the surface at a parameter distance $\mathsf s_j$ behind $\Sigma$, where $\mathsf s_j>0$ can be taken as small as one likes, so that $E_j$ is timelike. So $g_A\in\Ff$.
+
+Let $A$ be infinite and $A_m=A\cap[1,m]$. By construction $g_A$ and $g_{A_m}$ are equal outside the cells $O_j$ with $j\in A$, $j>m$, where $g_{A_m}=g$. In such a cell $|g_A-g|+|\partial(g_A-g)|\le\eta\min(1,\mathsf d^2)$, where $\mathsf d$ is the distance to the boundary of the cell, and the cells shrink to $q$. So $g_{A_m}\to g_A$ in $C^1$ on every compact $Q\subset J^+(S_0)$, and $nu$ converges in $L^1(Q)$, because the fluid is bounded on the compact set $\overline\Uc$ and the volume of these cells tends to $0$. So $g_A$ is a limit as in Theorem~\ref{thm:onetheory}.
+
+(ii) $M\in\Ff$ as before. The background is $C^\infty$ with $\eps>0$, so $M$ is smooth outside $J^+(X)$. For data on a shell this is part of \cite[Theorem~5.3]{Paper2}, and such data exist for every law considered: by part (i) of that theorem there are some in every $C^0$ neighbourhood of all polar data, for instance of those of a fluid at rest with constant density on a shell of small radius. By \cite[Theorem~3.19]{Companion} $M_\lambda$ contains $M\setminus J^+(\mathcal A)$, where $\mathcal A$ is the chosen sphere. It is different from $M$ only in a region between two smooth timelike walls that start at $\mathcal A$, in which the velocity is continuous and the density constant, and beyond the walls it is smooth up to them. So its singular set lies in the union of $\Sigma\cup X$ and of the two walls, and the fluid is continuous elsewhere. $\mathcal A$ lies in $I^+(X)$, since $\Sigma$ is timelike. So all $M_\lambda$ contain $W=M\setminus J^+(X)$ with the same smooth metric and fluid, and the smooth structure of $M_\lambda$ differs from that of $M$ only near $\mathcal A$. By Lemma~\ref{lem:onemanifold} we may regard them as futures on one manifold.
+\end{proof}
+
+In particular none of the following decides between the ordinary solution with its shock and the rough futures of the same data: the equations, covariance, causality, the conservation laws, the second law, and positive energy of the additional fields, for the perfect fluid and for a finer theory that contains it.

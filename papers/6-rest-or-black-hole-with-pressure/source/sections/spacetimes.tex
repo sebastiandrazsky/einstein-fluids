@@ -1,0 +1,89 @@
+\section{The spacetimes}\label{sec:spacetimes}
+
+\subsection{The averaged spacetimes}\label{sec:avspaces}
+For $t<0$ both walls are the line $x=\frac12$ in the Schwarzschild metric of mass $m_*$. We join the following pieces: the outer and the inner shell of Lemma~\ref{lem:gas}; the region $\{t\ge0,\ x_-\le x\le x_+\}$, for $t\ge t_1$ the region $0\le x\le1$, with the metric $\gin$; outside the outer shell, and outside $x=1$ for $t\ge t_1$, the exterior Schwarzschild metric of mass $1$; inside the inner shell, and inside $x=0$ for $t\ge t_1$, flat space. The two shells are joined with each other along $x=\frac12$, $t<0$. We call the result $g_0$. The current $J_0$ is \eqref{eq:current} in the body and $\rho u$ in the shells. The \emph{contact} is the sphere
+\[
+\Cc=\{t=0,\ x=\tfrac12\},
+\]
+and the \emph{gap} is the vacuum region of mass $m_*$ between the shells before the contact.
+
+From $t_2=t_1+1$ on, the body is continued in one of three ways. We write $\tau=t-t_2$ for its time.
+\begin{itemize}
+\item $\Minf$: the body at rest of Section~\ref{sec:rest}, for ever.
+\item $\Mfin$: the body of Lemma~\ref{lem:slow} for a given function $R$ as in Theorem~\ref{thm:A}\ref{A:slow}. For $R\equiv r_0$ this is $\Minf$.
+\item $\Ms$, $\sigma\ge0$: the body at rest until $\tau=\sigma$ and then that of Lemma~\ref{lem:fall} with $\tau_s=\sigma$, until the time $\tau_e$ at which $R=1.4$.
+\end{itemize}
+In the static metric $t$ and the time $\tau$ of \eqref{eq:comoving} differ only by the constant $t_2$, as $\psi=\Phi=0$ at $x=0$; so $\tau$ is the proper time at the inner surface $x=0$. The metric is smooth across the surfaces $x=0$ and $x=1$. In $\Ms$ we cut off the spacetime at the end of the fall. Let $t_F$ be the time of the flat ball, $W_-=\sqrt{1+U^2}$, and $r_e=r(\tau_e,1)=1.4+O(\ell)<\frac32$. We keep the points of the body with $\tau<\tau_e$, those of the ball with $t_F+r<(t_F+R)(\tau_e)$, and in the exterior all points with $r\ge2$ and those with $r_e<r<2$. Note that $t_F+R$ increases along the inner surface, with the rate $W_-+U>0$.
+
+\begin{lemma}\label{lem:glue}
+$g_0$ is $C^{1,1}$, and smooth away from the walls $x=x_\pm(t)$, $0\le t\le t_1$. $J_0$ is conserved in the sense of distributions.
+\end{lemma}
+\begin{proof}
+The walls are smooth timelike hypersurfaces $S_\pm=\{x=x_\pm(t)\}$ for $t\in(-1,t_1+\epsilon)$. Use Gaussian coordinates of $S_+$ for $\gin$ on the side of the outer shell, and let $d_+$ be the metric of the shell in its own Gaussian coordinates minus $\gin$ on this side, and $d_+=0$ on the other side. On its side $d_+$ is smooth up to $S_+$, and by Lemma~\ref{lem:walldata} it vanishes there together with its first derivatives. So $d_+$ is $C^{1,1}$. Define $d_-$ in the same way. Near the walls, $\Cc$ included, $g_0=\gin+d_++d_-$. Near the points of $S_\pm$ with $t<0$ or $t>t_1$ the metrics on both sides are vacuum metrics of the same mass, so there $d_\pm=0$ and $g_0$ is smooth. By \eqref{eq:jump} the flux of $J_0$ is continuous across the walls. So $J_0$ is conserved outside $\Cc$; and since $J_0$ is bounded and $\Cc$ has codimension two, it has no source there.
+\end{proof}
+
+\subsection{The data}\label{sec:data}
+For small $\tau_0>0$ let $\Sigma$ be given in both shells by $\tau=-\tau_0$ in the dust solution \eqref{eq:LTB}, that is, $\theta=\tau_w(t)+\tau_0$ for $0\le t\le t_1$; by Lemma~\ref{lem:dust} this is less than $\theta_{\max}$. It is considered as a curve in the coordinates $(\eta,\zeta)$, in which the light cones of the gas and of the dust are the same. So $\Sigma$ is spacelike in the shells. Its two ends next to the gap lie on the edges of the shells at the proper time $\tau_0$ before the contact, and there it is orthogonal to the edges. The edges move towards each other with the speed $v(0)$ relative to observers at constant $r$, which is the same for both by \eqref{eq:walldust}, since $V=0$, $\rho=0$ and $\sw_\pm=\sst$ at $t=0$. For small $\tau_0$ the metric in the gap near these points is close to a flat one, and the two pieces can be joined by a smooth spacelike arc in the gap. Near infinity $\Sigma$ is continued as a surface of constant Schwarzschild time, and inside as a smooth spacelike disc in flat space. All this lies before the contact, where everything is smooth. So the data on $\Sigma\cong\RR^3$ are $C^\infty$, complete and spherically symmetric, and $r>2m$ on $\Sigma$, because $r\ge0.9r_0\geq18$ where $m\ne0$. The gas lies between $0.9r_0$ and $1.1r_0$ by Lemma~\ref{lem:dust}. The data do not depend on what happens after $t_2$.
+
+We restrict all spacetimes to the future of $\Sigma$, with $\Sigma$ included.
+
+\begin{lemma}\label{lem:notrapped}
+$\Sigma$ contains no closed surface that is trapped to the future or to the past, whether spherical or not.
+\end{lemma}
+\begin{proof}
+Let $\mathsf n$ be the future unit normal of $\Sigma$ and $\mathsf N$ the outward unit normal of the centred spheres in $\Sigma$. We have $\mathsf N(r)^2-\mathsf n(r)^2=1-\frac{2m}r>0$, and $\mathsf N(r)>0$ near the centre. So $\mathsf N(r)>0$ and $\mathsf N(r)\pm\mathsf n(r)>0$ everywhere. Let $\mathcal S\subset\Sigma$ be a closed $C^2$ surface and $z$ a point of $\mathcal S$ with the largest $r$. There $\mathcal S$ touches the centred sphere through $z$ from inside. So its mean curvature with respect to $\mathsf N$ is at least that of the sphere, and the trace of the second fundamental form of $\Sigma$ over the common tangent plane is the same. Hence the expansions of $\mathcal S$ at $z$ along $\mathsf N\pm\mathsf n$ are at least those of the sphere, $\frac2r(\mathsf N(r)\pm\mathsf n(r))>0$. For a surface that is trapped to the future (to the past) the expansion along $\mathsf N+\mathsf n$ (along $\mathsf N-\mathsf n$) would be negative.
+\end{proof}
+
+\subsection{The exact solutions}\label{sec:exact}
+Let $\Omega$ be the open region of the body: $\Omega_1$ for $t<t_2$ and $0<x<1$ afterwards. In the coordinates $(t,(1+x)\omega)$, $\omega$ in the unit sphere, it is an open subset of $\RR^4$. By \eqref{eq:arrivalstrict}, Section~\ref{sec:rest}, and \eqref{eq:barX} with Lemmas~\ref{lem:slow} and~\ref{lem:fall}, the hypotheses of Lemma~\ref{lem:strict} hold on $\Omega$ with the same constants for all the spacetimes. So for small $\ell$ and $|\varpi|\le\varpi_0(\ell)$ we have a strict subsolution $(g_0,J_0,n)$ on $\Omega$ that satisfies \eqref{eq:bdcond} everywhere with one constant $K_0$.
+
+We cut $\Omega$ along the slices $t=t_2+i$, $i=0,1,2,\dots$; in $\Ms$ along those with $i\le\sigma$, in $\Mfin$ with $R\not\equiv r_0$ only along $t=t_2$. Let $\Omega'$ be what remains and $d$ the distance from the complement of $\Omega'$. We apply Theorem~\ref{thm:flex} on each connected component of $\Omega'$, with
+\begin{equation}\label{eq:eta}
+\eta_0=\eta_1\min(1,d^2),
+\end{equation}
+where $\eta_1>0$ is a continuous function on the averaged spacetime. It is taken so small that everything holds below that is said to hold ``for small $\eta_1$''. In particular, in the frame of $g_0$ in the body and with a small constant $\eta>0$,
+\begin{equation}\label{eq:etadecay}
+|g-g_0|+|\partial(g-g_0)|\le\frac\eta{1+t^2} .
+\end{equation}
+In components of $\Omega'$ with the same average, among different spacetimes, we use the same $\eta_1$ and the same exact solution. This is possible, because the conditions on $\eta_1$ in the body are conditions at a point, which contain only the averages near this point, or \eqref{eq:etadecay}. Outside $\Omega'$ we keep $g_0$. We put $\rho=n$ in $\Omega$, and in the shells $\rho$ and $u$ are those of Section~\ref{sec:shells}.
+
+\begin{proposition}\label{prop:solution}
+For small $\eta_1$ the spacetimes $\Minf$, $\Ms$ and $\Mfin$ with these $(g,\rho,u)$ are solutions in the sense of Definition~\textup{\ref{def:sol}}, and \textup{\ref{A:eq}} of Theorem~\textup{\ref{thm:A}} holds. Outside the causal future of $\Cc$ they are equal to one classical $C^\infty$ solution. All of them are equal until the slice $t=t_2$, and $\Ms$ is equal to $\Minf$ outside the causal future of the slice $t=t_2+\lfloor\sigma\rfloor$.
+\end{proposition}
+\begin{proof}
+\emph{Regularity and equations.} $w(n)$ is bounded. So by Theorem~\ref{thm:flex} $\partial^2(g-g_0)$ and $u$ are bounded on $\Omega'$, locally uniformly up to the boundary, since $J_0/|J_0|$ stays in a compact set of timelike directions. By Lemma~\ref{lem:ext} $g-g_0$, extended by $0$, is $C^{1,1}$, also at $\Cc$ and where walls, surfaces and slices meet. So $g$ is $C^{1,1}$ by Lemma~\ref{lem:glue}. The first equation of \eqref{eq:gas} holds at every point of $\Omega'$ and in the open regions outside $\overline\Omega$. The density $n$ is smooth in $\Omega$ and bounded.
+
+\emph{Rest mass.} The current density $\sg\rho u$ is $\sgo J_0+\partial_b\beta^{ab}$ in $\Omega'$ and $\sgo J_0$ in the shells. The part with $J_0$ is conserved by Lemma~\ref{lem:glue}, and the rest by Lemma~\ref{lem:nolayer}, applied to $\Omega'$.
+
+\emph{Common parts.} The curves $x=\frac12+\lambda\varsigma(t)$, $|\lambda|\le1$, $0\le t\le t_1$, and then $x=\mathrm{const}$, are timelike for $g_0$ with a speed $O(\ell)$ relative to $e_0$, and hence for $g$ if $\eta_1$ is small. They start at $\Cc$ and cover $\overline\Omega$. So $\overline\Omega\subset J^+(\Cc)$, and outside $J^+(\Cc)$ we have only the smooth solution in the shells and in vacuum. In the same way the part of the body after a slice lies in the causal future of the slice. Until then the surfaces of the bodies agree, and with them the vacuum regions outside the causal future of the slice.
+\end{proof}
+
+The entropy per particle is one constant, so the entropy current is a multiple of $\rho u$ and is conserved as well.
+
+\subsection{Global hyperbolicity}\label{sec:gh}
+\begin{proposition}\label{prop:gh}
+For small $\eta_1$, $\Minf$, $\Ms$ and $\Mfin$ are developments of the data on $\Sigma$. There is a continuous function $\That\ge0$, invariant under the rotations, that vanishes on $\Sigma$ and increases along every future causal curve, on compact sets at a rate that is bounded below with respect to the length in a Riemannian metric.
+\end{proposition}
+\begin{proof}
+The argument is that of \cite[Proposition~6.2]{Paper3}, where the matter is dust. It uses only the averages, and we give it in full.
+
+\emph{Reduction to a surface.} Let $\mathcal Q$ be the quotient of the spacetime by the rotations, a surface with the boundary lines $r=0$ and $\Sigma$, and $\hat{\mathcal Q}$ the surface made of two copies of it, glued along $r=0$. We regard $\mathcal Q$ as the right half of $\hat{\mathcal Q}$. A locally Lipschitz curve in $\hat{\mathcal Q}$ is called \emph{admissible} if it is future causal for $g_0$ outside $\Omega$, and if in $\Omega$ its tangent $p=p^0e_0+p^1e_1$ satisfies $p^0>0$, $|p^1|\le2p^0$. For small $\eta_1$ every future causal curve of $g$ projects to an admissible curve. The admissible directions at a point lie between two extreme ones, one to the right and one to the left. The walls have the speed $O(\ell)$ relative to $e_0$, and the surfaces $x=0,1$ of the body are orbits of $e_0$. So curves with an extreme direction cross all boundaries between regions transversally, and each boundary always from the same side. The curve with an extreme direction that starts at a point $z\in\hat{\mathcal Q}$ and goes into the past and to the right is the \emph{right ray} of $z$; the one that goes into the past and to the left is its \emph{left ray}.
+
+\emph{The rays reach $\Sigma$.} A right ray passes on the left half the exterior, then the shells with the gap and the body, then the flat ball, and on the right half the same regions in the opposite order. It is enough to see that it leaves each region after a finite length, unless it reaches $\Sigma$ before.
+\begin{itemize}
+\item The shells, the gap and the part of the body before $t_2$ are relatively compact after $\Sigma$, and there $\eta$, $t$ or the static time of the gap decreases along the ray at a positive rate.
+\item In the body after $t_2$, $x$ changes along the ray at a rate that is bounded below.
+\item In the flat ball it is a light ray, and the radius of the ball is bounded.
+\item In the exterior on the right half it is an ingoing light ray that is followed backwards. Along it $r\to\infty$ and the static time tends to $-\infty$, so it meets $\Sigma$.
+\item In the exterior on the left half it is an outgoing light ray that is followed backwards. Where $r>2$ the radius decreases on it with the limit $2$; for $r=2$ it is constant; for $r<2$ it increases with the limit $2$; all this as the advanced time tends to $-\infty$. The surface of the gas has a radius $\ge\frac{10}3$ at all times in $\Minf$ and $\Mfin$, and at all early times in $\Ms$. So the ray meets it, unless it meets $\Sigma$ before.
+\end{itemize}
+By symmetry the same holds for left rays. In $\Ms$ the rays do not reach the edges where the spacetime was cut off: in the exterior with $r<2$ the radius increases into the past, so the surface is met at a radius $>r_e$, that is, before $\tau_e$; and in the ball $t_F+r$ does not increase into the past, so the inner surface is met before $\tau_e$, since $t_F+R$ increases along it.
+
+\emph{The function $\That$.} The signed radius identifies $\Sigma\subset\hat{\mathcal Q}$ with $\RR$, since $r$ increases outwards on $\Sigma$. Let $\mathsf R(z)$ and $\mathsf L(z)\le\mathsf R(z)$ be the end points on $\Sigma$ of the right and of the left ray of $z$, and $\That=\mathsf R-\mathsf L$. The extreme directions are smooth in each region up to its boundary, and transversal to the boundaries and to $\Sigma$. So on compact sets the flow along the right rays is bi-Lipschitz, $\mathsf R$ is locally Lipschitz continuous and constant on right rays, and it increases along left rays that are followed into the future, at a positive rate on compact sets, because these are transversal to the right rays. In the same way $\mathsf L$ is constant on left rays and decreases along right rays that are followed into the future. Every future admissible direction is a combination of the future directions of the two rays with coefficients $\ge0$. So along future admissible curves $\That$ increases, on compact sets at a positive rate. This is also true for curves that run along a boundary between two regions: in the closure of each region $\mathsf R$ is locally an increasing bi-Lipschitz function of a smooth function that is constant on the right rays, the same holds for $-\mathsf L$ and the left rays, and the direction of the boundary is admissible from both sides; so almost everywhere on the curve the rate can be computed in the closure of one region. For a causal curve of $g$ the rate may refer to the length in the spacetime, because the part of a causal vector tangent to the spheres is bounded by the rest.
+
+\emph{Compactness.} Let $K(z)=\{z':\mathsf L(z)\le\mathsf L(z'),\ \mathsf R(z')\le\mathsf R(z)\}$. An admissible curve that ends at $z$ stays in $K(z)$. Let $z'\in K(z)$. Then $\mathsf L(z)\le\mathsf R(z')\le\mathsf R(z)$, and on the left ray of $z$ the function $\mathsf R$ takes all values between $\mathsf R(z)$ and $\mathsf L(z)$. So there is a point $z''$ on it with $\mathsf R(z'')=\mathsf R(z')$. One of $z',z''$ lies on the right ray of the other, and $\mathsf L(z')\ge\mathsf L(z)=\mathsf L(z'')$ says that $z'$ lies on the right ray of $z''$. So $K(z)$ is the union of the right rays of the points of the left ray of $z$. This is a compact family of compact arcs, hence compact.
+
+\emph{Conclusion.} A causal curve of $g$ that goes from a point over $z$ into the past stays over the compact set $K(z)$, and there $\That\ge0$ falls at a positive rate with respect to its length. So its length is bounded, and it has an end point. If it is inextendible, the end point lies on $\Sigma$. The causal past of a point lies over $K(z)$, and its causal curves have bounded length. So it is compact by the limit curve theorem.
+\end{proof}
+
+A causal curve therefore meets a compact set only during a finite length, and it does not come back infinitely often: $\That$ is bounded on the set and grows by a fixed amount each time the curve leaves a slightly larger set and returns. Since $\That$ is constant on the centred spheres and increases strictly along causal curves, no two points of a centred sphere are joined by a causal curve.

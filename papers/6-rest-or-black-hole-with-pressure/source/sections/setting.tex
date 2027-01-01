@@ -1,0 +1,116 @@
+\section{Laws, scaling and tools}\label{sec:setting}
+
+\subsection{Conventions}\label{sec:conventions}
+The signature is $(-,+,+,+)$, $G=c=1$. For a metric $g$ we write $T^{ab}[g]=G^{ab}[g]/8\pi$ and $\tr T=g_{ab}T^{ab}$. For a timelike vector $J$ let $|J|=(-g(J,J))^{1/2}$. A symmetric tensor $A^{ab}$ is positive definite if $A^{ab}\xi_a\xi_b>0$ for all covectors $\xi\ne0$. Smooth means $C^\infty$. A function or tensor is $C^{1,1}$ if it is $C^1$ and its first derivatives are locally Lipschitz continuous. A function is \emph{flat} at a point if it vanishes there with all its derivatives.
+
+Let $p(\rho)$, $\eps(\rho)$ be a law, $p(0)=\eps(0)=0$, and $w=\eps+p$.
+
+\begin{definition}\label{def:sol}
+A \emph{solution} is a time-oriented manifold, possibly with a spacelike boundary, with a $C^{1,1}$ metric $g$, a bounded measurable function $\rho\ge0$ and a measurable, locally bounded, future unit timelike field $u$, such that the first equation of \eqref{eq:gas} holds almost everywhere and $\nabla_a(\rho u^a)=0$ in the sense of distributions.
+\end{definition}
+
+The second derivatives of a $C^{1,1}$ metric are locally bounded functions, and they are also its distributional derivatives. So the first equation holds in the sense of distributions, and no part of the curvature sits on a hypersurface. It follows that $\nabla_aT^{ab}=0$ as a distribution: mollified metrics $g_i$ converge to $g$ in $C^1$, their second derivatives are bounded and converge almost everywhere, so $G[g_i]\to G[g]$ in $L^1_{loc}$, and $\nabla_aG^{ab}=0$ passes to the limit.
+
+Causality theory for $C^{1,1}$ metrics is the same as for smooth ones in all respects that we need \cite{ChruscielGrant2012,KunzingerEtAl2014}. The geodesic equation has Lipschitz continuous coefficients, so its solutions exist and are unique.
+
+\begin{definition}\label{def:dev}
+A \emph{development} of data on $\Sigma$ is a solution on a manifold $\Mcal$ with boundary $\partial\Mcal=\Sigma$ to the past, that is smooth near $\Sigma$ and induces the data there, such that every past inextendible causal curve ends on $\Sigma$ and the causal past of every point is compact.
+\end{definition}
+
+If a thin collar before $\Sigma$ is added, on which the smooth solution exists as well, $\Sigma$ is a Cauchy surface in the usual sense. The spacetimes below equal a Schwarzschild metric near infinity, so null infinity $\scri$ is the usual one. A point \emph{can send a signal to $\scri$} if a future causal curve from it reaches the Schwarzschild region and ends there as an outgoing radial light ray with $r\to\infty$. The points that cannot form the black hole region. $\scri$ is complete if the Schwarzschild region contains $r>r_1$ for some $r_1$ and all later static times.
+
+\subsection{Examples of laws}\label{sec:laws}
+\emph{(a)} $p=K\rho^\Gamma$: $f=K$ and $\eps=\rho+\frac{K}{\Gamma-1}\rho^\Gamma$. This is the ideal gas $p=(\Gamma-1)(\eps-\rho)$ at constant entropy. Here $c_s^2=dp/d\eps=\frac{\Gamma K\rho^{\Gamma-1}}{1+\Gamma K\rho^{\Gamma-1}/(\Gamma-1)}<\Gamma-1$.
+
+\emph{(b)} $p=K\eps^\Gamma$: with $\eps=\rho\,(1+x)$, $x=x(\varrho)$, $\varrho=\rho^{\Gamma-1}$, the relation $\rho\,d\eps/d\rho=\eps+p$ becomes $(\Gamma-1)x'(\varrho)=K(1+x)^\Gamma$. So $x$ is smooth near $\varrho=0$ with $x(0)=0$, and \eqref{eq:law} holds with $\beta_1=\Gamma-1$.
+
+\emph{(c)} For the Fermi gas at temperature zero $p$ is, in the Fermi momentum $\mathsf p$, equal to $\mathsf p^5$ times a smooth function of $\mathsf p^2$ that is positive at $0$, and $\rho$ is a multiple of $\mathsf p^3$. So $\Gamma=\frac53$ and $\beta_1=\frac23$.
+
+\subsection{Small pressure by scaling}\label{sec:scaling}
+If $g$ solves \eqref{eq:gas} with the law $(p,\eps)$, then $L^{-2}g$ solves it with the law in which $\rho,p,\eps$ are replaced by $L^2\rho,L^2p,L^2\eps$, because $G_{ab}$ does not change. We take $L=M$. The mass becomes $1$, and for bounded densities \eqref{eq:law} becomes
+\begin{equation}\label{eq:scaled}
+p=\delta^2\rho\,q^2f(\delta_iq_i),\qquad\eps=\rho\,\big(1+\delta^2q^2\hat e(\delta_iq_i)\big),\qquad q=\rho^{(\Gamma-1)/2},\quad q_i=\rho^{\beta_i},
+\end{equation}
+with $\delta=M^{1-\Gamma}$, $\delta_i=M^{-2\beta_i}$ and the smooth function $\hat e(z)=\int_0^1\lambda^{\Gamma-2}f(\lambda^{\beta_i}z_i)\,d\lambda$. Here $f(\delta_iq_i)$ stands for $f(\delta_1q_1,\dots,\delta_jq_j)$. Let
+\[
+\varpi=(\delta,\delta_1,\dots,\delta_j).
+\]
+So $\varpi\to0$ for $M\to\infty$. \emph{From now on $M=1$, and everything has to be proved for all small $\varpi$.} The densities below stay bounded, so the law at densities above any given $\rho_1>0$ of the original gas is never met if $M$ is large. At $\varpi=0$ the matter is dust. On bounded sets of densities
+\begin{equation}\label{eq:smallp}
+0<p\le C\delta^2\rho^\Gamma,\qquad\eps=\rho\,\big(1+O(\delta^2\rho^{\Gamma-1})\big).
+\end{equation}
+The square of the speed of sound is $c_s^2=\frac{dp}{d\eps}=\frac{\rho}{w}\frac{dp}{d\rho}$. By \eqref{eq:scaled} it is $\delta^2q^2$ times a smooth positive function of $\delta^2q^2$ and the $\delta_iq_i$, so
+\begin{equation}\label{eq:sound}
+c_s=\delta\,q\,\cs(\delta^2q^2,\delta_iq_i),\qquad\cs\ \text{smooth and positive near }0 .
+\end{equation}
+
+\emph{Order of the choices.} First $k$ and a few fixed functions are chosen, then the thickness $\ell$ of the body, then $\varpi$, and last the closeness $\eta$ of the exact solutions to the averages. $C$ and $c$ denote positive constants that do not depend on $\ell$ and $\varpi$; they may change from line to line. $C(\ell)$ and $c(\ell)$ may depend on $\ell$. Smallness of $\ell$, and of $\varpi$ depending on $\ell$, is always understood.
+
+\subsection{From averages to exact solutions}
+In this subsection $\eps,p,w$ are functions of the density~$n$.
+
+\begin{definition}\label{def:strict}
+A \emph{strict subsolution} for the law on an open set $\Omega\subset\RR^4$ consists of a smooth Lorentzian metric $g_0$, a smooth timelike vector field $J_0$ and a smooth function $n>0$ such that
+\begin{gather}
+\tr T[g_0]=3p(n)-\eps(n),\qquad\nabla_aJ_0^a=0,\label{eq:sub1}\\
+A_0:=T[g_0]-p(n)\,g_0^{-1}-\frac{w(n)}{n^2}J_0J_0\ \text{ is positive definite},\qquad|J_0|>n .\label{eq:sub2}
+\end{gather}
+\end{definition}
+
+By the first equation $\tr A_0=\frac{w}{n^2}(|J_0|^2-n^2)$. If $J$ is timelike, $|\cdot|_J$ denotes the norm of tensors that is the Euclidean norm of the components in an orthonormal frame with first vector $J/|J|$.
+
+\begin{theorem}[{\cite[Theorem B and Lemma 5.4]{Paper1}}]\label{thm:flex}
+Let $(g_0,J_0,n)$ be a strict subsolution on $\Omega$ and $\eta_0:\Omega\to(0,1)$ continuous. There are a Lorentzian metric $g\in C^2(\Omega)$ and a continuous field $u$, $g(u,u)=-1$, with
+\begin{enumerate}
+\item $G^{ab}[g]=8\pi\big[w(n)u^au^b+p(n)g^{ab}\big]$ at every point of $\Omega$;
+\item $\nabla_a(nu^a)=0$ in the sense of distributions;
+\item $|g-g_0|+|\partial g-\partial g_0|\le\eta_0$, and $\sg\,nu^a=\sgo\,J_0^a+\partial_b\beta^{ab}$ with a continuous antisymmetric $\beta$, $|\beta|\le\eta_0$; moreover $J_0$ is timelike for $g$ and $g(u,J_0)<0$.
+\end{enumerate}
+There is a nondecreasing function $K(\cdot)$, the same for all laws, all $\Omega$, all strict subsolutions and all $\eta_0$, such that $g$ and $u$ can be chosen with the following property: at every point of $\Omega$ at which, for some number $K_0$,
+\begin{equation}\label{eq:bdcond}
+\tr A_0\ge\frac{|A_0|}{K_0},\qquad|A_0|\le K_0\,w(n),\qquad|J_0|\le K_0\,n
+\end{equation}
+in the norm $|\cdot|_{J_0}$, one has $|\partial^2(g-g_0)|_{J_0}\le K(K_0)\,w(n)$ and $|u|_{J_0}\le K(K_0)$.
+\end{theorem}
+
+The density, the energy density and the pressure of the exact solution are thus the given smooth functions; only the velocity is not smooth. The theorem holds for every law, that is, for all smooth functions $\eps,p$ of $n$ with $\eps+p>0$. We shall extend solutions from $\Omega$ by the background $g_0$. Two elementary facts make this possible for every open set $\Omega$, whatever its boundary looks like. Let $d(x)=\dist(x,\RR^4\setminus\Omega)$.
+
+\begin{lemma}[extension by zero]\label{lem:ext}
+Let $\phi\in C^2(\Omega)$ with $|\phi|+|\partial\phi|\le Kd^2$ and $|\partial^2\phi|\le K$ near a point of $\partial\Omega$. Then $\phi$, extended by $0$, is $C^{1,1}$ near this point.
+\end{lemma}
+\begin{proof}
+The extended function has the derivative $0$ at the points of $\partial\Omega$. Let $x,x'$ be near the point. If the segment between them lies in $\Omega$, then $|\partial\phi(x)-\partial\phi(x')|\le K|x-x'|$. If not, it contains a point outside $\Omega$, so $d(x),d(x')\le|x-x'|$ and the difference is at most $2K|x-x'|^2$.
+\end{proof}
+
+\begin{lemma}[no source at the boundary]\label{lem:nolayer}
+Let $\beta^{ab}$ be continuous and antisymmetric on $\Omega$, $|\beta|\le Kd^2$, and let $f^a=\partial_b\beta^{ab}$, a distribution on $\Omega$, be a function that is bounded near every boundary point. Then $\partial_a(1_\Omega f^a)=0$ on $\RR^4$ as a distribution.
+\end{lemma}
+\begin{proof}
+Let $\chi_s$ be smooth, $0\le\chi_s\le1$, $\chi_s=0$ where $d\le s$, $\chi_s=1$ where $d\ge2s$, $|\partial\chi_s|\le C/s$. For a test function $\varphi$
+\[
+\int_\Omega f^a\varphi\,dx=\lim_{s\to0}\int\chi_s\varphi\,\partial_b\beta^{ab}dx=-\lim_{s\to0}\int\big(\varphi\,\partial_b\chi_s+\chi_s\,\partial_b\varphi\big)\beta^{ab}dx=-\int_\Omega\beta^{ab}\partial_b\varphi\,dx,
+\]
+because $|\beta^{ab}\partial_b\chi_s|\le 4CKs$. So $1_\Omega f^a=\partial_b(1_\Omega\beta^{ab})$, and the claim holds because $\beta$ is antisymmetric.
+\end{proof}
+
+\subsection{Spherical symmetry}\label{sec:spherical}
+Let $g=\qg+r^2d\Omega^2$ with a Lorentzian metric $\qg$ on a surface and the metric $d\Omega^2$ of the unit sphere. The mass function $m$ is defined by $|\nabla r|^2=1-2m/r$. Let $T$ be a symmetric tensor whose angular part is $Q$ times the metric of the sphere, and $\tr_\qg$ the trace with $\qg$. Put
+\begin{equation}\label{eq:hess}
+\Hg_{AB}:=\nabla_A\nabla_Br-\frac m{r^2}\,\qg_{AB}+4\pi r\,\big(T_{AB}-\qg_{AB}\tr_\qg T\big).
+\end{equation}
+Einstein's equations $G=8\pi T$ are equivalent to $\Hg=0$ on the surface together with
+\begin{equation}\label{eq:gauss}
+\tfrac12R[\qg]=\frac{2m}{r^3}+4\pi\big(\tr_\qg T-2Q\big).
+\end{equation}
+If $\Hg=0$, one may replace \eqref{eq:gauss} by the component of the conservation law $\nabla_aT^{ab}=0$ along any field that is not orthogonal to $\nabla r$.
+
+\begin{lemma}[matching]\label{lem:match}
+Let two smooth spherically symmetric spacetimes that satisfy $\Hg=0$ with their energy tensors be bounded by timelike hypersurfaces that consist of spheres. Let the unit normals $\nu$ point out of the first and into the second one, and let $r$, $m$, $T(\nu,\cdot)$ agree on the hypersurfaces as functions of proper time, with $\nu(r)\ne0$ of the same sign. If the hypersurfaces are identified, the metric is $C^{1,1}$ in Gaussian coordinates.
+\end{lemma}
+\begin{proof}
+Let $\mathfrak t$ be the unit tangent, a dot the derivative with respect to proper time and $\mathsf k=\qg(\nu,\nabla_{\mathfrak t}\mathfrak t)$. As $\nu(r)^2=1-\frac{2m}r+\dot r^2$, $\nu(r)$ agrees on both sides. Since $T(\mathfrak t,\mathfrak t)+\tr_\qg T=T(\nu,\nu)$,
+\begin{equation}\label{eq:curve}
+\Hg(\mathfrak t,\mathfrak t)=\ddot r-\mathsf k\,\nu(r)+\frac m{r^2}+4\pi r\,T(\nu,\nu),\qquad\Hg(\nu,\mathfrak t)=\frac{d}{d\tau}\nu(r)-\mathsf k\,\dot r+4\pi r\,T(\nu,\mathfrak t).
+\end{equation}
+The first equation with $\Hg=0$ shows that $\mathsf k$ agrees. The second fundamental form is determined by $\mathsf k$ and $r\,\nu(r)$. So the components of the metric in Gaussian coordinates and their first derivatives agree on the hypersurface, and the metric is smooth on each side.
+\end{proof}

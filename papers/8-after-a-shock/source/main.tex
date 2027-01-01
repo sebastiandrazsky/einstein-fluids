@@ -1,0 +1,107 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor}
+\hypersetup{pdftitle={After a shock: what selects the future of a perfect fluid, and what does not},pdfauthor={Sebastian Drazsky}}
+
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\dvg}{\operatorname{div}}
+\newcommand{\curl}{\operatorname{curl}}
+\newcommand{\intr}{\operatorname{int}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\ginv}{g^{-1}}
+\newcommand{\Tf}{T^{\mathrm{fl}}}
+\newcommand{\Ec}{\mathcal{E}}
+\newcommand{\Jc}{\mathcal{J}}
+\newcommand{\Kc}{\mathcal{K}}
+\newcommand{\Lc}{\mathcal{L}}
+\newcommand{\Mcal}{\mathcal{M}}
+\newcommand{\Uc}{\mathcal{U}}
+\newcommand{\Wc}{\mathcal{W}}
+\newcommand{\Ff}{\mathfrak{F}}
+\newcommand{\tf}{\mathfrak{t}}
+\newcommand{\sol}{\mathfrak{s}}
+\newcommand{\dd}{\mathfrak{d}}
+\newcommand{\Mod}{\mathfrak{M}}
+\newcommand{\AAA}{\mathbb{A}}
+\newcommand{\Ee}{\mathsf{E}}
+\newcommand{\Ss}{\mathsf{S}}
+\newcommand{\ww}{\mathsf{w}}
+\newcommand{\dt}{\mathsf{d}}
+\newcommand{\mm}{\mathfrak{N}}
+\newcommand{\Nn}{\mathsf{N}}
+\newcommand{\Jj}{\mathsf{J}}
+\newcommand{\cl}{\mathrm{cl}}
+\newcommand{\step}[1]{\par\addvspace{4pt plus 1.5pt}\noindent\emph{#1}\ }
+\newcommand{\responsibility}[1]{#1}
+
+\setlist[enumerate,1]{label=\textup{(\roman*)},leftmargin=2.2em,itemsep=2pt,topsep=3pt}
+\setlist[enumerate,2]{label=\textup{(\alph*)},leftmargin=1.9em,itemsep=2pt,topsep=2pt}
+\setlist[itemize]{leftmargin=1.6em,itemsep=2pt,topsep=3pt}
+\allowdisplaybreaks[1]
+\emergencystretch=1.2em
+\raggedbottom
+\predisplaypenalty=800
+
+\begin{document}
+\abovedisplayshortskip=4pt plus 2pt
+\setbox0\hbox{\normalfont\tiny$a_{a_a}$\scriptsize$a_{a_a}$\footnotesize$a_{a_a}$\small$a_{a_a}$}
+
+\title[After a shock]{After a shock:\\ what selects the future of a perfect fluid,\\ and what does not}
+\author{Sebastian Drazsky}
+\address{Independent researcher}
+\urladdr{https://sebastiandrazsky.com}
+\date{1 January 2027}
+\subjclass[2020]{Primary 83C05, 76N10; Secondary 35L65, 35L67, 35Q76, 76Y05}
+\keywords{Einstein--Euler equations, shock waves, non-uniqueness, selection of solutions, entropy, vanishing viscosity, convex integration}
+
+\begin{abstract}
+Smooth data for Einstein's equations with a perfect fluid can have a continuum of futures after a shock forms. Which properties of a finer theory select one of them? The general principles do not. For every barotropic law with $0<p'<1$ and a convexity condition there are open sets of $C^\infty$ spherically symmetric data on a shell, and for radiation also of complete data, fixed outside a shell, for which the ordinary solution with its shock and a continuum of rough futures are known. For each of these data there is one covariant, causal theory that contains the perfect fluid, whose additional fields have positive energy and whose entropy never decreases, with smooth solutions on growing compact sets, determined by their data, that converge to each of these futures, while the data converge to the given ones. The theory is made for this purpose, its friction is unbounded, and it decides nothing at the limit data themselves. Before the shock the same principles select the smooth solution, if the approximations are bounded in a common gauge. Exact symmetry of the data of a theory with unique solutions excludes the known rough futures of these data, if they are made finely enough, but it does not select the ordinary one. In flat space a plane shock makes the most entropy among all futures, averaged ones included, that are periodic along the front and do not overtake it; but for radiation every plane shock is beaten by exact solutions that vary along the front and are faster by as little as one likes. In flat space small viscosity of a covariant causal form selects weak plane shocks, for noise below a power of the viscosity. No principle is shown here to select the shock with gravity. The proofs were developed with an AI system and have not been checked by human experts.
+\end{abstract}
+
+\maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\input{sections/intro}
+\input{sections/setting}
+\input{sections/principles}
+\input{sections/before}
+\input{sections/symmetry}
+\input{sections/entropy}
+\input{sections/viscosity}
+\input{sections/questions}
+\input{sections/ai}
+
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

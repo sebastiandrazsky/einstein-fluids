@@ -1,0 +1,236 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{BemficaDisconziNoronha2022}
+F{\'a}bio~S. Bemfica, Marcelo~M. Disconzi, and Jorge Noronha, \emph{First-order
+  general-relativistic viscous fluid dynamics}, Phys. Rev. X \textbf{12}
+  (2022), no.~2, 021044.
+
+\bibitem{BournezPouly2020}
+Olivier Bournez and Amaury Pouly, \emph{A universal ordinary differential
+  equation}, Log. Methods Comput. Sci. \textbf{16} (2020), no.~1, Paper No. 28.
+
+\bibitem{ChenChengVasseurWang2026b}
+Geng Chen, Jeffrey Cheng, Alexis~F. Vasseur, and Yi~Wang, \emph{Relative
+  entropy and the inviscid limit for planar shocks of the multi-{D} {B}urgers'
+  equation}, 2026, Preprint, arXiv:2610.19303.
+
+\bibitem{ChenChengVasseurWang2026}
+\bysame, \emph{Uniqueness and stability of planar shock wave to {2D}
+  compressible {E}uler equations in the vanishing viscosity limit of
+  compressible {N}avier--{S}tokes equations}, 2026, Preprint, arXiv:2610.10341.
+
+\bibitem{ChiodaroliDeLellisKreml2015}
+Elisabetta Chiodaroli, Camillo De~Lellis, and Ond{\v{r}}ej Kreml, \emph{Global
+  ill-posedness of the isentropic system of gas dynamics}, Comm. Pure Appl.
+  Math. \textbf{68} (2015), no.~7, 1157--1190.
+
+\bibitem{ChiodaroliFeireislKremlMarkfelder2026}
+Elisabetta Chiodaroli, Eduard Feireisl, Ond{\v{r}}ej Kreml, and Simon
+  Markfelder, \emph{Maximal entropy production principle and the {E}uler system
+  of gas dynamics}, 2026, Preprint, arXiv:2605.26687.
+
+\bibitem{ChiodaroliKreml2014}
+Elisabetta Chiodaroli and Ond{\v{r}}ej Kreml, \emph{On the energy dissipation
+  rate of solutions to the compressible isentropic {E}uler system}, Arch.
+  Ration. Mech. Anal. \textbf{214} (2014), no.~3, 1019--1049.
+
+\bibitem{ChoquetBruhatGeroch1969}
+Yvonne Choquet-Bruhat and Robert Geroch, \emph{Global aspects of the {C}auchy
+  problem in general relativity}, Comm. Math. Phys. \textbf{14} (1969), no.~4,
+  329--335.
+
+\bibitem{CiampaCrippaSpirito2020}
+Gennaro Ciampa, Gianluca Crippa, and Stefano Spirito, \emph{Smooth
+  approximation is not a selection principle for the transport equation with
+  rough vector field}, Calc. Var. Partial Differential Equations \textbf{59}
+  (2020), Paper No. 13.
+
+\bibitem{ColomboCrippaSorella2022}
+Maria Colombo, Gianluca Crippa, and Massimo Sorella, \emph{Anomalous
+  dissipation and lack of selection in the {O}bukhov--{C}orrsin theory of
+  scalar turbulence}, 2022, Preprint, arXiv:2207.06833.
+
+\bibitem{Dafermos1973}
+Constantine~M. Dafermos, \emph{The entropy rate admissibility criterion for
+  solutions of hyperbolic conservation laws}, J. Differential Equations
+  \textbf{14} (1973), no.~2, 202--212.
+
+\bibitem{Dafermos1979}
+\bysame, \emph{The second law of thermodynamics and stability}, Arch. Ration.
+  Mech. Anal. \textbf{70} (1979), no.~2, 167--179.
+
+\bibitem{DeLellisGiri2020}
+Camillo De~Lellis and Vikram Giri, \emph{Smoothing does not give a selection
+  principle for transport equations with bounded autonomous fields}, 2020,
+  Preprint, arXiv:2011.12093.
+
+\bibitem{DeLellisSzekelyhidi2009}
+Camillo De~Lellis and L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr., \emph{The {E}uler
+  equations as a differential inclusion}, Ann. of Math. (2) \textbf{170}
+  (2009), no.~3, 1417--1436.
+
+\bibitem{DeLellisSzekelyhidi2010}
+\bysame, \emph{On admissibility criteria for weak solutions of the {E}uler
+  equations}, Arch. Ration. Mech. Anal. \textbf{195} (2010), no.~1, 225--260.
+
+\bibitem{DiPerna1979}
+Ronald~J. DiPerna, \emph{Uniqueness of solutions to hyperbolic conservation
+  laws}, Indiana Univ. Math. J. \textbf{28} (1979), no.~1, 137--188.
+
+\bibitem{Paper1}
+Sebastian Drazsky, \emph{A {N}ash--{K}uiper theorem for perfect fluids in
+  general relativity}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Companion}
+\bysame, \emph{Smooth data, many futures {II}: uniqueness up to the shock,
+  ordinary gases, and data without symmetry}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{Paper2}
+\bysame, \emph{Smooth data, many futures: non-uniqueness after shock formation
+  for the {E}instein--{E}uler equations}, 2027, Preprint,
+  \url{https://github.com/sebastiandrazsky/einstein-fluids}.
+
+\bibitem{FouresBruhat1958}
+Yvonne Four{\`e}s-Bruhat, \emph{Th{\'e}or{\`e}mes d'existence en m{\'e}canique
+  des fluides relativistes}, Bull. Soc. Math. France \textbf{86} (1958),
+  155--175.
+
+\bibitem{FreistuehlerTemple2014}
+Heinrich Freist{\"u}hler and Blake Temple, \emph{Causal dissipation and shock
+  profiles in the relativistic fluid dynamics of pure radiation}, Proc. R. Soc.
+  Lond. Ser. A Math. Phys. Eng. Sci. \textbf{470} (2014), 20140055.
+
+\bibitem{FreistuehlerTemple2017}
+\bysame, \emph{Causal dissipation for the relativistic dynamics of ideal
+  gases}, Proc. R. Soc. Lond. Ser. A Math. Phys. Eng. Sci. \textbf{473} (2017),
+  20160729.
+
+\bibitem{FreistuehlerTemple2018}
+\bysame, \emph{Causal dissipation in the relativistic dynamics of barotropic
+  fluids}, J. Math. Phys. \textbf{59} (2018), no.~6, 063101.
+
+\bibitem{FriedrichRendall2000}
+Helmut Friedrich and Alan Rendall, \emph{The {C}auchy problem for the
+  {E}instein equations}, Einstein's field equations and their physical
+  implications, Lecture Notes in Physics, vol. 540, Springer, Berlin, 2000,
+  pp.~127--223.
+
+\bibitem{GimperleinEtAl2025}
+Heiko Gimperlein, Michael Grinfeld, Robin~J. Knops, and Marshall Slemrod,
+  \emph{The least action admissibility principle}, Arch. Ration. Mech. Anal.
+  \textbf{249} (2025), Paper No. 22.
+
+\bibitem{Goodman1986}
+Jonathan Goodman, \emph{Nonlinear asymptotic stability of viscous shock
+  profiles for conservation laws}, Arch. Ration. Mech. Anal. \textbf{95}
+  (1986), no.~4, 325--344.
+
+\bibitem{Goodman1989}
+\bysame, \emph{Stability of viscous scalar shock fronts in several dimensions},
+  Trans. Amer. Math. Soc. \textbf{311} (1989), no.~2, 683--695.
+
+\bibitem{GromovRokhlin1970}
+M.~L. Gromov and V.~A. Rokhlin, \emph{Embeddings and immersions in {R}iemannian
+  geometry}, Russian Math. Surveys \textbf{25} (1970), no.~5, 1--57.
+
+\bibitem{GroveKarcher1973}
+Karsten Grove and Hermann Karcher, \emph{How to conjugate {$C^1$}-close group
+  actions}, Math. Z. \textbf{132} (1973), 11--20.
+
+\bibitem{Gunther1989}
+Matthias G{\"u}nther, \emph{On the perturbation problem associated to isometric
+  embeddings of {R}iemannian manifolds}, Ann. Global Anal. Geom. \textbf{7}
+  (1989), no.~1, 69--77.
+
+\bibitem{HuangXu2026}
+Feimin Huang and Lingda Xu, \emph{Nonlinear stability of planar shock waves for
+  the {N}avier--{S}tokes--{F}ourier equations in {$\mathbb{R}^3$}}, 2026,
+  Preprint, arXiv:2611.11383.
+
+\bibitem{HughesKatoMarsden1977}
+Thomas J.~R. Hughes, Tosio Kato, and Jerrold~E. Marsden, \emph{Well-posed
+  quasi-linear second-order hyperbolic systems with applications to nonlinear
+  elastodynamics and general relativity}, Arch. Ration. Mech. Anal. \textbf{63}
+  (1977), no.~3, 273--294.
+
+\bibitem{HuysmansTiti2023}
+Lucas Huysmans and Edriss~S. Titi, \emph{Non-uniqueness and inadmissibility of
+  the vanishing viscosity limit of the passive scalar transport equation},
+  2023, Preprint, arXiv:2307.00809.
+
+\bibitem{Karcher1977}
+Hermann Karcher, \emph{Riemannian center of mass and mollifier smoothing},
+  Comm. Pure Appl. Math. \textbf{30} (1977), no.~5, 509--541.
+
+\bibitem{Kato1975}
+Tosio Kato, \emph{The {C}auchy problem for quasi-linear symmetric hyperbolic
+  systems}, Arch. Ration. Mech. Anal. \textbf{58} (1975), no.~3, 181--205.
+
+\bibitem{Kovtun2019}
+Pavel Kovtun, \emph{First-order relativistic hydrodynamics is stable}, J. High
+  Energy Phys. (2019), no.~10, 034.
+
+\bibitem{Kretschmann1918}
+Erich Kretschmann, \emph{{\"U}ber den physikalischen {S}inn der
+  {R}elativit{\"a}tspostulate, {A}. {E}insteins neue und seine
+  urspr{\"u}ngliche {R}elativit{\"a}tstheorie}, Ann. Phys. \textbf{358} (1918),
+  no.~16, 575--614.
+
+\bibitem{KunzingerEtAl2014}
+Michael Kunzinger, Roland Steinbauer, Milena Stojkovi{\'c}, and James~A.
+  Vickers, \emph{A regularisation approach to causality theory for
+  {$C^{1,1}$}-{L}orentzian metrics}, Gen. Relativity Gravitation \textbf{46}
+  (2014), no.~8, Paper No. 1738.
+
+\bibitem{LeFlochPascual2026}
+Philippe~G. LeFloch and Iker Pascual-de Zulueta, \emph{The {R}iemann problem
+  for a {L}orentz-invariant model of viscous relativistic fluids}, 2026,
+  Preprint, arXiv:2611.38631.
+
+\bibitem{MarkfelderPellhammer2026}
+Simon Markfelder and Valentin Pellhammer, \emph{Failure of the least action
+  admissibility principle in the context of the compressible {E}uler
+  equations}, SIAM J. Math. Anal. \textbf{58} (2026), no.~4, 3585--3598.
+
+\bibitem{MarkfelderPellhammer2026b}
+\bysame, \emph{The local least action criterion fails as a selection criterion
+  for weak solutions of the compressible {E}uler equations}, J. Math. Fluid
+  Mech. \textbf{28} (2026), no.~4, Paper No. 71.
+
+\bibitem{Minguzzi2019}
+Ettore Minguzzi, \emph{Causality theory for closed cone structures with
+  applications}, Rev. Math. Phys. \textbf{31} (2019), no.~5, 1930001.
+
+\bibitem{Minguzzi2020}
+\bysame, \emph{On the regularity of {C}auchy hypersurfaces and temporal
+  functions in closed cone structures}, Rev. Math. Phys. \textbf{32} (2020),
+  no.~10, 2050033.
+
+\bibitem{Nash1956}
+John Nash, \emph{The imbedding problem for {R}iemannian manifolds}, Ann. of
+  Math. (2) \textbf{63} (1956), no.~1, 20--63.
+
+\bibitem{RuffenachSimonnetValade2025}
+Wandrille Ruffenach, Eric Simonnet, and Nicolas Valade, \emph{Spontaneous
+  stochasticity in the {A}rmstrong--{V}icol passive scalar}, 2025, Preprint,
+  arXiv:2509.15683.
+
+\bibitem{SroczinskiZumbrun2025}
+Matthias Sroczinski and Kevin Zumbrun, \emph{Non-linear stability of shock
+  profiles in dissipative hyperbolic-hyperbolic systems}, 2025, Preprint,
+  arXiv:2510.09287.
+
+\bibitem{WangYujie2026}
+Yujie Wang, \emph{Vanishing dissipation limit to planar {E}uler shock for the
+  full compressible {N}avier--{S}tokes equations in {$\mathbb{R}^3$}}, 2026,
+  Preprint, arXiv:2611.21130.
+
+\end{thebibliography}

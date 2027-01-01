@@ -1,0 +1,505 @@
+\section{The shock from a cusp}\label{sec:cusp}
+
+Some letters have several meanings in this paper. They are distinguished by the type, by an index or by the section, as follows.
+\smallskip
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}l@{\quad}p{0.84\textwidth}@{}}
+\hline
+$C$ & $C,c_0,C_k$: constants; $\Cc$: the sound ray from the cusp; \textup{(C)}: the condition in Definition~\ref{def:C}\\
+$K$ & $K_P,K_Q$: coefficients in $\tilde X$; $\Ks$: a constant in this section; $\Ks_1,\Ks_2$: compact sets in Section~\ref{sec:open}; $\mathcal K,\mathcal K',\mathcal K_\mu$: solutions in Section~\ref{sec:density}\\
+$M$ & $M$: the space-time; $M_P,M_Q$: coefficients in $\tilde Y$; $\Ms$: a constant in this section\\
+$P$ & $P=G_+$: derivative of the metric; $\Pc$: the region outside the light cone of the cusp\\
+$R$ & $R_\pm$: Riemann invariants; $\Rc_\pm$: light rays from the cusp; $\mathsf R$: a translation in Section~\ref{sec:futures}, a radius in Section~\ref{sec:density}\\
+$S$ & $S$: the initial surface; $\Sc$: the right side of \eqref{eq:S}\\
+$W$ & $W$: the unknowns $(B,R_-,\tilde Y)$; an open set in the proof of Theorem~\ref{thm:B}\ref{B:sym}\\
+$\mu$ & $\mu_\pm$: the functions whose graphs are $\Rc_\pm$; $\mu$: the width of a pulse in Sections~\ref{sec:pulses} and~\ref{sec:density}\\
+$\nu$ & $\nu,\nu_V,\nu_W,\nu_P,\nu_Q$: slopes of characteristic lines in this section; $\nu_b$: a normal covector; $\nu,\nu'>0$: small numbers in Theorem~\ref{thm:C} and in Sections~\ref{sec:pulses} and~\ref{sec:density}\\
+\hline
+\end{tabular}
+\end{center}
+\medskip
+
+\subsection{Hypothesis and result}\label{sec:hyp}
+In this section we start from a solution that is given near a point $p_*$ of the orbit space, \emph{outside the open future light cone} of $p_*$, and construct the solution inside this cone. We use labels with $p_*=(0,0)$. Let
+\[
+\Pc=\{(a,b)\text{ near }0:\ b\le\mu_+(a)\text{ if }a\le0,\ b\le-\mu_-(a)\text{ if }a\ge0\},
+\]
+where $\Rc_+=\{b=\mu_+(a),a\le0\}$ and $\Rc_-=\{b=-\mu_-(a),a\ge0\}$ are the orbits of $\xi_+$ and $\xi_-$ that start at $p_*$: the light rays from $p_*$ to the right and to the left. Let $\hat U$ be a solution of \eqref{eq:VW} on $\Pc$ with $\Zs=\Ys=0$ that satisfies the constraints $E_{++}=E_{--}=0$. It is $C^\infty$ up to the boundary of $\Pc$, also at $p_*$. We assume $\hat A>0$ on $\Pc\setminus\{p_*\}$, $\hat B>0$, condition \eqref{eq:G} at $p_*$, and
+\begin{equation}\label{eq:cusp}
+\hat A=\hat A_a=0,\qquad\hat A_{aa}>0,\qquad\hat A_b<0\qquad\text{at }p_* .
+\end{equation}
+We call such a point a \emph{generic cusp}. An index $*$ denotes values at $p_*$. By \eqref{eq:Ab} $\hat A_b=-\frac12N_*B_*\tilde X_*$ there, and $\tilde X_*=X_*$. So $X_*>0$: the wave is compressive. Let $\beta=-\hat A_b(p_*)=\frac12N_*X_*B_*$. A constant multiple of the label $a$ makes $\hat A_{aa}(p_*)=6\beta$. Then
+\begin{equation}\label{eq:Ahat}
+\hat A=\beta(3a^2-b)+O(|a|^3+|ab|+b^2),\qquad\mu_\pm(a)=\beta\gamma_\pm^*|a|^3(1+O(a)) ,
+\end{equation}
+the second because $b$ solves $db/da=-A\gamma_\pm$ on $\Rc_\pm$. In particular $\mu_-'(a)/a^2$ is smooth and positive. On $\Rc_\pm$, by \eqref{eq:VW},
+\begin{equation}\label{eq:onrays}
+\frac{d\hat W}{da}=\hat\Psi+O(a^2),\qquad\frac{d\hat P}{da}=O(a^2)\ \text{on }\Rc_+,\qquad\frac{d\hat Q}{da}=O(a^2)\ \text{on }\Rc_- .
+\end{equation}
+
+\begin{theorem}[the shock from a generic cusp]\label{thm:cusp}
+There are a neighbourhood $\Nc$ of $p_*$ in the $(x^+,x^-)$-plane, a curve $\Sigma\subset\Nc$ from $p_*$ into the open future light cone of $p_*$, and an extension of the solution from $\Pc$ to $\Nc$ with the following properties.
+\begin{enumerate}
+\item\label{cusp:reg} Outside $\Sigma\cup\{p_*\}$ we have $G\in C^2$ and $\psi,\eps\in C^1$, and \eqref{eq:wave} to \eqref{eq:euler} and the constraints hold. Everything is $C^\infty$ outside $\Sigma\cup\Cc\cup\Rc_+\cup\Rc_-\cup\{p_*\}$, where $\Cc$ is the sound ray from $p_*$ along $L_-$; it lies between $\Sigma$ and $\Rc_-$.
+\item\label{cusp:shock} $\Sigma\setminus\{p_*\}$ is a $C^\infty$ timelike curve, and near each of its points the solution is $C^\infty$ on both sides up to $\Sigma$. $G$ and its first derivatives are continuous across $\Sigma$, the jump conditions \eqref{eq:RH} hold, and $\Lambda>1$.
+\item\label{cusp:size} Behind $\Sigma$ there are labels with $\Sigma=\{a=\sqrt b=y\}$. For $y\to0$
+\begin{equation}\label{eq:size}
+\begin{gathered}
+\delta=[R_+]=2X_*y+O(y^2),\qquad[R_-]=O(y^3),\\
+\hat a|_\Sigma=-y+O(y^2),\qquad\frac{dx^-|_\Sigma}{dy}=2yB_*\Upsilon'_*(1+O(y)).
+\end{gathered}
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+The rest of this section and Section~\ref{sec:spacetime} contain the proof. $C$ and $c_0>0$ denote constants that depend only on the hypothesis and may change from line to line; other dependences are shown. Two remarks on the hypothesis are useful.
+
+\emph{The mirror image.} The reflection $x\mapsto-x$ exchanges $a$ and $b$, $x^+$ and $x^-$, $P$ and $Q$, and takes $(R_+,R_-)$ to $(-R_-,-R_+)$. So shocks that move to the left are included.
+
+\emph{The coordinates $x^\pm$.} If $\Pc$ is small, the map $(x^+,x^-)$ is injective on $\Pc$, and its image contains all points near $(x^+_*,x^-_*)$ outside the open future light cone. Let $(a_1,b_1)\ne(a_2,b_2)$ have the same image, $a_1\le a_2$. The upper boundary of $\Pc$ is decreasing in $a$, so with a point $\Pc$ contains all points near $0$ that have smaller $a$ and $b$. If $b_1\le b_2$, one can go from the first point to the second in $\Pc$ with $a$ and $b$ increasing, and by \eqref{eq:xab} $x^+$ increases strictly, a contradiction. If $b_1>b_2$, go from $(a_1,b_1)$ down to $(a_1,b_2)$ and then to $(a_2,b_2)$. We get $\int B\Xi'db=\int A\Xi\,da>0$ and $\int B\Upsilon'db=\int A\Upsilon\,da$, the integrals over the two parts. This is impossible, because $\Upsilon'/\Xi'$ is smaller than $\Upsilon/\Xi$ by a fixed factor near $p_*$. The statement on the image follows as in the proof of Proposition~\ref{prop:spacetime}\ref{st:homeo}.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[>={Stealth[length=2mm]},scale=1.28]
+\fill[blue!6] (0,0) -- (3.3,3.3) -- (2.1,3.3) .. controls (1.15,2.0) .. (0,0) -- cycle;
+\fill[orange!22] (0,0) .. controls (1.15,2.0) .. (2.1,3.3) -- (-1.75,3.3) -- (0,0) -- cycle;
+\fill[gray!12] (0,0) -- (-1.75,3.3) -- (-3.3,3.3) -- cycle;
+\begin{scope}
+\clip (-3.3,-1.2) rectangle (3.3,3.3);
+\draw[densely dashed] (-3.3,3.3) -- (0,0) -- (3.3,3.3);
+\draw[gray!85!black,thin] (1.9,-1.2) -- (-2.6,3.3);
+\draw[gray!85!black,thin] (3.05,-1.2) -- (-1.45,3.3);
+\draw[gray!85!black,thin] (-1.9,-1.2) -- (2.6,3.3);
+\draw[gray!85!black,thin] (-3.05,-1.2) -- (1.45,3.3);
+\foreach \x in {-3.0,-2.3,-1.6,-1.15,-0.98}
+ {\draw[blue!55!black,very thin] (\x,-1.2) -- ({\x+1.2*0.75},0) ;}
+\draw[blue!55!black,very thin] (-2.1,0) -- (0.27,3.3);
+\draw[blue!55!black,very thin] (-1.4,0) -- (1.13,3.3);
+\draw[blue!55!black,very thin] (-0.7,0) -- (1.282,2.153);
+\draw[blue!55!black,very thin] (-0.25,0) -- (0.569,0.986);
+\draw[blue!55!black,very thin] (-0.08,0) -- (0.313,0.543);
+\foreach \x/\u/\v in {-0.35/0.781/1.349,0.15/1.445/2.392,0.8/2.3/3.3}
+ {\draw[blue!55!black,very thin] (\x,-1.2) -- (\u,\v);}
+\end{scope}
+\draw[very thick] (0,0) .. controls (1.15,2.0) .. (2.1,3.3) node[above] {$\Sigma$};
+\draw[thick,blue!60!black] (0,0) -- (-1.75,3.3) node[above] {$\Cc$};
+\node[above] at (3.3,3.3) {$\Rc_+$};
+\node[above] at (-3.3,3.3) {$\Rc_-$};
+\fill (0,0) circle (1.5pt);
+\node[fill=white,inner sep=1pt] at (0.3,-0.25) {$p_*$};
+\node[fill=blue!6,inner sep=1.2pt] at (2.62,2.98) {I};
+\node[fill=orange!22,inner sep=1.2pt] at (-0.55,2.85) {II};
+\node[fill=gray!12,inner sep=1.2pt] at (-2.1,3.05) {III};
+\node[below] at (3.1,-1.15) {$P$};
+\node[below] at (-3.1,-1.15) {$Q$};
+\draw[->] (4.1,-1.0) -- (4.1,-0.2) node[above] {$t$};
+\draw[->] (4.1,-1.0) -- (4.9,-1.0) node[right] {$x$};
+\end{tikzpicture}
+\caption{The orbit space near a cusp $p_*$ (not to scale). Dashed: the light rays $\Rc_\pm$ from $p_*$. The shock $\Sigma$ and the sound ray $\Cc$ divide the future light cone into the sectors I, II, III. Outside the cone the solution is given. Blue: sound rays of the family that runs into the shock, from both sides. Grey: light rays; the derivatives $P=G_+$ of the metric are carried along the rays to the left, from I to III, and $Q=G_-$ along those to the right, from III to I.}\label{fig:sectors}
+\end{figure}
+
+\subsection{Sectors and coordinates}\label{sec:sectors}
+The future light cone of $p_*$ is divided into three sectors: I between $\Rc_+$ and $\Sigma$, ahead of the shock; II between $\Sigma$ and $\Cc$; III between $\Cc$ and $\Rc_-$; see Figure~\ref{fig:sectors}. In II and III the label $a$ is continued from the left, and in III also $b$. In II the label $b=y^2\ge0$ is chosen such that $\Sigma$ is $a=y$. In I both labels are continued from the right.
+
+\emph{Unknown functions on the shock.} Let $\uu=(e,\chi,q,\pp,\vv,\yy)$ be functions of $y\in[0,y_0]$ with the meaning
+\begin{gather*}
+B=B_*(1+e),\qquad R_-=R_{-*}+\vv,\qquad\tilde Y=\tilde Y_*+\yy\qquad\text{behind }\Sigma,\\
+\chi_b=1+\chi,\qquad\hat a|_\Sigma=\sigma(y)=-y(1+q),
+\end{gather*}
+and $\pp=Dq$, where $D=y\frac d{dy}$. So $W_d:=(B_*(1+e),R_{-*}+\vv,\tilde Y_*+\yy)$ is $W$ behind $\Sigma$, and $\sigma'=-(1+q+\pp)$.
+
+In each sector we use coordinates $(s,\tau)$, and $Z=s\partial_s+\tau\partial_\tau$ is the generator of dilations. \emph{The lines $\Sigma$, $\Cc$, $\Rc_\pm$ are $s=\tau$, $s=0$ or $\tau=0$, so $Z$ is tangent to all of them.}
+
+\step{Sector II:} $(s,\tau)=(a,y)$ with $0\le y\le a$. Here $\partial_b=\frac1{2y}\partial_y$, and \eqref{eq:VW} is
+\begin{equation}\label{eq:II}
+V_y=2y\Phi,\quad W_a=\Psi,\quad\Big(\partial_a-\frac{A\gamma_-}{2y}\partial_y\Big)P=A\Pi_P,\quad\Big(\partial_a-\frac{A\gamma_+}{2y}\partial_y\Big)Q=A\Pi_Q .
+\end{equation}
+
+\step{Sector I:} $(s,\tau)=(\eta,\zeta)$ with $0\le\zeta\le\eta$. The coordinate $\zeta$ is constant on light rays to the right and equal to $y$ where the ray leaves $\Sigma$. Let
+\begin{equation}\label{eq:mm}
+\mm(y)=\Big[(1+\chi)B\Upsilon'+\frac{\sigma'A\Upsilon}{2y}\Big]_{\Sigma,\text{ ahead}},\qquad x^-(\zeta)=x^-_*+\int_0^\zeta2\zeta'\mm(\zeta')\,d\zeta' .
+\end{equation}
+Here $2y\,\mm$ is the derivative of $x^-$ along $\Sigma$. We fix $\phi\in C^\infty(\RR)$ with $\phi=0$ on $(-\infty,\frac12]$ and $\phi=1$ on $[\frac34,\infty)$, and define $\eta$ by
+\begin{equation}\label{eq:eta}
+a=-\eta\,\mathsf g(\eta,\zeta),\qquad\mathsf g=1+\phi(\zeta/\eta)\,q(\zeta) .
+\end{equation}
+So $\Sigma=\{\eta=\zeta\}$, where $a=\sigma(\zeta)$, and $\Rc_+=\{\zeta=0\}$, where $a=-\eta$. The coordinates at $(\eta,\zeta)$ use only the values of $\uu$ at $\zeta$; if one put $a=\sigma(\eta)$, they would use later ones. With $\kk=-a_\eta=1+q\,(\phi-\frac\zeta\eta\phi')$ and $\omega=\frac1{\kk}\big(\frac\eta\zeta\phi\,\pp(\zeta)+\phi'q(\zeta)\big)$ the vector fields
+\begin{equation}\label{eq:TE}
+\Ts=-\frac1{\kk}\,\partial_\eta,\qquad\Es=\frac1{2\zeta\mm(\zeta)}(\partial_\zeta-\omega\partial_\eta)
+\end{equation}
+are $\partial_a$ at fixed $x^-$ and $\partial_{x^-}$ at fixed $a$. They commute. We have $\omega=0$ for $\zeta\le\frac12\eta$ and $|\omega|\le C(|q|+|\pp|)(\zeta)$. Let
+\begin{equation}\label{eq:dabI}
+\partial_b:=B\Upsilon'\,\Es,\qquad\partial_a:=\Ts+A\Upsilon\,\Es .
+\end{equation}
+Then $\xi_+=\Ts$ and $\xi_-=\Ts+A(\gamma_+-\gamma_-)B\Upsilon'\Es$, and \eqref{eq:VW} becomes
+\begin{equation}\label{eq:I}
+\begin{aligned}
+(\partial_\zeta-\omega\partial_\eta)V&=\frac{2\zeta\mm}{B\Upsilon'}\Phi,&\partial_\eta Q&=-\kk A\Pi_Q,\\
+\Big(\partial_\eta-\frac{\nu_W}\zeta\partial_\zeta\Big)W&=-\frac{\kk\Psi}{1+\omega\nu_W^0/\zeta},&\Big(\partial_\eta-\frac{\nu_P}\zeta\partial_\zeta\Big)P&=-\frac{\kk A\Pi_P}{1+\omega\nu_P^0/\zeta},
+\end{aligned}
+\end{equation}
+with $\nu_W^0=\kk\frac{A\Upsilon}{2\mm}$, $\nu_P^0=\kk\frac{A(\gamma_+-\gamma_-)B\Upsilon'}{2\mm}$ and $\nu_i=\nu_i^0/(1+\omega\nu_i^0/\zeta)$. Since $\nu_i^0=O(\eta^2)$, and $\omega\ne0$ only where $\zeta\ge\frac12\eta$, we have $\omega\nu_i^0/\zeta=O(\eta)$.
+
+\step{Sector III:} $(s,\tau)=(\rho,\varrho)$ with $\rho,\varrho\ge0$. Here $b=-\mu_-(\varrho)$, and $\rho$ is constant on light rays to the left and equal to $a$ where the ray leaves $\Cc$. So $\Cc=\{\varrho=0\}$ and $\Rc_-=\{\rho=0\}$. The label $a=\ab(\rho,\varrho)$ is an unknown function. Let $\As=A/\ab^2$ and $h(\rho)=(\As\Xi)(\rho,0)$. As $x^+_a=A\Xi$ at fixed $b$ and $x^+$ depends only on $\rho$, we have $\frac{dx^+}{d\rho}=\rho^2h(\rho)$ and
+\begin{equation}\label{eq:ab}
+\ab_\rho=\frac{\rho^2h(\rho)}{\ab^2\As\Xi},\quad\text{that is,}\quad\ab^3=\varrho^3+\int_0^\rho3\rho'^2\,\frac{h(\rho')}{(\As\Xi)(\rho',\varrho)}\,d\rho' .
+\end{equation}
+Let $\Es_+=\frac1{\rho^2h(\rho)}\partial_\rho$ and
+\begin{equation}\label{eq:dabIII}
+\partial_a:=A\Xi\,\Es_+,\qquad\partial_b:=-\frac1{\mu_-'(\varrho)}\partial_\varrho+B\Xi'\Es_+ .
+\end{equation}
+Then $\xi_-=\frac{A\gamma_-}{\mu_-'(\varrho)}\partial_\varrho$. With $\mathsf b=\rho^2h(\rho)\gamma_-/\Xi$, $\nu_V=\mathsf b\varrho^2/(\rho^2\mu'_-(\varrho))$ and $\nu_Q=\nu_V\frac{\gamma_+}{\gamma_+-\gamma_-}$, \eqref{eq:VW} becomes
+\begin{equation}\label{eq:III}
+\begin{aligned}
+\Big(\partial_\rho-\frac{\rho^2\nu_V}{\varrho^2}\partial_\varrho\Big)(R_+,\tilde X,G,x^-)&=\mathsf b\,\Phi,&\Big(\partial_\rho-\frac{\rho^2\nu_V}{\varrho^2}\partial_\varrho\Big)\As&=\frac{\mathsf b}{\ab^2}\Phi_A,\\
+W_\rho=\ab_\rho\Psi,\qquad P_\varrho&=\frac{\mu_-'(\varrho)}{\gamma_-}\Pi_P,&\Big(\partial_\rho-\frac{\rho^2\nu_Q}{\varrho^2}\partial_\varrho\Big)Q&=-\frac{\mathsf b\,\Pi_Q}{\gamma_+-\gamma_-}.
+\end{aligned}
+\end{equation}
+Here $\Phi_A$ is the component of $\Phi$ for $A$, and the components of $\Phi$ for $R_+,\tilde X,G,x^-$ are meant in the first equation. The equation for $\As$ uses that $a$ is constant along $\partial_b$; that this and \eqref{eq:ab} are consistent is part of Section~\ref{sec:solves}. \emph{Nothing is divided by $A$.} The function $\nu_V$ is a smooth positive function of $(\varrho,h(\rho),U)$, and $\nu_V=\frac{3\beta\gamma_-}{3\beta\gamma_-}=1$ at $p_*$.
+
+\subsection{Initial values and a time function}\label{sec:timefunction}
+The following table gives for each unknown the line on which its value is prescribed. All equations are solved from there to the future.
+\smallskip
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}c@{\quad}l@{\quad}l@{\quad}l@{}}
+\hline
+& I & II & III\\
+\hline
+$V$ & $\Rc_+$: $\hat V$ at $a=-\eta\,\mathsf g$ & $\Cc$: from III, $A=a^2\As(a,0)$ & $\Rc_-$: $\hat V$, $\As=\hat A(\Rc_-(\varrho))/\varrho^2$\\
+$W$ & $\Rc_+$: $\hat W$ & $\Sigma$: $W_d(y)$ & $\Rc_-$: $\hat W$\\
+$P$ & $\Rc_+$: $\hat P$ & $\Sigma$: from I & $\Cc$: from II\\
+$Q$ & $\Sigma$: from II & $\Cc$: from III & $\Rc_-$: $\hat Q$\\
+\hline
+\end{tabular}
+\end{center}
+\smallskip
+
+\noindent Here $\Rc_\pm(a)$ denotes the point of $\Rc_\pm$ with the label $a$.
+
+We fix $\vs\in(\gamma_-^*,\gamma_+^*)$ and let
+\begin{equation}\label{eq:hh}
+\begin{gathered}
+\hh_{\rm I}=\zeta^2+(\gamma_+^*-\vs)\beta\eta(\eta^2-\zeta^2),\qquad\hh_{\rm II}=y^2+\vs\beta a(a^2-y^2),\\
+\hh_{\rm III}=\beta\big(\vs\rho^3+(\vs-\gamma_-^*)\varrho^3\big).
+\end{gathered}
+\end{equation}
+These functions agree on $\Cc$, and on $\Sigma$ both are $y^2$. The domain is $\{\hh\le y_0^2\}$ in each sector. In it
+\begin{equation}\label{eq:hhsize}
+c_0(\tau^2+s^3)\le\hh\le C(\tau^2+s^3)\ \text{in I, II},\qquad c_0(\tau^3+s^3)\le\hh\le C(\tau^3+s^3)\ \text{in III},
+\end{equation}
+so $s,\tau\le C\hh^{1/3}\le Cy_0^{2/3}$. In I and II we have $\tau\leq s$ and $\hh\ge\tau^2$. So a value of $\uu$ at $\zeta$ or $y$ is used only at points with $\hh\ge\zeta^2$ or $\hh\ge y^2$.
+
+\subsection{Transport equations}\label{sec:transport}
+Let $m=2$ in I and II and $m=3$ in III. The equations for $W,P$ in I, for $P,Q$ in II and for $(R_+,\tilde X,G,x^-),\As,Q$ in III have the form $\Ds f=f_1$ with
+\begin{equation}\label{eq:Ds}
+\Ds=\partial_s-\nu\,\Ts_m,\qquad\Ts_m=\tau^{1-m}\partial_\tau,\qquad c_0s^2\le\nu\le Cs^2 .
+\end{equation}
+
+\begin{lemma}\label{lem:transport}
+\begin{enumerate}
+\item\label{tr:orbit} Let $s_1$ be the largest value of $s$ on an orbit of $\Ds$. Then $\tau^m+s^3\ge c_0s_1^3$ on it, and $\int\frac{s^2ds}{\tau^m+s^3}\le C$ along it.
+\item\label{tr:T} $\Ts_mf=\dfrac{Zf-s\,\Ds f}{\tau^m+s\nu}$.
+\item\label{tr:comm} If $\Ds f=f_1$, then for $k\ge1$
+\[
+\Ds Z^kf=(Z+1)^kf_1+\sum_{j=1}^k\tbinom kj(Z^j\nu)\,\Ts_m(Z+1-m)^{k-j}f+\nu\,\Ts_m\big[(Z+1-m)^k-Z^k\big]f .
+\]
+\item\label{tr:diff} If $\Ds f=f_1$ and $\Ds'f'=f'_1$, then $\Ds(f-f')=f_1-f_1'+(\nu-\nu')\Ts_mf'$.
+\item\label{tr:time} Let the coefficients in \eqref{eq:II}, \eqref{eq:I}, \eqref{eq:III} differ little from their values for $\uu=0$, $U=U_*$, $\As=\beta(3-\tau^2/s^2)$ in I and II, $\As=3\beta$ in III, as in \eqref{eq:small} below, and let $y_0$ be small. Then $\hh$ increases to the future along all characteristic lines, with $d\hh\ge c_0s^2|ds|$ on those of the form \eqref{eq:Ds} and on the lines $\tau=\mathrm{const}$, and with $d\hh\ge c_0\tau^{m-1}|d\tau|$ on the others. Traced to the past, each line stays in its sector and in $\{\hh\le y_0^2\}$ until it reaches the line where the table prescribes the unknown. If $\Delta$ is the length of a line in the parameter $s$ or $\tau$ up to a point with the value $\hh$, then
+\begin{equation}\label{eq:Delta}
+\Delta\le C\hh^{1/3},\qquad\int e^{\Ls\hh}\,|ds|\ \text{or}\ \int e^{\Ls\hh}\,|d\tau|\ \le\ C\min(\hh^{1/3},\Ls^{-1/3})\,e^{\Ls\hh}\quad(\Ls\ge1),
+\end{equation}
+where $\hh$ on the right is the value at the end.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\ref{tr:orbit} On the orbit $\frac{d\tau^m}{ds}=-m\nu$, so $\tau^m(s)\ge\int_s^{s_1}m\nu\ge c_0(s_1^3-s^3)$. \ref{tr:T} $Zf=s\partial_sf+\tau^m\Ts_mf=s\Ds f+(s\nu+\tau^m)\Ts_mf$. \ref{tr:comm} $Z\partial_s=\partial_s(Z-1)$ and $Z\Ts_m=\Ts_m(Z-m)$, so $(Z+1)^k\partial_sf=\partial_sZ^kf$ and $(Z+1)^k(\nu\Ts_mf)=\sum_j\binom kj(Z^j\nu)\Ts_m(Z+1-m)^{k-j}f$. \ref{tr:diff} is clear.
+
+\ref{tr:time} With $A_0=\beta(3s^2-\tau^2)\ge2\beta s^2$ and $\gamma_\pm=\gamma_\pm^*$ one finds at the reference values the following directions to the future and derivatives of $\hh$.
+\begin{center}
+\renewcommand{\arraystretch}{1.42}
+\begin{tabular}{@{}c@{\quad}c@{\quad}l@{\quad}l@{}}
+\hline
+& unknown & direction to the future & $d\hh$\\
+\hline
+I & $V$ & $\partial_\zeta$ & $2\zeta(1-(\gamma_+-\vs)\beta\eta)$\\
+& $Q$ & $\partial_\eta$ & $(\gamma_+-\vs)A_0$\\
+& $W$ & $-\partial_\eta+\frac{\gamma_+A_0}{2\zeta}\partial_\zeta$ & $\vs A_0\,(1+O(\eta))$\\
+& $P$ & $-\partial_\eta+\frac{(\gamma_+-\gamma_-)A_0}{2\zeta}\partial_\zeta$ & $(\vs-\gamma_-)A_0\,(1+O(\eta))$\\
+\hline
+II & $V$ & $\partial_y$ & $2y(1-\vs\beta a)$\\
+& $W$ & $\partial_a$ & $\vs A_0$\\
+& $P$ & $\partial_a-\frac{\gamma_-A_0}{2y}\partial_y$ & $(\vs-\gamma_-)A_0\,(1+O(a))$\\
+& $Q$ & $-\partial_a+\frac{\gamma_+A_0}{2y}\partial_y$ & $(\gamma_+-\vs)A_0\,(1+O(a))$\\
+\hline
+III & $V$ & $\partial_\rho-\frac{\rho^2}{\varrho^2}\partial_\varrho$ & $3\beta\gamma_-\rho^2$\\
+& $W$ & $\partial_\rho$ & $3\beta\vs\rho^2$\\
+& $P$ & $\partial_\varrho$ & $3\beta(\vs-\gamma_-)\varrho^2$\\
+& $Q$ & $\partial_\rho-\frac{\gamma_+}{\gamma_+-\gamma_-}\frac{\rho^2}{\varrho^2}\partial_\varrho$ & $3\beta\gamma_-\frac{\gamma_+-\vs}{\gamma_+-\gamma_-}\rho^2$\\
+\hline
+\end{tabular}
+\end{center}
+All entries are positive multiples of $s^2$ or $\tau^{m-1}$, with a margin, so small relative changes of the coefficients do not matter. In I the line of $V$ has the direction $\partial_\zeta-\omega\partial_\eta$, where $\omega$ is small and $0$ for $\zeta<\frac12\eta$; the change of $d\hh$ is at most $C|\omega|\eta^2$.
+
+Now follow the lines to the past. For $W,P$ in I and for $Q$ in II, $\tau$ goes monotonically to $0$ after a finite parameter length by \ref{tr:orbit}; for $V,Q$ in III, $\rho$ goes to $0$. For $P$ in II, $a$ decreases and $y$ increases until $\Sigma$ is reached. For $V$ in I, $|\omega|<1$, so $\eta-\zeta$ increases to the past, and the line reaches $\zeta=0$ without meeting $\Sigma$. The other lines are coordinate lines. If the parameter of a line runs over $[r_0,r_0+\Delta]$, $r_0\ge0$, then $\int r^2dr\ge\frac13\Delta^3$ and $\int r\,dr\ge\frac12\Delta^2$. So $\Delta^3\le C(\hh_{\rm end}-\hh_{\rm start})$. The same argument from any point of the line on gives $\hh_{\rm end}-\hh\ge c_0(\text{distance})^3$, and with it \eqref{eq:Delta}.
+\end{proof}
+
+For $V$ in I, with $\Ds_V=\partial_\zeta-\omega\partial_\eta$, one has in the same way
+\begin{equation}\label{eq:DV}
+\partial_\eta f=\frac{Zf-\zeta\Ds_Vf}{\eta+\zeta\omega},\qquad\Ds_VZ^kf=(Z+1)^k\Ds_Vf+\sum_{j=1}^k\tbinom kj(Z^j\omega)\,\partial_\eta Z^{k-j}f .
+\end{equation}
+For the equations $\partial_sf=f_1$ or $\partial_\tau f=f_1$ one has $\partial_sZ^kf=(Z+1)^kf_1$ or $\partial_\tau Z^kf=(Z+1)^kf_1$.
+
+\subsection{The iteration}\label{sec:iteration}
+We start with $\uu_0=0$. All components of $U_0$ have their values at $p_*$, except that $\As=\beta(3-\tau^2/s^2)$ in I and II, $\As=3\beta$ in III, and $\ab=(\rho^3+\varrho^3)^{1/3}$. Here $\As:=A/s^2$ in I and II. The functions $x^\pm$ do not enter the right sides and are computed at the end.
+
+\step{Step $U$.} $U_{n+1}$ solves the linear equations \eqref{eq:II}, \eqref{eq:I}, \eqref{eq:ab}, \eqref{eq:III}, in which all coefficients, all right sides and $\mm,\omega,\kk,h$ are computed from $(\uu_n,U_n)$, with the initial values of the table, $W_d=W_d(\uu_n)$, and $\hat V$ at $a=-\eta\,\mathsf g_n$. The order is: $V,W,P$ in I; $W,P$ in II; $V,W,\ab,Q,P$ in III; $V,Q$ in II; $Q$ in I. There is no loop, since $P$ runs through I, II, III and $V,Q$ run through III, II and, for $Q$, I.
+
+\step{Step $\uu$.} For a function $\varphi$ on II let $\av\varphi(y)=\int_0^12\alpha\,\varphi(y,\alpha y)\,d\alpha$, and for a function of $y$ let $\av\varphi=\int_0^12\alpha\,\varphi(\alpha y)\,d\alpha$. On $\Sigma$ a hat denotes values of $U_{n+1}$ in I at $(y,y)$; without a hat they are the values behind, with $W=W_d(\uu_n)$. Everything on the right of \eqref{eq:quot} and \eqref{eq:map} is computed from $\uu=\uu_n$ and $U=U_{n+1}$. Let
+\begin{equation}\label{eq:quot}
+\begin{aligned}
+\As_\Sigma&=\As^{\rm III}(y,0)+\av{\Phi_A},\qquad\dd=\frac{R_+^{\rm III}(y,0)-\hat R_+}y+y\av{BF_+},\qquad\delta=y\,\dd,\\
+\hat{\As}_\Sigma&=y^{-2}\big(\hat A(\Rc_+(\sigma(y)))+f_A(y,y)\big),\qquad\Ds_Vf_A=\frac{2\zeta\mm}{B\Upsilon'}\Phi_A,\quad f_A|_{\zeta=0}=0 .
+\end{aligned}
+\end{equation}
+For a fixed point these are $A/y^2$ behind, $[R_+]/y$, and $\hat A/y^2$. In $\dd$ the value $\hat R_+$ on $\Sigma$ is divided by $y$, so it is needed up to $O(y^2)$. A function of $a$ alone is annihilated by $\Ds_V$. So the equation for $R_+$ in I and its initial value give at every step
+\begin{equation}\label{eq:fR}
+R_+=\hat R_+\big(\Rc_+(-\eta\,\mathsf g)\big)+f_R\ \text{ in I},\qquad\Ds_Vf_R=2\zeta\varphi_R,\quad\varphi_R=\frac{\mm F_+}{\Upsilon'},\quad f_R|_{\zeta=0}=0 .
+\end{equation}
+The function $a\mapsto\hat R_+(\Rc_+(a))$ is smooth with derivative $X_*$ at $a=0$, because $\xi_+R_+=X-A\gamma_+BF_+$. On $\Sigma$ we have $-\eta\,\mathsf g=\sigma(y)=-y(1+q)$. So there, with a fixed $C^\infty$ function $\mathsf S_+$,
+\begin{equation}\label{eq:Rhatquot}
+\frac{\hat R_+-R_{+*}}y=-X_*(1+q)+y(1+q)^2\,\mathsf S_+\big(y(1+q)\big)+\frac{f_R(y,y)}y .
+\end{equation}
+With $E_0,\dots,E_3$ at $(\delta,\hat\eps)$ let $\uu_{n+1}=\uu^+$, where
+\begin{equation}\label{eq:map}
+\begin{aligned}
+1+e^+&=\frac{\As_\Sigma}{2B_*\dd E_1},\qquad1+\chi^+=\frac{B_*(1+e^+)}{\hat BE_3},\qquad R_{-*}+\vv^+=\hat R_-+\delta^3E_0,\\
+q^+(y)&=\int_0^1\alpha^{5/2}\ff(\alpha y)\,d\alpha,\qquad\ff=\tfrac52q-1+\frac{2(1+\chi)\hat B\dd E_2}{\hat{\As}_\Sigma},\qquad\pp^+=-\tfrac72q^++\ff,\\
+\tilde Y_*+\yy^+&=(1+\chi)\hat Y-(1+\chi)\hat B\delta E_2\hat F_--B\delta E_1F_-+\mathsf t-(M_PP+M_QQ).
+\end{aligned}
+\end{equation}
+Here $\mathsf t=\delta^2(3E_0+\delta\,\partial_\delta E_0)\,\dot\delta+\delta^3\,\partial_{\hat\eps}E_0\,\dot\eps$ with
+\[
+\dot\sigma=-\frac{(1+\chi)\hat B\dd E_2}{y\hat{\As}_\Sigma},\qquad\dot\delta=\frac X{2y}+BF_+-\dot\sigma\hat X-(1+\chi)\hat B\hat F_+,\qquad\dot\eps=\dot\sigma\hat\eps_a+(1+\chi)\hat\eps_b ,
+\]
+where $X=\tilde X+A(K_PP+K_QQ)$, $\hat\eps_a=\frac{\hat w}{\hat c}\hat\ell_a$, $\hat\eps_b=\frac{\hat w}{\hat c}\hat\ell_b$, and $\hat\ell_a,\hat\ell_b$ are the expressions in the proof of Lemma~\ref{lem:labels}\ref{lab:a}. So $\mathsf t$ is the derivative of $\delta^3E_0$ with respect to $b=y^2$ along $\Sigma$, written without derivatives of unknowns, and $\mathsf t$ is $y$ times a smooth function of $y$, $\uu$ and the values on $\Sigma$. As $y^{7/2}q^+=\int_0^y\tau^{5/2}\ff\,d\tau$, we have $\pp^+=Dq^+$. So $\pp_n=Dq_n$ for all $n$, as \eqref{eq:eta} and \eqref{eq:TE} require.
+
+\subsection{First bounds}\label{sec:firstbounds}
+We call the following unknowns \emph{primary}: in I $V$ (without $A$), $W,P,Q$; in II $V$ (without $A$), $P,Q$; in III $V$ with $\As$ in place of $A$, $W,P,Q$. The others are $W$ in II, $\As$ in I and II, and $\ln\ab$ in III. For constants $1\ll\Ks\ll\Ms$ let
+\[
+|\uu|_*=\max\big(|e|,|\chi|,\tfrac32|q|,\Ks^{-1}|\pp|,\Ks|\vv|,\Ks^{-1}|\yy|\big).
+\]
+$\Ks$ is chosen first, then $\Ms$, then $y_0$. The letter $\sm$ stands for functions that are at most $C(\Ks)y_0^{1/2}$ in absolute value.
+
+\step{Step 1.} \emph{For all $n$: $\uu_n(0)=0$, and $|\uu_n(y)|_*\le\frac12y^{1/2}$, $|D\uu_n(y)|_*\le\frac12y^{1/2}$ for $0<y\le y_0$. For primary $f$ we have $|f-f_*|+|Zf|\le C\hh^{1/3}$, and $\le C\eta$ for $V$ in I. Moreover}
+\begin{equation}\label{eq:small}
+W_{\rm II}-W_*,\ ZW_{\rm II},\ \As-\beta\Big(3-\frac{\tau^2}{s^2}\Big),\ Z\As\ \text{in I and II},\ \ln\frac{\ab^3}{\rho^3+\varrho^3},\ Z\ln\frac{\ab^3}{\rho^3+\varrho^3}\quad\text{are }\sm .
+\end{equation}
+
+\emph{Proof.} We use induction on $n$. For $n=0$ the statement is clear. Let it hold for $n$. Then the assumptions of Lemma~\ref{lem:transport}\ref{tr:time} hold. The functions $\nu/s^2$, $\mathsf b/\rho^2$ and $Z$ of them are bounded, $\omega$ and $Z\omega$ are $\sm$, and $\mm=B_*\Upsilon_*'(1+\sm)$.
+
+\emph{Primary unknowns.} On $\Rc_\pm$ the initial values are smooth functions of $a$, so $|f-f_*|+|Zf|\le C\hh^{1/3}$ there. In I the function $\hat V(\Rc_+(-\eta\,\mathsf g_n))$ has this property in the whole sector and is annihilated by $\Ds_V$. Since $\hh$ increases to the future, initial values from another sector satisfy the same bound at the later point. The right sides $f_1$ are bounded, and so are $Zf_1$. So \eqref{eq:Delta} gives $|f-f_*|\le C\hh^{1/3}$. By Lemma~\ref{lem:transport}\ref{tr:T}, \ref{tr:comm} with $k=1$, $|\Ds Zf|\le C+\frac{Cs^2}{\tau^m+s^3}(|Zf|+s)$. With Lemma~\ref{lem:transport}\ref{tr:orbit} and Gronwall's inequality $|Zf|\le C\hh^{1/3}$. For $V$ in I we use \eqref{eq:DV}. The extra term is at most $C|Z\omega|(|Zf|+\zeta)/\eta$ and is $0$ for $\zeta<\frac12\eta$, and $\int_{\eta/2}^\eta d\zeta/\eta$ is bounded. As the right side is $O(\zeta)$ and the initial value is $V_*+O(\eta)$, this gives the bound $C\eta$. So $\partial_\eta V$ is bounded in I.
+
+\emph{The others.} $W_{\rm II}=W_d(y)+\int_y^a\Psi$, and $Z$ of it is $DW_d(y)+O(a)$. In I we have $\hat A(\Rc_+(-\eta\mathsf g))=3\beta\eta^2(1+\sm)$, and the remaining part $f_A$ of $A$, which is defined in \eqref{eq:quot}, here with $U_n$ on the right, is estimated in \eqref{eq:fAR}. In II $A=a^2\As^{\rm III}(a,0)+\int_0^y2y'\Phi_A\,dy'$ with $\Phi_A=-\beta+\sm$. For $\ab$ we use \eqref{eq:ab}. $Z$ of these quantities is estimated in the same way.
+
+\emph{The functions $f_A$ and $f_R$.} Let $\varphi_A=\frac{\mm\Phi_A}{B\Upsilon'}$, so $\Ds_Vf_A=2\zeta\varphi_A$. If $\Ds_Vf=2\zeta\varphi$ and $f=0$ at $\zeta=0$, then by \eqref{eq:DV}, as $(Z-1)(\zeta\varphi)=\zeta Z\varphi$,
+\[
+\Ds_V(Z-2)f=2\zeta Z\varphi+(Z\omega)\,\partial_\eta f,\qquad\partial_\eta f=\frac{(Z-2)f+2(f-\zeta^2\varphi)}{\eta+\zeta\omega} .
+\]
+On a line of $\Ds_V$, $\eta$ is constant up to a factor near $1$. $\omega$ and $Z\omega$ are $\sm$ and vanish for $\zeta<\frac12\eta$. The functions $\varphi_R$ and $Z\varphi_R$ are bounded, and $\varphi_A+\beta$ and $Z\varphi_A$ are $\sm$. Integration from $\zeta=0$ gives first $f$ and then, with Gronwall's inequality, $(Z-2)f$:
+\begin{equation}\label{eq:fAR}
+\begin{gathered}
+|f_R|+|Zf_R|\le C\zeta^2,\qquad|\partial_\eta f_R|\le C\frac{\zeta^2}\eta,\\
+f_A=-\beta\zeta^2(1+\sm),\qquad(Z-2)f_A=\sm\cdot\zeta^2,\qquad\partial_\eta f_A=\sm\cdot\frac{\zeta^2}\eta .
+\end{gathered}
+\end{equation}
+This holds for $f_A$ computed with $U_n$, as used here, and then also with $U_{n+1}$, as used in \eqref{eq:quot}.
+
+\emph{The two values of $R_+$ in $\dd$.} On $\Cc$, let $\rr=(\rho^3+\varrho^3)^{1/3}$ and $f=R_+-R_{+*}-X_*\rr$ in III. Then $\Ds\rr=\rho^2(1-\nu_V)/\rr^2$. Here $\nu_V$ is a smooth function of $\varrho$, of primary quantities and of $h(\rho)=(\As\Xi)(\rho,0)$, which is a primary quantity on $\Cc$, and $\nu_V=1$ at $p_*$. So the induction hypothesis gives $|\nu_V-1|+|Z\nu_V|\le C\hh^{1/3}\le C\rr$. As $\Ds R_+=O(\rho^2)$, also after $Z$, both $\Ds f$ and $(Z+1)\Ds f$ are at most $C\rho^2/\rr$. On $\Rc_-$, $f$ and $Zf$ are $O(\varrho^2)$, since $\frac d{da}\hat R_+=\hat X-\hat A\hat\gamma_-\hat B\hat F_+=X_*+O(a)$ along $\Rc_-$. On an orbit $\rr$ is comparable to its value $\rr_1$ at the end, and $\rho\le C\rr_1$, so $\int\rho^2\rr^{-1}d\rho\le C\rr_1^2$. By Lemma~\ref{lem:transport}\ref{tr:comm}, \ref{tr:T} $\Ds Zf=(Z+1)\Ds f+O(\rho^2)\Ts_3f$ with $|\Ts_3f|\le C(|Zf|+\rho|\Ds f|)/\rr^3$. So Lemma~\ref{lem:transport}\ref{tr:orbit} and Gronwall's inequality give $|f|+|Zf|\le C\rr^2$, and
+\begin{equation}\label{eq:RonC}
+\frac{R_+^{\rm III}(y,0)-R_{+*}}y=X_*+O(y),\qquad D\Big(\frac{R_+^{\rm III}(y,0)-R_{+*}}y\Big)=O(y).
+\end{equation}
+On $\Sigma$, $D$ of $y^{-1}f_R(y,y)$ is $y^{-1}(Zf_R-f_R)(y,y)$. So by \eqref{eq:Rhatquot} and \eqref{eq:fAR}
+\begin{equation}\label{eq:RonSigma}
+\frac{\hat R_+-R_{+*}}y=-X_*(1+q)+O(y),\qquad D\Big(\frac{\hat R_+-R_{+*}}y\Big)=-X_*Dq+O(y).
+\end{equation}
+Hence $\dd=X_*(2+q)+O(y)$ and $D\dd=X_*Dq+O(y)$.
+
+\emph{The functions $\uu_{n+1}$.} We insert these bounds in \eqref{eq:quot} and \eqref{eq:map} and compare with the \emph{frozen map}, in which every primary quantity is replaced by its value at $p_*$, $E_1=E_2=\frac{N_*}4$, $E_3=1$, and terms with a factor $y$ are dropped. Since $\Phi_A=-\frac12NB\tilde X+O(A)$ and $\beta=\frac12N_*X_*B_*$, we get with $c_1=\partial_{R_-}(-\frac12NB\tilde X)_*$ for the frozen map
+\begin{equation}\label{eq:frozen}
+\begin{gathered}
+\As_\Sigma\equiv2\beta-\beta\av e+c_1\av\vv,\qquad\dd\equiv X_*(2+q),\qquad\hat{\As}_\Sigma\equiv\beta\big(3(1+q)^2-1-\av\chi\big),\\
+1+e^+\equiv\frac{2-\av e+\frac{c_1}\beta\av\vv}{2+q},\qquad\chi^+\equiv e^+,\qquad\vv^+\equiv0,\\
+\ff\equiv\tfrac52q-1+\frac{(1+\chi)(2+q)}{3(1+q)^2-1-\av\chi},\qquad|\yy^+|\le C(|\chi|+|e|+|\vv|).
+\end{gathered}
+\end{equation}
+Its linear part at $0$ is $e^+=\chi^+=-\frac12\av e-\frac12q+\frac{c_1}{2\beta}\av\vv$, $\ff=\chi+\frac12\av\chi$, $q^+=\int_0^1\alpha^{5/2}\ff(\alpha y)\,d\alpha$. As $\av\cdot$ has norm $1$ and $\int_0^1\alpha^{5/2}d\alpha=\frac27$, the linear part satisfies
+\begin{equation}\label{eq:contr}
+\begin{gathered}
+|e^+|,|\chi^+|\le\tfrac12+\tfrac12\cdot\tfrac23+\tfrac C{\Ks}=\tfrac56+\tfrac C{\Ks},\qquad\tfrac32|q^+|\le\tfrac32\cdot\tfrac27\cdot\tfrac32=\tfrac9{14},\\
+\Ks^{-1}(|\pp^+|+|\yy^+|)\le\tfrac C{\Ks},
+\end{gathered}
+\end{equation}
+times $\sup_{y'\le y}|\uu(y')|_*$. The averages commute with $D$, so the same holds for $D\uu$. The difference between the map and the linear part of the frozen map is at most $\sm\cdot\sup_{y'\le y}|\uu|_*$ plus the error of the primary quantities. This error is $C\hh^{1/3}\le Cy^{2/3}$. It is not larger in the terms that are divided by $y$ or $y^2$. For $\dd$ this was just shown. We have $y^{-2}\hat A(\Rc_+(\sigma))=3\beta(1+q)^2+O(y)$. And $\varphi_A=-\beta(1+\chi(\zeta))+O(y^{2/3})$ on the line of $\Ds_V$ that ends at $(y,y)$, so $y^{-2}f_A(y,y)=-\beta(1+\av\chi)+O(y^{2/3})$. For $D$ of it we use $D(y^{-2}f_A(y,y))=y^{-2}(Z-2)f_A$ and the equation above \eqref{eq:fAR}, where the term with $Z\omega$ is $\sm\cdot(|\uu|_*+|D\uu|_*)$. So for $\Ks$ large and $y_0$ small
+\[
+\sup_{y'\le y}|\uu_{n+1}|_*\le\tfrac9{10}\sup_{y'\le y}|\uu_n|_*+C(\Ks)y^{2/3}\le\tfrac12y^{1/2},
+\]
+and in the same way for $D\uu_{n+1}$. At $y=0$ everything is frozen, and $0$ is mapped to $0$.\qed
+
+\subsection{Contraction}\label{sec:contraction}
+Let $\Delta$ denote the difference between the steps $n$ and $n-1$, and
+\[
+d_n=\sup\max\big(|\Delta\uu|_*,\ \Ms|\Delta\,\text{primary}|,\ \Ms^{-1}|\Delta W_{\rm II}|,\ \Ms^{-2}|\Delta\As|_{\rm I,II},\ \Ms^{-2}|\Delta\ln\ab|\big).
+\]
+
+\step{Step 2.} \emph{We have $d_{n+1}\le\frac9{10}d_n$.}
+
+\emph{Proof.} $C_{\Ms}$ denotes constants that depend on $\Ks$ and $\Ms$. \emph{Primary unknowns.} The initial values on $\Rc_\pm$ are the same in both steps, except for $|\Delta\hat V(\Rc_+(-\eta\mathsf g))|\le C\eta|\Delta q|$. We have $|\Delta f_1|\le C_{\Ms}d_n$. By Lemma~\ref{lem:transport}\ref{tr:diff}, \ref{tr:T} and Step~1 the change of $\nu$ contributes at most $\int C_{\Ms}d_n\frac{s^2(\hh^{1/3}+s)}{\tau^m+s^3}ds\le C_{\Ms}\hh^{1/3}d_n$, and the change of $\omega$ at most $\int|\Delta\omega||\partial_\eta f'|d\zeta\le C_{\Ms}\eta d_n$. So $|\Delta\,\text{primary}|\le C_{\Ms}y_0^{2/3}d_n$ at the step $n+1$.
+
+\emph{A sharper bound on $\Cc$.} The function $\nu_V$ depends only on primary quantities, so $|\Delta\nu_V|\le Cd_n/\Ms$. In III $|ZR_+|\le C\rr$, so $|\Ts_3R_+|\le C\rr^{-2}$, and $\int\rho^2\rr^{-2}d\rho\le Cy$ along the orbit that ends at $(y,0)$. So $|\Delta R_+^{\rm III}(y,0)|\le Cy\,d_n/\Ms$; the change of the right side $\mathsf bBF_+=O(\rho^2)$ contributes less.
+
+\emph{The others.} $\Delta W_{\rm II}=\Delta W_d(y)+O(C_{\Ms}y_0^{2/3}d_n)$ and $|\Delta W_d|\le C\Ks d_n$. We have $|\Delta\As|\le C\Ks d_n+C\Ms d_n$ in I and II: in I this comes from $\Delta q$, $\Delta\chi$, $\Delta\omega$ (with \eqref{eq:fAR}) and from primary quantities, in II from $\Delta W_{\rm II}$ in $\Phi_A$. Finally $|\Delta\ln\ab|\le Cd_n/\Ms$. With the weights $\Ms^{-1},\Ms^{-2}$ all this is at most $\frac12d_n$ if $\Ms\ge C\Ks$ and $y_0$ is small.
+
+\emph{The terms divided by $y$ or $y^2$.} In $\dd$ and $\hat{\As}_\Sigma$ the bound $C_{\Ms}y_0^{2/3}d_n$ for primary quantities is not enough. For $R_+^{\rm III}(y,0)/y$ the sharper bound gives $Cd_n/\Ms$. In I, as in Lemma~\ref{lem:transport}\ref{tr:diff}, $\Ds_V\Delta f=2\zeta\Delta\varphi+\Delta\omega\,\partial_\eta f'$ for $f_R$ and $f_A$, where $f'$ belongs to the step before, and $\Delta f=0$ at $\zeta=0$. For $f_R$ we have $|\Delta\varphi_R|+|\Delta\omega|\le C_{\Ms}d_n$, so with \eqref{eq:fAR} $|\Delta f_R|\le C_{\Ms}\zeta^2d_n$, and by \eqref{eq:Rhatquot}
+\begin{equation}\label{eq:DeltaR}
+\Delta\,\frac{\hat R_+}y=-X_*\Delta q+O\big(C_{\Ms}\,y_0\,d_n\big).
+\end{equation}
+For $f_A$ we have $\Delta\varphi_A=-\beta\Delta\chi(\zeta)+O\big((\sm+C_{\Ms}y_0^{2/3})d_n\big)$, $|\Delta\omega|\le C\Ks d_n$ and $\partial_\eta f_A=\sm\cdot\zeta^2/\eta$. So $y^{-2}\Delta f_A(y,y)=-\beta\av{\Delta\chi}+O\big(C_{\Ms}y_0^{1/2}d_n\big)$. In both quotients the first term is that of the frozen map.
+
+\emph{The functions $\uu$.} The right sides of \eqref{eq:quot}, \eqref{eq:map} are smooth functions of their arguments, and their derivatives are those of the linear part of the frozen map up to $\sm$. The primary quantities enter with $|\Delta|\le C_{\Ms}y_0^{2/3}d_n$, the quotients in $\dd$ and $\hat{\As}_\Sigma$ as just shown, and $W_{\rm II}$ of step $n+1$ in $\av{\Phi_A}$ is $W_d(\uu_n)$ up to $O(C_{\Ms}y_0^{2/3}d_n)$. So by \eqref{eq:contr} $|\Delta\uu_{n+1}|_*\le\big(\frac56+\frac C{\Ks}+\frac{C(\Ks)}{\Ms}+C_{\Ms}y_0^{1/2}\big)d_n$.\qed
+
+So $(\uu_n,U_n)$ converges uniformly to a fixed point $(\uu,U)$.
+
+\subsection{All derivatives along the dilation}\label{sec:derivatives}
+\step{Existence of the derivatives.} The coefficient $\nu\tau^{1-m}$ of $\Ds$ is singular on the line $\tau=0$. So we first show that the functions $Z^kU_n$ exist up to the boundary lines of the sectors. In the variables $(s,\tau^m)$ nothing is singular, because $\Ds=\partial_s-m\nu\,\partial_{\tau^m}$. We call a function $g$ in a sector \emph{regular} if it is $C^\infty$ for $s,\tau>0$, if all $Z^jg$ are bounded, if all $\partial_s^iZ^jg$ are continuous up to the points with $\tau=0<s$, and, in III, if all $\partial_\tau^iZ^jg$ are continuous up to the points with $s=0<\tau$. Smooth functions of regular functions are regular. Let $g(y)$ be a function of one variable that has a limit for $y\to0$, and let all $D^jg$ be bounded. Then $D^jg\to0$ for $j\ge1$ and $y\to0$, by interpolation in the variable $\ln y$. So $g(s)$ and $g(\tau)$ are regular.
+
+\emph{Claim: for every $n$ all $D^k\uu_n$ are bounded, and all components of $U_n$, the functions $\As$ in I and II and $\ln\frac{\ab^3}{\rho^3+\varrho^3}$ are regular.} Here the bounds may depend on $n$ and $k$. For $n=0$ this is clear. Let it be true for $n$. The functions of one variable in the coefficients are $\uu_n$ and values of primary unknowns on $\Sigma$ and $\Cc$, for instance in $\mm(\zeta)$ and $h(\rho)$. By Step~1 they have limits at $p_*$; the function $\As$ on $\Sigma$, which is not primary, occurs in $\mm$ with the factor $y$. So the coefficients and the right sides of all equations for $U_{n+1}$ are regular, and so is $\nu/s^2$.
+
+Consider an equation $\Ds f=f_1$. For $\lambda$ near $1$ let $f^\lambda(s,\tau)=f(\lambda s,\lambda\tau)$. Dilations preserve the sectors and the lines of the table, and those with $\lambda\le1$ also the domain $\{\hh\le y_0^2\}$; where $\hh=y_0^2$, derivatives with respect to $\lambda$ are one-sided. We have
+\begin{equation}\label{eq:dil}
+(\partial_s-\nu^\lambda\,\Ts_m)f^\lambda=\lambda f_1^\lambda,\qquad\nu^\lambda(s,\tau)=\lambda^{1-m}\,\nu(\lambda s,\lambda\tau).
+\end{equation}
+Near a point with $\tau=0<s$ we have $\nu^\lambda\ge c>0$, and the orbits are the solutions of $\frac{ds}{d(\tau^m)}=-\frac1{m\nu^\lambda}$. Near a point with $s=0<\tau$ they are the solutions of $\frac{d\tau}{ds}=-\nu^\lambda\tau^{1-m}$. As $\nu$ is regular, the right sides are continuous together with all their derivatives with respect to $(s,\lambda)$ and $(\tau,\lambda)$, respectively. For $s,\tau>0$ everything is $C^\infty$. By Lemma~\ref{lem:transport}\ref{tr:orbit} an orbit through a point other than $p_*$ does not come near $p_*$, and every orbit is transversal to the line on which $f$ is prescribed, in the coordinates $(s,\tau^m)$ also if this line is $\tau=0$. So by the theorem on the dependence of solutions of ordinary differential equations on parameters and initial values, $f$ is $C^\infty$ for $s,\tau>0$, and $f^\lambda$ is continuous together with all its derivatives with respect to $(s,\lambda)$ up to the points with $\tau=0<s$, and with respect to $(\tau,\lambda)$ up to those with $s=0<\tau$. So all $Z^jf$ exist and have the continuity that is required; on the line where $f$ is prescribed they are the derivatives of the prescribed function; and Lemma~\ref{lem:transport}\ref{tr:comm} holds. That they are bounded near $p_*$ follows by induction on $k$ from Lemma~\ref{lem:transport}\ref{tr:orbit} to~\ref{tr:comm} and Gronwall's inequality, as for $Zf$ in Step~1, since $|Z^j\nu|\le C_{n,j}s^2$. For the equations with $\Ds_V$, $\partial_s$ or $\partial_\tau$ the argument is the same and simpler. If lines of these equations come near $p_*$, the integrals along them still have the derivatives and the continuity that are required, because the functions $Z^j$ of the integrands are bounded.
+
+The proofs of \eqref{eq:fAR} and \eqref{eq:RonC}, with higher powers of $Z$, give $Z^kf_A,Z^kf_R=O(\zeta^2)$ in I and $Z^k(R_+-R_{+*})=O\big((\rho^3+\varrho^3)^{1/3}\big)$ in III. So $\As=\eta^{-2}\big(\hat A(\Rc_+(-\eta\,\mathsf g_n))+f_A\big)$ is regular in I, since $\hat A(\Rc_+(a))$ is $a^2$ times a smooth function. In II $\As$ is the sum of $\As^{\rm III}(a,0)$ and $\frac{y^2}{a^2}$ times an average of $\Phi_A$ over a line $a=\mathrm{const}$, and by \eqref{eq:ab} $\frac{\ab^3}{\rho^3+\varrho^3}$ consists in the same way of homogeneous functions and an average over a line $\varrho=\mathrm{const}$; both formulas are written out in Step~3. So these functions are regular, too, and by Step~1 the last one is bounded from below.
+
+It remains to bound $D^k\uu_{n+1}$. By what was just said and \eqref{eq:Rhatquot} all $D^k$ of $\dd$, $\As_\Sigma$ and $\hat{\As}_\Sigma$ are bounded. By Step~1 the denominators in \eqref{eq:map} are bounded from below. So all $D^k\uu_{n+1}$ are bounded, and the claim is proved. This argument also gives the existence of $ZU_n$ and $D\uu_n$, which was used in Steps~1 and~2: for the step from $n$ to $n+1$ it needs only the bounds of Step~1 for $n$ and those bounds for $n+1$ that contain no derivative.
+
+\step{Step 3.} \emph{For every $k$ the functions $D^k\uu_n$, $Z^kU_n$, $Z^k\As$, $Z^k\ln\frac{\ab^3}{\rho^3+\varrho^3}$ are bounded, uniformly in $n$.}
+
+\emph{Proof.} For $k\le1$ this is Step~1. Let $k\ge2$, and let it hold for smaller orders. We add to this induction, for $1\le i<k$, that $|Z^if|\le C_i\hh^{1/6}$ for primary $f$, and that in III $|Z^i(R_+-R_{+*})|\le C_i\,\rr$, $\rr=(\rho^3+\varrho^3)^{1/3}$; for $i=1$ this was shown in Step~1. Let $\Ec=e^{\Ls\hh}$ with a large $\Ls=\Ls_k$; on $\Sigma$ this is $e^{\Ls y^2}$. Let $\Nn_n$ be the smallest number with
+\begin{gather*}
+|D^k\uu_n(y)|_*\le\Nn_n\,e^{\Ls y^2},\qquad|Z^k\,\text{primary}|\le\Ms^{-1}\Nn_n\hh^{1/6}\Ec,\\
+|Z^kW_{\rm II}|\le\Ms\,\Nn_n\Ec,\qquad|Z^k\As|_{\rm I,II},\ \Big|Z^k\ln\frac{\ab^3}{\rho^3+\varrho^3}\Big|\le\Ms^2\Nn_n\Ec .
+\end{gather*}
+All $\Nn_n$ are finite. For the functions without the factor $\hh^{1/6}$ this is the claim above. If $f$ is primary, then $|f-f_*|\le C\hh^{1/3}$ by Step~1 and $Z^{2k}f$ is bounded by the claim. Dilations with $\lambda\le1$ do not increase $\hh$. So interpolation between these two bounds in the variable $\ln\lambda\le0$ gives $|Z^kf|\le C_{n,k}\hh^{1/6}$. In this step $C$ depends neither on $k$ nor on $\Ls$, and $C_k$ depends on $k,\Ks,\Ms,y_0$, but not on $n$ or $\Ls$. We show
+\begin{equation}\label{eq:Nn}
+\Nn_{n+1}\le\big(\tfrac{19}{20}+C_k\Ls^{-1/6}\big)\Nn_n+C_k .
+\end{equation}
+With $\Ls$ large this gives the claim, since $1\le\Ec\le e^{\Ls y_0^2}$.
+
+\emph{Two rules.} (a) By \eqref{eq:Delta} $\int\Ec\le C\Ls^{-1/6}\hh^{1/6}\Ec$ along a characteristic line, with the values at its end on the right. (b) If a term with a derivative of order $k$ of the unknowns occurs in $Z^k$ of a smooth function of the unknowns, its coefficient is a \emph{first} partial derivative of this function; all other terms are bounded by $C_k$.
+
+\emph{Primary unknowns.} We use Lemma~\ref{lem:transport}\ref{tr:comm}. First, $|(Z+1)^kf_1|\le C_k(\Nn_n\Ec+1)$. Next, $|Z^k\nu|\le C_ks^2(\Nn_n\Ec+1)$, and $|\Ts_mf|\le C(\hh^{1/3}+s)/(\tau^m+s^3)$ with $s^2(\hh^{1/3}+s)\le C(\tau^m+s^3)$. The last inequality holds in III because $\hh^{1/3}\le C(s+\tau)$, and in I and II because $\hh^{1/3}\le C(s+\tau^{2/3})$ and $s^2\tau^{2/3}\le s^3+\tau^2$. So the term $j=k$ is at most $C_k(\Nn_n\Ec+1)$, too. The other terms contain $\Ts_mZ^if$ with $i\le k-1$ and coefficients that are at most $C_ks^2$. By Lemma~\ref{lem:transport}\ref{tr:T} they are at most
+\[
+\frac{C_ks^2}{\tau^m+s^3}\big(|Z^{i+1}f|+s|\Ds Z^if|\big),\qquad|Z^{i+1}f|\le C_k\hh^{1/6}\ \text{if }i+1<k,\qquad s|\Ds Z^if|\le C_k\hh^{1/6},
+\]
+the last by Lemma~\ref{lem:transport}\ref{tr:comm} for the order $i$. So by (a), Lemma~\ref{lem:transport}\ref{tr:orbit} and Gronwall's inequality, with $\hh$ and $\Ec$ at the end of the line,
+\begin{equation}\label{eq:Zkprim}
+|Z^kf|_{\rm end}\le C_k\big(|Z^kf|_{\rm start}+\Ls^{-1/6}\hh^{1/6}\Ec\,\Nn_n+\hh^{1/6}\big).
+\end{equation}
+On $\Rc_\pm$ the initial values for $W,P$ in I and for all unknowns in III are fixed smooth functions, and their $Z^k$ is at most $C_k\hh^{1/3}$. For $V$ in I we subtract $\hat V(\Rc_+(-\eta\mathsf g_n))$. Its $Z^k$ is at most $C\eta|D^kq_n|+C_k\eta\le Cy_0^{1/3}\hh^{1/6}\Ec\Nn_n+C_k\hh^{1/6}$, \emph{without a factor $C_k$ at $\Nn_n$}, and the rest vanishes at $\zeta=0$. In its equation \eqref{eq:DV} the term $j=k$ is at most $C_k(\Nn_n\Ec+1)$, and the term with $Z^kf$ is at most $C_k|Z^kf|/\eta$ and occurs only for $\zeta\ge\frac12\eta$; so \eqref{eq:Zkprim} holds for the rest. Initial values from the sector before satisfy \eqref{eq:Zkprim} as well. Hence for primary $f$, at the step $n+1$,
+\begin{equation}\label{eq:Zkprim2}
+|Z^kf|\le\big[(Cy_0^{1/3}+C_k\Ls^{-1/6})\Nn_n+C_k\big]\hh^{1/6}\Ec .
+\end{equation}
+
+\emph{$R_+$ in III.} Let $f=R_+-R_{+*}$, and consider an orbit with end value $\rr_1$ of $\rr$. On it $\rr$ is comparable to $\rr_1$, and $\hh\le C\rr_1^3$. The functions $Z^k\nu$, here with $\nu=\rho^2\nu_V$, and $f_1=\mathsf bBF_+$ depend only on primary quantities, so $|Z^k\nu|+|(Z+1)^kf_1|\le C_k\rho^2(\Nn_n\rr_1^{1/2}\Ec+1)$, and $|\Ts_3f|\le C\rr_1^{-2}$. As $d\hh\ge c_0\rho^2d\rho$, $\int\rho^2\Ec\,d\rho\le C\min(\rr_1^3,\Ls^{-1})\Ec\le C\rr_1^{5/2}\Ls^{-1/6}\Ec$. So these terms contribute at most $C_k\rr_1(\Ls^{-1/6}\Nn_n\Ec+1)$. The terms with $\Ts_3Z^if$, $i+1<k$, contribute at most $C_k\int\rho^2\rr_1\rr_1^{-3}d\rho\le C_k\rr_1$, and those with $Z^kf$ are absorbed by Gronwall's inequality. The initial value is $O(\varrho)$. Hence
+\begin{equation}\label{eq:ZkR}
+|Z^k(R_+-R_{+*})|\le C_k\,\rr\,(\Ls^{-1/6}\Nn_n\Ec+1)\quad\text{in III}.
+\end{equation}
+As the $\Nn_n$ will turn out to be bounded, this also continues the additional induction hypothesis on $R_+$; the one on primary $f$ is continued by the definition of $\Nn_n$.
+
+\emph{The others.} On $\Sigma$, $Z$ is tangent and equal to $D$. So $Z^kW_{\rm II}=D^kW_d$ on $\Sigma$, and with $\partial_aZ^kW=(Z+1)^k\Psi$
+\begin{equation}\label{eq:ZkW}
+Z^kW_{\rm II}(a,y)=D^kW_d(y)+O\big(C_k\Ls^{-1/6}\Nn_n+C_k\big)\Ec ,\qquad|D^kW_d|\le C\Ks\,\Nn_ne^{\Ls y^2}.
+\end{equation}
+In II $\As$ is $\As^{\rm III}(a,0)+\frac{y^2}{a^2}\int_0^12\alpha\Phi_A(a,\alpha y)d\alpha$, and $Z$ commutes with these operations. So $|Z^k\As|\le(C\Ms+\sm\cdot\Ms^2)\Nn_n\Ec+C_k\Ec$. In III
+\[
+\frac{\ab^3}{\rho^3+\varrho^3}=\frac{\varrho^3+\rho^3\int_0^13\alpha^2H(\alpha\rho,\varrho)\,d\alpha}{\rho^3+\varrho^3}
+\]
+with a smooth function $H$ of primary quantities, and the argument is the same. In I $\As=\eta^{-2}\big(\hat A(\Rc_+(-\eta\mathsf g))+f_A\big)$, and the first part gives $C|D^kq|+C_k$. By \eqref{eq:DV}, and because $Z^k(\eta^{-2}f)=\eta^{-2}(Z-2)^kf$ and $(Z-1)^k(\zeta\varphi)=\zeta Z^k\varphi$,
+\begin{equation}\label{eq:fAk}
+\Ds_V(Z-2)^kf_A=2\zeta Z^k\varphi_A+\sum_{j\ge1}\tbinom kj(Z^j\omega)\,\partial_\eta(Z-2)^{k-j}f_A .
+\end{equation}
+By \eqref{eq:fAR} $\partial_\eta f_A=\sm\cdot\zeta^2/\eta$. So the term $j=k$ contributes to $\eta^{-2}(Z-2)^kf_A$ at most $\sm\cdot C\Ks\Nn_n\Ec+C_k\Ec$. In the terms with $1\le j<k$ the only derivative of order $k$ occurs for $j=1$, with the coefficient $k\,Z\omega=O(C_k\eta^{1/2})$ by Step~1; where $\omega\neq0$ we have $\zeta\ge\frac12\eta$. There $d\hh\ge c_0\eta\,d\zeta$, so $\int\Ec\,d\zeta\le C\min(\eta,(\Ls\eta)^{-1})\Ec\le C\eta^{2/3}\Ls^{-1/6}\Ec$. So this term contributes at most $C_k\Nn'\eta^{-1/2}\eta^{2/3}\Ls^{-1/6}\Ec$, where $\Nn'$ is the smallest constant with $|Z^k(\eta^{-2}f_A)|\le\Nn'\Ec$ at the same step, and it is absorbed on the left. Hence along the line of $V$
+\begin{equation}\label{eq:fAk2}
+\eta^{-2}(Z-2)^kf_A=\eta^{-2}\!\int2\zeta'Z^k\varphi_A\,d\zeta'+O\big((\sm\cdot C\Ks+C_k\Ls^{-1/6})\Nn_n+C_k\big)\Ec ,
+\end{equation}
+and $|Z^k\As|\le(C\Ks+C\Ms+C_k\Ls^{-1/6})\Nn_n\Ec+C_k\Ec$. With the weights $\Ms^{-1},\Ms^{-2}$ all this is at most $\frac12\Nn_n+C_k$ for $\Ms\ge C\Ks$ and $\Ls$ large.
+
+\emph{The function $f_R$.} By \eqref{eq:Zkprim2} $\hat R_+$ on $\Sigma$ is controlled only up to a factor $y^{1/3}$, which is not enough for $\hat R_+/y$. But \eqref{eq:fAk} holds with $f_R,\varphi_R$ in place of $f_A,\varphi_A$. For $i<k$ the functions $Z^i\varphi_R$ and $Z^i\omega$ are bounded by $C_k$, and the argument for \eqref{eq:fAR} gives, by induction on $i$,
+\[
+|(Z-2)^if_R|\le C_k\zeta^2\ (i<k),\qquad|\partial_\eta(Z-2)^if_R|\le C_k\zeta^2/\eta\ (i<k-1).
+\]
+Now let $i=k$, and take the line of $\Ds_V$ that ends at $(y,y)$. On it $\hh\le y^2$ and $d\hh\ge c_0\zeta d\zeta$, so $\int\zeta\Ec\,d\zeta\le C\min(y^2,\Ls^{-1})\Ec\le Cy^{5/3}\Ls^{-1/6}\Ec$. As $|Z^k\varphi_R|\le C_k(\Nn_n\Ec+1)$, the term $2\zeta Z^k\varphi_R$ contributes at most $C_k(y^{5/3}\Ls^{-1/6}\Nn_n\Ec+y^2)$. The term $j=k$ does the same, because $|Z^k\omega|\le C_k(\Nn_n\Ec+1)$, $|\partial_\eta f_R|\le C\eta$ and $\int_{\eta/2}^\eta\Ec\,d\zeta\le C\eta^{2/3}\Ls^{-1/6}\Ec$. The terms with $2\le j<k$ contribute at most $C_ky^2$. The term $j=1$ is at most $C_k(|(Z-2)^kf_R|+\zeta^2)/\eta$, occurs only for $\zeta\ge\frac12\eta$, and is absorbed by Gronwall's inequality. So
+\begin{equation}\label{eq:fRk}
+|(Z-2)^kf_R|\le C_k\big(y^{5/3}\Ls^{-1/6}\,\Nn_n\Ec+y^2\big)\quad\text{at }(y,y).
+\end{equation}
+As $Z$ is tangent to $\Sigma$, $D^k\big(y^{-1}f_R(y,y)\big)=y^{-1}(Z-1)^kf_R$, and this is a combination of the functions $y^{-1}(Z-2)^if_R$, $i\le k$. With \eqref{eq:Rhatquot} and rule (b)
+\begin{equation}\label{eq:Rhatk}
+D^k\,\frac{\hat R_+-R_{+*}}y=-X_*D^kq_n+O\big((Cy_0+C_k\Ls^{-1/6})\Nn_n+C_k\big)\Ec .
+\end{equation}
+
+\emph{The functions $\uu_{n+1}$.} We apply $D^k$ to \eqref{eq:quot} and \eqref{eq:map}. $D$ commutes with $\av\cdot$ and with $\int\alpha^{5/2}(\cdot)(\alpha y)d\alpha$, and $D^k\av{\Phi_A}=\av{Z^k\Phi_A}$ for $\Phi_A$ on II. By (b), \eqref{eq:Zkprim2} to \eqref{eq:Rhatk} and Step~1 the terms of order $k$ are those of the \emph{linear part of the frozen map}, applied to $D^k\uu_n$, up to
+\[
+\big(\tfrac C{\Ks}+C(\Ks,\Ms)y_0^{1/3}+C_k\Ls^{-1/6}\big)\Nn_n\Ec+C_k\Ec .
+\]
+Here we use that in $\varphi_A$ the function $\mm$ contains $\chi(\zeta)$ with the coefficient of the frozen map, and that $\sigma'A/2y$ in $\mm$ has a factor $y$. The two quotients in $\dd$ are controlled by \eqref{eq:ZkR} at $(y,0)$, where $\rr=y$, and by \eqref{eq:Rhatk}. The constants $C$ and $C(\Ks,\Ms)$ do not depend on $k$, so $y_0$ does not either. Since $e^{\Ls y^2}$ increases with $y$, averages of functions that are at most $\Nn e^{\Ls y'^2}$, $y'\le y$, are at most $\Nn e^{\Ls y^2}$. With \eqref{eq:contr} this is \eqref{eq:Nn}.\qed
+
+By interpolation $Z^kU_n\to Z^kU$ and $D^k\uu_n\to D^k\uu$ uniformly for all $k$. So \emph{$\uu\in C^\infty((0,y_0])$, and all $D^k\uu$ and $Z^kU$ are bounded.}
+
+\step{Smoothness.} \emph{In each sector $U$ is $C^\infty$ for $s,\tau>0$, in particular up to $\Sigma\setminus\{p_*\}$.} Every unknown $f$ satisfies an equation whose direction, $\Ds$, $\Ds_V$, $\partial_s$ or $\partial_\tau$, is transversal to $Z$ for $s,\tau>0$, and whose right side $f_1$ is a smooth function of $\uu$, $U$ and the coordinates. So $\partial_sf$ and $\partial_\tau f$ are smooth combinations of $Zf$ and $f_1$ there, by Lemma~\ref{lem:transport}\ref{tr:T}, by \eqref{eq:DV}, or directly. The same holds for all $Z^kf$. By induction on the number of other derivatives all derivatives are bounded on compact subsets of $\{s,\tau>0\}$. In I and II $\Sigma$ is $s=\tau$, a line in this set.
+
+\emph{On $\Rc_\pm$.} For $W$ in I and $\eta>0$, $\Ts_2ZW$ is bounded near $\zeta=0$ by Lemma~\ref{lem:transport}\ref{tr:T}, and then also $\partial_\eta ZW$. So $ZW$, and with it $\Ts_2W$, is continuous up to $\Rc_+\setminus\{p_*\}$. For $V$ in III and $\varrho>0$, $\partial_\rho ZV$ and $\partial_\varrho ZV$ are bounded near $\rho=0$, so $ZV$ is continuous up to $\Rc_-\setminus\{p_*\}$, and so is $\rho^{-2}\partial_\rho V=\dfrac{\nu_VZV+\varrho^3\rho^{-2}\Ds V}{\varrho^3+\rho^3\nu_V}$.
+
+\subsection{The fixed point solves the problem}\label{sec:solves}
+Let $U$ be the fixed point. In I and III we use \eqref{eq:dabI} and \eqref{eq:dabIII} as the \emph{definition} of the vector fields $\partial_a,\partial_b$; they need not commute. In I we put $x^-=x^-(\zeta)$ by \eqref{eq:mm}, and $\partial_bx^+=B\Xi'$ with $x^+=\hat x^+$ on $\Rc_+$. In III we put $x^+=x^+_*+\int_0^\rho\rho'^2h\,d\rho'$, and $\partial_bx^-=B\Upsilon'$ with $x^-=\hat x^-$ on $\Rc_-$. In II $\partial_bx^\pm$ is as in \eqref{eq:xab}, with the values from III on $\Cc$. In all sectors \eqref{eq:VW} holds with these fields, except that $\partial_bA=\Phi_A$ has to be shown in III. On $\Sigma$ we have $\As_\Sigma=A/y^2$, $\dd=\delta/y$ and $\hat{\As}_\Sigma=\hat A/y^2$.
+
+\step{Sector I.} $\Ts x^-=0$ and $\Es x^-=1$, so $\partial_ax^-=A\Upsilon$ and $\partial_bx^-=B\Upsilon'$ exactly. As $\Ts$ and $\Es$ commute,
+\begin{equation}\label{eq:commI}
+[\partial_a,\partial_b]=\cc\,\Es,\qquad\cc=\partial_a(B\Upsilon')-\partial_b(A\Upsilon)=O(1)\Zs+O(A)\Ys,
+\end{equation}
+with the defects $\Zs,\Ys$ of Lemma~\ref{lem:labels}\ref{lab:b}, because of \eqref{eq:AbBa}. The computation of Lemma~\ref{lem:labels}\ref{lab:b} gives \eqref{eq:defect} with two more terms, $-\cc\,\Es V$ in $\partial_b\Zs$ and $\cc\,\Es R_-$ in $\partial_a\Ys$. Here $\Es V=\Phi/(B\Upsilon')$ is bounded. By Lemma~\ref{lem:transport}\ref{tr:T} $|\Es R_-|\le C\frac{\hh^{1/3}+\eta}{\zeta^2+\eta^3}+C\zeta^{-1/2}$, the last term only for $\zeta\ge\frac12\eta$.
+
+On $\Rc_+\setminus\{p_*\}$ we have $V=\hat V$, $W=\hat W$, $P=\hat P$ by the table. Also $Q=\hat Q$, because $\xi_+Q=A\Pi_Q$ on $\Rc_+$ is the same differential equation with the same value at $p_*$; here $Q$ is continuous at $p_*$ by Step~1. So the derivatives along $\Rc_+$ agree, and with $V_b=\Phi$, $W_a=\Psi$ all first derivatives of $V,W$ agree. Hence $\Zs=\Ys=0$ there.
+
+Let $\zz=\sup|\Zs|$ on $\{\hh\le\hh_1\}$. It is finite, because $\partial_\eta V$ is bounded. We follow $\Ys$ along the line of $W$ from $(\eta_1,0)$. On it $\zeta^2+\eta^3\ge c_0\eta_1^3$ and $\hh^{1/3}+\eta\le C\eta_1$, and where $\zeta\ge\frac12\eta$ we have $\zeta^2\ge c_0\eta_1^3$. So $|\Es R_-|\le C\eta_1^{-2}$ and
+\[
+|\partial_a\Ys|\le C(1+\eta^2\eta_1^{-2})|\Ys|+C\eta_1^{-2}\zz,\qquad|\Ys|\le C\zz/\eta_1\le C\zz/\eta .
+\]
+Then $|\Zs|\le C\int\zeta(\zz+\eta^2\cdot\zz/\eta)\,d\zeta\le C\hh_1\zz$ along the line of $V$. So $\zz\le C\hh_1\zz$, and $\zz=0$ since $\hh_1\le y_0^2$ is small. Hence $\Zs=\Ys=0$ in I.
+
+\step{Sector III.} By \eqref{eq:ab} $\partial_a\ab=1$. Let $\Zs_0=\partial_b\ab$. The fields $\Es_+$ and $\partial_\varrho$ commute, because $h$ depends on $\rho$ alone. So $[\partial_a,\partial_b]=\cc_+\Es_+$ with $\cc_+=\partial_a(B\Xi')-\partial_b(A\Xi)$. Now $\partial_bA=\partial_b(\ab^2\As)=\Phi_A+\frac{2A}{\ab}\Zs_0$. So $\cc_+=O(1)\Zs+O(A)\Ys-\frac{2A\Xi}{\ab}\Zs_0$, and, as $\Es_+\ab=\frac1{A\Xi}$,
+\begin{equation}\label{eq:Z0}
+\partial_a\Zs_0=[\partial_a,\partial_b]\ab=\frac{\cc_+}{A\Xi},\qquad\text{so}\qquad\partial_a(\ab^2\Zs_0)=O(1)\Zs+O(\ab^2)\Ys .
+\end{equation}
+In $\partial_b\Zs$ there are the new terms $O(A/\ab)\Zs_0$ and $-\cc_+\Es_+V$ with $\Es_+V=\partial_aV/(A\Xi)=O(1/A)$. Indeed $\partial_aV$ is bounded by Lemma~\ref{lem:transport}\ref{tr:T} and Step~1, because $\partial_\rho V=\frac{\rho^2\nu_VZV+\varrho^3\Ds V}{\varrho^3+\rho^3\nu_V}$, $\partial_a=\frac{A\Xi}{\rho^2h}\partial_\rho$, $|ZV|\le C\rr$ and $\Ds V=O(\rho^2)$. In $\partial_a\Ys$ the new terms are $O(A/\ab)\Zs_0$ and $\cc_+\Es_+R_-=\cc_+F_-/\Xi$. Hence
+\[
+|\partial_b\Zs|\le C\Big(\frac{|\Zs|}{\ab^2}+|\Ys|+\frac{|\Zs_0|}{\ab}\Big),\qquad|\partial_a\Ys|\le C(|\Ys|+|\Zs|+\ab|\Zs_0|).
+\]
+On $\Rc_-\setminus\{p_*\}$ all defects vanish: $V=\hat V$, $W=\hat W$, $Q=\hat Q$ by the table, $P=\hat P$ by the differential equation along $\Rc_-$, and $\Zs_0=-\frac1{\mu_-'}+\frac{\hat B\hat\Xi'}{\hat A\hat\Xi}=0$ because $\mu_-'=\hat A\hat\gamma_-$. Let $\zz=\sup|\Zs|$ on $\{\hh\le\hh_1\}$, which is finite. The lines $\varrho=\mathrm{const}$ have a length in $\ab$ that is at most the value of $\ab$ at the end. Along them first \eqref{eq:Z0} and then the equation for $\Ys$ give $|\ab\Zs_0|\le C(\zz+\ab^2\sup|\Ys|)$ and $|\Ys|\le C\ab\,\zz$. Along the line of $V$, $\ab$ is comparable to $\rr$, which is nearly constant, and the length in $b$ is at most $C\rr^3$. So $|\Zs|\le C\rr^3\rr^{-2}\zz$, and $\zz\le C\hh_1^{1/3}\zz$. So $\zz=0$, and all defects vanish. In particular $a=\ab$ is constant along $\partial_b$, and $\partial_bA=\Phi_A$.
+
+\step{Sector II.} $V,P,Q$ are continuous across $\Cc$. So is $W$: on both sides $W_a=\Psi$ on $\Cc$, and $W=W_*$ at $p_*$, as $\uu(0)=0$. So $\Zs=0$ on $\Cc$. $\Zs$ is bounded in II, because $V=V^{\rm III}(a,0)+F$ with $F=\int_0^y2y'\Phi(a,y')dy'$, $|ZV^{\rm III}(a,0)|\le Ca$, and $a\,\partial_aF=ZF-2y^2\Phi=O(y^2)$. \emph{On $\Sigma$} we have $R_-=\hat R_-+\delta^3E_0$ by \eqref{eq:map}. We differentiate this along $\Sigma$. Behind, the tangent vector of $y\mapsto(y,y^2)$ is $\partial_a+2y\partial_b$; ahead, by \eqref{eq:TE}, it is $\partial_\eta+\partial_\zeta=\sigma'\partial_a+2y(1+\chi)\partial_b$. The first line of \eqref{eq:map} and $\pp=Dq$ give
+\begin{equation}\label{eq:Mfix}
+A=2yB\delta E_1,\qquad\sigma'\hat A=-2y(1+\chi)\hat B\delta E_2,\qquad B=(1+\chi)\hat BE_3,
+\end{equation}
+since $1+q+\pp=-\frac52q+1+\ff$. So $\dot\sigma=\sigma'/2y$, and the last line of \eqref{eq:map} says that $Y$ is the value of $R_{-b}$ behind, except that $\dot\delta$ contains $X$ in place of $R_{+a}$. Hence $\Ys=\delta^2(3E_0+\delta\,\partial_\delta E_0)\frac1{2y}(R_{+a}-X)$, and $|\Ys|\le Cy|\Zs|$ on $\Sigma$. With \eqref{eq:defect} we get for $\zz=\sup_{\hh\le\hh_1}|\Zs|$ that $|\Ys|\le C\hh_1^{1/3}\zz$ and $|\Zs|\le C\int y(\zz+|\Ys|)dy\le C\hh_1\zz$. So $\Zs=\Ys=0$ in II.
+
+\step{On $\Sigma$} \eqref{eq:Mfix} is \eqref{eq:M}, and $P,Q$ are continuous. $\tau_\Sigma$ is bounded, and $G,x^\pm$ tend to the values at $p_*$ from both sides. So Lemma~\ref{lem:match} gives that $G$ and $x^\pm$ are continuous across $\Sigma$. By Lemma~\ref{lem:labels}\ref{lab:b} $dG=P\,dx^++Q\,dx^-$ on both sides, also across $\Cc$, $\Rc_+$ and $\Rc_-$.
+
+\subsection{Size}\label{sec:size}
+\emph{We have $|\uu|_*\le Cy$.} On the lines that are used in \eqref{eq:quot} and \eqref{eq:map} at $y$, the primary quantities that matter differ from their values at $p_*$ by $O(y)$, not only by $O(y^{2/3})$. For $V$ this is clear, since these lines meet $\Rc_\pm$ at points where $|a|$ is comparable to $y$. $P$ and $Q$ change along light rays by $\int O(a^2)da$, and $\hat P$ changes on $\Rc_+$ and $\hat Q$ on $\Rc_-$ by $O(|a|^3)$, by \eqref{eq:onrays}. The ray through a point with $\hh\le y^2$ starts at $|a|\le Cy^{2/3}$, so $P-P_*$ and $Q-Q_*$ are $O(y^2)$. That $\dd-X_*(2+q)=O(y)$ was shown in Step~1. Consider $W$ in I at a point with label $a=O(y)$, on the line $b=\mathrm{const}$ that starts on $\Rc_+$ at $a_1$, $|a_1|\le Cy^{2/3}$. By \eqref{eq:onrays} $W-W_*=a_1\Psi_*+O(a_1^2)+(a-a_1)\Psi_*+O(|a_1|\,\hh^{1/3})=O(y)$. In II only $V$, $W_d$ and $O(a)$ matter, because $P,Q,\tilde Y$ enter $\Phi_A$ with a factor $A$. So the fixed point satisfies $\sup_{y'\le y}|\uu|_*\le\frac9{10}\sup_{y'\le y}|\uu|_*+Cy$.
+
+With $\dd=X_*(2+q)+O(y)$, $\vv$ and $\mm$ this gives \eqref{eq:size}. By \eqref{eq:small} $\As\ge\beta$ after reducing $y_0$, so $A>0$ except at $p_*$, and $B>0$. Moreover $0<\delta<\delta_0$ for $0<y\le y_0$. The fixed point is the only one with the bounds of Step~1. We do not claim uniqueness in a larger class.

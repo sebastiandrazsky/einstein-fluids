@@ -1,0 +1,212 @@
+\section{The metric}\label{sec:metric}
+
+The differences $\qq,\kappa,\nu,\chi$ satisfy equations whose source is $\sigma$, and $\sigma$ is small only in the dual of $H^1$. In an energy estimate for $(\partial\qq,\kappa)$ the source is multiplied by $\kappa$, which is only in $L^2$. So one derivative is missing. In this section we show that it is not really missing.
+
+\subsection{The equations}
+The following identities hold for every smooth metric with $T:=G/8\pi$. Covariant derivatives $\nabla$ and the curvature $R_{ij}$, $R$ are those of $\gamma$, and $\Ss=\tr_\gamma\Ss_{ij}$:
+\begin{align}
+\partial_t\gamma_{ij}&=-2\alpha k_{ij}+\Lc_\beta\gamma_{ij},\label{eq:dg}\\
+\partial_tk_{ij}&=-\nabla_i\nabla_j\alpha+\alpha\big(R_{ij}+Hk_{ij}-2k_{il}k^l{}_j-8\pi[\Ss_{ij}-\tfrac12\gamma_{ij}(\Ss-\EE)]\big)+\Lc_\beta k_{ij},\label{eq:dk}\\
+\partial_tH-\beta^l\partial_lH&=-\Delta_\gamma\alpha+\alpha\big(|k|^2+4\pi(\EE+\Ss)\big),\label{eq:lapse}\\
+\nabla^jk_{jl}-\partial_lH&=8\pi\JJ_l,\qquad R-|k|^2+H^2=16\pi\EE .\label{eq:constraints}
+\end{align}
+For two metrics $\hat\gamma,\gamma$ with $\qq=\hat\gamma-\gamma$ and $W_j=\hat\gamma_{jl}\hat\gamma^{ab}(\Gamma[\hat\gamma]-\Gamma[\gamma])^l_{ab}$ one has
+\[
+\hat R_{ij}-R_{ij}=-\tfrac12\hat\gamma^{lm}\nabla_l\nabla_m\qq_{ij}+\tfrac12(\nabla_iW_j+\nabla_jW_i)+O\big(|\mathrm{Riem}[\gamma]||\qq|+|\partial\qq|^2+|\qq|^2\big).
+\]
+In our gauge $W=0$, and $\partial\qq$ is bounded, so
+\begin{equation}\label{eq:ricci}
+\hat R_{ij}-R_{ij}=-\tfrac12\hat\gamma^{lm}\partial_l\partial_m\qq_{ij}+O(|\qq|+|\partial\qq|).
+\end{equation}
+
+\step{The shift.} Write $\hat\Gamma=\Gamma[\hat\gamma]$ and, here, $\Gamma=\Gamma[\gamma]$. We differentiate the second equation \eqref{eq:gauge2} in $t$. By \eqref{eq:dg} $\partial_t\hat\gamma$ consists of $-2\hat\alpha\hat k$ and $\Lc_{\hat\beta}\hat\gamma$. By \eqref{eq:constraints} and $\tr_{\hat\gamma}\hat k=H$ the first term contributes
+\[
+-2\hat k^{lj}\partial_j\hat\alpha+H\partial^l\hat\alpha-\hat\alpha\,\partial^lH-16\pi\hat\alpha\hat\JJ^l
+\]
+to $\hat\gamma^{ij}\partial_t\hat\Gamma^l_{ij}$, and the second one contributes $\hat\gamma^{ij}(\Lc_{\hat\beta}\hat\Gamma)^l_{ij}$. Here derivatives of $\hat\Gamma$ occur only in $\hat\beta^m\hat\gamma^{ij}\partial_m\hat\Gamma^l_{ij}$, and by the gauge condition this is $\hat\beta^m\hat\gamma^{ij}\partial_m\Gamma^l_{ij}-\hat\beta^m\partial_m\hat\gamma^{ij}(\hat\Gamma-\Gamma)^l_{ij}$. With $\pi^{ij}=\hat\gamma^{ia}\hat\gamma^{jb}\partial_t\hat\gamma_{ab}$ we obtain
+\begin{equation}\label{eq:shift}
+\begin{aligned}
+\hat\gamma^{ij}\partial_i\partial_j\hat\beta^l={}&\hat\gamma^{ij}\big(\hat\Gamma^m_{ij}\partial_m\hat\beta^l-2\hat\Gamma^l_{im}\partial_j\hat\beta^m-\hat\beta^m\partial_m\Gamma^l_{ij}+\partial_t\Gamma^l_{ij}\big)+\big(\hat\beta^m\partial_m\hat\gamma^{ij}+\pi^{ij}\big)(\hat\Gamma-\Gamma)^l_{ij}\\
+&+2\hat k^{lj}\partial_j\hat\alpha-H\partial^l\hat\alpha+\hat\alpha\,\partial^lH+16\pi\hat\alpha\hat\JJ^l .
+\end{aligned}
+\end{equation}
+For $\hat g=g$ this is the equation for $\beta$.
+
+\step{Approximation.} We compute with the smooth metrics $g^\epsilon,g'^\epsilon$ and their gauges, and omit the index $\epsilon$ on $\qq,\kappa,\nu,\chi,Z,\DD,\hat\gamma,\hat\alpha,\dots$ We keep, however, the exact $\sigma$, $\jj$, $\ff$ of Section~\ref{sec:matter} and the exact coefficients $\aaa,b,\ww$, and define $r=r^\epsilon$ by \eqref{eq:sources} with the components of $T'^\epsilon$ and $T^\epsilon$ on the left. By the end of Section~\ref{sec:gauge} $r^\epsilon$ converges for $\epsilon\to0$ in $L^2([-t_0,t_0]\times\BB)$ to the exact $r$, which satisfies \eqref{eq:r}. We write $o(1)$ for functions of $(t,x)$ and for numbers that tend to $0$ uniformly as $\epsilon\to0$. For instance $\gamma^\epsilon-\gamma=o(1)$ and $\alpha^\epsilon-\alpha=o(1)$.
+
+\begin{lemma}[equations for the differences]\label{lem:equations}
+Let $\lambda=\frac12\ln(\det\hat\gamma/\det\gamma)$, $\aaa^l=\gamma^{lm}\aaa_m$ and $\mu_0=4\pi\alpha(\aaa_E+\aaa_S)$, which is bounded below by a positive constant. Then
+\begin{align}
+\hat\gamma^{im}\partial_i\qq_{mn}&=\partial_n\lambda+\Lambda_n,&|\Lambda|+|\partial\Lambda|&\le C(|\qq|+|\partial\qq|),\label{eq:lam}\\
+\hat\gamma^{ij}\partial_i\partial_j\lambda&=-16\pi\,\aaa_E\,\sigma+r_1,&\hat\gamma^{im}\partial_i\kappa_{mj}&=8\pi\,\aaa_j\,\sigma+r_{2,j},\label{eq:hamdiff}\\
+\hat\gamma^{ij}\partial_i\partial_j\nu&=\mu_0\,\sigma+r_3,&\hat\gamma^{ij}\partial_i\partial_j\chi^l&=16\pi\alpha\,\aaa^l\,\sigma+r_4^l,\label{eq:ellipt}
+\end{align}
+where
+\begin{equation}\label{eq:rest}
+\begin{aligned}
+|r_1|+|r_2|&\le C(\DD+|r|)+o(1),\\
+|r_3|+|r_4|&\le C_0\delta\,\big(|\nu|+|\partial\nu|+|\chi|+|\partial\chi|\big)+C\big(|\qq|+|\partial\qq|+|\kappa|+|r|\big)+o(1).
+\end{aligned}
+\end{equation}
+\end{lemma}
+\begin{proof}
+\emph{\eqref{eq:lam}.} As $(\hat\Gamma-\Gamma)^l_{ij}=\frac12\hat\gamma^{lm}(\nabla_i\qq_{jm}+\nabla_j\qq_{im}-\nabla_m\qq_{ij})$ with $\nabla$ of $\gamma$, the gauge condition is $\hat\gamma^{ij}(\nabla_i\qq_{jn}-\frac12\nabla_n\qq_{ij})=0$. In coordinates two of the terms with $\Gamma$ cancel, and $\hat\gamma^{ij}\partial_i\qq_{jn}=\frac12\hat\gamma^{ij}\partial_n\qq_{ij}+\hat\gamma^{ij}\Gamma^l_{ij}\qq_{ln}$. Moreover $\partial_n\lambda=\frac12\hat\gamma^{ij}\partial_n\qq_{ij}+\frac12(\hat\gamma^{ij}-\gamma^{ij})\partial_n\gamma_{ij}$. So $\Lambda_n=\hat\gamma^{ij}\Gamma^l_{ij}\qq_{ln}-\frac12(\hat\gamma^{ij}-\gamma^{ij})\partial_n\gamma_{ij}$.
+
+\emph{\eqref{eq:hamdiff}.} We subtract the Hamiltonian constraint \eqref{eq:constraints} for the two metrics; $H$ is the same. By \eqref{eq:ricci} the trace of $\hat R_{ij}-R_{ij}$ with $\hat\gamma^{ij}$ is $-\hat\gamma^{lm}\partial_l\partial_m\lambda+O(|\qq|+|\partial\qq|)$, and $|\hat k|^2-|k|^2=O(|\qq|+|\kappa|)$. The second equation is the difference of the momentum constraints. Insert \eqref{eq:sources}.
+
+\emph{\eqref{eq:ellipt}.} We subtract \eqref{eq:lapse} and \eqref{eq:shift} for the two metrics and insert \eqref{eq:sources}. In the first one the matter gives $4\pi\hat\alpha(\hat\EE+\hat\Ss)-4\pi\alpha(\EE+\Ss)=4\pi\nu(\hat\EE+\hat\Ss)+\mu_0\sigma+O(|\qq|+|r|)+o(1)$, and $\hat\gamma^{ij}\Gamma[\hat\gamma]^l_{ij}=\hat\gamma^{ij}\Gamma[\gamma]^l_{ij}$ by \eqref{eq:gauge2}. In the second one it gives $16\pi\nu\hat\JJ^l+16\pi\alpha\,\aaa^l\sigma+O(|\qq|+|r|)+o(1)$. The factor $C_0\delta$ comes from \eqref{eq:hats} and because $T'$, the first derivatives of $H$ and $\Gamma[\gamma]$ and the second derivatives of $\alpha,\beta$ are at most $C_0\delta$. Exchanging $\alpha^\epsilon$ and $\gamma^\epsilon$ for $\alpha,\gamma$ in the coefficients of the bounded function $\sigma$ costs $o(1)$.
+\end{proof}
+
+\begin{lemma}\label{lem:elliptic}
+For small $\delta$
+\[
+\norm\nu_{H^1(\BB)}+\norm\chi_{H^1(\BB)}\le C\big(\norm\qq_{H^1(\BB)}+\norm\kappa+\norm Z_{H^2(A)}+\norm\sigma_*+\norm r\big)+o(1).
+\]
+\end{lemma}
+\begin{proof}
+For $|x|=1$ we have $\Psi_t(x)=(t,x)$, so $\hat\alpha\nn'+\hat\beta^l\partial_l\Psi=\partial_t$. Hence there $(\hat\alpha,\hat\beta)=\mathfrak b(t,x,\partial Z)$ with a function $\mathfrak b$ that is smooth in $\partial Z$ and Lipschitz in $x$, and $\mathfrak b(t,x,0)=(\alpha,\beta)$. Let $\varphi(x)$ be a cut-off function, $1$ near $|x|=1$ and $0$ for $|x|\le\frac34$. The function $\varphi\,(\mathfrak b(t,x,\partial Z)-\mathfrak b(t,x,0))$ has the boundary values of $(\nu,\chi)$, and its $H^1$ norm is at most $C\norm Z_{H^2(A)}$. We write $\hat\gamma^{ij}\partial_i\partial_j\nu=\partial_i(\hat\gamma^{ij}\partial_j\nu)-(\partial_i\hat\gamma^{ij})\partial_j\nu$ with $|\partial\hat\gamma|\le C_0\delta$ and test the first equation \eqref{eq:ellipt} with the difference $\zeta\in H^1_0(\BB)$ of $\nu$ and its part of this function. Here $|\int\mu_0\,\sigma\,\zeta\,dx|\le C\norm\sigma_*\norm\zeta_{H^1(\BB)}$, since $\mu_0$ is Lipschitz. We do the same for $\chi$ and use Poincar\'e's inequality. If $\delta$ is small, the terms with the factor $C_0\delta$ are absorbed.
+\end{proof}
+
+Now $\delta$ is fixed. Products of $\sigma$ with functions in $H^1$ are harmless by the definition of the norm $\norm\cdot_*$. The next lemma is about products of $\sigma$ with first derivatives.
+
+\subsection{Error terms}
+Let
+\[
+\Ac(t)=\norm\DD^2+\norm r^2+\norm\sigma_*^2+\norm\jj^2+\norm\ff^2+\norm Z^2_{H^2(A_0)} .
+\]
+For functions of $t$ we write $a\simeq b$ if $\big|\int_{-t_0}^t(a-b)\,dt'\big|\le C\int_{-t_0}^t\Ac\,dt'+o(1)$ for all $t\in[-t_0,t_0]$. The following are $\simeq0$:
+\begin{itemize}
+\item integrals over $\BB$ of products of two of the quantities in $\DD$ and $r$ with bounded coefficients; the coefficient may contain $\sigma$, which is bounded;
+\item $\int c\,\sigma f\,dx$ with $|f|+|\partial f|\le C\DD$ and a function $c$ that is Lipschitz in $x$, uniformly in $t$ and $\epsilon$, because it is at most $C\norm\sigma_*\norm f_{H^1}\le C\Ac$.
+\end{itemize}
+
+\begin{lemma}[Rellich]\label{lem:rellich}
+Let all coefficients $c$ be Lipschitz in $x$, uniformly in $t$ and $\epsilon$, with support in $|x|\le\frac78$, and $c^p_{AB}=c^p_{BA}$.
+\begin{enumerate}
+\item\label{rel:sym} $\displaystyle\int c^p_{AB}\,\hat\gamma^{lm}\partial_l\partial_mf^A\;\partial_pf^B\,dx=O(\norm{\partial f}^2)$.
+\item\label{rel:swap} $\displaystyle\int c\,\hat\gamma^{lm}\partial_l\partial_mf\;\partial_ph^p\,dx=-\int c\,\partial_pf\;\hat\gamma^{lm}\partial_l\partial_mh^p\,dx+O(\norm{\partial f}\,\norm{\partial h})$.
+\item\label{rel:sigma} $\displaystyle\int c^p\,\sigma\,\partial_pf\,dx\simeq0$ for $f=\nu$ and $f=\lambda$; $\displaystyle\int c^p\,\aaa_l\,\sigma\,\partial_p\chi^l\,dx\simeq0$; $\displaystyle\int c\,\sigma\,\partial_p\chi^p\,dx\simeq0$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+The functions $c$ and $\hat\gamma$ have bounded first derivatives in $x$, and only derivatives in $x$ are moved. So nothing is needed about the dependence of $c$ on $t$; this matters, because $\hat\alpha$ will occur in $c$. There are no boundary terms.
+
+(i) Move $\partial_l$. By the symmetry, the term with two derivatives on $f^B$ is
+\[
+-\int c^p_{AB}\,\hat\gamma^{lm}\partial_mf^A\,\partial_p\partial_lf^B\,dx=-\tfrac12\int c^p_{AB}\,\hat\gamma^{lm}\,\partial_p\big(\partial_mf^A\,\partial_lf^B\big)\,dx ,
+\]
+and here we move $\partial_p$.
+
+(ii) Move $\partial_l$ from $f$ to $h$, then $\partial_p$ from $h$ to $f$, then $\partial_m$ from $f$ to $h$.
+
+(iii) By \eqref{eq:ellipt} and \eqref{eq:hamdiff}
+\[
+\sigma=\frac{\hat\gamma^{lm}\partial_l\partial_m\nu-r_3}{\mu_0},\qquad\sigma=-\frac{\hat\gamma^{lm}\partial_l\partial_m\lambda-r_1}{16\pi\,\aaa_E},\qquad\aaa^m\sigma=\frac{\hat\gamma^{ij}\partial_i\partial_j\chi^m-r_4^m}{16\pi\alpha}.
+\]
+The terms with $r_1,r_3,r_4$ give products of two quantities in $\DD$ and $r$, and $o(1)$. So the first statement is (i) for one function; note that $|\lambda|+|\partial\lambda|\le C\DD$. The second one is (i) for $f^m=\chi^m$ with $c^p_{lm}=c^p\gamma_{lm}/16\pi\alpha$. For the last one insert the expression with $\lambda$, use (ii), and then \eqref{eq:ellipt} for $\hat\gamma^{lm}\partial_l\partial_m\chi^p$:
+\[
+\int c\,\sigma\,\partial_p\chi^p\,dx\simeq\int\frac{c}{16\pi\,\aaa_E}\,\partial_p\lambda\;\hat\gamma^{lm}\partial_l\partial_m\chi^p\,dx\simeq\int\frac{c\,\alpha\,\aaa^p}{\aaa_E}\,\sigma\,\partial_p\lambda\,dx\simeq0 .\qedhere
+\]
+\end{proof}
+
+\subsection{The energy along the matter}
+For symmetric tensors let $(B,B')=\hat\gamma^{ia}\hat\gamma^{jb}B_{ij}B'_{ab}$ and $|B|^2=(B,B)$. Let
+\begin{gather}
+F(t)=\int_{\BB}\phi\,\big(|\kappa|^2+\tfrac14\hat\gamma^{lm}(\partial_l\qq,\partial_m\qq)+|\qq|^2\big)\,dx+\norm Z^2_{L^2(A_0)},\notag\\
+\Ec_0=\int_{\BB}\phi\,\Big\{|\kappa|^2+\tfrac14\hat\gamma^{lm}(\partial_l\qq,\partial_m\qq)-\ww^l(\kappa,\partial_l\qq)\Big\}\,dx,\label{eq:E0}\\
+\Ec=\Ec_0+\int_{\BB}\phi\,|\qq|^2\,dx+\norm Z^2_{L^2(A_0)} .\notag
+\end{gather}
+$F$ is the energy with respect to the normal of the surfaces $t=\mathrm{const}$, and $\Ec$ is the energy with respect to the direction of the strong flow. The mixed term in \eqref{eq:E0} is at most $|\ww|_{\hat\gamma}\big[|\kappa|^2+\frac14\hat\gamma^{lm}(\partial_l\qq,\partial_m\qq)\big]$. We have $|\ww|_\gamma\le w_0<1$, and $|\qq|\le C\max(t+\epsilon,0)$, since $\qq=0$ for $t\le-\epsilon$ and $\partial_t\qq$ is bounded. So there is $t_1\in(0,t_0]$, \emph{which may depend on the matter}, with $|\ww|_{\hat\gamma}\le\frac12(1+w_0)$ for $t\le t_1$ and small $\epsilon$. Hence
+\begin{equation}\label{eq:F}
+\norm\qq^2_{H^1(\BB)}+\norm\kappa^2+\norm Z^2_{H^2(A_0)}\le C\,F,\qquad F\le C\,\Ec\quad\text{for }t\le t_1 .
+\end{equation}
+For the first inequality note that by Lemma~\ref{lem:outer} $\qq,\partial\qq,\kappa$ are controlled on $A$ by $\norm Z_{L^2(A_0)}$, and on $\{|x|\le\frac34\}$ by $F$; for $\norm Z_{H^2(A_0)}$ use the third inequality of this lemma and the interpolation of $\partial Z$ between $Z$ and $\partial^2Z$ on $A_0$. With Lemma~\ref{lem:elliptic}
+\begin{equation}\label{eq:DF}
+\norm\DD^2+\norm Z^2_{H^2(A_0)}\le C\big(F+\norm\sigma_*^2+\norm r^2\big)+o(1).
+\end{equation}
+
+\begin{proposition}\label{prop:metric}
+Let $\Theta^{ij}=-8\pi\phi\,\big[\aaa^{ij}-\frac12\gamma^{ij}(\aaa_S-\aaa_E)\big]$, with indices raised by $\gamma$. For $t\in[-t_0,t_1]$
+\[
+\Ec(t)+\int_{\BB}\sigma\,\Theta^{ij}\qq_{ij}\,dx\,\Big|_t\le C\int_{-t_0}^t\Ac\,dt'+o(1).
+\]
+\end{proposition}
+\begin{proof}
+Let $(\Lc\chi)_{ij}=\hat\gamma_{lj}\partial_i\chi^l+\hat\gamma_{il}\partial_j\chi^l$ and $\tau_{ij}=-8\pi\alpha\,[\aaa_{ij}-\frac12\gamma_{ij}(\aaa_S-\aaa_E)]$, so that $\Theta=\phi\,\alpha^{-1}\tau$. We subtract \eqref{eq:dg} and \eqref{eq:dk} for the two metrics and use \eqref{eq:ricci} and \eqref{eq:sources}:
+\begin{equation}\label{eq:evol}
+\begin{aligned}
+\partial_t\qq&=-2\hat\alpha\kappa+\hat\beta^l\partial_l\qq+\Lc\chi+e^1,\\
+\partial_t\kappa_{ij}&=-\partial_i\partial_j\nu-\tfrac12\hat\alpha\hat\gamma^{lm}\partial_l\partial_m\qq_{ij}+\hat\beta^l\partial_l\kappa_{ij}+\tau_{ij}\,\sigma+e^2_{ij},
+\end{aligned}
+\end{equation}
+with $|e^1|+|\partial e^1|\le C\DD$ and $|e^2|\le C(\DD+|r|)+o(1)$. Here $e^1_{ij}=-2\nu k_{ij}+\chi^l\partial_l\gamma_{ij}+\qq_{lj}\partial_i\beta^l+\qq_{il}\partial_j\beta^l$, and its coefficients have bounded first derivatives. Let
+\[
+\Xi=2\kappa-\ww^l\partial_l\qq .
+\]
+The derivatives of $\hat\gamma$ and $\ww$ in $t$ are bounded, so
+\[
+\frac{d\Ec_0}{dt}\simeq\int\phi\,\Big\{(\partial_t\kappa,\Xi)+\tfrac12\hat\gamma^{lm}(\partial_l\qq,\partial_m\partial_t\qq)-\ww^l(\kappa,\partial_l\partial_t\qq)\Big\}\,dx .
+\]
+We insert \eqref{eq:evol}. The terms with $e^1$ and $e^2$ are $\simeq0$. In the following, ``moving'' a derivative means an integration by parts; the terms in which a coefficient is differentiated are $\simeq0$.
+
+\step{(a) Wave terms.} $(\partial_t\kappa,2\kappa)$ contributes $-\int\phi\,\hat\alpha\,(\hat\gamma^{lm}\partial_l\partial_m\qq,\kappa)$. The second term of the integrand contributes, with the part $-2\hat\alpha\kappa$ of $\partial_t\qq$, $+\int\phi\,\hat\alpha\,(\hat\gamma^{lm}\partial_l\partial_m\qq,\kappa)$ after moving $\partial_m$. They cancel. There remain $\frac12\int\phi\,\hat\alpha\,\ww^p(\hat\gamma^{lm}\partial_l\partial_m\qq,\partial_p\qq)$, which is $\simeq0$ by Lemma~\ref{lem:rellich}\ref{rel:sym}, and $2\int\phi\,\hat\alpha\,\ww^l(\kappa,\partial_l\kappa)\simeq0$.
+
+\step{(b) Transport with $\hat\beta$.} $\int\phi\,(\hat\beta\cdot\partial\kappa,2\kappa)\simeq0$. The second term of the integrand gives $-\frac12\int\phi\,(\hat\gamma^{lm}\partial_l\partial_m\qq,\hat\beta\cdot\partial\qq)\simeq0$ by Lemma~\ref{lem:rellich}\ref{rel:sym}. Finally $-\int\phi\,\ww^l(\hat\beta\cdot\partial\kappa,\partial_l\qq)-\int\phi\,\ww^l(\kappa,\partial_l(\hat\beta\cdot\partial\qq))\simeq0$, as one sees by moving $\hat\beta\cdot\partial$ in the first integral.
+
+\step{(c) Terms with $\partial^2\nu$.} First, moving $\partial_i$ and using \eqref{eq:hamdiff},
+\[
+-2\int\phi\,(\partial\partial\nu,\kappa)\simeq2\int\phi\,\hat\gamma^{jb}\partial_j\nu\;\hat\gamma^{ia}\partial_i\kappa_{ab}\simeq16\pi\int\phi\,\aaa^j\,\sigma\,\partial_j\nu\simeq0 .
+\]
+Second, moving $\partial_i$, then using \eqref{eq:lam}, then moving $\partial_b$, then using \eqref{eq:ellipt},
+\[
+\int\phi\,\ww^l(\partial\partial\nu,\partial_l\qq)\simeq-\int\phi\,\ww^l\hat\gamma^{jb}\partial_j\nu\;\partial_l\partial_b\lambda\simeq\int\phi\,\ww^l\,\hat\gamma^{jb}\partial_j\partial_b\nu\;\partial_l\lambda\simeq\int\phi\,\ww^l\mu_0\,\sigma\,\partial_l\lambda\simeq0 .
+\]
+The last steps are Lemma~\ref{lem:rellich}\ref{rel:sigma}.
+
+\step{(d) Terms with $\partial^2\chi$.} First, moving $\partial_i$, then using \eqref{eq:lam}, then moving $\partial_l$,
+\begin{align*}
+\tfrac12\int\phi\,\hat\gamma^{lm}(\partial_l\qq,\partial_m\Lc\chi)&\simeq\int\phi\,\hat\gamma^{lm}\hat\gamma^{ia}\,\partial_l\qq_{ap}\,\partial_m\partial_i\chi^p\simeq-\int\phi\,\hat\gamma^{lm}\,\partial_l\partial_p\lambda\;\partial_m\chi^p\\
+&\simeq\int\phi\,\partial_p\lambda\;\hat\gamma^{lm}\partial_l\partial_m\chi^p\simeq16\pi\int\phi\,\alpha\,\aaa^p\,\sigma\,\partial_p\lambda\simeq0 .
+\end{align*}
+Second, moving $\partial_i$ and using \eqref{eq:hamdiff},
+\[
+-\int\phi\,\ww^l(\kappa,\partial_l\Lc\chi)\simeq-2\int\phi\,\ww^l\hat\gamma^{ia}\kappa_{ap}\,\partial_i\partial_l\chi^p\simeq16\pi\int\phi\,\ww^l\aaa_p\,\sigma\,\partial_l\chi^p\simeq0 .
+\]
+
+\step{(e) The source.} There remains $\int\phi\,\sigma\,(\tau,\Xi)$. Since $b=\alpha\ww-\beta$ and $\hat\beta=\beta+\chi+o(1)$, \eqref{eq:evol} gives
+\[
+D_t\qq=\partial_t\qq+b\cdot\partial\qq=-2\hat\alpha\kappa+\alpha\,\ww\cdot\partial\qq+\chi\cdot\partial\qq+\Lc\chi+e^1+o(1),
+\]
+and therefore
+\begin{equation}\label{eq:Xi}
+\Xi=\tfrac1\alpha\big({-D_t}\qq+\Lc\chi+e^1\big)+O(\DD^2)+o(1).
+\end{equation}
+\emph{So the direction in which the energy is formed turns the source into a product with the derivative along the flow.} In products with $\sigma$ we may use $\gamma$ in place of $\hat\gamma$; the error is $\sigma\,O(\DD^2)+o(1)$. The term with $e^1$ is $\simeq0$. The term with $\Lc\chi$ is, since $\aaa_{ij}=\ww_i\aaa_j$,
+\[
+\int\sigma\,\Theta^{ij}(\Lc\chi)_{ij}\simeq-16\pi\int\phi\,\sigma\,\ww^i\aaa_l\,\partial_i\chi^l+8\pi\int\phi\,(\aaa_S-\aaa_E)\,\sigma\,\partial_l\chi^l\simeq0
+\]
+by Lemma~\ref{lem:rellich}\ref{rel:sigma}. So
+\[
+\frac{d\Ec_0}{dt}\simeq-\int\sigma\,\Theta^{ij}D_t\qq_{ij}\,dx=-\int\sigma\,D_t\big(\Theta^{ij}\qq_{ij}\big)\,dx+\int\sigma\,\big(D_t\Theta^{ij}\big)\,\qq_{ij}\,dx .
+\]
+By Section~\ref{sec:matter} $D_t\Theta$ is Lipschitz, so the last integral is $\simeq0$. We apply \eqref{eq:byparts} to $f=\Theta^{ij}\qq_{ij}$:
+\[
+-\int_{-t_0}^t\!\int\sigma\,D_t\big(\Theta^{ij}\qq_{ij}\big)\,dx\,dt'=-\int\sigma\,\Theta^{ij}\qq_{ij}\,dx\,\Big|_t+\int_{-t_0}^t\!\int\big(\jj\cdot\partial(\Theta^{ij}\qq_{ij})+\ff\,\Theta^{ij}\qq_{ij}\big)\,dx\,dt' ,
+\]
+and the last integral is at most $C\int\Ac\,dt'$. At $t=-t_0$ all differences vanish for small $\epsilon$. This is the claim for $\Ec_0$.
+
+Finally $\frac d{dt}\int\phi\,|\qq|^2\,dx\simeq0$ by \eqref{eq:evol}, and $\frac d{dt}\norm Z^2_{L^2(A_0)}\simeq0$ by the fourth inequality of Lemma~\ref{lem:outer}.
+\end{proof}
+
+\subsection{End of the proof of Theorem~\ref{thm:local}}
+Now all quantities without index are again the exact ones. Let $\Wc=F+Y+\norm\sigma_*^2$. By \eqref{eq:DF} for the approximations, by the convergence stated at the end of Section~\ref{sec:gauge}, and since the norms of $\nu,\chi$ are weakly lower semicontinuous, we have with \eqref{eq:r}
+\[
+\int_0^t\big(\norm\DD^2+\norm r^2+\norm Z^2_{H^2(A_0)}\big)\,dt'\le C\int_0^t\Wc\,dt',\qquad\text{hence}\quad\int_0^t\big(\norm\jj^2+\norm\ff^2\big)\,dt'\le C\int_0^t\Wc\,dt'
+\]
+by \eqref{eq:jf}. So \eqref{eq:dual} and \eqref{eq:Y} give $\norm{\sigma(t)}_*^2+Y(t)\le C\int_0^t\Wc\,dt'$. In Proposition~\ref{prop:metric} we insert \eqref{eq:DF} and let $\epsilon\to0$; the right side becomes at most $C\int_0^t\Wc\,dt'$. As $|\int\sigma\,\Theta^{ij}\qq_{ij}\,dx|\le C\norm\sigma_*\norm\qq_{H^1(\BB)}\le C\norm\sigma_*F^{1/2}$, \eqref{eq:F} gives $F(t)\le C\norm{\sigma(t)}_*^2+C\int_0^t\Wc\,dt'$ for $t\in[0,t_1]$. Together
+\[
+\Wc(t)\le C\int_0^t\Wc\,dt'\qquad\text{for almost every }t\in[0,t_1],
+\]
+and $\Wc$ is bounded. So $\Wc=0$ on $[0,t_1]$.
+
+Then $\qq=\kappa=0$, and $\DD=0$ by the first inequality above. So $\nu=\chi=0$ and $\Psi^*g'=g$. For $|x|<\frac34$ we have $\Qc=0$, and $Q=0$ because $Q$ is causal. Moreover $\varsigma\le2\Qc=0$, so $P=\Pi=0$, $T'=\ee\,vv$ and $J'=\ee\,v$, where $v$ is the image of $\bar u$. Finally $\sigma=0$ says that $\ee=\rho$. So $\Psi$ carries $J$ to $J'$. The derivatives $\partial_x\Psi$ and $\partial_t\Psi=\alpha\nn'+\beta^l\partial_l\Psi$ are Lipschitz, hence $\Psi$ is $C^{1,1}$, and by \eqref{eq:isom} $C^{2,1}$. It is injective and preserves the direction of time. So it is an isometric embedding of $\{|t|<t_1,|x|<\frac34\}$, a neighbourhood of $z$, and it is the identity for $t\le0$. Every point of this set with $x^0<0$ is joined to $\{t<0\}$ by a line $x=\mathrm{const}$ in $\{x^0<0\}$, where $g'=g$. By (U) $\Psi=\id$ for $x^0<0$, hence also for $x^0=0$. Composed with the extension of $\psi$ by which a part of $N$ was identified with a neighbourhood of $z$, $\Psi$ is the map in the theorem. \qed

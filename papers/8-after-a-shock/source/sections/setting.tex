@@ -1,0 +1,68 @@
+\section{Setting}\label{sec:setting}
+
+\subsection{Conventions}
+Metrics have the signature $(-,+,+,+)$, and $G=c=1$. For vectors $v,w$ we write $vw$ for the tensor $v^aw^b$; $\ginv$ is the inverse metric and $|g|=-\det g$. \emph{Smooth} means $C^\infty$. Our metrics are at least of class $C^{1,1}$: the first derivatives are Lipschitz, the curvature is bounded and defined almost everywhere, and it is also the curvature in the sense of distributions. For $g\in C^{1,1}$ one has $\nabla_aG^{ab}[g]=0$ as a distribution: if $g_\varrho$ are mollifications of $g$, then $g_\varrho\to g$ in $C^1_{loc}$, and $\partial^2g_\varrho$ is locally bounded and converges almost everywhere, so $G[g_\varrho]\to G[g]$ in $L^1_{loc}$, and the identity for $g_\varrho$ passes to the limit. We write $T[g]=\frac1{8\pi}G[g]$. The inequality $\nabla_aV^a\ge0$ means $\partial_a(\sqrt{|g|}\,V^a)\ge0$ in the sense of distributions. $|\cdot|$ and $|\cdot|_{C^k}$ are taken with a fixed auxiliary Riemannian metric, and for a symmetric tensor $B$ and a number $c$ we write $B\ge c|\cdot|^2$ if $B(X,X)\ge c|X|^2$ for all vectors $X$. Causality theory holds for $C^{1,1}$ metrics as for smooth ones \cite{KunzingerEtAl2014,Minguzzi2019}. The letter $C$ with or without an index denotes constants, and $C(\cdot)$ the friction matrix of Section~\ref{sec:principles}.
+
+\subsection{The fluid}\label{sec:fluid}
+A \emph{law} is a smooth function $\eps(n)$, $n\in(n_-,\infty)$, $n_-\ge0$, with
+\[
+\mu:=\frac{d\eps}{dn}>0,\qquad0<c_s^2:=\frac n\mu\,\frac{d\mu}{dn}<1 .
+\]
+The pressure is $p=n\mu-\eps$, and $w=\eps+p=n\mu>0$, $dp=c_s^2\,d\eps$, $dn/n=d\eps/w$. So this is an ordinary barotropic law $p=p(\eps)$ with $0<p'<1$, written in terms of $n$. The energy tensor is
+\[
+\Tf=w\,uu+p\,\ginv ,\qquad u\ \text{future directed},\ g(u,u)=-1 .
+\]
+For the radiation fluid, $p=\frac13\eps$, $n=\mathrm{const}\cdot p^{3/4}$ is the density of entropy and $\mu$ the temperature. For every barotropic law without other conserved densities this is the thermodynamic meaning of $n$ and $\mu$, and we call $n$ the entropy density. If a law is given on a bounded interval only, we continue it by continuing $\ln\mu$ as a function of $\ln n$ with slopes in $(0,1)$.
+
+A \emph{solution} is a metric $g\in C^{1,1}$ with locally bounded measurable $n,u$, the values of $n$ locally in compact parts of $(n_-,\infty)$, such that
+\begin{equation}\label{eq:ee}
+G[g]=8\pi\Tf\ \text{ almost everywhere},\qquad\nabla_a(nu^a)\ge0 .
+\end{equation}
+The inequality is the second law.
+
+Let $(n,u)$ be a differentiable state. Since $u_b\,\nabla_au^b=0$ and $d\eps=\mu\,dn$,
+\begin{equation}\label{eq:udiv}
+u_b\nabla_aT^{\mathrm{fl}\,ab}=-\big(u(\eps)+w\nabla_au^a\big)=-\mu\,\nabla_a(nu^a).
+\end{equation}
+The same computation for variations of the state at a point, with the metric fixed, gives
+\begin{equation}\label{eq:gibbs}
+D(nu^a)=\xi_b\,DT^{\mathrm{fl}\,ab},\qquad\xi_b:=-u_b/\mu .
+\end{equation}
+If we differentiate this once more, we see that
+\begin{equation}\label{eq:sym}
+D_1\xi_b\;D_2T^{\mathrm{fl}\,ab}=D_2\xi_b\;D_1T^{\mathrm{fl}\,ab}
+\end{equation}
+for any two variations $D_1,D_2$ of the state.
+
+\subsection{Relative entropy}\label{sec:relent}
+The following vector compares two states. It is the relativistic form of the relative entropy of Dafermos \cite{Dafermos1979} and DiPerna \cite{DiPerna1979}, and it is used in Sections~\ref{sec:before} and~\ref{sec:entropy}. For a state $b$ of the law with the density $n_b$ let
+\begin{equation}\label{eq:F}
+F_b(n)=\eps-p+2p_b-\frac{\mu_b^2\,n}{\mu}.
+\end{equation}
+We have $F_b(n_b)=\eps_b+p_b-\mu_bn_b=0$, and by $d\mu/dn=c_s^2\mu/n$
+\begin{equation}\label{eq:Fprime}
+\frac{dF_b}{dn}=(1-c_s^2)\,\frac{\mu^2-\mu_b^2}{\mu},
+\end{equation}
+which has the sign of $n-n_b$. So $F_b>0$ for $n\ne n_b$. This is where the law enters, and $c_s<1$ is used.
+
+\begin{lemma}\label{lem:relent}
+Let $(n,u)$ and $(\bar n,\bar u)$ be two states for the same metric, $\bar\xi_b=-\bar u_b/\bar\mu$, and
+\begin{equation}\label{eq:H}
+H^a=-nu^a+\bar n\bar u^a+\bar\xi_b\big(T^{ab}-\bar T^{ab}\big),
+\end{equation}
+where $T,\bar T$ are the energy tensors $\Tf$ of the two states. If the states are different, $H$ is future directed timelike. If the states stay in a compact set and the covector $t$ in a compact set of timelike covectors with $t_au^a>0$, then $H^at_a\ge c\,(|n-\bar n|^2+|u-\bar u|^2)$ with $c>0$.
+\end{lemma}
+
+\begin{proof}
+Let $\Gamma=-u\cdot\bar u\ge1$, $q=p-\bar p$ and $e=\eps-\bar\eps-\bar\mu(n-\bar n)$. As $\eps''=\mu'>0$, $e\ge0$. We have $\bar u_bT^{ab}=-w\Gamma u^a+p\bar u^a$, $\bar u_b\bar T^{ab}=-\bar\eps\bar u^a$ and $\bar\mu\bar n=\bar\eps+\bar p$, so $\bar\mu H=(w\Gamma-\bar\mu n)\,u-q\,\bar u$. Since $w-\bar\mu n=e+q$,
+\[
+\bar\mu H=\big(w(\Gamma-1)+e\big)\,u+q\,(u-\bar u).
+\]
+In the rest frame of $u$ the time component of $\bar\mu H$ is $A=(w-q)(\Gamma-1)+e$, and its space part has the length $|q|\sqrt{\Gamma^2-1}$. Put $x=\frac12(\Gamma-1)\ge0$ and $a=w-q=\eps+\bar p$. Then $A=2ax+e$ and $\Gamma^2-1=4x(1+x)$, so
+\begin{equation}\label{eq:quad}
+A^2-q^2(\Gamma^2-1)=e^2+4(ae-q^2)\,x+4(a^2-q^2)\,x^2 .
+\end{equation}
+We have $a+q=w>0$, and $a-q=\eps-p+2\bar p\ge\bar\mu^2n/\mu>0$ because $F\ge0$ for the state $b=(\bar n,\bar u)$. So $a>|q|$. Let $n\ne\bar n$. Then $q\ne0$, and \eqref{eq:quad} is positive for all $x$ if its discriminant is negative, that is, if $(ae-q^2)^2<e^2(a^2-q^2)$, or $q^2<e(2a-e)$. As $e=\eps+\bar p-\bar\mu n$, we have $e(2a-e)=(\eps+\bar p)^2-\bar\mu^2n^2$, and $(\eps+\bar p)^2-(p-\bar p)^2=w\,(\eps-p+2\bar p)$. So the condition is $w(\eps-p+2\bar p)>\bar\mu^2n^2$, which is $F>0$. Moreover $A\ge e>0$. So $H$ is future timelike. If $n=\bar n$ and $u\ne\bar u$, then $\bar\mu H=w(\Gamma-1)u$.
+
+For the bound let $t_0>0$ and $\mathbf t$ be the components of $t$ in the rest frame of $u$, $|\mathbf t|\le(1-c)t_0$. Since $|\mathbf H|\le H^0$, we have $H^at_a\ge c\,t_0H^0=c\,t_0A/\bar\mu$. On compact sets $a\ge c$, $\Gamma-1\ge c|u-\bar u|^2$ and $e\ge c|n-\bar n|^2$.
+\end{proof}

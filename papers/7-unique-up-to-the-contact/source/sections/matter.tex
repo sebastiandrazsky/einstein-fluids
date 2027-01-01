@@ -1,0 +1,137 @@
+\section{The matter}\label{sec:matter}
+
+\subsection{The transplanted velocity}
+Let $\bar u$ be the geodesic field of Lemma~\ref{lem:flow} and $T=\rho\,\bar u\bar u$, $J=\rho\,\bar u$. We write
+\begin{equation}\label{eq:b}
+\bar u=\bar\varpi\,\nn+\omega^i\partial_i,\quad\bar\varpi=(1+|\omega|_\gamma^2)^{1/2},\quad\ww^i=\frac{\omega^i}{\bar\varpi},\quad b^i=\alpha\ww^i-\beta^i,\quad D_t=\partial_t+b^i\partial_i=\frac\alpha{\bar\varpi}\,\bar u .
+\end{equation}
+Indices of $\omega,\ww$ are lowered with $\gamma$. All these functions are Lipschitz, and $|\ww|_\gamma\le w_0$ with a constant $w_0<1$.
+
+\emph{The functions $D_t\gamma_{ij}$, $D_t\alpha$, $D_t\beta^i$ and $D_t\omega^i$ are Lipschitz.} For the first three this holds because the second derivatives of $g$ are bounded. For the last one it holds because $\bar u$ is geodesic: $D_t\bar u^c=-\frac\alpha{\bar\varpi}\,\Gamma^c_{ab}\,\bar u^a\bar u^b$, and $\omega^i=\bar u^i+\beta^i\bar u^t$. So \emph{$D_t$ of a smooth function of $\gamma,\alpha,\beta,\omega$ and $x$ is Lipschitz.} This is the reason for Lemma~\ref{lem:flow}\ref{flow:geo}.
+
+On the image of $\Psi$ we transplant the strong velocity,
+\[
+v=\varpi\,\nn'+\omega^i\,\partial_i\Psi,\qquad\varpi=(1+\hat\gamma_{ij}\omega^i\omega^j)^{1/2},
+\]
+a Lipschitz unit timelike field for $g'$. If $\hat g=g$, it is the image of $\bar u$.
+
+\begin{lemma}\label{lem:acc}
+For the metric $g'$ the derivative $\nabla v$ is bounded, and $\dot v_b:=v^a\nabla_av_b$ satisfies $|\dot v|\le C\DD$ almost everywhere.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:frame} the coefficients of the connection in the frame $(\nn',e_i)$ are bounded and differ from those of $g$ in the frame $(\nn,\partial_i)$ by $O(\DD)$. The derivative in the direction of $\nn'$ is $\hat\alpha^{-1}(\partial_t-\hat\beta^l\partial_l)$, and no derivative of $\hat\alpha,\hat\beta$ in $t$ occurs. The components $\omega^i$ of $v$ and of $\bar u$ are the same functions of $(t,x)$. Finally $\varpi-\bar\varpi=O(|\qq|)$, and its first derivatives are $O(|\qq|+|\partial\qq|+|\partial_t\qq|)=O(\DD)$ by \eqref{eq:dqexact}. So $\nabla v$ is bounded, and the components of $\dot v$ differ from those of $\bar u^a\nabla_a\bar u=0$ by $O(\DD)$.
+\end{proof}
+
+\subsection{The relative energy}
+In this section all quantities of $T',J'$ are taken at $\Psi(t,x)$ and split with $v$ as in Lemma~\ref{lem:algebra}: $\ee,P,\Pi,\varsigma,Q,\Qc$. They are bounded, since $T'$ is. \emph{In the ring $A$} the second solution is the strong one at another point: $T'=\rho\bar u\bar u$ and $J'=\rho\bar u$ at $\Psi(t,x)$. There $\varsigma=\rho\sinh^2\vartheta$ and $|Q|\le C(\cosh\vartheta-1)$ with $\cosh\vartheta-1=\frac12|\bar u(\Psi)-v|^2$, and as $\bar u$ is Lipschitz,
+\begin{equation}\label{eq:ring}
+\varsigma+|Q|\le C(|Z|^2+|\partial Z|^2)\qquad\text{on }A .
+\end{equation}
+Let $\phi(x)$ be smooth, $0\le\phi\le1$, $\phi=1$ for $|x|\le\frac34$ and $\phi=0$ for $|x|\ge\frac78$.
+
+\begin{proposition}[relative energy]\label{prop:energy}
+Let $Y(t)=\int_{\BB}\phi\,\Qc\,dx$. For almost every $t\in[0,t_0]$
+\begin{equation}\label{eq:Y}
+Y(t)\le C\int_0^t\big(Y+\norm\DD^2+\norm Z^2_{H^1(A)}\big)\,dt',\qquad\int_{\BB}\varsigma\,dx\le C\big(Y+\norm Z^2_{H^1(A)}\big).
+\end{equation}
+\end{proposition}
+\begin{proof}
+The second inequality follows from $\varsigma\le2\Qc$ and \eqref{eq:ring}. As $\nabla_aT'^{ab}=0$ and $v^b\nabla_av_b=0$, we have in the sense of distributions
+\begin{equation}\label{eq:divQ}
+\nabla_a(-T'^{ab}v_b)=-T'^{ab}\nabla_av_b=-P\cdot\dot v-\Pi^{ab}\nabla_av_b=:\ff_0,\qquad\nabla_aQ^a=\ff_0-\nabla_aJ'^a\le\ff_0,
+\end{equation}
+\begin{equation}\label{eq:f0}
+|\ff_0|\le C(\varsigma^{1/2}\DD+\varsigma)\le C(\varsigma+\DD^2)
+\end{equation}
+by Lemmas~\ref{lem:algebra} and~\ref{lem:acc}. $Q$ is causal, and the angle between $v$ and $\nn'$ is bounded. So $C^{-1}\Qc\le-\nn'_aQ^a\le C\Qc$ and $|Q|\le C\Qc$. For $t\le0$ the two solutions are equal and $Q=0$. We test $\nabla_aQ^a\le\ff_0$ with $\phi(x)\,\varphi(t)$, composed with $\Psi^{-1}$, where the Lipschitz functions $\varphi\ge0$ approximate the characteristic function of $[0,t]$. The volume element is $\hat\alpha\sqrt{\det\hat\gamma}\,dt\,dx$, and $Q^a\partial_at=-\nn'_aQ^a/\hat\alpha$. So for almost every $t$
+\[
+\int\phi\,(-\nn'_aQ^a)\sqrt{\det\hat\gamma}\,dx\,\Big|_t\le\int_0^t\!\!\int\big(\phi\,\ff_0+Q^a\partial_a\phi\big)\,\hat\alpha\sqrt{\det\hat\gamma}\,dx\,dt' .
+\]
+Here $\partial\phi\ne0$ only in $A$, where \eqref{eq:ring} holds.
+\end{proof}
+
+There is no term that is linear in the differences. This is where it enters that the strong matter moves on geodesics, $\dot v=0$ for $\hat g=g$.
+
+\subsection{The transport of the density}
+$Y$ does not see a difference of the densities: if $T'=\ee\,vv$ and $J'=\ee\,v$, then $Q=0$ for every $\ee$. We compare the current
+\begin{equation}\label{eq:K}
+K:=J'+\phi\,Q=-T'(v,\cdot)-(1-\phi)\,Q=\ee\,v+P-(1-\phi)\,Q
+\end{equation}
+with $\rho\bar u$. In the inner part $K$ is the energy current relative to $v$, and near $|x|=1$ it is the current of rest mass. On the support of $1-\phi$ the second solution is strong, so $\nabla_aJ'^a=0$ there, and \eqref{eq:divQ} gives
+\begin{equation}\label{eq:divK}
+\nabla_aK^a=\phi\,\ff_0+Q^a\partial_a\phi .
+\end{equation}
+We continue $\Psi$ by the identity to $1\le|x|\le\frac54$. It is still bi-Lipschitz, there $\hat g=g$, and $K=\rho\bar u$. In the coordinates $(t,x)$ let $K=K^t\partial_t+K^i\partial_i$, and
+\[
+\varrho'=\hat\alpha\sqrt{\det\hat\gamma}\,K^t=\sqrt{\det\hat\gamma}\,(-\nn'\cdot K),\qquad\varrho=\sqrt{\det\gamma}\,\rho\,\bar\varpi,\qquad\sigma=\varrho'-\varrho .
+\]
+So $\sigma$ is a bounded function, with $\sigma=0$ for $t\le0$ and for $|x|>1$. We measure it in the dual of $H^1$:
+\[
+\norm f_*=\sup\Big\{\int_{\BB}f\zeta\,dx:\ \norm\zeta_{H^1(\BB)}\le1\Big\}.
+\]
+Multiplication with a Lipschitz function is bounded in $H^1(\BB)$, hence in this norm.
+
+\begin{proposition}[transport]\label{prop:transport}
+In the sense of distributions
+\begin{equation}\label{eq:transport}
+\partial_t\sigma+\partial_i(b^i\sigma)=-\partial_i\jj^i+\ff,\qquad\jj=\ff=0\ \text{ for }t\le0\text{ and for }|x|>1,
+\end{equation}
+with bounded functions $\jj^i,\ff$ such that for almost every $t$
+\begin{equation}\label{eq:jf}
+\norm\jj^2+\norm\ff^2\le C\big(\norm\DD^2+Y+\norm Z^2_{H^1(A)}\big).
+\end{equation}
+With the representative of $\sigma$ that is weakly$^*$ continuous in $t$ we have
+\begin{equation}\label{eq:dual}
+\norm{\sigma(t)}_*^2\le C\int_0^t\big(\norm\jj^2+\norm\ff^2\big)\,dt',
+\end{equation}
+and for every Lipschitz function $f(t,x)$ on $[-t_0,t_0]\times\overline{\BB}$
+\begin{equation}\label{eq:byparts}
+\int_{\BB}\sigma f\,dx\,\Big|_t=\int_0^t\!\!\int_{\BB}\big(\sigma\,D_tf+\jj\cdot\partial f+\ff f\big)\,dx\,dt' .
+\end{equation}
+\end{proposition}
+\begin{proof}
+$\nabla_a(\rho\bar u^a)=0$ is the equation $\partial_t\varrho+\partial_i(b^i\varrho)=0$, since $\bar u^i/\bar u^t=b^i$. Equation \eqref{eq:divK} is
+\[
+\partial_t\varrho'+\partial_i\big(\hat\alpha\sqrt{\det\hat\gamma}\,K^i\big)=\ff:=\hat\alpha\sqrt{\det\hat\gamma}\,(\phi\,\ff_0+Q^a\partial_a\phi);
+\]
+Lipschitz test functions stay Lipschitz under $\Psi$. So \eqref{eq:transport} holds with $\jj^i=\hat\alpha\sqrt{\det\hat\gamma}\,(K^i-b^iK^t)$.
+
+\emph{Bounds.} We have $v^i/v^t=\hat b^i:=\hat\alpha\,\omega^i/\varpi-\hat\beta^i$. So by \eqref{eq:K}
+\[
+|K^i-b^iK^t|\le\ee\,|v^t|\,|\hat b^i-b^i|+C\big(|P|+(1-\phi)|Q|\big)\le C\big(|\qq|+|\nu|+|\chi|+\varsigma^{1/2}+(1-\phi)|Q|\big).
+\]
+As $Q$ is bounded, $(1-\phi)^2|Q|^2\le C(1-\phi)|Q|$, and with \eqref{eq:ring} and \eqref{eq:Y} we get the bound for $\jj$. As $\varsigma$ and $\DD$ are bounded, \eqref{eq:f0} gives $\ff_0^2\le C(\varsigma+\DD^2)$, and the bound for $\ff$ follows in the same way.
+
+\emph{The norm.} Extend $b$ to a bounded Lipschitz field for $x\in\RR^3$, and let $\zeta$ be a Lipschitz function on $\RR^3$ with compact support. Let $\tilde\zeta(t',\cdot)$ be $\zeta$ transported from the time $t$, that is $D_t\tilde\zeta=0$, $\tilde\zeta(t,\cdot)=\zeta$. The flow of $b$ is bi-Lipschitz, so $\norm{\tilde\zeta(t',\cdot)}_{H^1(\RR^3)}\le C\norm\zeta_{H^1(\RR^3)}$, and \eqref{eq:transport} gives
+\[
+\int\sigma(t)\,\zeta\,dx=\int_0^t\!\!\int\big(\jj\cdot\partial\tilde\zeta+\ff\,\tilde\zeta\big)\,dx\,dt' .
+\]
+Every $\zeta\in H^1(\BB)$ has an extension to $\RR^3$ with $\norm\zeta_{H^1(\RR^3)}\le C\norm\zeta_{H^1(\BB)}$, and Lipschitz functions with compact support are dense in $H^1(\RR^3)$. This is \eqref{eq:dual}. For \eqref{eq:byparts} extend $f$ to a Lipschitz function on $[-t_0,t_0]\times\RR^3$ and test \eqref{eq:transport} with it.
+\end{proof}
+
+\subsection{The components of the matter}
+In the frame $(\nn,\partial_i)$ let $\EE=T(\nn,\nn)$, $\JJ_i=-T(\nn,\partial_i)$ and $\Ss_{ij}=T(\partial_i,\partial_j)$ at $(t,x)$. Let $\hat\EE,\hat\JJ_i,\hat\Ss_{ij}$ be the same components of $T'$ in the frame $(\nn',\partial_i\Psi)$ at $\Psi(t,x)$.
+
+\begin{proposition}\label{prop:sources}
+Let
+\[
+\aaa_E=\frac{\bar\varpi}{\sqrt{\det\gamma}},\qquad\aaa_i=\frac{\omega_i}{\sqrt{\det\gamma}},\qquad\aaa_{ij}=\ww_i\,\aaa_j=\frac{\omega_i\omega_j}{\bar\varpi\sqrt{\det\gamma}},\qquad\aaa_S=\gamma^{ij}\aaa_{ij}\ge0 .
+\]
+Then
+\begin{equation}\label{eq:sources}
+\hat\EE-\EE=\aaa_E\,\sigma+r_E,\qquad\hat\JJ_i-\JJ_i=\aaa_i\,\sigma+r_i,\qquad\hat\Ss_{ij}-\Ss_{ij}=\aaa_{ij}\,\sigma+r_{ij},
+\end{equation}
+and the collection $r$ of these remainders satisfies for almost every $t$
+\begin{equation}\label{eq:r}
+\norm r^2\le C\big(\norm\qq^2+Y+\norm Z^2_{H^1(A)}\big).
+\end{equation}
+\end{proposition}
+\begin{proof}
+For the strong solution $\EE=\rho\bar\varpi^2=\aaa_E\varrho$, $\JJ_i=\rho\bar\varpi\omega_i=\aaa_i\varrho$ and $\Ss_{ij}=\rho\omega_i\omega_j=\aaa_{ij}\varrho$. For the second one $\nn'\cdot v=-\varpi$ and $v\cdot\partial_i\Psi=\hat\omega_i:=\hat\gamma_{ij}\omega^j$. From \eqref{eq:split}, $|P|\le C\varsigma^{1/2}$ and $|\Pi|\le\varsigma\le C\varsigma^{1/2}$ we get
+\[
+\hat\EE=\varpi\,(\varpi\ee)+O(\varsigma^{1/2}),\qquad\hat\JJ_i=\hat\omega_i\,(\varpi\ee)+O(\varsigma^{1/2}),\qquad\hat\Ss_{ij}=\varpi^{-1}\hat\omega_i\hat\omega_j\,(\varpi\ee)+O(\varsigma^{1/2}),
+\]
+and by \eqref{eq:K} $\varpi\ee=-\nn'\cdot K+O(\varsigma^{1/2}+(1-\phi)|Q|)=(\det\hat\gamma)^{-1/2}\varrho'+O(\varsigma^{1/2}+(1-\phi)|Q|)$. The coefficients of $\varrho'$ that arise differ from $\aaa_E,\aaa_i,\aaa_{ij}$ by $O(|\qq|)$, and $\varrho'$ is bounded. Now use \eqref{eq:ring} and \eqref{eq:Y}.
+\end{proof}
+
+The coefficients $\aaa$ are Lipschitz, $\aaa_E$ is bounded below by a positive constant, and by the remark after \eqref{eq:b} $D_t$ of each of them is Lipschitz.

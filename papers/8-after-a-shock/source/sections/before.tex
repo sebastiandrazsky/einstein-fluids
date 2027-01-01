@@ -1,0 +1,86 @@
+\section{Before the shock: the same principles do select}\label{sec:before}
+
+Theorem~\ref{thm:many} uses only signs: energy is positive and entropy does not decrease. We now show that these signs fix the limit as long as the ideal flow is $C^1$, if the approximations are bounded in one common gauge.
+
+\emph{Lenses.} Let $\bar{\mathcal B}\subset\RR^3$ be a closed ball and $\varphi\ge0$ a Lipschitz function on it with $\varphi=0$ on $\partial\mathcal B$. In a chart the set
+\[
+\Lc=\{(x^0,x'):\ x'\in\bar{\mathcal B},\ 0\le x^0\le\varphi(x')\}
+\]
+is a \emph{lens}, $\Lc_\tau=\Lc\cap\{x^0=\tau\}$, and $\{x^0=\varphi\}$ is its upper boundary.
+
+\begin{theorem}\label{thm:before}
+Let $(\bar g,\bar n,\bar u)$ be a solution for a law on a lens $\Lc$, $\bar g\in C^2$, $\bar n,\bar u\in C^1$. Let $g_j\in C^2$ and $n_j,u_j,\Ss_j\in C^1$ on $\Lc$ satisfy the following conditions.
+\begin{enumerate}[label=\textup{(H\arabic*)},leftmargin=3em]
+\item $G[g_j]=8\pi(\Tf_j+\Ss_j)$ and $\nabla_a(n_ju_j^a)\ge0$.
+\item \emph{Positive energy.} $\Ss_j(X,Y)\ge c\,|\Ss_j|$ for all $X,Y$ in a compact set of future timelike vectors, where $c>0$ depends only on this set.
+\item \emph{Bounds.} $|g_j|_{C^1},|\Ss_j|\le\Lambda$; $(n_j,u_j)$ stays in a fixed compact set of states; $dx^0$ and the conormals of the upper boundary of $\Lc$ are uniformly timelike for all $g_j$ and $\bar g$.
+\item \emph{Common gauge.} All $g_j$ and $\bar g$ satisfy the same generalised wave gauge $g^{ab}\Gamma^c_{ab}=H^c(x,g)$ with $H\in C^2$.
+\end{enumerate}
+Let $g_j\to\bar g$, $\partial g_j\to\partial\bar g$ and $(n_j,u_j)\to(\bar n,\bar u)$ in $L^2(\Lc_0)$, and $\int_{\Lc_0}|\Ss_j|\to0$. Then the same is true on all slices $\Lc_\tau$, uniformly in $\tau$.
+
+In particular this holds for all solutions of theories $\Mod_{C_j}$ with \textup{(H3)} and \textup{(H4)}, whatever the $C_j$ are.
+\end{theorem}
+
+\begin{proof}
+Constants do not depend on $j$. Let $v=g_j-\bar g$, and first assume that $|v|\le c$ with a small constant. Let $\bar u_j=\bar u/|\bar u|_{g_j}$, a unit vector for $g_j$, and $\ww=(n_j-\bar n,u_j-\bar u_j)$. In the following $\nabla$ is that of $g_j$, $\bar T$ and $\bar\xi$ are formed with $(\bar n,\bar u_j)$ and $g_j$, and
+\[
+H_j^a=-n_ju_j^a+\bar n\bar u_j^a+\bar\xi_b\big(\Tf_j+\Ss_j-\bar T\big)^{ab}.
+\]
+Let $t$ be $dx^0$ or a conormal of the upper boundary, with the sign for which $t_au^a>0$. Since $\bar\xi_b\Ss_j^{ab}t_a=\bar\mu^{-1}\Ss_j(\bar u_j,-t^\sharp)$ and $-t^\sharp$ is future timelike, Lemma~\ref{lem:relent} and (H2) give
+\begin{equation}\label{eq:Hlower}
+H_j^at_a\ge c\,(|\ww|^2+|\Ss_j|).
+\end{equation}
+
+\emph{The divergence of $H_j$.} The total stress is conserved, and $\nabla_a(\bar n\bar u_j^a)=\bar\xi_b\nabla_a\bar T^{ab}$ by \eqref{eq:udiv}. So
+\[
+\nabla_aH_j^a=-\nabla_a(n_ju_j^a)+(\nabla_a\bar\xi_b)\,(\Tf_j-\bar T)^{ab}+(\nabla_a\bar\xi_b)\,\Ss_j^{ab}.
+\]
+The first term is $\le0$ and the last at most $C|\Ss_j|$. In the second term $\Tf_j-\bar T=D\bar T[\ww]+O(|\ww|^2)$, and by the symmetry \eqref{eq:sym} $(\nabla_a\bar\xi_b)\,D\bar T^{ab}[\ww]=D\bar\xi_b[\ww]\,\nabla_a\bar T^{ab}$. As $(\bar n,\bar u)$ solves the equations of the fluid for $\bar g$, $|\nabla_a\bar T^{ab}|\le C(|v|+|\partial v|)$. Hence
+\begin{equation}\label{eq:Hdiv}
+\nabla_aH_j^a\le C\big(|\ww|^2+|\Ss_j|+|v|^2+|\partial v|^2\big).
+\end{equation}
+
+\emph{The metric.} In the gauge (H4) $\Ric[g]_{cd}=-\frac12g^{ab}\partial_a\partial_bg_{cd}+\mathcal N_{cd}(x,g,\partial g)$ with $\mathcal N$ locally Lipschitz in $(g,\partial g)$. We subtract Einstein's equations of $g_j$ and $\bar g$. As $\partial^2\bar g$ is bounded,
+\[
+g_j^{ab}\,\partial_a\partial_bv=O\big(|v|+|\partial v|+|\ww|+|\Ss_j|\big).
+\]
+Let $\Ec(\tau)=\int_{\Lc_\tau}(|v|^2+|\partial v|^2+|\ww|^2+|\Ss_j|)\,d^3x$. The energy estimate for the wave equation, whose coefficients are bounded in $C^1$, and the integral of \eqref{eq:Hdiv} over $\Lc\cap\{x^0\le\tau\}$, in both of which the fluxes through the spacelike upper boundary have the good sign, give with \eqref{eq:Hlower}
+\[
+\Ec(\tau)\le C\,\Ec(0)+C\int_0^\tau\Big(\Ec(\tau')+\int_{\Lc_{\tau'}}|\Ss_j|^2\Big)d\tau',\qquad\int_{\Lc_{\tau'}}|\Ss_j|^2\le\Lambda\,\Ec(\tau').
+\]
+So $\Ec(\tau)\le C\,\Ec(0)\to0$ by Gronwall's lemma.
+
+\emph{The assumption $|v|\le c$.} $v$ is Lipschitz with a constant $C$. On $\Lc_0$ it tends to $0$ in $L^2$, hence uniformly. Let $\tau_j$ be the largest time up to which $|v|\le c$. Up to $\tau_j$ the estimate holds. Let $x\in\Lc$, $x^0\le\tau_j$, and $|v(x)|=\mathsf h>0$. As $\varphi$ is Lipschitz, the past cone of $x$ with a fixed small opening, down to $x^0=0$, lies in $\Lc$. On its part with height at most $c_1\mathsf h$, $|v|\ge\frac12\mathsf h$. Either this part reaches $\Lc_0$, where $v\to0$ uniformly, or $\int_{\Lc\cap\{x^0\le\tau_j\}}|v|^2\ge c\,\mathsf h^6$. So $v\to0$ uniformly on $\Lc\cap\{x^0\le\tau_j\}$, and for large $j$ $\tau_j$ is the final time.
+
+By Proposition~\ref{prop:model}(i)--(iii) solutions of $\Mod_C$ satisfy (H1) and (H2) with $\Ss=T^\psi$.
+\end{proof}
+
+The proof uses only (H1) and (H2) of the finer theory. So it applies to every theory whose additional stress has positive energy in this sense. It says nothing about ordinary viscous fluids, because viscous stress has no sign. For the perfect fluid itself no gauge is needed: for data that are regular enough all maximal developments in the class of weak solutions with the second law contain the same part, and this is the complement of the causal future of the singularities \cite[Theorem~2.7]{Companion}. For the data of Corollary~\ref{cor:application}(i) it contains $M\setminus J^+(X)$ \cite[Corollary~2.9]{Companion}.
+
+The same method shows that the approximating solutions of Section~\ref{sec:principles} are not only unique among smooth solutions.
+
+\begin{theorem}[no rough futures for the approximating data]\label{thm:roughunique}
+Let $\sol_1=(g_1,n_1,u_1,\psi_1)$ be a smooth solution of $\Mod_C$ on a lens $\Lc$. Let $(g,n,u,\psi)$ with $g,\psi\in C^{1,1}$ and with measurable $n,u$, whose values lie in a compact set of states, satisfy the first two equations of \eqref{eq:model} almost everywhere, the third as distributions, and
+\begin{equation}\label{eq:roughentropy}
+\nabla_a(nu^a)\ge\mu^{-1}\,\dot\psi\cdot C(\psi)\,\dot\psi\qquad\text{as measures.}
+\end{equation}
+Let both satisfy the same gauge \textup{(H4)}, let $dx^0$ and the conormals of the upper boundary be uniformly timelike for both, and let them agree near $\Lc_0$. Then they agree in $\Lc$.
+\end{theorem}
+
+\begin{proof}
+Let $v=g-g_1$, $\varsigma=\psi-\psi_1$, $\bar n=n_1$, $\bar u=u_1/|u_1|_g$, $\ww=(n-\bar n,u-\bar u)$, and let $H$ be the vector \eqref{eq:H} for the metric $g$. As before we may assume that $|v|$ is small. $\nabla$ is that of $g$, and $F^b:=\nabla_aT^{\mathrm{fl}\,ab}=-\partial^b\psi\cdot C(\psi)\dot\psi$. With $\nabla_a(\bar n\bar u^a)=\bar\xi_b\nabla_a\bar T^{ab}$, \eqref{eq:roughentropy} and \eqref{eq:sym},
+\[
+\nabla_aH^a\le-\frac{\dot\psi\cdot C\dot\psi}\mu+\frac{\bar u(\psi)\cdot C\dot\psi}{\bar\mu}+D\bar\xi_b[\ww]\,\nabla_a\bar T^{ab}+K|\ww|^2 .
+\]
+Here $\nabla_a\bar T^{ab}=-\partial^b\psi_1\cdot C(\psi_1)\,u_1(\psi_1)+O(|v|+|\partial v|)$, and $D\bar\xi_b[\ww]=-\delta u_b/\bar\mu+\bar u_b\,\delta\mu/\bar\mu^2$ with $\delta u=u-\bar u$, $\delta\mu=\mu'(\bar n)(n-\bar n)$. Write $\bar u(\psi)=\dot\psi-\delta u(\psi)$ and $\dot\psi_1=\bar u(\psi_1)$. Up to $O(|\ww|^2+|v|^2+|\partial v|^2)$ the first three terms are
+\[
+\Big(\frac1{\bar\mu}-\frac1\mu\Big)\dot\psi\cdot C\dot\psi-\frac{\delta u(\psi)\cdot C\dot\psi}{\bar\mu}+\frac{\delta u(\psi_1)\cdot C(\psi_1)\dot\psi_1}{\bar\mu}-\frac{\delta\mu}{\bar\mu^2}\,\dot\psi_1\cdot C(\psi_1)\dot\psi_1 .
+\]
+As $\frac1{\bar\mu}-\frac1\mu=\frac{\delta\mu}{\bar\mu^2}+O(|\ww|^2)$, the first and the last term, and the second and the third, cancel up to terms of second order in $(\ww,\varsigma,\partial\varsigma)$. So
+\[
+\nabla_aH^a\le K\big(|\ww|^2+|\varsigma|^2+|\partial\varsigma|^2+|v|^2+|\partial v|^2\big).
+\]
+In the gauge $\Box_g=g^{ab}\partial_a\partial_b-H^c\partial_c$ on functions. Since $\sol_1$ is smooth, $g^{ab}\partial_a\partial_bv$ and $g^{ab}\partial_a\partial_b\varsigma$ are $O(|v|+|\partial v|+|\varsigma|+|\partial\varsigma|+|\ww|)$. The energy estimates and the integral of $\nabla_aH^a$ over $\Lc\cap\{x^0\le\tau\}$, for almost every $\tau$, give with Lemma~\ref{lem:relent} Gronwall's inequality for the integral of the five squares over $\Lc_\tau$. It is $0$ for small $\tau$. That $v$ stays small follows as in the proof of Theorem~\ref{thm:before}.
+\end{proof}
+
+So the contrast is the following. With the signs of energy and entropy, and bounds in a common gauge, the limit is unique as long as the ideal flow is $C^1$. After the shock the same signs, with bounds on $g$ in $C^{1,1}$ and on the fluid, allow every future of the class $\Ff$.

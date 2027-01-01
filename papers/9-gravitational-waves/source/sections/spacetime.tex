@@ -1,0 +1,59 @@
+\section{The space-time near the cusp}\label{sec:spacetime}
+
+\begin{proposition}\label{prop:spacetime}
+Let $U$ be the solution constructed in Section~\ref{sec:cusp}.
+\begin{enumerate}
+\item\label{st:homeo} The map $(x^+,x^-)$ sends the three sectors, glued along $\Sigma$ and $\Cc$, homeomorphically onto a set that contains all points of $\{x^\pm\ge x^\pm_*\}$ near $p_*$. In it $\Sigma$ is a timelike curve, and $\Cc$, $\Rc_\pm$ are as in Theorem~\textup{\ref{thm:cusp}}.
+\item\label{st:C11} $G\in C^{1,1}$ near $p_*$, and $G\in C^2$ outside $\Sigma\cup\{p_*\}$. On $\Sigma$
+\begin{equation}\label{eq:jumps}
+[G_{++}]=-e^{-2z}[\Sc],\qquad[G_{--}]=-e^{2z}[\Sc],\qquad[G_{+-}]=[\Sc],\qquad[\Sc]=O(\delta),
+\end{equation}
+and $[\Sc]$ has only a component in $\varpi$ and a component in $\lambda$ that is a multiple of $\lambda$. So only the second derivatives of $\varpi$ and $r$ jump.
+\item\label{st:waves} $\lb=\lambda/r$ is of class $C^2$, also at $\Sigma$ and at $p_*$.
+\item\label{st:fluid} $\psi,\eps\in C^1$ outside $\Sigma\cup\{p_*\}$, and $\delta=c_1\sqrt{t-t_*}\,(1+O(\sqrt{t-t_*}))$ on $\Sigma$ with $c_1>0$, where $t_*=t(p_*)$.
+\item\label{st:einstein} The constraints $E_{++}=E_{--}=0$ hold outside $\Sigma\cup\{p_*\}$, and Einstein's equations \eqref{eq:EE} hold almost everywhere and in the sense of distributions.
+\item\label{st:gauge} Let the shift $\mathcal A_x$ be given and smooth on a slice $t=\mathrm{const}$ before $p_*$, and continued with $\mathcal A_t=0$. Then $\mathcal A_x\in C^{1,1}$, and the metric \eqref{eq:metric} is of class $C^{1,1}$. For every compact subset $K$ of $\Sigma\setminus\{p_*\}$ there is a function $\alpha^A(x^+,x^-)$ of class $C^{2,1}$ with support near $K$ such that in the coordinates $x^\pm,\vartheta^A+\alpha^A$ the metric is of class $C^{1,1}$, and metric and fluid are $C^\infty$ on both sides up to $\Sigma$ near $K$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\ref{st:homeo} In I $x^-$ is a strictly increasing function of $\zeta$, and at fixed $\zeta$ we have $\partial_\eta x^+=-\kk\,\xi_+x^+=\kk Ag_+>0$ for $\eta>0$. In II and III each point lies on exactly one light ray to the left. This ray starts on $\Sigma$ at some $y$, crosses $\Cc$ and goes on in III as a line $\rho=\mathrm{const}$. On it $x^+$ is constant, and $x^+$ is strictly increasing in $y$ by \eqref{eq:transport}; $x^-$ is strictly increasing along the ray. So the map is injective behind the shock. By \eqref{eq:transport} $\Sigma$ is a graph $x^-=\mathsf s(x^+)$ with $\mathsf s$ strictly increasing. The points behind have $x^->\mathsf s(x^+)$, and those of I have $x^-<\mathsf s(x^+)$. So the map is injective on the glued set $\{\hh\le y_0^2\}$. This set is compact, and the map is a homeomorphism onto its image. The boundary of the image is the image of $\Rc_+$, $\Rc_-$ and $\{\hh=y_0^2\}$, and the last set has a positive distance from $p_*$.
+
+\ref{st:C11} By \eqref{eq:xab} $\partial_+=-\frac{1}{4ce^{-2\varpi}}\big(\Upsilon'A^{-1}\partial_a-\Upsilon B^{-1}\partial_b\big)$, and $\partial_-$ has the same form. The derivatives $\partial_a$ and $\partial_b$ of $\psi,\ell,G$ are bounded, and $P_-=Q_+=\Sc$. So in each sector and in $\Pc$, from $\partial_-G_{++}=\partial_+\Sc$ and $\partial_+G_{--}=\partial_-\Sc$,
+\begin{equation}\label{eq:Gpp}
+\xi_-G_{++}=Ag_-\partial_+\Sc=J_0+AJ_1G_{++},\qquad\xi_+G_{--}=-Ag_+\partial_-\Sc=J_0'+AJ_1'G_{--}
+\end{equation}
+with smooth functions $J$ of $U$. In $\Pc$ the equation $P_a=A\gamma_-P_b+A\Pi_P$ shows that $\hat G_{++}$ is a smooth function of $(U,P_b)$ in labels, so it is bounded, and in the same way $\hat G_{--}$. We follow $G_{++}$ along light rays to the left, from $\Rc_+$ on. At $\Rc_+$ $P$ is continuous and $\partial_+$ is tangential, so $G_{++}$ is continuous. On $\Sigma$ $P$ is continuous, and the derivative along $\Sigma$ gives $e^z[G_{++}]+e^{-z}[\Sc]=0$, which is \eqref{eq:jumps}. On $\Cc$ $P$ and $\Sc$ are continuous, so $G_{++}$ is continuous. The rays have bounded length in $a$, so $G_{++}$ is bounded. In the same way $G_{--}$ is treated along light rays to the right, from $\Rc_-$ on. $P,Q$ are continuous with bounded derivatives outside finitely many Lipschitz curves, so they are Lipschitz. This is $G\in C^{1,1}$.
+
+\emph{$G\in C^2$ outside $\Sigma\cup\{p_*\}$.} It remains to show that $G_{++}$ is continuous at $\Rc_-\setminus\{p_*\}$ and $G_{--}$ at $\Rc_+\setminus\{p_*\}$. For $\rho\to0$ the light ray to the left starts on $\Sigma$ at a point $y\to0$. There $G_{++}\to\hat G_{++}(p_*)$, because the length in $a$ of the ray in I tends to $0$ and $[\Sc]\to0$. In III \eqref{eq:Gpp} is $\partial_\varrho G_{++}=\frac{\mu_-'}{A\gamma_-}(J_0+AJ_1G_{++})$ with bounded coefficients that are continuous for $\varrho>0$ up to $\Rc_-$, where they are those of $\hat U$. So $G_{++}$ converges to the solution of the equation on $\Rc_-$, which is $\hat G_{++}$. The argument for $G_{--}$ at $\Rc_+$ is the same, with $\partial_\eta G_{--}=-\kk(J'_0+AJ'_1G_{--})$.
+
+\emph{The components of $[\Sc]$.} By \eqref{eq:wave} the fluid enters $\lambda^{-1}\lambda_{+-}$ only through a multiple of the unit matrix.
+
+\ref{st:waves} By \eqref{eq:lb} $\lb_{+-}$ is a smooth function of $\varpi,\lambda$ and first derivatives of $\lambda$, so it is Lipschitz. So $[\lb_{+-}]=0$, and the argument for \eqref{eq:jumps} gives $[\lb_{++}]=[\lb_{--}]=0$. At $p_*$ we use that $\xi_-\lb_{++}=Ag_-\partial_+\lb_{+-}=O(A)$ by \ref{st:C11}. So at points of $\{x^\pm\ge x^\pm_*\}$ that tend to $p_*$, $\lb_{++}$ differs from its value at the point of $\Rc_+$ on the same ray by $o(1)$, and on $\Rc_+$ it is continuous at $p_*$. The same holds for $\lb_{--}$.
+
+\ref{st:fluid} $\partial_aR_+=X$, $\partial_bR_+=BF_+$, $\partial_aR_-=AF_-$, $\partial_bR_-=Y$ are continuous outside $\Sigma$, because $U$ is, and $A,B>0$. On $\Sigma$ we have $x^-_y=2yB_*\Upsilon'_*(1+O(y))$ by \eqref{eq:size}, $x^+_y=e^{2z}x^-_y$ and $z=\psi_*+\theta_*+O(y)$. So $t-t_*$ is a positive multiple of $y^2(1+O(y))$, and we insert this in \eqref{eq:size}.
+
+\ref{st:einstein} \eqref{eq:wave} to \eqref{eq:euler} hold outside $\Sigma$. In $\Pc$ we have $E_{++}=0$ by hypothesis. $E_{++}$ contains only $G$, its first derivatives, $\eps,\psi$ and $r_{++}$. So it is continuous outside $\Sigma\cup\{p_*\}$, and $\partial_-(rE_{++})=0$ in each sector by Lemma~\ref{lem:reduced}\ref{red:prop}. On $\Sigma$ the normal is proportional to $e^z\partial_+-e^{-z}\partial_-$, so the jump conditions give $e^z[T_{++}]=e^{-z}[T_{+-}]$ with $T_{+-}=\frac14e^{2\varpi}(\eps-p)$. By Lemma~\ref{lem:reduced}\ref{red:tracefree} $[r_{+-}]=8\pi r[T_{+-}]$. With \eqref{eq:jumps}
+\[
+[E_{++}]=-\frac{[r_{++}]}r-8\pi[T_{++}]=\frac{e^{-2z}[r_{+-}]}r-8\pi e^{-2z}[T_{+-}]=0 .
+\]
+So $E_{++}=0$ outside $\Sigma\cup\{p_*\}$, and in the same way $E_{--}=0$. For $g\in C^{1,1}$ the curvature in the sense of distributions is the bounded function that is computed almost everywhere. That $g\in C^{1,1}$ is \ref{st:gauge}.
+
+\ref{st:gauge} By \eqref{eq:twist} the curvature of the connection $\mathcal A$ is
+\begin{equation}\label{eq:curvA}
+\partial_+\mathcal A^B_--\partial_-\mathcal A^B_+=\mathcal F^B:=\frac{e^{2\varpi}}{2r}\lambda^{BC}\kappa_C\in C^{1,1}.
+\end{equation}
+With $\mathcal A_t=0$ this is $\partial_t\mathcal A_x=-2\mathcal F$, and the integral in $t$ of a $C^{1,1}$ function with smooth initial values is $C^{1,1}$. Now let $q\in\Sigma\setminus\{p_*\}$. Near $q$ we define another connection by $\mathcal A'_+=0$, $\mathcal A'_-=0$ on $\Sigma$, and $\partial_+\mathcal A'_-=\mathcal F$. The lines $x^-=\mathrm{const}$ are transversal to the timelike curve $\Sigma$. So $\mathcal A'_-$ is of class $C^{1,1}$ and $C^\infty$ on both sides up to $\Sigma$. Both connections have the same curvature, so $\mathcal A-\mathcal A'=d\alpha'$ near $q$ with $\alpha'\in C^{2,1}$, and $\vartheta+\alpha'$ are coordinates in which the connection is $\mathcal A'$. The same construction works in a simply connected neighbourhood of $K$, if $K$ is an arc, which we may assume. Let $\alpha$ be the product of $\alpha'$ with a smooth cut-off function that is $1$ near $K$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:cusp}}, end]
+The solution is $\hat U$ outside the cone $\{x^\pm\ge x^\pm_*\}$ and $U$ in this cone. The statements are contained in Section~\ref{sec:cusp} and Proposition~\ref{prop:spacetime}; $\Lambda>1$ is part of Lemma~\ref{lem:weak}.
+\end{proof}
+
+\begin{remark}[gravitational waves and the shock]\label{rem:waves}
+A gravitational wave $\lb$ of any size passes the shock without a jump of any second derivative. Its third derivatives jump in general, because \eqref{eq:lb} contains $r_\pm$ and $\varpi$. In the absence of waves and twist, $\lb=\mathrm{const}$ and $\kappa=0$, Theorem~\ref{thm:cusp} is a statement on plane symmetry.
+\end{remark}
+
+\begin{remark}[entropy and the fluid]\label{rem:entropy}
+In the two-dimensional picture $\Sigma$ carries the whole entropy production: outside $\Sigma\cup\{p_*\}$ the fluid is $C^1$ and $\nabla_a(nu^a)=0$ there, and the single orbit $p_*$ gives no contribution, since $nu$ is bounded. On $\Sigma$ the flux jumps by the factor $\Lambda>1$. So $\nabla_a(nu^a)\ge0$, and every point of $\Sigma\setminus\{p_*\}$, times an orbit point, is a shock point in the sense of \textup{\cite[Definition~2.4]{Paper2}}, in the coordinates of Proposition~\textup{\ref{prop:spacetime}\ref{st:gauge}}.
+\end{remark}

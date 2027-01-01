@@ -1,0 +1,112 @@
+\section{The local theorem and the gauge}\label{sec:gauge}
+
+\subsection{The local theorem}
+
+\begin{theorem}[local uniqueness]\label{thm:local}
+Let $(M,g,J)$ be a strong solution and $(N,g',J')$ an averaged one. Let $z\in M$, and let $f$ be a function near $z$ that is smooth in some chart, with $f(z)=0$ and with $df$ timelike, increasing to the future. Let $\psi:\{f\le0\}\to N$, defined near $z$, be continuous, and on $\{f<0\}$ an injective isometric map that preserves the direction of time and carries $J$ to $J'$, with $d\psi$ and $(d\psi)^{-1}$ bounded. Then there are a neighbourhood $\Bc$ of $z$ and an injective isometric map $\Psi:\Bc\to N$ of class $C^{2,1}$ that preserves the direction of time, carries $J$ to $J'$ and is equal to $\psi$ on $\Bc\cap\{f\le0\}$.
+\end{theorem}
+
+Since $\Psi$ also carries $T$ to $T'$, near $\psi(z)$ the averaged solution is an exact one with one stream. The proof takes Sections~\ref{sec:gauge} to~\ref{sec:metric}. The gauge, that is, the rest of this section, is taken from \cite[Section~2.4]{Companion}. It uses only that the curvature is bounded, and we give it in full.
+
+\step{Preparation.} By \eqref{eq:isom} the second derivatives of $\psi$ are bounded and then Lipschitz on $\{f<0\}$. So $\psi$ is $C^{2,1}$ up to $\{f=0\}$ and extends to a $C^{2,1}$ map near $z$, whose differential at $z$ is invertible. We replace $N$ near $\psi(z)$ by its pull-back under this map. This is an averaged solution $(g',J')$ near $z$ with
+\[
+(g',J')=(g,J)\qquad\text{on }\{f\le0\}.
+\]
+Take coordinates with $x^0=\mathrm{const}\cdot f$ and $g_{ab}(z)=\eta_{ab}$, the Minkowski metric, and enlarge them by a factor $1/\ell$. At the same time we multiply the metrics by $\ell^{-2}$, $T^{ab}$ by $\ell^4$ and $J^a$ by $\ell^3$, which preserves all hypotheses, so that the components $g_{ab}$ stay close to $\eta_{ab}$. Let $\delta>0$. For small $\ell$ we have in a fixed coordinate ball
+\begin{equation}\label{eq:small}
+|g-\eta|+|\partial g|+|\partial^2g|+|g'-\eta|+|\partial g'|+|\partial^2g'|\le\delta
+\end{equation}
+almost everywhere, and the ball lies in a neighbourhood of $z$ with a field $\bar u$ as in Lemma~\ref{lem:flow}. Now put $x^0=t-\delta|x|^2$ and use the coordinates $(t,x)$, $|x|\le\frac54$. Then \eqref{eq:small} still holds, with a constant multiple of $\delta$ in place of $\delta$. Let $t_0=\delta/8$. If $t\le2t_0$ and $x^0>0$, then $|x|^2<\frac14$. So for $|t|\le2t_0$
+\begin{equation}\label{eq:agree}
+(g',J')=(g,J)\qquad\text{where }t\le0\text{ or }|x|\ge\tfrac12 .
+\end{equation}
+
+\step{Constants.} \emph{$C_0$ denotes constants that depend neither on $\delta$ nor on the matter.} The number $\delta$ has to satisfy finitely many conditions that contain only constants of this kind; they occur in Lemmas~\ref{lem:gauge} and~\ref{lem:elliptic}. Then $\ell$ is chosen. \emph{$C$ denotes constants that may depend on everything, also on $\delta$, on bounds for $T,T'$ and on the Lipschitz constant of $\bar u$, but not on $t$ and not on the parameter $\epsilon$ of an approximation.} The order matters, because $\delta$ has to be fixed before the matter is estimated.
+
+\step{Notation.} $\BB$ is the ball $|x|<1$. For $g$ and the surfaces $t=\mathrm{const}$ let $\gamma_{ij}$ be the induced metric, $\nn$ the future unit normal, $k_{ij}=-g(\nabla_{\partial_i}\nn,\partial_j)$, $H=\tr_\gamma k$, and $\partial_t=\alpha\nn+\beta^l\partial_l$ with the lapse $\alpha$ and the shift $\beta$. By \eqref{eq:small} $\gamma,\alpha,\beta$ have second derivatives, and $k,H$ and the connection coefficients $\Gamma[\gamma]$ have first derivatives in $(t,x)$ that are bounded by $C_0\delta$. $\Gamma^a_{bc}$ and $\Gamma'^a_{bc}$ are the connection coefficients of $g$ and $g'$.
+
+\subsection{The gauge}
+We look for maps $\Psi_t(x)=(t,x)+Z_t(x)$, $x\in\overline{\BB}$, with $Z=0$ on $|x|=1$. Let $\hat\gamma=\Psi_t^*g'$, let $\nn'$ be the future unit normal of $\Psi_t(\BB)$ for $g'$ and $\hat k$ its second fundamental form. The equation is
+\begin{equation}\label{eq:gauge}
+\hat\gamma^{ij}\big(\partial_i\partial_j\Psi^a+\Gamma'^a_{bc}(\Psi)\,\partial_i\Psi^b\partial_j\Psi^c-\Gamma[\gamma]^l_{ij}\,\partial_l\Psi^a\big)=-H(t,x)\,\nn'^a .
+\end{equation}
+By the formula of Gauss
+\begin{equation}\label{eq:gauss}
+\partial_i\partial_j\Psi^a+\Gamma'^a_{bc}(\Psi)\,\partial_i\Psi^b\partial_j\Psi^c=\Gamma[\hat\gamma]^l_{ij}\,\partial_l\Psi^a-\hat k_{ij}\,\nn'^a ,
+\end{equation}
+so \eqref{eq:gauge} says
+\begin{equation}\label{eq:gauge2}
+\tr_{\hat\gamma}\hat k=H(t,x),\qquad\hat\gamma^{ij}\big(\Gamma[\hat\gamma]-\Gamma[\gamma]\big)^l_{ij}=0 .
+\end{equation}
+The mean curvature is that of the strong solution, and the coordinates are harmonic relative to $\gamma$. As $\hat\gamma_{ij}=g'_{ab}(\Psi)\partial_i\Psi^a\partial_j\Psi^b$ and $\nn'$ are functions of $(t,x,Z,\partial_xZ)$, we can write \eqref{eq:gauge} as
+\begin{equation}\label{eq:fix}
+\begin{gathered}
+\Delta Z^a=\mathcal F^a(t,x,Z,\partial_xZ)-(\hat\gamma^{ij}-\delta^{ij})\,\partial_i\partial_jZ^a,\\
+\mathcal F^a=-\hat\gamma^{ij}\big[\Gamma'^a_{bc}(\Psi)\,\partial_i\Psi^b\partial_j\Psi^c-\Gamma[\gamma]^l_{ij}\,\partial_l\Psi^a\big]-H\,\nn'^a .
+\end{gathered}
+\end{equation}
+
+\begin{lemma}\label{lem:gauge}
+If $\delta$ is small, there is for every $t\in[-t_0,t_0]$ exactly one small solution $Z_t\in W^{2,4}(\BB)$ of \eqref{eq:fix} with $Z_t=0$ on $\partial\BB$. It has the following properties.
+\begin{enumerate}
+\item\label{gauge:t} $\norm{Z_t}_{W^{2,4}}\le C_0\delta\max(t,0)$ and $\norm{Z_t-Z_{t'}}_{W^{2,4}}\le C_0\delta|t-t'|$. In particular $Z_t=0$ for $t\le0$.
+\item\label{gauge:C2} $Z_t\in C^{2,1/4}(\overline{\BB})$, and $|Z|+|\partial_xZ|+|\partial_x^2Z|+|\partial_tZ|+|\partial_x\partial_tZ|\le C_0\delta$ almost everywhere.
+\item\label{gauge:lip} $\Psi$ is bi-Lipschitz on $[-t_0,t_0]\times\overline{\BB}$, and $\partial_x\Psi$ and $\nn'$ are Lipschitz in $(t,x)$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+The functions $\Gamma',\Gamma[\gamma],H$ and their Lipschitz constants in $(t,x)$ are $O(\delta)$. So for small $|Z|,|\partial_xZ|$ the function $\mathcal F$ is Lipschitz in $(t,Z,\partial_xZ)$ with constant $C_0\delta$. If $g'=g$, then $Z=0$ solves \eqref{eq:gauge}. Hence $\mathcal F(t,x,0,0)=0$ for $t\le0$ by \eqref{eq:agree}, and $|\mathcal F(t,x,0,0)|\le C_0\delta\max(t,0)$. Recall that $W^{2,4}(\BB)\subset C^{1,1/4}(\overline{\BB})$ and that $\Delta:W^{2,4}\cap W^{1,4}_0\to L^4$ is an isomorphism. On the set $\norm Z_{W^{2,4}}\le C_0\delta\max(t,0)$, with a suitable $C_0$, the right side of the first line of \eqref{eq:fix} is Lipschitz as a map from $W^{2,4}$ to $L^4$ with constant $C_0\delta$: indeed $|\hat\gamma-\id|\le C_0\delta$, and a difference $(\hat\gamma_1-\hat\gamma_2)\,\partial_x^2Z_2$ is bounded by $C_0\norm{Z_1-Z_2}_{C^1}\norm{Z_2}_{W^{2,4}}$. In this set $\Psi$ stays where $g'$ is given. The contraction principle gives existence, uniqueness and the first bound in (i). For the second one compare the equations at $t$ and $t'$.
+
+By (i) $\partial_xZ$ is in $C^{1/4}$, so \eqref{eq:fix} is a linear equation with coefficients and right side in $C^{1/4}(\overline{\BB})$, and Schauder's estimate up to the boundary \cite[Chapter~6]{GilbargTrudinger2001} bounds $Z$ in $C^{2,1/4}$. By (i) $t\mapsto Z_t$ is Lipschitz with values in the reflexive space $W^{2,4}$. So for almost every $t$ it has a derivative $\partial_tZ_t$ in $W^{2,4}\subset C^{1,1/4}$ of norm at most $C_0\delta$. This proves (ii). By (ii) $\Psi$ is the identity plus a map with Lipschitz constant $C_0\delta$ on a convex set, and $\partial_x\Psi$ is Lipschitz; $\nn'$ is a smooth function of $\partial_x\Psi$ and $g'(\Psi)$.
+\end{proof}
+
+Let $\hat g=\Psi^*g'$, with $\hat\gamma,\hat k$ and the lapse $\hat\alpha$ and shift $\hat\beta$ for the surfaces $t=\mathrm{const}$, that is, $\partial_t\Psi=\hat\alpha\nn'+\hat\beta^l\partial_l\Psi$. By the lemma and \eqref{eq:gauss}
+\begin{equation}\label{eq:hats}
+|\partial_x\hat\gamma|+|\partial_t\hat\gamma|+|\hat k|+|\hat\alpha-1|+|\hat\beta|+|\partial_x\hat\alpha|+|\partial_x\hat\beta|\le C_0\delta .
+\end{equation}
+Nothing is known about $\partial_t\hat\alpha$ and $\partial_t\hat\beta$, and nothing will be needed. We write $\partial$ for $\partial_x$, $\norm\cdot$ for the norm of $L^2(\BB)$, and
+\begin{gather*}
+\qq=\hat\gamma-\gamma,\qquad\kappa=\hat k-k,\qquad\nu=\hat\alpha-\alpha,\qquad\chi=\hat\beta-\beta,\\
+\DD=|\qq|+|\partial\qq|+|\kappa|+|\nu|+|\partial\nu|+|\chi|+|\partial\chi| .
+\end{gather*}
+
+\step{The outer region.} Let $A_0=\{\frac9{16}<|x|<1\}$ and $A=\{\frac58<|x|<1\}$. For $x\in A_0$ the point $\Psi(t,x)$ lies in the region $|x|>\frac12$, where $g'=g$.
+
+\begin{lemma}\label{lem:outer}
+On $A_0$
+\begin{gather*}
+|\qq|\le C_0(|Z|+|\partial Z|),\qquad|\partial\qq|+|\kappa|\le C_0(|Z|+|\partial Z|+|\partial^2Z|),\\
+|\partial^2Z|\le C_0(|Z|+|\partial Z|+|\qq|+|\partial\qq|+|\kappa|),\qquad|\partial_tZ|\le C_0(|\nu|+|\chi|+|Z|+|\partial Z|),
+\end{gather*}
+and $\norm Z_{H^2(A)}\le C_0\norm Z_{L^2(A_0)}$ for every $t$.
+\end{lemma}
+\begin{proof}
+$g$ and its connection coefficients are Lipschitz. The first two inequalities follow from $\hat\gamma_{ij}=g_{ab}(\Psi)\partial_i\Psi^a\partial_j\Psi^b$ and \eqref{eq:gauss}, and the third one is the difference of \eqref{eq:gauss} and the same formula for $Z=0$. For the fourth one subtract $\partial_t=\alpha\nn+\beta^l\partial_l$ from $\partial_t\Psi=\hat\alpha\nn'+\hat\beta^l\partial_l\Psi$:
+\[
+\partial_tZ=\nu\,\nn'+\alpha(\nn'-\nn)+\chi^l\partial_l\Psi+\beta^l\partial_lZ .
+\]
+On $A_0$ the function $\mathcal F$ is formed with $g'=g$. So $\mathcal F(t,x,0,0)=0$, and \eqref{eq:fix} gives $|\hat\gamma^{ij}\partial_i\partial_jZ|\le C_0(|Z|+|\partial Z|)$. This is an elliptic inequality with Lipschitz coefficients, and $Z=0$ on $|x|=1$. The $L^2$ estimate up to this part of the boundary \cite[Chapter~8]{GilbargTrudinger2001}, with the interpolation of $\partial Z$ between $Z$ and $\partial^2Z$, gives the last statement.
+\end{proof}
+
+\step{The connection.} We need the derivatives of vector fields on the image of $\Psi$, where the lapse and the shift are only bounded as functions of $t$.
+
+\begin{lemma}\label{lem:frame}
+Let $e_i=\partial_i\Psi$. For almost every $(t,x)$ the connection of $g'$ in the frame $(\nn',e_i)$ is
+\begin{gather*}
+\nabla_{e_i}\nn'=-\hat k_i{}^le_l,\qquad\nabla_{e_i}e_j=\Gamma[\hat\gamma]^l_{ij}e_l-\hat k_{ij}\nn',\qquad\nabla_{\nn'}\nn'=\frac{\partial^l\hat\alpha}{\hat\alpha}\,e_l,\\
+\nabla_{\nn'}e_i=-\hat k_i{}^le_l+\frac{\partial_i\hat\alpha}{\hat\alpha}\,\nn'+\frac{\partial_i\hat\beta^l}{\hat\alpha}\,e_l ,
+\end{gather*}
+and
+\begin{equation}\label{eq:dqexact}
+\partial_t\hat\gamma_{ij}=-2\hat\alpha\hat k_{ij}+\hat\beta^l\partial_l\hat\gamma_{ij}+\hat\gamma_{lj}\partial_i\hat\beta^l+\hat\gamma_{il}\partial_j\hat\beta^l,\qquad|\partial_t\qq|\le C_0\DD .
+\end{equation}
+\end{lemma}
+\begin{proof}
+By the proof of Lemma~\ref{lem:gauge} $\partial_t\Psi$ is for almost every $t$ in $C^{1,1/4}$ as a function of $x$, and $\partial_t\partial_i\Psi=\partial_i\partial_t\Psi$ almost everywhere. The fields $e_i$ and $\nn'$ are Lipschitz on the open set $\Psi((-t_0,t_0)\times\BB)$, and $\Psi$ is bi-Lipschitz, so the chain rule holds almost everywhere. With the connection coefficients of $g'$ this gives $\nabla_{\partial_t\Psi}e_i=\nabla_{e_i}\partial_t\Psi$. The first two formulas are the definition of $\hat k$ and \eqref{eq:gauss}. Insert $\partial_t\Psi=\hat\alpha\nn'+\hat\beta^le_l$:
+\[
+\hat\alpha\,\nabla_{\nn'}e_i+\hat\beta^l\nabla_{e_l}e_i=(\partial_i\hat\alpha)\,\nn'-\hat\alpha\,\hat k_i{}^le_l+(\partial_i\hat\beta^l)\,e_l+\hat\beta^l\nabla_{e_i}e_l .
+\]
+As $\nabla_{e_l}e_i=\nabla_{e_i}e_l$, this is the last formula, and the third one follows from it, because $g'(\nn',\nn')=-1$ and $g'(\nn',e_i)=0$. Equation \eqref{eq:dqexact} is $\partial_t\hat\gamma_{ij}=g'(\nabla_{\partial_t\Psi}e_i,e_j)+g'(e_i,\nabla_{\partial_t\Psi}e_j)$, and the bound for $\partial_t\qq$ is the difference of this equation and the same one for $g$.
+\end{proof}
+
+\step{Approximation.} In Section~\ref{sec:metric} we differentiate the curvature. To justify this we replace $g,g'$ by mollified metrics $g^\epsilon,g'^\epsilon$, and $T,T'$ by $G/8\pi$ of these. They satisfy \eqref{eq:small}, and they are equal for $t\le-\epsilon$ and for $|x|\ge\frac12+\epsilon$. Lemmas~\ref{lem:gauge} (with $\max(t+\epsilon,0)$) and~\ref{lem:outer} hold with the same constants, and by the implicit function theorem $Z^\epsilon$ is smooth in $(t,x)$ up to $|x|=1$. For $\epsilon\to0$ we have $\mathcal F^\epsilon\to\mathcal F$ uniformly, and so $Z^\epsilon\to Z$ in $W^{2,4}$, uniformly in $t$. Hence $\qq^\epsilon\to\qq$ in $H^1(\BB)$ and $\kappa^\epsilon\to\kappa$ in $L^2(\BB)$, uniformly in $t$, and $\nu^\epsilon,\chi^\epsilon$ and their first derivatives in $x$ converge weakly$^*$ in $L^\infty$. The functions $\gamma^\epsilon,\alpha^\epsilon,\beta^\epsilon,k^\epsilon$ converge uniformly, with uniform bounds for the derivatives mentioned under ``Notation''. The curvatures are bounded and converge in $L^2$, and the maps $\Psi^\epsilon$ converge uniformly with uniform bi-Lipschitz bounds. So $T^\epsilon$ and $T'^\epsilon\circ\Psi^\epsilon$ converge in $L^2([-t_0,t_0]\times\BB)$.
