@@ -28,6 +28,11 @@ David Bick, \emph{Caustics in the spherically symmetric {E}instein-dust
 Hermann Bondi, \emph{Spherically symmetrical models in general relativity},
   Mon. Not. R. Astron. Soc. \textbf{107} (1947), 410--425.
 
+\bibitem{BressanNguyen2014}
+Alberto Bressan and Truyen Nguyen, \emph{Non-existence and non-uniqueness for
+  multidimensional sticky particle systems}, Kinet. Relat. Models \textbf{7}
+  (2014), no.~2, 205--218.
+
 \bibitem{Burnett1989}
 Gregory~A. Burnett, \emph{The high-frequency limit in general relativity}, J.
   Math. Phys. \textbf{30} (1989), no.~1, 90--96.
@@ -35,6 +40,12 @@ Gregory~A. Burnett, \emph{The high-frequency limit in general relativity}, J.
 \bibitem{CardosoRocha2016}
 Vitor Cardoso and Jorge~V. Rocha, \emph{Collapsing shells, critical phenomena,
   and black hole formation}, Phys. Rev. D \textbf{93} (2016), no.~8, 084034.
+
+\bibitem{CarrilloEtAl2017}
+Jos{\'e}~A. Carrillo, Eduard Feireisl, Piotr Gwiazda, and Agnieszka
+  {\'S}wierczewska-Gwiazda, \emph{Weak solutions for {E}uler systems with
+  non-local interactions}, J. Lond. Math. Soc. (2) \textbf{95} (2017), no.~3,
+  705--724.
 
 \bibitem{ChiodaroliDeLellisKreml2015}
 Elisabetta Chiodaroli, Camillo De~Lellis, and Ond{\v{r}}ej Kreml, \emph{Global
@@ -122,6 +133,11 @@ Stephen~R. Green and Robert~M. Wald, \emph{New framework for analyzing the
 C.~M. Hong, \emph{Three impossible values in {E}instein's 1939 binding-energy
   table and a threshold for gravitational collapse}, 2026, Preprint,
   hexagon:2612.10650, \url{https://hexagonmath.org/abs/2612.10650}.
+
+\bibitem{HuangShiWang2025}
+Feimin Huang, Jiajin Shi, and Yi~Wang, \emph{Non-uniqueness of admissible weak
+  solutions to the two-dimensional pressureless {E}uler system}, J.
+  Differential Equations \textbf{418} (2025), 238--257.
 
 \bibitem{HusainMehmood2025}
 Viqar Husain and Hassan Mehmood, \emph{Shock waves in classical dust collapse},

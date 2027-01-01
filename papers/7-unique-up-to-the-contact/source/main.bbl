@@ -16,10 +16,21 @@ Yann Brenier, Camillo De~Lellis, and L{\'a}szl{\'o} Sz{\'e}kelyhidi, Jr.,
   \emph{Weak-strong uniqueness for measure-valued solutions}, Comm. Math. Phys.
   \textbf{305} (2011), no.~2, 351--361.
 
+\bibitem{BressanNguyen2014}
+Alberto Bressan and Truyen Nguyen, \emph{Non-existence and non-uniqueness for
+  multidimensional sticky particle systems}, Kinet. Relat. Models \textbf{7}
+  (2014), no.~2, 205--218.
+
 \bibitem{CarrilloEtAl2021}
 Jos{\'e}~A. Carrillo, Tomasz D{\k{e}}biec, Piotr Gwiazda, and Agnieszka
   {\'S}wierczewska-Gwiazda, \emph{Dissipative measure-valued solutions to the
   {E}uler-{P}oisson equation}, 2021, Preprint, arXiv:2109.07536.
+
+\bibitem{CarrilloEtAl2017}
+Jos{\'e}~A. Carrillo, Eduard Feireisl, Piotr Gwiazda, and Agnieszka
+  {\'S}wierczewska-Gwiazda, \emph{Weak solutions for {E}uler systems with
+  non-local interactions}, J. Lond. Math. Soc. (2) \textbf{95} (2017), no.~3,
+  705--724.
 
 \bibitem{ChenLeFloch2009}
 Bing-Long Chen and Philippe~G. LeFloch, \emph{Local foliations and optimal
@@ -110,6 +121,11 @@ Mahir Had{\v{z}}i{\'c} and Jared Speck, \emph{The global future stability of
   the {FLRW} solutions to the dust-{E}instein system with a positive
   cosmological constant}, J. Hyperbolic Differ. Equ. \textbf{12} (2015), no.~1,
   87--188.
+
+\bibitem{HuangShiWang2025}
+Feimin Huang, Jiajin Shi, and Yi~Wang, \emph{Non-uniqueness of admissible weak
+  solutions to the two-dimensional pressureless {E}uler system}, J.
+  Differential Equations \textbf{418} (2025), 238--257.
 
 \bibitem{KunzingerSteinbauerStojkovic2014}
 Michael Kunzinger, Roland Steinbauer, and Milena Stojkovi{\'c}, \emph{The

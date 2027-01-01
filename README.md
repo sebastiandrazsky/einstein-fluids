@@ -115,6 +115,10 @@ If you find an error, or know an earlier result that we missed, please open an i
   every example there are such data. Near the contact the futures are extremely close to each other, and no size is claimed for later. That every
   maximal future contains the smooth solution up to the contact is not proved there, but in paper 7. If two velocities at one point are allowed, as in
   the Einstein–Vlasov system, the bodies can pass through each other, and the future may well be determined.
+- That dust can have many futures after streams meet was known without gravity: for the pressureless Euler system in two dimensions, F. Huang, J. Shi and
+  Y. Wang ([2025](https://doi.org/10.1016/j.jde.2024.11.032)) obtained infinitely many bounded weak solutions with the energy inequality from two constant
+  states with equal tangential velocities that move towards each other; in papers 4 and 5 the metric is a part of the solution, the data are smooth, and
+  the solution is classical up to the contact.
 - Paper 7 compares a rough solution with one whose velocity is Lipschitz, not two rough ones. Solutions with surface layers, such as thin shells, are outside
   its class.
 - The open sets of data in papers 2 and 3 consist of spherically symmetric data, those in paper 9 of data with two commuting symmetries and a fluid
